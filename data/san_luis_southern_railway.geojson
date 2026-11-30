@@ -1,0 +1,250 @@
+{
+ "type": "FeatureCollection",
+ "metadata": {
+  "note": "San Luis Southern Railroad (incorporated 3 Jul 1909, Costilla Estates Development Co.), a 31.4-mi standard-gauge colonization road running due south from the D&RG at Blanca across Costilla County to Jaroso, a few miles short of the New Mexico line. Sold to Charles Boettcher 6 Jan 1928 and renamed San Luis Valley Southern Railway; reorganized as the Southern San Luis Valley Railroad 1953/54 (freight era). One operating road throughout the drawn years, so one feature and one colour. Drawn 1912-1946 per the research report's drawable span (research/branches/san_luis_southern_railway.txt).",
+  "sources": [
+   "https://www.branchline.uk/jfpdf/coloradorrs1.pdf",
+   "https://en.wikipedia.org/wiki/Southern_San_Luis_Valley_Railroad",
+   "https://drgw.net/info/SanLuisValleySouthern",
+   "https://american-rails.com/sslv.html",
+   "https://sah-archipedia.org/buildings/CO-01-CT17",
+   "https://townofblanca.colorado.gov/train-depot-in-1910",
+   "https://www.loc.gov/resource/sn92070417/1912-08-16/ed-1/?sp=2",
+   "https://www.loc.gov/resource/sn94056869/1917-02-22/ed-1/?sp=8",
+   "Official Guide of the Railways, Feb 1952, San Luis Valley Southern Railway entry (research/sources/official_guide_1952.txt)"
+  ],
+  "freight_only": "NOT DRAWN (Rule 1): 1947-1958 the whole line Blanca - Jaroso ran freight only after passenger service ended in 1946 (Feb 1952 Official Guide: 'Operated for freight service only. August, 1951.'); McClintock - Jaroso (29 mi) closed 15 Mar 1958, track sold to Climax Molybdenum; a further mile lifted 1959; the ~1.5-2.5 mi Blanca - McClintock stub served gravel and lettuce-shed traffic until it went idle c.1994-96 and was bought by the San Luis & Rio Grande in 2007 - all freight, never drawn. The 1917 survey south of Jaroso toward Questa/Taos, N.M. (El Nuevo Mexicano 22 Feb 1917) was never built.",
+  "not_yet_sourced": [
+   "Opening of passenger service: rails reached Jaroso 3 Nov 1910 and a 1910 'first train from Blanca to San Acacio' photo caption exists (search snippet only), but no explicit 1910 or 1911 passenger notice was found; 1910-1911 are withheld. Colorado Historic Newspapers (Alamosa / Costilla County papers) could not be reached.",
+   "End of passenger service: 1946 is from Wikipedia citing Griswold (1980) p.104 and an SAH Archipedia snippet; neither text was read in full and no month/day is known. Whether the 1946-1959 'intermittent schedule' carried any passengers (mixed train, caboose riders) is not established; the Aug 1951 Guide says freight only by then. Do not extend past 1946 without a source.",
+   "Frequency: headway_min (1440, one daily train) and avg_speed_kmh (25) are estimates; no SLS timetable running times were read, and drgw.net describes 1928-1949 operation as 'irregular'.",
+   "Years the 1924 Winter-Weiss gasoline motorcar M-3 (later M300) was in passenger service.",
+   "Mileage conflict: 31.4 mi (Fowler, 1951/52 Guide) vs '29 miles' on an hmdb marker (search snippet) - most likely the 29-mi McClintock - Jaroso segment abandoned 1958, not the whole line.",
+   "Station sites: the Jaroso terminal and the Mesita station were not located on the ground; Jaroso is drawn to the hamlet centroid by a 1.0-mi straight leg. Eastdale is not confirmed as a stop; McClintock is a late freight point; Garcia is in New Mexico and was never on the line."
+  ],
+  "geometry_sources": [
+   "OpenStreetMap via Overpass (maps.mail.ru mirror), traced with opstrace.py. The whole surviving grade is in OSM tagged old_railway_operator='Southern San Luis Valley Railroad' (the road's post-1954 name): ways 17033094 (0.67 mi, railway=rail spur at Blanca), 676939194 (0.44 mi), 1222049056 (2.73 mi), 1222049057 (0.04 mi, the San Luis Southern Railway Trestle, wikidata Q85799475) and 99583639 (26.52 mi, railway=abandoned, McClintock area to just north of Jaroso). The trace ran 30.4 mi on those ways and 0 mi on any other operator. Probed spellings SLS, San Luis Southern, San Luis Valley Southern, SSLV: only the 'Southern San Luis Valley Railroad' tag exists. OSM abandoned/rail-trail ways and OpenHistoricalMap were also fetched over Costilla County (36.95-37.47 N): OHM has only the D&RGW La Veta Pass line there, nothing for this road. Waypoints: Blanca junction (the SLS way's north end, projected 0.4 m onto the D&RG La Veta Pass layer's geometry so the two lines touch), San Acacio and Mesita (Nominatim hamlets, 0.3 km off the line), the south end of OSM way 99583639, and Jaroso (Nominatim hamlet). Ojito geocoded to Ojito Peak (wrong place) and was hand-pinned at traced chainage 7.4 mi; it was not used as a waypoint. Simplified with Douglas-Peucker 8 m, then trim_reversals."
+  ]
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "San Luis Southern",
+    "line": "San Luis Southern: Blanca \u2013 Jaroso",
+    "id": "san-luis-southern-blanca-jaroso",
+    "color": "#6E7F3A",
+    "mode": "intercity_rail",
+    "avg_speed_kmh": 25,
+    "speed_source": "estimated: rural standard-gauge steam short line (mixed trains likely; a Winter-Weiss gasoline motorcar M-3 from 1924). No timetable running time was read; Fowler's D&RGW timetable letters prove only that the stations were printed. Rule 3.",
+    "geometry_source": "OpenStreetMap via Overpass (maps.mail.ru mirror), traced with opstrace.py. The whole surviving grade is in OSM tagged old_railway_operator='Southern San Luis Valley Railroad' (the road's post-1954 name): ways 17033094 (0.67 mi, railway=rail spur at Blanca), 676939194 (0.44 mi), 1222049056 (2.73 mi), 1222049057 (0.04 mi, the San Luis Southern Railway Trestle, wikidata Q85799475) and 99583639 (26.52 mi, railway=abandoned, McClintock area to just north of Jaroso). The trace ran 30.4 mi on those ways and 0 mi on any other operator. Probed spellings SLS, San Luis Southern, San Luis Valley Southern, SSLV: only the 'Southern San Luis Valley Railroad' tag exists. OSM abandoned/rail-trail ways and OpenHistoricalMap were also fetched over Costilla County (36.95-37.47 N): OHM has only the D&RGW La Veta Pass line there, nothing for this road. Waypoints: Blanca junction (the SLS way's north end, projected 0.4 m onto the D&RG La Veta Pass layer's geometry so the two lines touch), San Acacio and Mesita (Nominatim hamlets, 0.3 km off the line), the south end of OSM way 99583639, and Jaroso (Nominatim hamlet). Ojito geocoded to Ojito Peak (wrong place) and was hand-pinned at traced chainage 7.4 mi; it was not used as a waypoint. Simplified with Douglas-Peucker 8 m, then trim_reversals.",
+    "geometry_quality": "Blanca - Jaroso: 31.4 mi drawn against a documented 31.4 mi (Fowler, branchline.uk Colorado Railroads (1) route 52; Feb 1952 Official Guide 'Blanca to Jaroso (31.4 miles)'). Of that, 30.4 mi is real-traced on the road's own OSM-tagged grade; ONE approximated leg: the last 1.0 mi from the south end of the OSM grade (37.0174 N, -105.6270) to the Jaroso hamlet centroid is a STRAIGHT LINE - the grade is not mapped there and the exact site of the Jaroso depot/terminal was not located, so the line's terminus is approximate to about 1 mi. Traced chainage vs Fowler mileposts: San Acacio 15.4/15.8, Mesita 25.8/24.4 (nearest line point to the hamlet centroid; 1.4 mi long - the Mesita station site was not located, so this may be geocode placement rather than a trace error), Jaroso 31.4/31.4. Junction: the SLS starts at the point where its OSM spur meets the D&RG La Veta Pass layer at Blanca; note that the La Veta Pass layer itself draws Blanca on a straight chord, so the junction lies on that layer's approximation rather than on a traced D&RGW track. ERA CAVEAT: drawn on the alignment OSM maps today. The northernmost ~1.1 mi (Blanca - McClintock) is the stub that survived as a freight spur into the 1990s; no relocation of the line is known, but whether its 1912-1946 alignment at Blanca matched the surviving spur was not checked.",
+    "segments": [
+     {
+      "start": 1912,
+      "end": 1946,
+      "headway_min": 1440,
+      "note": "Passenger (and freight) service Blanca - Jaroso via Ojito, San Acacio and Mesita, connecting with the D&RG/D&RGW La Veta Pass line at Blanca. Colonization road of the Costilla Estates Development Co.; rails reached Jaroso 3 Nov 1910 (drgw.net). START 1912 is the first EXPLICIT passenger evidence (Las Vegas Optic, 16 Aug 1912, p.2: '...thence 31 miles south to Jaroso, Colo., on the San Luis Southern'); service very probably began on completion in late 1910, so 1910-1911 are WITHHELD, not denied - do not extend without a source. MIDDLE: the whole line's stations appear in D&RGW public timetables of 1915, 1924 and 1931 (Fowler's letters: Blanca abc, Ojito ab, San Acacio abc, Mesita abc, Jaroso bc, printed 'Jarosa' in 1915). END 1946 rests on two secondary sources - Wikipedia citing Griswold, Colorado's Loneliest Railroad (1980) p.104 (book not seen), and an SAH Archipedia search snippet ('daily freight and passenger service until 1946') - consistent with the Feb 1952 Official Guide's 'Operated for freight service only. August, 1951.' No month or last-train date is known. The primary-source-only floor is 1912-1931. NOT A RULE 4 SPLIT: the 6 Jan 1928 bankruptcy sale to Charles Boettcher and rename to San Luis Valley Southern Railway reorganized the same road, which kept running its own trains; no other carrier took over operation, and the D&RGW only printed its schedules. Freight continued after 1946 (to Jaroso until 1958, a Blanca stub into the 1990s) - not drawn. headway_min 1440 (one daily round trip) is an ESTIMATE from the 'daily freight and passenger service' snippet; drgw.net says the road ran 'on an irregular basis' after 1928, so frequency in 1928-1946 may have been lower.",
+      "sources": [
+       "Segment-level: start 1912 from Las Vegas Optic 16 Aug 1912 p.2; stations confirmed in D&RGW public timetables 1915/1924/1931 per Fowler route 52; end 1946 per Wikipedia (citing Griswold 1980 p.104, not seen) and SAH Archipedia (search snippet only, page 403); freight-only by Aug 1951 per Feb 1952 Official Guide. headway_min and avg_speed_kmh are estimates, not sourced.",
+       "https://www.loc.gov/resource/sn92070417/1912-08-16/ed-1/?sp=2",
+       "https://www.branchline.uk/jfpdf/coloradorrs1.pdf",
+       "https://en.wikipedia.org/wiki/Southern_San_Luis_Valley_Railroad",
+       "https://sah-archipedia.org/buildings/CO-01-CT17",
+       "Official Guide of the Railways, Feb 1952, San Luis Valley Southern Railway entry (research/sources/official_guide_1952.txt)"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -105.5170853,
+      37.4345177
+     ],
+     [
+      -105.5187982,
+      37.4346538
+     ],
+     [
+      -105.5204525,
+      37.4344235
+     ],
+     [
+      -105.5219076,
+      37.4337999
+     ],
+     [
+      -105.5225712,
+      37.4332742
+     ],
+     [
+      -105.5232846,
+      37.4324015
+     ],
+     [
+      -105.5252654,
+      37.4288397
+     ],
+     [
+      -105.5260144,
+      37.4270699
+     ],
+     [
+      -105.52823,
+      37.422982
+     ],
+     [
+      -105.5483169,
+      37.3862416
+     ],
+     [
+      -105.5492217,
+      37.3839869
+     ],
+     [
+      -105.549506,
+      37.3828367
+     ],
+     [
+      -105.5515407,
+      37.3610524
+     ],
+     [
+      -105.5511945,
+      37.3585341
+     ],
+     [
+      -105.5473683,
+      37.3436842
+     ],
+     [
+      -105.5469747,
+      37.338861
+     ],
+     [
+      -105.5471588,
+      37.3363361
+     ],
+     [
+      -105.5583119,
+      37.2407431
+     ],
+     [
+      -105.5608893,
+      37.2200022
+     ],
+     [
+      -105.562408,
+      37.204901
+     ],
+     [
+      -105.5643564,
+      37.1885747
+     ],
+     [
+      -105.5646172,
+      37.1876947
+     ],
+     [
+      -105.5650007,
+      37.1870103
+     ],
+     [
+      -105.565507,
+      37.1864236
+     ],
+     [
+      -105.5661206,
+      37.1859592
+     ],
+     [
+      -105.5677928,
+      37.185177
+     ],
+     [
+      -105.5740521,
+      37.1830992
+     ],
+     [
+      -105.5750493,
+      37.1826714
+     ],
+     [
+      -105.5762766,
+      37.181938
+     ],
+     [
+      -105.577013,
+      37.1812658
+     ],
+     [
+      -105.5792988,
+      37.1786745
+     ],
+     [
+      -105.5810631,
+      37.1764254
+     ],
+     [
+      -105.5821032,
+      37.1743589
+     ],
+     [
+      -105.5944713,
+      37.1345601
+     ],
+     [
+      -105.6109172,
+      37.0801153
+     ],
+     [
+      -105.6121292,
+      37.0775573
+     ],
+     [
+      -105.6200913,
+      37.0660879
+     ],
+     [
+      -105.6212572,
+      37.0647781
+     ],
+     [
+      -105.6247397,
+      37.0619625
+     ],
+     [
+      -105.6259057,
+      37.0608362
+     ],
+     [
+      -105.6268875,
+      37.0596854
+     ],
+     [
+      -105.6282682,
+      37.0573715
+     ],
+     [
+      -105.6286364,
+      37.0550821
+     ],
+     [
+      -105.6289893,
+      37.0396785
+     ],
+     [
+      -105.6269642,
+      37.0173636
+     ],
+     [
+      -105.6241786,
+      37.0027979
+     ]
+    ]
+   }
+  }
+ ]
+}
