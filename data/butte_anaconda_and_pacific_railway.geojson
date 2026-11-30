@@ -1,0 +1,629 @@
+{
+ "type": "FeatureCollection",
+ "metadata": {
+  "note": "Butte, Anaconda and Pacific Railway (Anaconda Copper Mining Co. subsidiary, inc. 30 Sep 1892): the Butte - Anaconda main line, passenger 1 Jan 1894 - 15 Apr 1955, electrified 1913, plus a single 1900 [ANCHOR] year on the leased Stuart branch. Drawn from research/branches/butte_anaconda_and_pacific_railway.txt in the site repo (DanielMConnolly/historical-trains) (2026-11-30). Before this layer the map drew nothing of the BA&P. No ownership split: the BA&P was an ACM subsidiary for its whole passenger life. Great Northern through trains that used BA&P track into Anaconda (proven 1893 and 1898) are GN service and belong in a GN layer, not here.",
+  "sources": [
+   "https://milwaukeeroadarchives.com/Electrification/1963%20July%20Trains%20BAP%20Gordon%20Rogers.pdf",
+   "Official Guide, Feb 1952 (schedules of June 1951), BA&P table - site repo research/sources/official_guide_1952.txt ~line 238525",
+   "https://www.branchline.uk/jfpdf/montanarrs.pdf",
+   "http://www.loc.gov/resource/sn84036012/1898-03-06/ed-1/?sp=4",
+   "https://en.wikipedia.org/wiki/Butte,_Anaconda_and_Pacific_Railway"
+  ],
+  "freight_only_audit": "Omitted as freight-only or unproven, per Rule 1: the Southern Cross branch (Anaconda - Browns - Georgetown - Southern Cross, 22.9 mi; Fowler says a mixed train ran 'for a time' but no year is proven; the Feb 1952 Guide heads the surviving Anaconda - Browns stub 'Operated for freight service only'), the Butte Hill ore lines, Smelter Hill / Washoe smelter trackage, the Rocker and East Anaconda yards, and the main line after 15 Apr 1955.",
+  "horsecar_audit": "None. The Anaconda Copper Mining Co.'s Anaconda street railway (Fowler line 61, electric 1890-1951) is a separate company and is not drawn here.",
+  "not_yet_sourced": [
+   "Stuart branch: who ran the 1900 passenger trains (BA&P as lessee, or NP), and in which other years; only 1900 is proven ([ANCHOR]).",
+   "Main line headways 1914-1950: only 1913 (four trips a day) and 1951 (two round trips) are sourced; 1898 (~5 each way) is from garbled OCR.",
+   "Start year: Fowler says 'opened 1893' but the only Dec 1893 passenger train was a GN train; 1894 used. A BA&P-operated train in late Dec 1893 would make 1893 defensible.",
+   "Locations of the 1894-1895 (GN) and 1895-1924 (BA&P) Butte stations; the geometry draws the 1924-1955 Milwaukee depot terminal for all years.",
+   "Southern Cross branch mixed train: undated; omitted until a dated timetable or newspaper item turns up."
+  ]
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Butte, Anaconda and Pacific",
+    "line": "Butte, Anaconda and Pacific: Butte – Anaconda",
+    "id": "bap-main-butte-anaconda",
+    "color": "#0E9AA7",
+    "mode": "intercity_rail",
+    "avg_speed_kmh": 35,
+    "speed_source": "Estimate between two timetable-derived figures: the 1913 electric schedule of 1 h for 25.7 mi (~41 km/h, Trains July 1963) and the June 1951 schedule of 1 h 20 - 1 h 32 (~28-31 km/h, Feb 1952 Official Guide). Not a single measured figure (Rule 3).",
+    "geometry_source": "OpenStreetMap via Overpass (mail.ru mirror, cached degree tiles) plus OpenHistoricalMap (CC0), traced with opstrace.py. OSM carries no old_railway_operator tag for this road (probed 'BA&P', 'BAP', 'Butte, Anaconda and Pacific', 'Butte.*Anaconda': 0 ways each); the live line is tagged name='Butte, Anaconda & Pacific Railway' / operator='Patriot Rail Group', so the Operator was matched on name/operator (own main track 1x, own yard/siding/spur 1.4x, untagged rail 1.25x, trails 3x, other named operators 12x). Waypoints from an Overpass place-node query (Rocker, Silver Bow, Durant, Gregson, Mill Creek, Stuart) plus hand-placed depot points; no Nominatim.",
+    "geometry_quality": "Traced: 25.2 mi against the documented 25.7 mi (Fowler line 44; Feb 1952 Official Guide '25.7 arr Anaconda'; Trains July 1963) - 98%. 25.0 mi on track OSM names 'Butte, Anaconda & Pacific Railway', 0.2 mi untagged rail; no straight-line legs; every waypoint within 0.4 km of the line. Butte terminal: drawn to the Milwaukee Road depot site at S. Montana St near W. 2nd St (1003 S. Montana St, today KXLF), the BA&P's Butte terminal 1924-1955 (the Feb 1952 Guide's 'Union Depot'). The 1894-1895 GN-station and 1895-1924 BA&P-station terminals are NOT drawn separately; their exact sites were not located, so the first ~1 mi at Butte shows the 1924-1955 arrangement for all years. Anaconda terminal: drawn to the BA&P depot/general offices, 300 W. Commercial Ave. The whole line is drawn on the PRESENT-DAY (Patriot Rail) alignment, i.e. a LATER alignment than the passenger era; local realignments since 1955 (yard and smelter-area trackage at either end) were not checked against period maps. The Milwaukee Road's parallel line Silver Bow - Durant and the UP/BNSF tracks through Silver Bow were avoided: the operator mileage shows no Milwaukee, UP or BNSF track used.",
+    "segments": [
+     {
+      "start": 1894,
+      "end": 1913,
+      "headway_min": 210,
+      "note": "Steam era. Official opening 1 Jan 1894 (Trains July 1963). The first passenger train over the line, 26 Dec 1893 (Butte to Anaconda, 9 p.m.), was a GREAT NORTHERN train and is not counted as BA&P service; Fowler's heading says 'opened 1893'. Butte terminal was the GN station to 1895, then the BA&P's own station (Fowler). Headway is an ESTIMATE: the Anaconda Standard of 6 Mar 1898 printed a new BA&P time card with about five trains each way, but the OCR is too garbled to count exactly, and no other year in this span is sourced. Ends 1913 at electrification.",
+      "sources": [
+       "Segment-level: 1894 opening from Trains July 1963; ~5 trains each way in 1898 from the Anaconda Standard time card (OCR garbled, count approximate). Headway for other years in the span NOT sourced.",
+       "https://milwaukeeroadarchives.com/Electrification/1963%20July%20Trains%20BAP%20Gordon%20Rogers.pdf",
+       "http://www.loc.gov/resource/sn84036012/1898-03-06/ed-1/?sp=4",
+       "https://www.branchline.uk/jfpdf/montanarrs.pdf"
+      ]
+     },
+     {
+      "start": 1913,
+      "end": 1951,
+      "headway_min": 270,
+      "note": "Electric era: the main line was electrified at 2,400 V DC in 1913 and electric passenger service began in autumn 1913, GE passenger locomotives hauling a mail-baggage car and 2-4 coaches. Trains July 1963 gives 'four trips a day' at a scheduled 1 hour for 25.7 mi (Wikipedia reads this as four daily round trips). From 1924 the Butte terminal was the Milwaukee Road station. Headway is an ESTIMATE from four round trips a day in 1913; the decades 1914-1950 are not sourced and service may have thinned earlier than 1951.",
+      "sources": [
+       "Segment-level: 1913 electrification and four trips a day from Trains July 1963; 1924 Butte depot move from Fowler. Headway 1914-1950 NOT sourced.",
+       "https://milwaukeeroadarchives.com/Electrification/1963%20July%20Trains%20BAP%20Gordon%20Rogers.pdf",
+       "https://www.branchline.uk/jfpdf/montanarrs.pdf",
+       "https://en.wikipedia.org/wiki/Butte,_Anaconda_and_Pacific_Railway"
+      ]
+     },
+     {
+      "start": 1951,
+      "end": 1955,
+      "headway_min": 360,
+      "note": "Feb 1952 Official Guide (schedules of June 1951): two daily round trips, Nos. 1-4 - Butte dep 9:53a (OCR 'os3A M', reconstructed) and 3:50p, arr Anaconda 11:25a and 5:20p; Anaconda dep 8:30a and 1:45p, arr Butte 9:50a and 3:06p. Headway is an ESTIMATE from those two round trips. Last BA&P passenger train 15 Apr 1955 behind electric No. 66 (Trains July 1963; Fowler 'closed passengers 1955'). Freight continued after 1955 under Anaconda Co., ARCO (1977), Rarus (1985) and Patriot Rail (2007); that is context, not drawn.",
+      "sources": [
+       "Segment-level: 1951 service from the Feb 1952 Official Guide BA&P table (times legible); 15 Apr 1955 last train from Trains July 1963.",
+       "Official Guide, Feb 1952 (schedules of June 1951), BA&P table - site repo research/sources/official_guide_1952.txt ~line 238525",
+       "https://milwaukeeroadarchives.com/Electrification/1963%20July%20Trains%20BAP%20Gordon%20Rogers.pdf",
+       "https://www.branchline.uk/jfpdf/montanarrs.pdf"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -112.539091,
+      46.002045
+     ],
+     [
+      -112.541178,
+      46.001613
+     ],
+     [
+      -112.546586,
+      46.000088
+     ],
+     [
+      -112.554429,
+      45.999176
+     ],
+     [
+      -112.556006,
+      45.999159
+     ],
+     [
+      -112.558773,
+      45.999509
+     ],
+     [
+      -112.562427,
+      45.999117
+     ],
+     [
+      -112.566487,
+      45.999289
+     ],
+     [
+      -112.570836,
+      45.999128
+     ],
+     [
+      -112.572188,
+      45.9993
+     ],
+     [
+      -112.5827,
+      46.001661
+     ],
+     [
+      -112.586778,
+      46.002075
+     ],
+     [
+      -112.60237,
+      46.002066
+     ],
+     [
+      -112.619741,
+      46.003473
+     ],
+     [
+      -112.621332,
+      46.003353
+     ],
+     [
+      -112.627412,
+      46.002228
+     ],
+     [
+      -112.629154,
+      46.002195
+     ],
+     [
+      -112.645629,
+      46.004483
+     ],
+     [
+      -112.650566,
+      46.005834
+     ],
+     [
+      -112.651642,
+      46.005961
+     ],
+     [
+      -112.652708,
+      46.005869
+     ],
+     [
+      -112.657405,
+      46.004877
+     ],
+     [
+      -112.658817,
+      46.00471
+     ],
+     [
+      -112.669882,
+      46.005231
+     ],
+     [
+      -112.6714,
+      46.005188
+     ],
+     [
+      -112.67286,
+      46.004935
+     ],
+     [
+      -112.684329,
+      46.002092
+     ],
+     [
+      -112.686283,
+      46.001859
+     ],
+     [
+      -112.687817,
+      46.001852
+     ],
+     [
+      -112.690922,
+      46.002298
+     ],
+     [
+      -112.721644,
+      46.010491
+     ],
+     [
+      -112.72583,
+      46.010985
+     ],
+     [
+      -112.743483,
+      46.012646
+     ],
+     [
+      -112.744783,
+      46.012559
+     ],
+     [
+      -112.746102,
+      46.012161
+     ],
+     [
+      -112.749644,
+      46.010041
+     ],
+     [
+      -112.750505,
+      46.009727
+     ],
+     [
+      -112.751887,
+      46.009651
+     ],
+     [
+      -112.755515,
+      46.010116
+     ],
+     [
+      -112.75864,
+      46.009654
+     ],
+     [
+      -112.759782,
+      46.009021
+     ],
+     [
+      -112.760806,
+      46.007619
+     ],
+     [
+      -112.761313,
+      46.007204
+     ],
+     [
+      -112.766404,
+      46.005503
+     ],
+     [
+      -112.767592,
+      46.005453
+     ],
+     [
+      -112.772714,
+      46.006014
+     ],
+     [
+      -112.773489,
+      46.006388
+     ],
+     [
+      -112.77402,
+      46.006968
+     ],
+     [
+      -112.774827,
+      46.010552
+     ],
+     [
+      -112.777551,
+      46.014671
+     ],
+     [
+      -112.778463,
+      46.015613
+     ],
+     [
+      -112.779331,
+      46.016158
+     ],
+     [
+      -112.794748,
+      46.023468
+     ],
+     [
+      -112.795406,
+      46.023864
+     ],
+     [
+      -112.795822,
+      46.024321
+     ],
+     [
+      -112.796081,
+      46.025137
+     ],
+     [
+      -112.795716,
+      46.027726
+     ],
+     [
+      -112.795763,
+      46.030778
+     ],
+     [
+      -112.794854,
+      46.032918
+     ],
+     [
+      -112.79471,
+      46.033715
+     ],
+     [
+      -112.795916,
+      46.036815
+     ],
+     [
+      -112.796573,
+      46.039518
+     ],
+     [
+      -112.797381,
+      46.040672
+     ],
+     [
+      -112.798017,
+      46.041165
+     ],
+     [
+      -112.803163,
+      46.044189
+     ],
+     [
+      -112.817444,
+      46.05229
+     ],
+     [
+      -112.818671,
+      46.052715
+     ],
+     [
+      -112.8199,
+      46.052975
+     ],
+     [
+      -112.82761,
+      46.054164
+     ],
+     [
+      -112.829015,
+      46.054526
+     ],
+     [
+      -112.830461,
+      46.055164
+     ],
+     [
+      -112.831933,
+      46.056298
+     ],
+     [
+      -112.832394,
+      46.056888
+     ],
+     [
+      -112.835951,
+      46.062889
+     ],
+     [
+      -112.837431,
+      46.063729
+     ],
+     [
+      -112.850035,
+      46.069559
+     ],
+     [
+      -112.851947,
+      46.070201
+     ],
+     [
+      -112.860748,
+      46.072353
+     ],
+     [
+      -112.863259,
+      46.073569
+     ],
+     [
+      -112.870582,
+      46.080365
+     ],
+     [
+      -112.871826,
+      46.081845
+     ],
+     [
+      -112.873476,
+      46.086248
+     ],
+     [
+      -112.877971,
+      46.099589
+     ],
+     [
+      -112.878763,
+      46.101132
+     ],
+     [
+      -112.880519,
+      46.102996
+     ],
+     [
+      -112.89045,
+      46.110252
+     ],
+     [
+      -112.900131,
+      46.115144
+     ],
+     [
+      -112.901118,
+      46.1158
+     ],
+     [
+      -112.904316,
+      46.11868
+     ],
+     [
+      -112.905586,
+      46.119488
+     ],
+     [
+      -112.907581,
+      46.120342
+     ],
+     [
+      -112.910472,
+      46.120678
+     ],
+     [
+      -112.914345,
+      46.120591
+     ],
+     [
+      -112.920006,
+      46.120181
+     ],
+     [
+      -112.924547,
+      46.120862
+     ],
+     [
+      -112.932592,
+      46.122611
+     ],
+     [
+      -112.933408,
+      46.122893
+     ],
+     [
+      -112.934893,
+      46.123742
+     ],
+     [
+      -112.942344,
+      46.12912
+     ],
+     [
+      -112.94436,
+      46.130122
+     ],
+     [
+      -112.948605,
+      46.130988
+     ],
+     [
+      -112.951225,
+      46.131181
+     ],
+     [
+      -112.953491,
+      46.13151
+     ],
+     [
+      -112.955514,
+      46.131391
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Butte, Anaconda and Pacific",
+    "line": "Butte, Anaconda and Pacific: Stuart Branch",
+    "id": "bap-stuart-branch",
+    "color": "#0E9AA7",
+    "mode": "intercity_rail",
+    "avg_speed_kmh": 30,
+    "speed_source": "Estimate only; no timetable times found for this branch (Rule 3).",
+    "geometry_source": "OpenStreetMap via Overpass (mail.ru mirror, cached degree tiles) plus OpenHistoricalMap (CC0), traced with opstrace.py. OSM carries no old_railway_operator tag for this road (probed 'BA&P', 'BAP', 'Butte, Anaconda and Pacific', 'Butte.*Anaconda': 0 ways each); the live line is tagged name='Butte, Anaconda & Pacific Railway' / operator='Patriot Rail Group', so the Operator was matched on name/operator (own main track 1x, own yard/siding/spur 1.4x, untagged rail 1.25x, trails 3x, other named operators 12x). Waypoints from an Overpass place-node query (Rocker, Silver Bow, Durant, Gregson, Mill Creek, Stuart) plus hand-placed depot points; no Nominatim.",
+    "geometry_quality": "Traced: 8.7 mi against the documented 8.4 mi (Fowler line 45; 'the 8-mile branch', Trains 1963) - 103%. 7.6 mi on two unnamed OSM railway=abandoned ways (1057777330 from the UP main line at Stuart NW past Opportunity, and 1057777334 west toward East Anaconda), then 1.0 mi of present BA&P track into Anaconda; no straight-line legs. The identification of that unnamed grade as the ex-Montana Union Anaconda branch is an inference from position and length (it runs from Stuart to Anaconda and matches the documented mileage), not from an OSM tag. Fowler places a 'Mill Creek' stop on the branch; the OSM 'Mill Creek' locality node (46.10, -112.88) lies on the BA&P main line ~1.7 mi south of this grade, so the trace does not pass it - the branch's Mill Creek stop was not located. Anaconda end drawn to the Montana Union depot site at N. Main and E. Front St (the pre-1898 branch terminal); which Anaconda station the 1900 trains used is not sourced.",
+    "segments": [
+     {
+      "start": 1900,
+      "end": 1900,
+      "headway_min": 720,
+      "note": "[ANCHOR] One proven year only. Fowler lists this branch's stations under the BA&P with letter p = the 1900 Official Guide, so passenger stops were in the public timetable in 1900, during the BA&P's lease of the branch (leased 1898, bought 1956, Trains July 1963). Service certainly ran wider in both directions, but no other BA&P-era passenger year is confirmed - do not widen this span without evidence. OPERATOR ATTRIBUTION RESTS ONLY ON FOWLER'S PLACEMENT OF THE 1900 GUIDE LISTING UNDER THE BA&P; it is not confirmed that the BA&P, rather than the Northern Pacific, ran the 1900 trains. Before 1898 the branch was the Utah & Northern's (opened 14 Jul 1884), then the Montana Union's - those years belong to those companies and are not drawn here. Headway_min is a placeholder ESTIMATE (no train count found). Fowler notes the branch was later partly electrified for the Anaconda street railway, a different operator.",
+      "sources": [
+       "NOT SOURCED AT SEGMENT LEVEL: only Fowler's 1900 Official Guide letter (line 45) supports the year, and nothing confirms who ran the trains; headway not sourced. Lease dates from Trains July 1963.",
+       "https://www.branchline.uk/jfpdf/montanarrs.pdf",
+       "https://milwaukeeroadarchives.com/Electrification/1963%20July%20Trains%20BAP%20Gordon%20Rogers.pdf"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -112.798295,
+      46.083582
+     ],
+     [
+      -112.79897,
+      46.084437
+     ],
+     [
+      -112.80072,
+      46.085838
+     ],
+     [
+      -112.802741,
+      46.086931
+     ],
+     [
+      -112.834666,
+      46.100797
+     ],
+     [
+      -112.859489,
+      46.112325
+     ],
+     [
+      -112.890363,
+      46.1257
+     ],
+     [
+      -112.893686,
+      46.126894
+     ],
+     [
+      -112.896311,
+      46.127525
+     ],
+     [
+      -112.899293,
+      46.127763
+     ],
+     [
+      -112.924001,
+      46.126254
+     ],
+     [
+      -112.925021,
+      46.126094
+     ],
+     [
+      -112.925791,
+      46.125781
+     ],
+     [
+      -112.925513,
+      46.125096
+     ],
+     [
+      -112.926551,
+      46.124564
+     ],
+     [
+      -112.927182,
+      46.1235
+     ],
+     [
+      -112.927741,
+      46.122962
+     ],
+     [
+      -112.928808,
+      46.122571
+     ],
+     [
+      -112.930091,
+      46.122512
+     ],
+     [
+      -112.932593,
+      46.123006
+     ],
+     [
+      -112.935131,
+      46.123932
+     ],
+     [
+      -112.942344,
+      46.12912
+     ],
+     [
+      -112.94436,
+      46.130122
+     ],
+     [
+      -112.948141,
+      46.130932
+     ],
+     [
+      -112.952142,
+      46.131322
+     ]
+    ]
+   }
+  }
+ ]
+}
