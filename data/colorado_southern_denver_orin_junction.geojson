@@ -17,12 +17,15 @@
    "Traced from OpenStreetMap route relations pulled whole from the OSM API: 1421774 BNSF Front Range Subdivision (Denver - Boulder - Longmont - Loveland - Fort Collins - Cheyenne - Chugwater - Wheatland - Wendover) and 7451875 BNSF Canyon Subdivision (Wendover - Orin Junction). Node-id graph, Dijkstra between the terminal towns, Douglas-Peucker at 15 m. Both are the ex-Colorado and Southern alignment, still BNSF freight track."
   ],
   "not_yet_sourced": [
-   "The year the Union Pacific extended the old Cheyenne and Northern from Wendover to Orin Junction is not pinned down: Wikipedia says only that the UP took the line over in 1887 and 'extended the line slightly to Orin to connect to the Wyoming Central line', and the Wyoming Central reached Casper in 1888. Those 34 miles are therefore drawn only from 1898, with the Colorado and Southern feature - under-drawing them by about a decade rather than inventing a date.",
+   "Wendover - Orin Junction: Steele (1917 ICC valuation) dates the 28.44 mi extension to 1890, built by the UPD&G; its first confirmed passenger year is 1897 on the conservative reading of branchline's letter z, and it is drawn 1897-1898 in data/union_pacific_denver_and_gulf_railway.geojson and from 1899 here. 1890-1896 remain undrawn pending a check of that letter.",
    "Denver - Longmont before 1898 is not drawn at all here. The through route ran west via Golden until the Denver, Marshall and Boulder line through Broomfield opened in 1886 (standard-gauged 1889), and the Golden routing is a separate corridor that belongs in a Denver-area layer.",
    "No Shoshone timetable was found, so every avg_speed_kmh and every pre-1908 headway_min in this file is an estimate. The train's start date is unknown too - Wikipedia describes its 1946 consist and its 1967 end but not its first run - which is why no named-train feature is drawn for it; the line features carry the service instead.",
-   "Whether Denver - Cheyenne carried other passenger service between 1967 and Amtrak's Pioneer in 1977 has not been checked."
+   "Whether Denver - Cheyenne carried other passenger service between 1967 and Amtrak's Pioneer in 1977 has not been checked.",
+   "D1 (UPD&G research report): cc-longmont-cheyenne north of Fort Collins - track abandoned 1888-1890 and last passenger sighting 1880, so its 1881-1889 years north of Fort Collins are unproven and 1889 probably overstated; and the feature is drawn on the 1903/1910 Wellington alignment, not the original Bristol / Lone Tree route. Not re-traced. The proper fix is to cut the feature at Fort Collins and draw Fort Collins - Cheyenne on the 1877 alignment with a span no wider than 1877-1888.",
+   "D3 (UPD&G research report): cs-denver-cheyenne draws Fort Collins - Cheyenne from 1899, but that alignment was only completed in 1910 (Steele); 1899-1909 north of Fort Collins is probably overstated. Not changed here."
   ],
-  "passenger_only_rule": "All four features end in 1967 with the Shoshone, not with the railroad: BNSF still runs freight over the whole line. The 1977-1997 Amtrak Pioneer used the Denver - Cheyenne portion and is already drawn in data/amtrak_pioneer.geojson, so it is not repeated here."
+  "passenger_only_rule": "All four features end in 1967 with the Shoshone, not with the railroad: BNSF still runs freight over the whole line. The 1977-1997 Amtrak Pioneer used the Denver - Cheyenne portion and is already drawn in data/amtrak_pioneer.geojson, so it is not repeated here.",
+  "upd_g_audit": "2026-11-30 (union_pacific_denver_and_gulf_railway.geojson added): cs-denver-cheyenne and cs-cheyenne-orin-junction first segments start 1898 -> 1899 (C&S possession 11 Jan 1899), so 1898 is no longer drawn twice; cc-longmont-cheyenne second segment ends 1898 -> 1889 and cn-cheyenne-wendover ends 1898 -> 1889, because the 1890-1898 years are now drawn by the UPD&G layer split by operator (Union Pacific 1890-1893, UPD&G 1894-1898). D1 (Fort Collins - Cheyenne abandonment and later alignment) and D3 recorded in not_yet_sourced and geometry_quality, not re-traced. Source: research/branches/union_pacific_denver_and_gulf_railway.txt, EXISTING LAYER CHECK D1-D4."
  },
  "features": [
   {
@@ -49,18 +52,20 @@
      },
      {
       "start": 1879,
-      "end": 1898,
+      "end": 1889,
       "headway_min": 720,
-      "note": "Leased to the Union Pacific on March 1 1879 for fifty years, and folded into the Union Pacific, Denver and Gulf Railway when the UP created that subsidiary on March 18 1890 to combine the Colorado Central with the Cheyenne and Northern. The UPD&G went into receivership in the 1893 panic and the property was reorganised into the Colorado and Southern in 1898, where this feature ends and the C&S-coloured one begins.",
+      "note": "Leased to the Union Pacific on March 1 1879 for fifty years. Ends 1889: from the consolidation of 18 Mar / 1 Apr 1890 the Colorado Central was part of the Union Pacific, Denver and Gulf, whose Longmont - Fort Collins years (1890-1898) are drawn in data/union_pacific_denver_and_gulf_railway.geojson (as part of Boulder - Fort Collins). North of Fort Collins this end is itself OVERSTATED: the Fort Collins - Cheyenne track was abandoned 1888-1890 (Steele: Bristol - Taylors and Hazard - state line 1888-89, Fort Collins - state line 25.28 mi 1890; utahrails gives 45 mi abandoned in 1889), and the last passenger sighting there is the 1880 Official Guide (branchline.uk section 22). See this layer's not_yet_sourced.",
       "sources": [
-       "Segment-level: the March 1 1879 fifty-year lease is from the UtahRails timeline; the March 18 1890 UPD&G formation, the 1893 receivership and the 1898 C&S reorganisation are from the Wikipedia Cheyenne and Northern article. headway_min is an estimate.",
+       "Segment-level: the March 1 1879 fifty-year lease is from the UtahRails timeline; the March 18 1890 UPD&G formation, the 1893 receivership and the 1898 C&S reorganisation are from the Wikipedia Cheyenne and Northern article. headway_min is an estimate. The 1889 end and the Fort Collins - Cheyenne abandonment dates are from Steele and the utahrails CC timeline, as compiled in research/branches/union_pacific_denver_and_gulf_railway.txt.",
        "https://utahrails.net/up/colorado-central-timeline.php",
-       "https://en.wikipedia.org/wiki/Cheyenne_and_Northern_Railway"
+       "https://en.wikipedia.org/wiki/Cheyenne_and_Northern_Railway",
+       "https://utahrails.net/up/colorado-southern-rick-steel.html",
+       "https://www.branchline.uk/jfpdf/coloradorrs1.pdf"
       ]
      }
     ],
     "geometry_source": "Traced from OpenStreetMap route relations pulled whole from the OSM API: 1421774 BNSF Front Range Subdivision (Denver - Boulder - Longmont - Loveland - Fort Collins - Cheyenne - Chugwater - Wheatland - Wendover) and 7451875 BNSF Canyon Subdivision (Wendover - Orin Junction). Node-id graph, Dijkstra between the terminal towns, Douglas-Peucker at 15 m. Both are the ex-Colorado and Southern alignment, still BNSF freight track.",
-    "geometry_quality": "Traced from the BNSF Front Range Subdivision relation (OSM 1421774), cut at Longmont: 75.3 traced miles against the documented 65 miles Longmont - Hazard plus roughly 8 miles Hazard - Cheyenne. Drawn on the present-day alignment. Denver - Longmont is deliberately NOT drawn for this era: until 1886 the through route from Denver ran west via Golden, and the direct line through Broomfield that this layer’s C&S feature uses did not exist yet."
+    "geometry_quality": "Traced from the BNSF Front Range Subdivision relation (OSM 1421774), cut at Longmont: 75.3 traced miles against the documented 65 miles Longmont - Hazard plus roughly 8 miles Hazard - Cheyenne. Drawn on the present-day alignment. Denver - Longmont is deliberately NOT drawn for this era: until 1886 the through route from Denver ran west via Golden, and the direct line through Broomfield that this layer’s C&S feature uses did not exist yet. KNOWN LATER-ALIGNMENT DEFECT (UPD&G research report D1), not re-traced: north of Fort Collins this feature is drawn on the BNSF line via Wellington, built 1903 (Fort Collins - Wellington) and 1910 (Cheyenne Junction - Dixon Spur) - a later alignment than its own era for ALL of its years. The 1877 Colorado Central ran Fort Collins - Bristol - Taylor's - Lone Tree - Colorado Junction to Hazard, a different route that was abandoned 1888-1890 and is not drawn."
    },
    "geometry": {
     "type": "LineString",
@@ -529,12 +534,13 @@
     "segments": [
      {
       "start": 1887,
-      "end": 1898,
+      "end": 1889,
       "headway_min": 720,
-      "note": "Incorporated in March 1886 by local investors including Governor Francis E. Warren to build from Cheyenne toward northern Wyoming and Montana; about 125 miles of track were laid north through Chugwater and Wheatland before construction stopped at Wendover on the North Platte in 1887. The Union Pacific took the line over that same year, extended it a short distance to Orin to meet the Wyoming Central, and formally put it into the Union Pacific, Denver and Gulf in 1890; it passed to the Colorado and Southern in 1898. headway_min is an unsourced estimate.",
+      "note": "Incorporated in March 1886 by local investors including Governor Francis E. Warren to build from Cheyenne toward northern Wyoming and Montana; about 125 miles of track were laid north through Chugwater and Wheatland before construction stopped at Wendover on the North Platte in 1887. The Union Pacific took the line over that same year, extended it a short distance to Orin to meet the Wyoming Central, and formally put it into the Union Pacific, Denver and Gulf in 1890; it passed to the Colorado and Southern in 1898. headway_min is an unsourced estimate. Ends 1889 here: from the consolidation of 18 Mar / 1 Apr 1890 the line was part of the Union Pacific, Denver and Gulf, whose 1890-1898 years (UP-run 1890-1893, UPD&G receiver 1894-1898) are drawn in data/union_pacific_denver_and_gulf_railway.geojson.",
       "sources": [
-       "Segment-level: the March 1886 incorporation, the 125-mile Cheyenne - Wendover figure, the 1887 halt at Wendover, the UP takeover and short extension to Orin, and the 1890/1898 successions are all from the Wikipedia Cheyenne and Northern article. headway_min and avg_speed_kmh are estimates.",
-       "https://en.wikipedia.org/wiki/Cheyenne_and_Northern_Railway"
+       "Segment-level: the March 1886 incorporation, the 125-mile Cheyenne - Wendover figure, the 1887 halt at Wendover, the UP takeover and short extension to Orin, and the 1890/1898 successions are all from the Wikipedia Cheyenne and Northern article. headway_min and avg_speed_kmh are estimates. The 1889 end follows the 1890 UPD&G consolidation date in Steele, as compiled in research/branches/union_pacific_denver_and_gulf_railway.txt.",
+       "https://en.wikipedia.org/wiki/Cheyenne_and_Northern_Railway",
+       "https://utahrails.net/up/colorado-southern-rick-steel.html"
       ]
      }
     ],
@@ -1651,15 +1657,17 @@
     "speed_source": "Estimated. The Shoshone covered 667 miles Denver - Billings but no timetable running time for it was found; 55 km/h is a guess consistent with a heavy overnight train making many Front Range stops.",
     "segments": [
      {
-      "start": 1898,
+      "start": 1899,
       "end": 1908,
       "headway_min": 720,
-      "note": "The Colorado and Southern was formed in 1898 out of the bankrupt Union Pacific, Denver and Gulf and the Denver, Leadville and Gunnison, and took the Denver - Cheyenne line with it. From 1899 the C&S ran Denver - Boulder over the direct line through Broomfield - the Denver, Marshall and Boulder route of 1886, standard-gauged in 1889 - rather than the older way round via Golden, which is the routing this feature draws. headway_min is an unsourced estimate.",
+      "note": "Starts 1899, not 1898: the Colorado and Southern took possession of the Union Pacific, Denver and Gulf and began operating it on 11 Jan 1899 (utahrails CC timeline; reorganization 29 Dec 1898, Steele). 1898 belongs to the UPD&G, drawn in data/union_pacific_denver_and_gulf_railway.geojson. The Colorado and Southern was formed in 1898 out of the bankrupt Union Pacific, Denver and Gulf and the Denver, Leadville and Gunnison, and took the Denver - Cheyenne line with it. From 1899 the C&S ran Denver - Boulder over the direct line through Broomfield - the Denver, Marshall and Boulder route of 1886, standard-gauged in 1889 - rather than the older way round via Golden, which is the routing this feature draws. headway_min is an unsourced estimate.",
       "sources": [
-       "Segment-level: the 1898 formation is from the Wikipedia Colorado and Southern and Cheyenne and Northern articles; the 1886 direct Broomfield line, the 1889 standard-gauging and the 1899 C&S Denver - Boulder service are from the Colorado Encyclopedia’s Broomfield entry. headway_min and avg_speed_kmh are estimates.",
+       "Segment-level: the 1898 formation is from the Wikipedia Colorado and Southern and Cheyenne and Northern articles; the 1886 direct Broomfield line, the 1889 standard-gauging and the 1899 C&S Denver - Boulder service are from the Colorado Encyclopedia’s Broomfield entry. headway_min and avg_speed_kmh are estimates. The 1899 start (C&S possession 11 Jan 1899) is from the utahrails Colorado Central timeline and Steele, as compiled in research/branches/union_pacific_denver_and_gulf_railway.txt.",
        "https://en.wikipedia.org/wiki/Colorado_and_Southern_Railway",
        "https://en.wikipedia.org/wiki/Cheyenne_and_Northern_Railway",
-       "https://coloradoencyclopedia.org/article/city-and-county-broomfield"
+       "https://coloradoencyclopedia.org/article/city-and-county-broomfield",
+       "https://utahrails.net/up/colorado-central-timeline.html",
+       "https://utahrails.net/up/colorado-southern-rick-steel.html"
       ]
      },
      {
@@ -1675,7 +1683,7 @@
      }
     ],
     "geometry_source": "Traced from OpenStreetMap route relations pulled whole from the OSM API: 1421774 BNSF Front Range Subdivision (Denver - Boulder - Longmont - Loveland - Fort Collins - Cheyenne - Chugwater - Wheatland - Wendover) and 7451875 BNSF Canyon Subdivision (Wendover - Orin Junction). Node-id graph, Dijkstra between the terminal towns, Douglas-Peucker at 15 m. Both are the ex-Colorado and Southern alignment, still BNSF freight track.",
-    "geometry_quality": "Traced from the BNSF Front Range Subdivision relation (OSM 1421774): 115.6 traced miles Denver - Cheyenne, on the present-day alignment via Broomfield, Boulder, Longmont, Loveland and Fort Collins - the Shoshone’s own station list. Trace passes within 2.0 km of Boulder, 0.6 km of Loveland and 0.5 km of Fort Collins. No straight-line legs. The Denver end stops 2.1 km short of Denver Union Station, where the trace leaves the relation."
+    "geometry_quality": "Traced from the BNSF Front Range Subdivision relation (OSM 1421774): 115.6 traced miles Denver - Cheyenne, on the present-day alignment via Broomfield, Boulder, Longmont, Loveland and Fort Collins - the Shoshone’s own station list. Trace passes within 2.0 km of Boulder, 0.6 km of Loveland and 0.5 km of Fort Collins. No straight-line legs. The Denver end stops 2.1 km short of Denver Union Station, where the trace leaves the relation. KNOWN DEFECT, NOT FIXED HERE (UPD&G research report D3): Fort Collins - Wellington was built in 1903 and Wellington / Cheyenne Junction - Dixon Spur in 1910 (Steele), so the Fort Collins - Cheyenne part of this line cannot have carried C&S through trains before 1910; the 1899-1909 years north of Fort Collins are drawn on a later alignment than existed, and are probably overstated."
    },
    "geometry": {
     "type": "LineString",
@@ -2459,13 +2467,15 @@
     "speed_source": "Estimated, same basis as the Denver - Cheyenne feature: no Shoshone timetable running time was found.",
     "segments": [
      {
-      "start": 1898,
+      "start": 1899,
       "end": 1908,
       "headway_min": 720,
-      "note": "The old Cheyenne and Northern, plus the short Union Pacific extension from Wendover to Orin Junction, as the Colorado and Southern inherited them in 1898. Orin Junction is where this line met the Burlington’s own Wyoming trackage; the Casper line north from Orin, and the Big Horn Basin route beyond it, are drawn in data/cbq_big_horn_basin_line.geojson and connect to this feature’s north end exactly. headway_min is an unsourced estimate.",
+      "note": "Starts 1899, not 1898: the Colorado and Southern took possession of the Union Pacific, Denver and Gulf and began operating it on 11 Jan 1899 (utahrails CC timeline; reorganization 29 Dec 1898, Steele). 1898 belongs to the UPD&G, drawn in data/union_pacific_denver_and_gulf_railway.geojson. The old Cheyenne and Northern, plus the short Union Pacific extension from Wendover to Orin Junction, as the Colorado and Southern inherited them in 1898. Orin Junction is where this line met the Burlington’s own Wyoming trackage; the Casper line north from Orin, and the Big Horn Basin route beyond it, are drawn in data/cbq_big_horn_basin_line.geojson and connect to this feature’s north end exactly. headway_min is an unsourced estimate.",
       "sources": [
-       "Segment-level: the 1898 succession and the UP extension to Orin are from the Wikipedia Cheyenne and Northern article. The exact year the Wendover - Orin extension opened is not sourced - see the layer’s not_yet_sourced field. headway_min and avg_speed_kmh are estimates.",
-       "https://en.wikipedia.org/wiki/Cheyenne_and_Northern_Railway"
+       "Segment-level: the 1898 succession and the UP extension to Orin are from the Wikipedia Cheyenne and Northern article. The exact year the Wendover - Orin extension opened is not sourced - see the layer’s not_yet_sourced field. headway_min and avg_speed_kmh are estimates. The 1899 start (C&S possession 11 Jan 1899) is from the utahrails Colorado Central timeline and Steele, as compiled in research/branches/union_pacific_denver_and_gulf_railway.txt.",
+       "https://en.wikipedia.org/wiki/Cheyenne_and_Northern_Railway",
+       "https://utahrails.net/up/colorado-central-timeline.html",
+       "https://utahrails.net/up/colorado-southern-rick-steel.html"
       ]
      },
      {
