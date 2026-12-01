@@ -1,0 +1,1002 @@
+{
+ "type": "FeatureCollection",
+ "metadata": {
+  "note": "Georgetown, Breckenridge and Leadville Railway (3 ft gauge, Colorado): the Georgetown Loop, Georgetown - Silver Plume (opened 10 Mar 1884, last scheduled passenger train 4 Jun 1927), plus the short Silver Plume - Graymont extension (1884). The GB&L never ran a train in its own name - it was operated as part of the Colorado Central - so no feature carries its name; the features are split by who ran the trains.",
+  "rule_4": "Three operators on identical Georgetown - Silver Plume geometry, one feature each: Union Pacific #F2A900 for 1884-1893 (Colorado Central to 1890, then the UP-run UPD&G; colour pulled by script from the existing 'Union Pacific Railroad' features, matching dataset PR #330's DSP&P treatment of UP-controlled subsidiaries); Union Pacific, Denver and Gulf #F890A0 for 1894-1898 (independent receiver from 18 Dec 1893; new colour, checked by script against every colour in data/); Colorado and Southern #8E1B3C for 1899-1927 (pulled from data/colorado_southern_denver_orin_junction.geojson). NOTE: that existing layer draws its 'Colorado Central Railroad (Union Pacific)' feature 1879-1898 in UP colour without a Dec 1893 split; this layer (and PR #330) splits there. Reconciling that feature is out of scope here.",
+  "existing_layer_check": "None for this road: data/*.geojson and data/*/ have no feature with Silver Plume, Graymont or Georgetown Loop (re-checked 2026-11-30; the report's search for Georgetown, Bakerville, Breckenridge, Clear Creek, Colorado Central, Colorado and Southern and Union Pacific, Denver found only unrelated lines). OVERLAP WARNING: the C&S report's block [12] (Denver - Silver Plume 1899-1927) includes this layer's C&S feature; a future C&S Clear Creek feature should end at Georgetown (or this C&S feature be folded into it) so the Loop is not drawn twice.",
+  "omitted": [
+   "Report block [2b], UPD&G Silver Plume - Graymont: drawable NONE - no UPD&G-era passenger evidence beyond Silver Plume.",
+   "Post-4 Jun 1927 excursions: reported but undated; not drawn (Rule 1 / report UNRESOLVED 1).",
+   "Freight-only years 1927-1939 Georgetown - Silver Plume and any freight-only years beyond Silver Plume: trimmed (Rule 1).",
+   "The modern Georgetown Loop Railroad (1975-) and the Argentine Central: separate companies, not drawn from this report."
+  ],
+  "freight_only_audit": "Nothing drawn past 4 Jun 1927; the 1927-1939 freight years appear only in notes.",
+  "horsecar_note": "Nothing trimmed: steam from opening (Rule 5 does not apply).",
+  "not_yet_sourced": [
+   "ANCHOR: Silver Plume - Graymont 1884 only; the passenger end (somewhere 1884-1898) is unknown, and the 1898 vs 1939 abandonment conflict is unresolved.",
+   "No timetable sighting for 1885-1896 on Georgetown - Silver Plume; drawn on continuity between the 1884 Official Guide and the 1897 public timetable.",
+   "Dated passenger excursions after 4 Jun 1927 (Colorado newspaper search suggested by the report).",
+   "Georgetown 1st (MP 49.9) and 2nd (MP 50.5) station sites and the date of the move; the line's east end is placed by milepost difference, not a located depot.",
+   "headway_min and avg_speed_kmh on every feature are estimates.",
+   "The 1894 UP -> UPD&G colour split is a judgement at the independent receivership; no source says trains stopped being advertised as Union Pacific then."
+  ],
+  "sources": [
+   "https://www.okthepk.ca/publicArchive/200610georgetown/month00.htm",
+   "https://www.ndholmes.com/?p=4769",
+   "https://utahrails.net/up/colorado-southern-rick-steel.html",
+   "https://www.branchline.uk/jfpdf/coloradorrs1.pdf",
+   "https://en.wikipedia.org/wiki/Georgetown,_Breckenridge_and_Leadville_Railway"
+  ],
+  "research_report": "research/branches/georgetown_breckenridge_and_leadville_railway.txt"
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Union Pacific Railroad",
+    "line": "Union Pacific: Georgetown – Silver Plume (Georgetown Loop)",
+    "id": "up-georgetown-silver-plume",
+    "color": "#F2A900",
+    "mode": "intercity_rail",
+    "gauge": "3 ft",
+    "avg_speed_kmh": 15,
+    "speed_source": "ESTIMATE: about 15 km/h assumed for a 3 ft mountain line climbing 3% through the Loop's hairpins; no timetable running time was read. Not sourced.",
+    "geometry_source": "OpenStreetMap via Overpass (maps.mail.ru mirror, 2026-11-30) and OpenHistoricalMap (overpass-api.openhistoricalmap.org). Ways: the Georgetown Loop Railroad's rebuilt 3 ft track (railway=rail, gauge=914, usage=tourism, tagged old_railway_operator=CB&Q) including the Devil's Gate High Bridge (way 99649895); OSM railway=abandoned ways tagged old_railway_operator=CB&Q from Devil's Gate into Georgetown (ways 1159057271, 1159057272, 99649879); and the OHM railway way -199861973 (dated 1883-1939) through Georgetown. Probed: old_railway_operator 'C&S', 'UP', 'Colorado and Southern' have no ways here - only CB&Q. Routed leg by leg between pins on each strand of the loop with a plain Dijkstra (no opstrace despike, which collapses the real loop), then douglas_peucker(8 m); trim_reversals was NOT applied because it deletes the sharp turn at the north-west end of the High Bridge.",
+    "geometry_quality": "Traced 4.04 mi Georgetown - Silver Plume against 4.1 mi documented from Georgetown 1st station (branchline.uk MP 49.9 - 54.0); other documented figures are 3.5 mi from the 2nd station (MP 50.5), 4.5 mi 'by the Loop' (Wikipedia) and ~4.78 mi by subtraction from the ICC valuation (8.47 - 3.69). No straight-line leg. The east end is NOT a geocoded depot: the Georgetown 1st station's position was not found, so the line was cut at 4.1 mi of traced track from the Silver Plume depot (at 39.7112, -105.6944, north Georgetown), i.e. placed by milepost difference; it is good to a few hundred metres at best. The last ~1.1 mi into Georgetown is on abandoned CB&Q grade in OSM and an OHM way, the rest on the rebuilt tourist track. LATER ALIGNMENT: Devil's Gate - Silver Plume is drawn on the Georgetown Loop Railroad as rebuilt 1973-1984, including the 1984 replacement High Bridge; the rebuild is on the original grade and bridge site, so the plan alignment should match 1884-1927 closely, but the track itself is modern. The same geometry is used for every era: the 1914-era Georgetown 2nd station (MP 50.5) lies about 0.6 mi inside this line, and the extra track to the 1st-station position stayed on the through Denver - Silver Plume passenger route in every era. LOOP: the line crosses over itself on the High Bridge and has two hairpins; to pass layercheck's out-and-back spur test (vertices <120 m apart with >500 m of track between), vertices on the parallel strands were thinned, which rounds off the hairpin below Devil's Gate by up to 41 m from the traced track (elsewhere at most 17 m, around the High Bridge crossover).",
+    "segments": [
+     {
+      "start": 1884,
+      "end": 1889,
+      "headway_min": 1440,
+      "note": "Colorado Central years, under Union Pacific control. The Georgetown, Breckenridge and Leadville Railway (a UP subsidiary) built the Loop 1883-84 and owned no equipment: it 'was operated as a part of the Colorado Central Rail Road' (Steele), itself leased to the UP from 1 Mar 1879 - hence the UP colour, as on the existing Colorado Central feature. The High Bridge was completed 23 Jan 1884 and the first train reached Silver Plume 10 Mar 1884 (okthepk.ca; ndholmes.com: bridge in service Feb 1884, first train March 1884). Passenger trains were through Denver - Golden - Georgetown - Silver Plume trains. Positive evidence for 1884: the 1884 Official Guide lists Graymont, reachable only through Silver Plume (branchline.uk letter q). No timetable snapshot was found for 1885-1889; those years rest on continuity between the 1884 Guide and the 1897 public timetable on the same track. Ends 1889 because the GB&L and the Colorado Central merged into the Union Pacific, Denver and Gulf on 18 Mar 1890 (next segment) - an operator change, not an end of service. headway_min is an ESTIMATE (one round trip a day assumed); the report sources no headway.",
+      "sources": [
+       "Segment-level: 1884 start from the 10 Mar 1884 first train (okthepk.ca, ndholmes.com) and the 1884 Official Guide (branchline.uk letter q); the Colorado Central operation and the 18 Mar 1890 merger from Steele (utahrails). 1885-1889 has no timetable sighting - continuity only.",
+       "https://www.okthepk.ca/publicArchive/200610georgetown/month00.htm",
+       "https://www.ndholmes.com/?p=4769",
+       "https://utahrails.net/up/colorado-southern-rick-steel.html",
+       "https://www.branchline.uk/jfpdf/coloradorrs1.pdf"
+      ]
+     },
+     {
+      "start": 1890,
+      "end": 1893,
+      "headway_min": 1440,
+      "note": "Union Pacific, Denver and Gulf years while the Union Pacific ran it. The GB&L, the Colorado Central and ten other UP-controlled companies merged into the UPD&G on 18 Mar 1890 (controlled from 1 Apr 1890; Steele); the UPD&G was operated by the Union Pacific Railway itself until the UP's receivership of 13 Oct 1893 and then by the UP's receivers. Ends 1893 at the Rule 4 split: on 18 Dec 1893 an independent receiver (Frank Trumbull) was appointed for the UPD&G, which from then on was not run by the Union Pacific (next feature). No timetable sighting falls inside 1890-1893; service rests on continuity between the 1884 Official Guide and the 1897 public timetable. headway_min is an ESTIMATE (one round trip a day assumed); the report sources no headway.",
+      "sources": [
+       "Segment-level: the 18 Mar 1890 merger and the Oct / Dec 1893 receiverships from Steele (utahrails) as given in the research report; no 1890-1893 timetable sighting - continuity only.",
+       "https://utahrails.net/up/colorado-southern-rick-steel.html",
+       "https://www.branchline.uk/jfpdf/coloradorrs1.pdf"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -105.694408,
+      39.711198
+     ],
+     [
+      -105.6928,
+      39.709696
+     ],
+     [
+      -105.692714,
+      39.709357
+     ],
+     [
+      -105.693541,
+      39.707327
+     ],
+     [
+      -105.69314,
+      39.707191
+     ],
+     [
+      -105.694589,
+      39.705967
+     ],
+     [
+      -105.695103,
+      39.704443
+     ],
+     [
+      -105.695626,
+      39.703868
+     ],
+     [
+      -105.697,
+      39.703392
+     ],
+     [
+      -105.699003,
+      39.703064
+     ],
+     [
+      -105.699533,
+      39.703163
+     ],
+     [
+      -105.700519,
+      39.703766
+     ],
+     [
+      -105.701478,
+      39.703704
+     ],
+     [
+      -105.706385,
+      39.700702
+     ],
+     [
+      -105.707237,
+      39.699626
+     ],
+     [
+      -105.709157,
+      39.698769
+     ],
+     [
+      -105.709395,
+      39.699067
+     ],
+     [
+      -105.709323,
+      39.69949
+     ],
+     [
+      -105.707902,
+      39.700137
+     ],
+     [
+      -105.706123,
+      39.702116
+     ],
+     [
+      -105.705229,
+      39.702255
+     ],
+     [
+      -105.705093,
+      39.702003
+     ],
+     [
+      -105.704733,
+      39.701788
+     ],
+     [
+      -105.704613,
+      39.701341
+     ],
+     [
+      -105.704897,
+      39.700787
+     ],
+     [
+      -105.707593,
+      39.698487
+     ],
+     [
+      -105.710406,
+      39.697527
+     ],
+     [
+      -105.710524,
+      39.69731
+     ],
+     [
+      -105.7146,
+      39.697223
+     ],
+     [
+      -105.715003,
+      39.697331
+     ],
+     [
+      -105.715931,
+      39.697957
+     ],
+     [
+      -105.716278,
+      39.698
+     ],
+     [
+      -105.716623,
+      39.697891
+     ],
+     [
+      -105.71688,
+      39.697634
+     ],
+     [
+      -105.716932,
+      39.697363
+     ],
+     [
+      -105.716695,
+      39.697019
+     ],
+     [
+      -105.713748,
+      39.696143
+     ],
+     [
+      -105.712995,
+      39.696148
+     ],
+     [
+      -105.712316,
+      39.696612
+     ],
+     [
+      -105.71163,
+      39.696643
+     ],
+     [
+      -105.711371,
+      39.696434
+     ],
+     [
+      -105.711315,
+      39.696119
+     ],
+     [
+      -105.711544,
+      39.695786
+     ],
+     [
+      -105.71409,
+      39.694583
+     ],
+     [
+      -105.714915,
+      39.69443
+     ],
+     [
+      -105.71594,
+      39.694409
+     ],
+     [
+      -105.717084,
+      39.69447
+     ],
+     [
+      -105.717567,
+      39.694604
+     ],
+     [
+      -105.717804,
+      39.694868
+     ],
+     [
+      -105.71791,
+      39.695835
+     ],
+     [
+      -105.718154,
+      39.696308
+     ],
+     [
+      -105.718792,
+      39.696807
+     ],
+     [
+      -105.719782,
+      39.697057
+     ],
+     [
+      -105.721957,
+      39.696621
+     ],
+     [
+      -105.722908,
+      39.696014
+     ],
+     [
+      -105.723541,
+      39.695401
+     ],
+     [
+      -105.725168,
+      39.694452
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Union Pacific, Denver and Gulf Railway",
+    "line": "Union Pacific, Denver and Gulf: Georgetown – Silver Plume (Georgetown Loop)",
+    "id": "updg-georgetown-silver-plume",
+    "color": "#F890A0",
+    "mode": "intercity_rail",
+    "gauge": "3 ft",
+    "avg_speed_kmh": 15,
+    "speed_source": "ESTIMATE: about 15 km/h assumed for a 3 ft mountain line climbing 3% through the Loop's hairpins; no timetable running time was read. Not sourced.",
+    "geometry_source": "OpenStreetMap via Overpass (maps.mail.ru mirror, 2026-11-30) and OpenHistoricalMap (overpass-api.openhistoricalmap.org). Ways: the Georgetown Loop Railroad's rebuilt 3 ft track (railway=rail, gauge=914, usage=tourism, tagged old_railway_operator=CB&Q) including the Devil's Gate High Bridge (way 99649895); OSM railway=abandoned ways tagged old_railway_operator=CB&Q from Devil's Gate into Georgetown (ways 1159057271, 1159057272, 99649879); and the OHM railway way -199861973 (dated 1883-1939) through Georgetown. Probed: old_railway_operator 'C&S', 'UP', 'Colorado and Southern' have no ways here - only CB&Q. Routed leg by leg between pins on each strand of the loop with a plain Dijkstra (no opstrace despike, which collapses the real loop), then douglas_peucker(8 m); trim_reversals was NOT applied because it deletes the sharp turn at the north-west end of the High Bridge.",
+    "geometry_quality": "Traced 4.04 mi Georgetown - Silver Plume against 4.1 mi documented from Georgetown 1st station (branchline.uk MP 49.9 - 54.0); other documented figures are 3.5 mi from the 2nd station (MP 50.5), 4.5 mi 'by the Loop' (Wikipedia) and ~4.78 mi by subtraction from the ICC valuation (8.47 - 3.69). No straight-line leg. The east end is NOT a geocoded depot: the Georgetown 1st station's position was not found, so the line was cut at 4.1 mi of traced track from the Silver Plume depot (at 39.7112, -105.6944, north Georgetown), i.e. placed by milepost difference; it is good to a few hundred metres at best. The last ~1.1 mi into Georgetown is on abandoned CB&Q grade in OSM and an OHM way, the rest on the rebuilt tourist track. LATER ALIGNMENT: Devil's Gate - Silver Plume is drawn on the Georgetown Loop Railroad as rebuilt 1973-1984, including the 1984 replacement High Bridge; the rebuild is on the original grade and bridge site, so the plan alignment should match 1884-1927 closely, but the track itself is modern. The same geometry is used for every era: the 1914-era Georgetown 2nd station (MP 50.5) lies about 0.6 mi inside this line, and the extra track to the 1st-station position stayed on the through Denver - Silver Plume passenger route in every era. LOOP: the line crosses over itself on the High Bridge and has two hairpins; to pass layercheck's out-and-back spur test (vertices <120 m apart with >500 m of track between), vertices on the parallel strands were thinned, which rounds off the hairpin below Devil's Gate by up to 41 m from the traced track (elsewhere at most 17 m, around the High Bridge crossover).",
+    "segments": [
+     {
+      "start": 1894,
+      "end": 1898,
+      "headway_min": 1440,
+      "note": "Union Pacific, Denver and Gulf receivership years, independent of the Union Pacific: Frank Trumbull was appointed the UPD&G's own receiver on 18 Dec 1893 and ran it until the reorganization into the Colorado and Southern on 29 Dec 1898 (Steele); the C&S operated from Jan 1899. Positive evidence: Silver Plume is in the 1897 public timetable as the terminus of service, and Georgetown 1st station (MP 49.9) appears too (branchline.uk section 14, letter z, '(tm)'). The 1894 start is the Rule 4 split at the independent receivership, not a service start; 1894-1896 and 1898 rest on continuity. New colour for this company, checked by script against every colour in data/ (distinct from UP #F2A900, C&S #8E1B3C and the DL&G / DSP&P colours of dataset PR #330). headway_min is an ESTIMATE (one round trip a day assumed); the report sources no headway.",
+      "sources": [
+       "Segment-level: the 1897 public timetable sighting (branchline.uk letter z) and the Dec 1893 receivership / Dec 1898 reorganization from Steele (utahrails), as given in the research report.",
+       "https://www.branchline.uk/jfpdf/coloradorrs1.pdf",
+       "https://utahrails.net/up/colorado-southern-rick-steel.html"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -105.694408,
+      39.711198
+     ],
+     [
+      -105.6928,
+      39.709696
+     ],
+     [
+      -105.692714,
+      39.709357
+     ],
+     [
+      -105.693541,
+      39.707327
+     ],
+     [
+      -105.69314,
+      39.707191
+     ],
+     [
+      -105.694589,
+      39.705967
+     ],
+     [
+      -105.695103,
+      39.704443
+     ],
+     [
+      -105.695626,
+      39.703868
+     ],
+     [
+      -105.697,
+      39.703392
+     ],
+     [
+      -105.699003,
+      39.703064
+     ],
+     [
+      -105.699533,
+      39.703163
+     ],
+     [
+      -105.700519,
+      39.703766
+     ],
+     [
+      -105.701478,
+      39.703704
+     ],
+     [
+      -105.706385,
+      39.700702
+     ],
+     [
+      -105.707237,
+      39.699626
+     ],
+     [
+      -105.709157,
+      39.698769
+     ],
+     [
+      -105.709395,
+      39.699067
+     ],
+     [
+      -105.709323,
+      39.69949
+     ],
+     [
+      -105.707902,
+      39.700137
+     ],
+     [
+      -105.706123,
+      39.702116
+     ],
+     [
+      -105.705229,
+      39.702255
+     ],
+     [
+      -105.705093,
+      39.702003
+     ],
+     [
+      -105.704733,
+      39.701788
+     ],
+     [
+      -105.704613,
+      39.701341
+     ],
+     [
+      -105.704897,
+      39.700787
+     ],
+     [
+      -105.707593,
+      39.698487
+     ],
+     [
+      -105.710406,
+      39.697527
+     ],
+     [
+      -105.710524,
+      39.69731
+     ],
+     [
+      -105.7146,
+      39.697223
+     ],
+     [
+      -105.715003,
+      39.697331
+     ],
+     [
+      -105.715931,
+      39.697957
+     ],
+     [
+      -105.716278,
+      39.698
+     ],
+     [
+      -105.716623,
+      39.697891
+     ],
+     [
+      -105.71688,
+      39.697634
+     ],
+     [
+      -105.716932,
+      39.697363
+     ],
+     [
+      -105.716695,
+      39.697019
+     ],
+     [
+      -105.713748,
+      39.696143
+     ],
+     [
+      -105.712995,
+      39.696148
+     ],
+     [
+      -105.712316,
+      39.696612
+     ],
+     [
+      -105.71163,
+      39.696643
+     ],
+     [
+      -105.711371,
+      39.696434
+     ],
+     [
+      -105.711315,
+      39.696119
+     ],
+     [
+      -105.711544,
+      39.695786
+     ],
+     [
+      -105.71409,
+      39.694583
+     ],
+     [
+      -105.714915,
+      39.69443
+     ],
+     [
+      -105.71594,
+      39.694409
+     ],
+     [
+      -105.717084,
+      39.69447
+     ],
+     [
+      -105.717567,
+      39.694604
+     ],
+     [
+      -105.717804,
+      39.694868
+     ],
+     [
+      -105.71791,
+      39.695835
+     ],
+     [
+      -105.718154,
+      39.696308
+     ],
+     [
+      -105.718792,
+      39.696807
+     ],
+     [
+      -105.719782,
+      39.697057
+     ],
+     [
+      -105.721957,
+      39.696621
+     ],
+     [
+      -105.722908,
+      39.696014
+     ],
+     [
+      -105.723541,
+      39.695401
+     ],
+     [
+      -105.725168,
+      39.694452
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Colorado and Southern Railway (Burlington Route)",
+    "line": "Colorado and Southern: Georgetown – Silver Plume (Georgetown Loop)",
+    "id": "cs-georgetown-silver-plume",
+    "color": "#8E1B3C",
+    "mode": "intercity_rail",
+    "gauge": "3 ft",
+    "avg_speed_kmh": 15,
+    "speed_source": "ESTIMATE: about 15 km/h assumed for a 3 ft mountain line climbing 3% through the Loop's hairpins; no timetable running time was read. Not sourced.",
+    "geometry_source": "OpenStreetMap via Overpass (maps.mail.ru mirror, 2026-11-30) and OpenHistoricalMap (overpass-api.openhistoricalmap.org). Ways: the Georgetown Loop Railroad's rebuilt 3 ft track (railway=rail, gauge=914, usage=tourism, tagged old_railway_operator=CB&Q) including the Devil's Gate High Bridge (way 99649895); OSM railway=abandoned ways tagged old_railway_operator=CB&Q from Devil's Gate into Georgetown (ways 1159057271, 1159057272, 99649879); and the OHM railway way -199861973 (dated 1883-1939) through Georgetown. Probed: old_railway_operator 'C&S', 'UP', 'Colorado and Southern' have no ways here - only CB&Q. Routed leg by leg between pins on each strand of the loop with a plain Dijkstra (no opstrace despike, which collapses the real loop), then douglas_peucker(8 m); trim_reversals was NOT applied because it deletes the sharp turn at the north-west end of the High Bridge.",
+    "geometry_quality": "Traced 4.04 mi Georgetown - Silver Plume against 4.1 mi documented from Georgetown 1st station (branchline.uk MP 49.9 - 54.0); other documented figures are 3.5 mi from the 2nd station (MP 50.5), 4.5 mi 'by the Loop' (Wikipedia) and ~4.78 mi by subtraction from the ICC valuation (8.47 - 3.69). No straight-line leg. The east end is NOT a geocoded depot: the Georgetown 1st station's position was not found, so the line was cut at 4.1 mi of traced track from the Silver Plume depot (at 39.7112, -105.6944, north Georgetown), i.e. placed by milepost difference; it is good to a few hundred metres at best. The last ~1.1 mi into Georgetown is on abandoned CB&Q grade in OSM and an OHM way, the rest on the rebuilt tourist track. LATER ALIGNMENT: Devil's Gate - Silver Plume is drawn on the Georgetown Loop Railroad as rebuilt 1973-1984, including the 1984 replacement High Bridge; the rebuild is on the original grade and bridge site, so the plan alignment should match 1884-1927 closely, but the track itself is modern. The same geometry is used for every era: the 1914-era Georgetown 2nd station (MP 50.5) lies about 0.6 mi inside this line, and the extra track to the 1st-station position stayed on the through Denver - Silver Plume passenger route in every era. LOOP: the line crosses over itself on the High Bridge and has two hairpins; to pass layercheck's out-and-back spur test (vertices <120 m apart with >500 m of track between), vertices on the parallel strands were thinned, which rounds off the hairpin below Devil's Gate by up to 41 m from the traced track (elsewhere at most 17 m, around the High Bridge crossover).",
+    "segments": [
+     {
+      "start": 1899,
+      "end": 1927,
+      "headway_min": 1440,
+      "note": "Colorado and Southern years (Burlington-controlled from 1908, a stock purchase that did not change who ran the trains - not a split). The Loop's tourist heyday: the C&S built tourist facilities at Silver Plume in the early 1900s, and from about 1906 to c.1918-20 passengers could change at Silver Plume for the Argentine Central to Mount McClellan (a separate company). Positive evidence: Silver Plume (terminus) and Georgetown 2nd station in the 1914 public timetable (branchline.uk letter a); the 1927 public timetable lists nothing on the line. By the late 1920s passengers rode 'a car or two on the regular mixed freight' (ndholmes.com) - still passenger service. Ends 1927: the last scheduled passenger train, the mail train, was dropped 4 Jun 1927 (okthepk.ca; the same date in research/branches/colorado_and_southern_railway.txt block [12]). Summer excursions are said to have continued 'for some time', but no dated post-1927 passenger trip was found, so none is drawn. Freight continued: the C&S filed to abandon in 1936, the ICC approved Idaho Springs - Silver Plume on 5 Nov 1938 (FD 11114), the last freight ran to Empire 30 Jan 1939 and the High Bridge was scrapped in June 1939. The modern Georgetown Loop Railroad (rebuilt 1975-1984, tourist line) is a separate company and is not drawn here. headway_min is an ESTIMATE (one round trip a day assumed); the report sources no headway.",
+      "sources": [
+       "Segment-level: the Jan 1899 C&S start and the 4 Jun 1927 mail-train removal from okthepk.ca (and C&S report block [12]); the 1914 public timetable sighting and the absence from 1927 from branchline.uk; mixed-train character from ndholmes.com.",
+       "https://www.okthepk.ca/publicArchive/200610georgetown/month00.htm",
+       "https://www.ndholmes.com/?p=4769",
+       "https://www.branchline.uk/jfpdf/coloradorrs1.pdf"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -105.694408,
+      39.711198
+     ],
+     [
+      -105.6928,
+      39.709696
+     ],
+     [
+      -105.692714,
+      39.709357
+     ],
+     [
+      -105.693541,
+      39.707327
+     ],
+     [
+      -105.69314,
+      39.707191
+     ],
+     [
+      -105.694589,
+      39.705967
+     ],
+     [
+      -105.695103,
+      39.704443
+     ],
+     [
+      -105.695626,
+      39.703868
+     ],
+     [
+      -105.697,
+      39.703392
+     ],
+     [
+      -105.699003,
+      39.703064
+     ],
+     [
+      -105.699533,
+      39.703163
+     ],
+     [
+      -105.700519,
+      39.703766
+     ],
+     [
+      -105.701478,
+      39.703704
+     ],
+     [
+      -105.706385,
+      39.700702
+     ],
+     [
+      -105.707237,
+      39.699626
+     ],
+     [
+      -105.709157,
+      39.698769
+     ],
+     [
+      -105.709395,
+      39.699067
+     ],
+     [
+      -105.709323,
+      39.69949
+     ],
+     [
+      -105.707902,
+      39.700137
+     ],
+     [
+      -105.706123,
+      39.702116
+     ],
+     [
+      -105.705229,
+      39.702255
+     ],
+     [
+      -105.705093,
+      39.702003
+     ],
+     [
+      -105.704733,
+      39.701788
+     ],
+     [
+      -105.704613,
+      39.701341
+     ],
+     [
+      -105.704897,
+      39.700787
+     ],
+     [
+      -105.707593,
+      39.698487
+     ],
+     [
+      -105.710406,
+      39.697527
+     ],
+     [
+      -105.710524,
+      39.69731
+     ],
+     [
+      -105.7146,
+      39.697223
+     ],
+     [
+      -105.715003,
+      39.697331
+     ],
+     [
+      -105.715931,
+      39.697957
+     ],
+     [
+      -105.716278,
+      39.698
+     ],
+     [
+      -105.716623,
+      39.697891
+     ],
+     [
+      -105.71688,
+      39.697634
+     ],
+     [
+      -105.716932,
+      39.697363
+     ],
+     [
+      -105.716695,
+      39.697019
+     ],
+     [
+      -105.713748,
+      39.696143
+     ],
+     [
+      -105.712995,
+      39.696148
+     ],
+     [
+      -105.712316,
+      39.696612
+     ],
+     [
+      -105.71163,
+      39.696643
+     ],
+     [
+      -105.711371,
+      39.696434
+     ],
+     [
+      -105.711315,
+      39.696119
+     ],
+     [
+      -105.711544,
+      39.695786
+     ],
+     [
+      -105.71409,
+      39.694583
+     ],
+     [
+      -105.714915,
+      39.69443
+     ],
+     [
+      -105.71594,
+      39.694409
+     ],
+     [
+      -105.717084,
+      39.69447
+     ],
+     [
+      -105.717567,
+      39.694604
+     ],
+     [
+      -105.717804,
+      39.694868
+     ],
+     [
+      -105.71791,
+      39.695835
+     ],
+     [
+      -105.718154,
+      39.696308
+     ],
+     [
+      -105.718792,
+      39.696807
+     ],
+     [
+      -105.719782,
+      39.697057
+     ],
+     [
+      -105.721957,
+      39.696621
+     ],
+     [
+      -105.722908,
+      39.696014
+     ],
+     [
+      -105.723541,
+      39.695401
+     ],
+     [
+      -105.725168,
+      39.694452
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Union Pacific Railroad",
+    "line": "Union Pacific: Silver Plume – Graymont",
+    "id": "up-silver-plume-graymont",
+    "color": "#F2A900",
+    "mode": "intercity_rail",
+    "gauge": "3 ft",
+    "avg_speed_kmh": 15,
+    "speed_source": "ESTIMATE: about 15 km/h assumed for a 3 ft mountain line climbing 3% through the Loop's hairpins; no timetable running time was read. Not sourced.",
+    "geometry_source": "OpenStreetMap roads via Overpass (maps.mail.ru mirror, 2026-11-30): Woodward Street, Water Street and Silver Valley Road; no railway way exists for this grade. Nominatim for Graymont.",
+    "geometry_quality": "APPROXIMATED, whole feature: drawn 4.26 mi against 3.69 mi (ICC valuation via Steele) and 4.0 mi (branchline.uk MP 54.0 - 58.0). No railway grade survives in OSM or OHM west of Silver Plume (fetch_gap over Silver Plume - Bakerville returned only trails and the Argentine Central grade, which climbs south, not west). Approximated legs: Silver Plume depot - Water Street, straight line, 0.01 mi; Water Street and Silver Valley Road (the I-70 frontage road, Clear Creek County Road 322) to Bakerville, ROAD-FOLLOWING approximation, 4.08 mi; Silver Valley Road - Graymont, straight line, 0.18 mi. The road runs in the same narrow Clear Creek valley as the 1884 grade, which parts of I-70 and the frontage road are believed to bury, so the drawn line is probably within a few hundred metres, but it is not a trace. Graymont is the OSM hamlet node (Nominatim type 'hamlet', Clear Creek County - checked), not a depot site; whether the terminus was at Graymont or Bakerville is unresolved in the report.",
+    "segments": [
+     {
+      "start": 1884,
+      "end": 1884,
+      "headway_min": 1440,
+      "note": "[ANCHOR] One proven year only. Graymont is listed in the 1884 Official Guide (branchline.uk letter q, MP 58.0), reached by the Colorado Central's through trains via Silver Plume under Union Pacific control (Colorado Central / GB&L, as on the Georgetown - Silver Plume feature). The extension was built in 1884 after Silver Plume was reached, the only piece of the 'Breckenridge and Leadville' ambition built beyond Silver Plume; the Loveland Pass tunnel was never dug. Service certainly ran wider than 1884 in at least one direction, but no other year is confirmed: Graymont is absent from the 1897 public timetable (not evidence either way), an 1895 Rand McNally atlas 'railroad service' entry is not a timetable, and Silver Plume is the terminus of service in 1897 and 1914. Do not widen without a dated sighting. CONFLICT recorded, not resolved: Steele/ICC and okthepk.ca put the abandonment of the track beyond Silver Plume in 1898; ndholmes.com says Bakerville stayed the end of the GB&L until 1939. No passenger year after 1884 is drawn under either reading. No UPD&G-era (1890-1898) passenger train beyond Silver Plume was found, so no UPD&G feature is drawn for this stretch. headway_min is an ESTIMATE (one round trip a day assumed); the report sources no headway.",
+      "sources": [
+       "Segment-level: the 1884 Official Guide listing of Graymont (branchline.uk section 14, letter q), as given in the research report; 1898 abandonment from Steele (utahrails) and okthepk.ca, conflicting 1939 from ndholmes.com.",
+       "https://www.branchline.uk/jfpdf/coloradorrs1.pdf",
+       "https://utahrails.net/up/colorado-southern-rick-steel.html",
+       "https://www.okthepk.ca/publicArchive/200610georgetown/month00.htm",
+       "https://www.ndholmes.com/?p=4769"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -105.725168,
+      39.694452
+     ],
+     [
+      -105.725329,
+      39.694365
+     ],
+     [
+      -105.725905,
+      39.695106
+     ],
+     [
+      -105.727188,
+      39.694999
+     ],
+     [
+      -105.732149,
+      39.695081
+     ],
+     [
+      -105.738767,
+      39.696342
+     ],
+     [
+      -105.739585,
+      39.696263
+     ],
+     [
+      -105.74153,
+      39.695521
+     ],
+     [
+      -105.745606,
+      39.696128
+     ],
+     [
+      -105.746761,
+      39.695921
+     ],
+     [
+      -105.747722,
+      39.696045
+     ],
+     [
+      -105.74983,
+      39.695962
+     ],
+     [
+      -105.75314,
+      39.695475
+     ],
+     [
+      -105.75495,
+      39.695754
+     ],
+     [
+      -105.75875,
+      39.695028
+     ],
+     [
+      -105.761216,
+      39.69508
+     ],
+     [
+      -105.767552,
+      39.695557
+     ],
+     [
+      -105.773537,
+      39.694403
+     ],
+     [
+      -105.775142,
+      39.693762
+     ],
+     [
+      -105.776187,
+      39.693514
+     ],
+     [
+      -105.777496,
+      39.693486
+     ],
+     [
+      -105.782106,
+      39.693818
+     ],
+     [
+      -105.783282,
+      39.693778
+     ],
+     [
+      -105.784776,
+      39.693478
+     ],
+     [
+      -105.787826,
+      39.69246
+     ],
+     [
+      -105.788351,
+      39.692398
+     ],
+     [
+      -105.788942,
+      39.692563
+     ],
+     [
+      -105.790102,
+      39.693516
+     ],
+     [
+      -105.790916,
+      39.693613
+     ],
+     [
+      -105.792179,
+      39.69328
+     ],
+     [
+      -105.794483,
+      39.693098
+     ],
+     [
+      -105.7971,
+      39.692647
+     ],
+     [
+      -105.798978,
+      39.692163
+     ],
+     [
+      -105.800564,
+      39.694431
+     ]
+    ]
+   }
+  }
+ ]
+}
