@@ -1,0 +1,294 @@
+{
+ "type": "FeatureCollection",
+ "metadata": {
+  "note": "The Montana Western Railway ran a single 20.2-mile line from Conrad, on the Great Northern's Great Falls - Shelby line, northwest across Pondera County to Valier, Montana. It was built Apr-Dec 1909 for the Conrad Land and Water Company to develop irrigated land at Valier and opened 31 Dec 1909 (ICC valuation). One company ran its trains for its whole passenger life, so this is one feature in one colour. Control of the company passed by foreclosure/reorganization to the Valier-Montana Land & Water Co., a change of stockholder, not operator; Wikipedia's uncited claim that the GN 'later assumed control' is unsupported by anything found, and the 1951 Official Guide prints the MW as its own company with its own General Manager at Valier. No Rule 4 split.",
+  "sources": [
+   "ICC valuation abstract, Montana Western Railway (incorporated 3 May 1909; construction began Apr 1909; opened 31 Dec 1909; 20.199 mi Conrad - Valier), transcribed at https://en.wikipedia.org/wiki/Wikipedia:WikiProject_Trains/ICC_valuations/Montana_Western_Railway",
+   "Official Guide of the Railways, Feb 1952 edition, Montana Western Railway table dated August 1951 (C. E. Atwood, General Manager, Valier): one train Valier - Conrad (20.2 miles) a.m. and return, 'Daily, except Sunday'; local OCR copy research/sources/official_guide_1952.txt",
+   "The River Press (Fort Benton), 22 Dec 1909 p.5 - mail contract on the line from 27 Dec 1909, 'six times a week': https://www.loc.gov/resource/sn85053157/1909-12-22/ed-1/?sp=5",
+   "The River Press, 9 Mar 1910 p.5 - MW stockyards at Valier: https://www.loc.gov/resource/sn85053157/1910-03-09/ed-1/?sp=5",
+   "Hardin Tribune-Herald, 13 Oct 1949 p.10 - ICC abandonment hearing set for 14 Nov 1949 at Great Falls: https://www.loc.gov/resource/sn86075229/1949-10-13/ed-1/?sp=10",
+   "ASME landmark #229 brochure, 'Great Northern 2313 - Montana Western 31' (2003) - motor car sold to MW 28 Dec 1939, returned 1966: https://www.asme.org/about-asme/engineering-history/landmarks/229-great-northern-2313",
+   "Wikipedia, Montana Western Railway (1909-1970): https://en.wikipedia.org/wiki/Montana_Western_Railway_(1909%E2%80%931970)",
+   "MTGenWeb, Pondera County - Valier / Montana Western Railroad: https://www.mtgenweb.com/mtphotos/pondera/Palin/pondera-valier-montana-western-railroad.htm",
+   "John Fowler, Montana Railroads passenger stations, section 65 'Montana Western RR (GN)' - mileposts Conrad 0.0, Montana Western Jct 3.3, Manson 7.2, Williams 13.6, Valier 20.2: https://www.branchline.uk/jfpdf/montanarrs.pdf"
+  ],
+  "geometry_sources": [
+   "OpenStreetMap (Overpass, maps.mail.ru mirror, 2026-12-01)",
+   "OpenHistoricalMap (queried round Conrad and Valier, no railway ways)"
+  ],
+  "freight_only_audit": "Drawn only to the last confirmed passenger year (1951). The MW's freight-only years (from an unknown date in the 1950s/60s to c.1970) and BN/BNSF freight operation since are not drawn.",
+  "not_yet_sourced": [
+   "END OF PASSENGER SERVICE (Conrad - Valier): the segment ends at 1951, the last CONFIRMED year (Aug 1951 table in the Feb 1952 Official Guide). No source dates the last passenger trip. The MW kept motor car 31 until 1966 and took a steel combine in trade that year, which hints at (but does not prove) mixed-train passenger carriage into the 1960s. Do not extend without evidence. Leads: Conrad Independent-Observer / Valier newspapers, Great Falls Tribune, the ICC Finance Docket for the 1949 abandonment application, Pondera County histories.",
+   "Start: the line opened 31 Dec 1909 (ICC); that passengers rode from opening is presumed (mail contract from 27 Dec 1909; local history recalls two passenger cars), not proven. 1910 is drawn as the first full year. The queue's '1913' start is unsupported.",
+   "Outcome of the 1949 ICC abandonment application (hearing 14 Nov 1949) - not found; the line plainly kept running.",
+   "Fowler files the MW as '(GN)'; whether that records GN control is unknown. No source shows the GN running MW trains.",
+   "Whether the abandoned OSM grade east of the GN main north of Conrad, and the BNSF industrial spur drawn for the last ~0.9 mi into Conrad, are the MW's own original alignment into the Conrad station is not confirmed (see geometry_quality)."
+  ],
+  "pulled": "20261201"
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Montana Western Railway",
+    "line": "Montana Western: Conrad \u2013 Valier",
+    "id": "montana-western-conrad-valier",
+    "color": "#AA6AB2",
+    "mode": "intercity_rail",
+    "avg_speed_kmh": 28,
+    "speed_source": "Estimate. The Aug 1951 Official Guide table gives arrivals of 8:15 a.m. at Conrad and 11:25 a.m. at Valier; the departure times are only partly legible in the OCR copy (return departure apparently 10:15 a.m.), which would make 70 min for 20.2 miles, about 28 km/h. Not confirmed against a clean scan; earlier steam-era speeds unknown.",
+    "geometry_source": "OpenStreetMap via Overpass (maps.mail.ru mirror, 2026-12-01), routed with opstrace.py. No OSM way carries old_railway_operator for this road (probed 'Montana Western|MW', 'BN|Burlington': none; 'GN' matches only the BNSF Great Falls Subdivision main line). Ways used: BNSF industrial spurs 913609362/913609355 in Conrad; railway=abandoned way 1460796331 named 'Montana Western Railway' (1.93 mi, east of and parallel to the GN main north of Conrad); BNSF Valier Subdivision (ref 361) ways 936805416, 1459849427, 86294260, 86323961, 86323971, 1459884205, 86323965, 936805434 to Valier. OpenHistoricalMap queried round Conrad and Valier: no railway ways. Douglas-Peucker 8 m, trim_reversals.",
+    "geometry_quality": "Fully traced, no straight-line legs. Traced 19.28 mi against 20.2 mi documented (Official Guide 1951; 20.199 mi ICC; -4.6%). The shortfall is at the ends: the line starts in the Conrad yard about 0.7 km north-east of the town centre and stops about 0.3 km short of Valier's centre, where OSM's Valier Subdivision runs on west to the elevators. Route: Conrad yard -> BNSF industrial spur north (~0.9 mi; whether this is the MW's original approach to the Conrad station is not confirmed) -> abandoned grade OSM names 'Montana Western Railway' (east of the GN main) -> crosses the GN main at Montana Western Jct (Fowler mp 3.3) -> BNSF Valier Subdivision to Valier. It does not ride the GN Great Falls - Shelby main line except the crossing itself (the router's 0.2 mi on GN-tagged track was an out-and-back at the junction, removed by trim_reversals). Waypoint fit: Montana Western Jct 0.0 km, Manson 0.1 km, Williams 0.0 km. Alignment: the Valier Subdivision is the surviving MW line, taken to be its 1909 alignment; no realignment is recorded, but none was checked against a historical map.",
+    "segments": [
+     {
+      "start": 1910,
+      "end": 1951,
+      "headway_min": 1440,
+      "note": "Montana Western Railway, Conrad - Valier (20.2 mi; stations Conrad 0.0, Montana Western Jct 3.3, Manson 7.2, Williams 13.6, Valier 20.2 per Fowler). The line opened 31 Dec 1909 (ICC valuation), so 1910 is the first full year drawn; a mail contract ran from 27 Dec 1909 'six times a week' (River Press). From 28 Dec 1939 the service was very likely worked by gas-electric motor car MW 31, ex-GN 2313 (ASME). The MW applied to abandon the line in 1949, but the Feb 1952 Official Guide (table dated Aug 1951) still shows one train each way, Valier to Conrad in the morning and back, daily except Sunday, worded 'Train' with a stage connection at Valier for Dupuyer. 1951 IS THE LAST CONFIRMED YEAR, NOT A KNOWN END: no source dates when passenger service actually stopped (1950s or 1960s). Do not extend without evidence. Freight continued afterwards; BN/BNSF operates the track today. headway_min 1440 is an estimate from the 1951 single daily-except-Sunday round trip, applied to the whole span; earlier frequency is unsourced.",
+      "sources": [
+       "Segment-level: start from the ICC valuation (line opened 31 Dec 1909; 1910 first full year) with the River Press mail contract from 27 Dec 1909; end 1951 from the Feb 1952 Official Guide's Aug 1951 table (daily-except-Sunday round trip) - last confirmed year only, actual end unknown. Headway is an estimate from the 1951 table; not sourced for earlier years.",
+       "ICC valuation abstract, Montana Western Railway (incorporated 3 May 1909; construction began Apr 1909; opened 31 Dec 1909; 20.199 mi Conrad - Valier), transcribed at https://en.wikipedia.org/wiki/Wikipedia:WikiProject_Trains/ICC_valuations/Montana_Western_Railway",
+       "Official Guide of the Railways, Feb 1952 edition, Montana Western Railway table dated August 1951 (C. E. Atwood, General Manager, Valier): one train Valier - Conrad (20.2 miles) a.m. and return, 'Daily, except Sunday'; local OCR copy research/sources/official_guide_1952.txt",
+       "The River Press (Fort Benton), 22 Dec 1909 p.5 - mail contract on the line from 27 Dec 1909, 'six times a week': https://www.loc.gov/resource/sn85053157/1909-12-22/ed-1/?sp=5",
+       "John Fowler, Montana Railroads passenger stations, section 65 'Montana Western RR (GN)' - mileposts Conrad 0.0, Montana Western Jct 3.3, Manson 7.2, Williams 13.6, Valier 20.2: https://www.branchline.uk/jfpdf/montanarrs.pdf"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -111.9401355,
+      48.1767058
+     ],
+     [
+      -111.9375128,
+      48.1812268
+     ],
+     [
+      -111.9370681,
+      48.1828486
+     ],
+     [
+      -111.9256758,
+      48.2018982
+     ],
+     [
+      -111.9254413,
+      48.2031694
+     ],
+     [
+      -111.9259385,
+      48.2045765
+     ],
+     [
+      -111.9270252,
+      48.2056942
+     ],
+     [
+      -111.9286339,
+      48.2065293
+     ],
+     [
+      -111.9349141,
+      48.2080321
+     ],
+     [
+      -111.9389742,
+      48.208456
+     ],
+     [
+      -111.9402024,
+      48.20874
+     ],
+     [
+      -111.9412438,
+      48.2091991
+     ],
+     [
+      -111.9420575,
+      48.2098176
+     ],
+     [
+      -111.9514297,
+      48.2193221
+     ],
+     [
+      -111.9527696,
+      48.2204836
+     ],
+     [
+      -111.9560006,
+      48.2223177
+     ],
+     [
+      -111.9585039,
+      48.2234752
+     ],
+     [
+      -111.9653514,
+      48.2260182
+     ],
+     [
+      -111.9686603,
+      48.2268535
+     ],
+     [
+      -111.9695146,
+      48.2272096
+     ],
+     [
+      -111.9704296,
+      48.2279265
+     ],
+     [
+      -111.9735285,
+      48.232166
+     ],
+     [
+      -111.9740542,
+      48.232636
+     ],
+     [
+      -111.9748707,
+      48.2330875
+     ],
+     [
+      -111.9758928,
+      48.2334113
+     ],
+     [
+      -111.9769496,
+      48.2335283
+     ],
+     [
+      -111.9860142,
+      48.2333851
+     ],
+     [
+      -111.9883853,
+      48.2335232
+     ],
+     [
+      -112.006352,
+      48.2369399
+     ],
+     [
+      -112.0095902,
+      48.2377665
+     ],
+     [
+      -112.0647578,
+      48.2561619
+     ],
+     [
+      -112.0665614,
+      48.2569282
+     ],
+     [
+      -112.0856342,
+      48.2672749
+     ],
+     [
+      -112.0881953,
+      48.2687169
+     ],
+     [
+      -112.0904465,
+      48.2703097
+     ],
+     [
+      -112.0927,
+      48.2712891
+     ],
+     [
+      -112.1138088,
+      48.2752216
+     ],
+     [
+      -112.1159168,
+      48.2754844
+     ],
+     [
+      -112.1174602,
+      48.2755116
+     ],
+     [
+      -112.1248104,
+      48.2751695
+     ],
+     [
+      -112.1395457,
+      48.2749544
+     ],
+     [
+      -112.1429864,
+      48.2752698
+     ],
+     [
+      -112.1568725,
+      48.2774627
+     ],
+     [
+      -112.1582544,
+      48.2773536
+     ],
+     [
+      -112.1593851,
+      48.2770311
+     ],
+     [
+      -112.1603549,
+      48.2765508
+     ],
+     [
+      -112.1619838,
+      48.2753192
+     ],
+     [
+      -112.1627287,
+      48.2750029
+     ],
+     [
+      -112.1638121,
+      48.274778
+     ],
+     [
+      -112.1656251,
+      48.2746866
+     ],
+     [
+      -112.1670691,
+      48.2747903
+     ],
+     [
+      -112.1716305,
+      48.2757206
+     ],
+     [
+      -112.1731078,
+      48.276243
+     ],
+     [
+      -112.1745622,
+      48.2769608
+     ],
+     [
+      -112.2161623,
+      48.3003612
+     ],
+     [
+      -112.2176037,
+      48.300901
+     ],
+     [
+      -112.246154,
+      48.3095928
+     ]
+    ]
+   }
+  }
+ ]
+}
