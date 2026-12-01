@@ -1,0 +1,1008 @@
+{
+ "type": "FeatureCollection",
+ "metadata": {
+  "note": "The Bamberger - the Great Salt Lake and Hot Springs Railway (1891), Salt Lake and Ogden Railway (1896), Bamberger Electric Railroad (1917) and Bamberger Railroad (1939) - Salt Lake City to Ogden, Utah, converted on 2026-12-01 from the research report research/branches/bamberger_railroad.txt in the companion site repo. Before this layer the map drew no Bamberger route; FrontRunner and the Amtrak Pioneer share the corridor but run on the former Utah Central / Union Pacific line to the west, and this layer does not use that line. The four corporate names are one operator under the Bamberger family and share one colour (no Rule 4 split). The steam era (19 Jul 1891 - 27 May 1910, commuter_rail) is drawn as one feature per extension, each starting in the year it opened, so the line grows north on the slider; the electric era (28 May 1910 - 6 Sep 1952) is a separate interurban feature (Rule 7) over the same track, plus the city terminal trackage at each end. Only the report's drawable spans are drawn.",
+  "sources": [
+   "https://utahrails.net/utahrails/bamberger.php",
+   "https://utahrails.net/utahrails/great-salt-lake-hot-springs.php",
+   "https://utahrails.net/ogden/ogden-electric-bam.php",
+   "https://utahrails.net/ogden/ogden-electric-terminal.php",
+   "https://historytogo.utah.gov/bamberger-electric-railway/",
+   "Official Guide of the Railways, Feb 1952 edition: Bamberger Railroad Company / Bamberger Transportation Co. table, \"SALT LAKE CITY - OGDEN. Rail and Bus Passenger Schedule\", January 1952 (research/sources/official_guide_1952.txt, lines ~238840-238889 in the companion site repo)",
+   "Middleton, The Interurban Era (1961) pp.262-264 - cited by the report via Wikipedia, NOT checked",
+   "Swett, Interurbans of Utah (1974) - NOT checked; p.84 should settle the Ogden terminal date",
+   "research/branches/bamberger_railroad.txt in the companion site repo (2026-12-01)"
+  ],
+  "geometry_method": "OpenHistoricalMap (CC0) railway ways named \"Salt Lake & Ogden\" / \"Salt Lake & Hot Springs\" (description \"commonly known as \\\"The Bamberger Line\\\"\", source utahrails.net), fetched via the OHM Overpass API and routed with opstrace.py (the Wabash/Monon/M&StL method): ways named for the Bamberger costed 1x, untagged rail 1.25x, paths/cycleways 3x, any other named operator 12x; waypoints at the junctions of OHM's dated ways; each leg confined to a corridor round its own chord. Simplified with Douglas-Peucker at 8 m, reversals trimmed. OSM has no way tagged old_railway_operator for the Bamberger (probed \"Bamberger\", \"Salt Lake.*Ogden\", \"Hot Springs\").",
+  "not_yet_sourced": [
+   "bamberger-ogden-lincoln-avenue-terminal: [OPEN START] 1915 is the earliest confirmed year; the first Bamberger car to the 24th Street terminal is bracketed 1910-1915 only (1918 on a stricter reading). Swett, Interurbans of Utah p.84, or the 1913-1915 Ogden Standard should settle it.",
+   "bamberger-steam-salt-lake-city-up-depot-1891: [ANCHOR] 1891 only. Where steam and early electric trains terminated in Salt Lake City 1892-1916 is NOT sourced (Sanborn maps / Swett), so the main line ends at OHM's 400 West / ~50 North point for 1891-1915.",
+   "Bountiful - Centerville: track 1894, passenger start collapsed to 1895 (no source states 1894 trains).",
+   "Kaysville and Layton 1906 dates are track-arrival dates; passenger service from 1906 is inferred (1908 certain).",
+   "1894 sheriff seizure and 1896 foreclosure: continuity of passenger trains 1894-1896 not established; drawn continuous.",
+   "Headways: only 1908 (five daily each way), 1948 (35 through trains) and Jan 1952 (about 11 each way) are sourced; every other headway_min is an estimate.",
+   "Ogden opening day: 8 Aug 1908 (utahrails.net) vs 5 Aug 1908 (newspaper item, not opened). Year agrees.",
+   "Electric company rename: 14 Aug 1917 (utahrails.net) vs 1910 (Utah History To Go). Display name unaffected.",
+   "Geometry, Roy - Weber River (~3.5 mi): drawn on an OHM way dated 1964/65 (the later UP Hill Field lead); the Bamberger's own 1908-1958 grade there is not mapped in OHM or OSM."
+  ],
+  "branches_deliberately_omitted": [
+   "Block [13] Ogden Arsenal / Hill Field spur (1941-): built for freight and munitions; no confirmable passenger year (the 1952 Guide's 'Hill Air Force Base South Gate' stop is marked Bus; possible WWII troop trains are hinted only). drawable: NONE.",
+   "Block [14] Bamberger Transportation Co. buses (1926/27-1953), incl. the 'Upper Road' to Centerville: not rail. drawable: NONE."
+  ],
+  "freight_only_excluded": [
+   "Whole line 7 Sep 1952 - 31 Dec 1958 (diesel freight after the last passenger train); post-1958 UP Ogden - Hill AFB and D&RGW Salt Lake remnants, and UP's Hill Field Industrial Lead (abandoned 2023).",
+   "North Salt Lake garbage transfer spur (1907); 4th West spur to Utah Light and Traction (1920); First West / Ninth South Salt Lake street trackage bought from the Salt Lake and Utah 1946 and the 100 South (1946) and 800 North / 400 West (1947) spurs; Merrion and Wilkins wool warehouse spur, Ogden (1937)."
+  ],
+  "horsecar_audit": "None: steam from the first train (19 Jul 1891), 0-4-2T steam dummies. Nothing trimmed."
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Bamberger",
+    "line": "Bamberger: Salt Lake City – Beck's Hot Springs",
+    "id": "bamberger-steam-salt-lake-city-becks",
+    "color": "#B856BF",
+    "mode": "commuter_rail",
+    "avg_speed_kmh": 25,
+    "speed_source": "estimated; not computed from a real timetable (Rule 3). Steam dummies with streetcar-style bodies on a short suburban line.",
+    "geometry_source": "OpenHistoricalMap (CC0) railway ways named \"Salt Lake & Ogden\" / \"Salt Lake & Hot Springs\" (description \"commonly known as \\\"The Bamberger Line\\\"\", source utahrails.net), fetched via the OHM Overpass API and routed with opstrace.py (the Wabash/Monon/M&StL method): ways named for the Bamberger costed 1x, untagged rail 1.25x, paths/cycleways 3x, any other named operator 12x; waypoints at the junctions of OHM's dated ways; each leg confined to a corridor round its own chord. Simplified with Douglas-Peucker at 8 m, reversals trimmed. OSM has no way tagged old_railway_operator for the Bamberger (probed \"Bamberger\", \"Salt Lake.*Ogden\", \"Hot Springs\").",
+    "geometry_quality": "Traced: 3.16 mi from 400 West at about 50 North in Salt Lake City to the point nearest the GNIS 'Hot Springs' locality (Beck's Hot Springs; the trace passes 213 m from it), against the documented 'road is 3-1/2 miles long' (July 1891), which ran from near the Union Pacific depot. All on OpenHistoricalMap's Bamberger ways (dated 1891), no straight-line legs. APPROXIMATED: the southern end. The 1891 franchise ran 'south along Third West street to South Temple street' (wye there) and trains used the UP depot 'for the present'; OHM draws the line down 400 West to about 50 North, and the streets actually used by passenger trains 1892-1910 are NOT sourced. The last 0.16 mi to Third West and South Temple is drawn only for 1891, as the separate anchor feature. Beck's Hot Springs is placed at the GNIS locality, not at a sourced station site. The North Salt Lake stretch runs 0-300 m from the parallel D&RGW/UP track along Beck Street; it is on OHM's own Bamberger way, not on that line.",
+    "segments": [
+     {
+      "start": 1891,
+      "end": 1910,
+      "headway_min": 60,
+      "note": "The Great Salt Lake and Hot Springs Railway's steam 'dummy line' - 0-4-2T locomotives with streetcar-style wooden bodies - from Salt Lake City to Beck's Hot Springs, a resort the company also ran. First trains 19 July 1891, official opening 23 July 1891. Mechanical (steam) from the first train, so in scope under Rule 5. The sheriff seized the road 26 Nov 1894 under court judgments and it was sold at foreclosure to the Salt Lake and Ogden in Oct 1896; no source reports a suspension of trains and the 1895 extensions imply operation, so drawn continuous - flag if a gap is found. Operated by the Great Salt Lake and Hot Springs Railway (1891-1896) and, after the October 1896 foreclosure sale, the Salt Lake and Ogden Railway - the same promoter, Simon Bamberger, throughout, drawn as one company (report: ownership_split NONE). Steam ended 27 May 1910; from 28 May 1910 the same track is drawn as the electric interurban feature (bamberger-salt-lake-city-ogden). Headway is an estimate and is NOT sourced; the only steam-era frequency found is five daily trains each way in 1908, after the Ogden extension (Utah History To Go).",
+      "sources": [
+       "Segment-level: research report block [2] (not re-checked at tracing) - first trains 19 Jul 1891 and electrification 28 May 1910 are dated entries on utahrails.net. Headway is NOT sourced.",
+       "https://utahrails.net/utahrails/bamberger.php",
+       "https://utahrails.net/utahrails/great-salt-lake-hot-springs.php",
+       "research/branches/bamberger_railroad.txt in the companion site repo (2026-12-01)"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -111.902254,
+      40.770508
+     ],
+     [
+      -111.902479,
+      40.770776
+     ],
+     [
+      -111.902522,
+      40.771726
+     ],
+     [
+      -111.902543,
+      40.788641
+     ],
+     [
+      -111.902726,
+      40.790387
+     ],
+     [
+      -111.904936,
+      40.794213
+     ],
+     [
+      -111.908468,
+      40.797135
+     ],
+     [
+      -111.917596,
+      40.804186
+     ],
+     [
+      -111.918304,
+      40.804958
+     ],
+     [
+      -111.919216,
+      40.807508
+     ],
+     [
+      -111.919452,
+      40.808799
+     ],
+     [
+      -111.919366,
+      40.811698
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Bamberger",
+    "line": "Bamberger: Salt Lake City – Third West & South Temple (1891)",
+    "id": "bamberger-steam-salt-lake-city-up-depot-1891",
+    "color": "#B856BF",
+    "mode": "commuter_rail",
+    "avg_speed_kmh": 25,
+    "speed_source": "estimated; not computed from a real timetable (Rule 3). Steam dummies with streetcar-style bodies on a short suburban line.",
+    "geometry_source": "OpenHistoricalMap (CC0) railway ways named \"Salt Lake & Ogden\" / \"Salt Lake & Hot Springs\" (description \"commonly known as \\\"The Bamberger Line\\\"\", source utahrails.net), fetched via the OHM Overpass API and routed with opstrace.py (the Wabash/Monon/M&StL method): ways named for the Bamberger costed 1x, untagged rail 1.25x, paths/cycleways 3x, any other named operator 12x; waypoints at the junctions of OHM's dated ways; each leg confined to a corridor round its own chord. Simplified with Douglas-Peucker at 8 m, reversals trimmed. OSM has no way tagged old_railway_operator for the Bamberger (probed \"Bamberger\", \"Salt Lake.*Ogden\", \"Hot Springs\").",
+    "geometry_quality": "APPROXIMATED: the whole feature is one straight line of 0.16 mi from the south end of OpenHistoricalMap's Bamberger way (400 West at about 50 North) to Third West and South Temple, where the 1891 franchise route ended in a wye near the Union Pacific depot. The actual streets and the depot track are NOT sourced; this marks only that 1891 trains reached the UP depot area.",
+    "segments": [
+     {
+      "start": 1891,
+      "end": 1891,
+      "headway_min": 60,
+      "note": "ANCHOR: one proven year. A July 1891 item says 'Trains using U. P. depot for the present', and the 1891 franchise ran the line south along Third West street to South Temple street, with a wye there. Service at the Salt Lake City end certainly ran wider than 1891 both ways, but no other year is confirmed for this terminal: where steam and early electric trains terminated 1892-1916 is NOT sourced. Do not widen this anchor without evidence, and do not delete it. Headway is an estimate and is NOT sourced.",
+      "sources": [
+       "Segment-level: research report block [11] (not re-checked at tracing) - 'Trains using U. P. depot for the present' (1891) and the Third West / South Temple franchise and wye, both from utahrails.net. Headway is NOT sourced.",
+       "https://utahrails.net/utahrails/bamberger.php",
+       "research/branches/bamberger_railroad.txt in the companion site repo (2026-12-01)"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -111.902254,
+      40.770508
+     ],
+     [
+      -111.8996,
+      40.76935
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Bamberger",
+    "line": "Bamberger: Beck's Hot Springs – Bountiful",
+    "id": "bamberger-steam-becks-bountiful",
+    "color": "#B856BF",
+    "mode": "commuter_rail",
+    "avg_speed_kmh": 25,
+    "speed_source": "estimated; not computed from a real timetable (Rule 3). Steam dummies with streetcar-style bodies on a short suburban line.",
+    "geometry_source": "OpenHistoricalMap (CC0) railway ways named \"Salt Lake & Ogden\" / \"Salt Lake & Hot Springs\" (description \"commonly known as \\\"The Bamberger Line\\\"\", source utahrails.net), fetched via the OHM Overpass API and routed with opstrace.py (the Wabash/Monon/M&StL method): ways named for the Bamberger costed 1x, untagged rail 1.25x, paths/cycleways 3x, any other named operator 12x; waypoints at the junctions of OHM's dated ways; each leg confined to a corridor round its own chord. Simplified with Douglas-Peucker at 8 m, reversals trimmed. OSM has no way tagged old_railway_operator for the Bamberger (probed \"Bamberger\", \"Salt Lake.*Ogden\", \"Hot Springs\").",
+    "geometry_quality": "Traced: 5.77 mi on OpenHistoricalMap's Bamberger way (dated 16 Jan 1892) through North Salt Lake, against an estimated ~6 mi (report; NOT sourced as a figure). No straight-line legs. The Beck's end is the point nearest the GNIS 'Hot Springs' locality; the Bountiful end is OHM's junction with its 1895 way. Runs 0-300 m from the parallel D&RGW/UP along Beck Street in North Salt Lake, on OHM's own Bamberger way, not on that line.",
+    "segments": [
+     {
+      "start": 1892,
+      "end": 1910,
+      "headway_min": 60,
+      "note": "Extension north from Beck's Hot Springs through North Salt Lake (later the company's shops) to Bountiful; tracklaying began Dec 1891 and regular trains to Bountiful began 16 Jan 1892. Operated by the Great Salt Lake and Hot Springs Railway (1891-1896) and, after the October 1896 foreclosure sale, the Salt Lake and Ogden Railway - the same promoter, Simon Bamberger, throughout, drawn as one company (report: ownership_split NONE). Steam ended 27 May 1910; from 28 May 1910 the same track is drawn as the electric interurban feature (bamberger-salt-lake-city-ogden). Headway is an estimate and is NOT sourced; the only steam-era frequency found is five daily trains each way in 1908, after the Ogden extension (Utah History To Go).",
+      "sources": [
+       "Segment-level: research report block [3] (not re-checked at tracing) - 'regular trains to Bountiful begin' 16 Jan 1892 (utahrails.net). Headway is NOT sourced.",
+       "https://utahrails.net/utahrails/bamberger.php",
+       "research/branches/bamberger_railroad.txt in the companion site repo (2026-12-01)"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -111.919366,
+      40.811698
+     ],
+     [
+      -111.919366,
+      40.811698
+     ],
+     [
+      -111.918905,
+      40.814296
+     ],
+     [
+      -111.916813,
+      40.819322
+     ],
+     [
+      -111.916534,
+      40.820459
+     ],
+     [
+      -111.9156,
+      40.83314
+     ],
+     [
+      -111.915246,
+      40.835462
+     ],
+     [
+      -111.914474,
+      40.838124
+     ],
+     [
+      -111.912296,
+      40.84172
+     ],
+     [
+      -111.909099,
+      40.845916
+     ],
+     [
+      -111.901116,
+      40.855882
+     ],
+     [
+      -111.886257,
+      40.877829
+     ],
+     [
+      -111.885678,
+      40.879467
+     ],
+     [
+      -111.885623,
+      40.889331
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Bamberger",
+    "line": "Bamberger: Bountiful – Farmington",
+    "id": "bamberger-steam-bountiful-farmington",
+    "color": "#B856BF",
+    "mode": "commuter_rail",
+    "avg_speed_kmh": 25,
+    "speed_source": "estimated; not computed from a real timetable (Rule 3). Steam dummies with streetcar-style bodies on a short suburban line.",
+    "geometry_source": "OpenHistoricalMap (CC0) railway ways named \"Salt Lake & Ogden\" / \"Salt Lake & Hot Springs\" (description \"commonly known as \\\"The Bamberger Line\\\"\", source utahrails.net), fetched via the OHM Overpass API and routed with opstrace.py (the Wabash/Monon/M&StL method): ways named for the Bamberger costed 1x, untagged rail 1.25x, paths/cycleways 3x, any other named operator 12x; waypoints at the junctions of OHM's dated ways; each leg confined to a corridor round its own chord. Simplified with Douglas-Peucker at 8 m, reversals trimmed. OSM has no way tagged old_railway_operator for the Bamberger (probed \"Bamberger\", \"Salt Lake.*Ogden\", \"Hot Springs\").",
+    "geometry_quality": "Traced: 6.37 mi on OpenHistoricalMap's Bamberger ways (dated 10 Mar 1895 and 24 May 1895), against ~3 mi Bountiful - Centerville (1894 track) plus ~2-3 mi Centerville - Farmington (NOT sourced). No straight-line legs. The Farmington end is the point on the line nearest Nominatim's Farmington town centre (370 m away) - an approximation of the station site, which is not sourced. The stretch north of Centerville runs 100-300 m from the D&RGW on OHM's own Bamberger way.",
+    "segments": [
+     {
+      "start": 1895,
+      "end": 1910,
+      "headway_min": 60,
+      "note": "Bountiful - Centerville - Farmington (report blocks [4] and [5], same drawable years). Track reached Centerville in 1894 ('three of which were built in 1894'), but no source states passenger trains to Centerville that year, so the start is collapsed to 1895, when the Farmington extension was 'built and opened' (Mar-May 1895) and trains therefore ran through Centerville. Farmington later held the company's power plant (1910). Operated by the Great Salt Lake and Hot Springs Railway (1891-1896) and, after the October 1896 foreclosure sale, the Salt Lake and Ogden Railway - the same promoter, Simon Bamberger, throughout, drawn as one company (report: ownership_split NONE). Steam ended 27 May 1910; from 28 May 1910 the same track is drawn as the electric interurban feature (bamberger-salt-lake-city-ogden). Headway is an estimate and is NOT sourced; the only steam-era frequency found is five daily trains each way in 1908, after the Ogden extension (Utah History To Go).",
+      "sources": [
+       "Segment-level: research report blocks [4]-[5] (not re-checked at tracing) - '1894: Centerville reached' and the Farmington extension built and opened Mar-May 1895 (utahrails.net). The 1894 track date is not taken as a passenger year. Headway is NOT sourced.",
+       "https://utahrails.net/utahrails/bamberger.php",
+       "research/branches/bamberger_railroad.txt in the companion site repo (2026-12-01)"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -111.885623,
+      40.889331
+     ],
+     [
+      -111.885603,
+      40.893062
+     ],
+     [
+      -111.885431,
+      40.893824
+     ],
+     [
+      -111.883274,
+      40.899509
+     ],
+     [
+      -111.882319,
+      40.903782
+     ],
+     [
+      -111.882051,
+      40.932425
+     ],
+     [
+      -111.882244,
+      40.933795
+     ],
+     [
+      -111.88777,
+      40.952013
+     ],
+     [
+      -111.889551,
+      40.958447
+     ],
+     [
+      -111.891836,
+      40.971838
+     ],
+     [
+      -111.891878,
+      40.98043
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Bamberger",
+    "line": "Bamberger: Farmington – Lagoon",
+    "id": "bamberger-steam-farmington-lagoon",
+    "color": "#B856BF",
+    "mode": "commuter_rail",
+    "avg_speed_kmh": 25,
+    "speed_source": "estimated; not computed from a real timetable (Rule 3). Steam dummies with streetcar-style bodies on a short suburban line.",
+    "geometry_source": "OpenHistoricalMap (CC0) railway ways named \"Salt Lake & Ogden\" / \"Salt Lake & Hot Springs\" (description \"commonly known as \\\"The Bamberger Line\\\"\", source utahrails.net), fetched via the OHM Overpass API and routed with opstrace.py (the Wabash/Monon/M&StL method): ways named for the Bamberger costed 1x, untagged rail 1.25x, paths/cycleways 3x, any other named operator 12x; waypoints at the junctions of OHM's dated ways; each leg confined to a corridor round its own chord. Simplified with Douglas-Peucker at 8 m, reversals trimmed. OSM has no way tagged old_railway_operator for the Bamberger (probed \"Bamberger\", \"Salt Lake.*Ogden\", \"Hot Springs\").",
+    "geometry_quality": "Traced: 0.38 mi on OpenHistoricalMap's Bamberger way, against 'short, <1 mi' (NOT sourced). No straight-line legs. Both ends are approximate: the Farmington end is the point nearest the town centre, the Lagoon end the point nearest the Lagoon amusement park (71 m away). OHM dates this stretch with Centerville - Farmington (24 May 1895) and does not separate the 1896 Lagoon extension, so where the 1895 track ended is NOT sourced.",
+    "segments": [
+     {
+      "start": 1896,
+      "end": 1910,
+      "headway_min": 60,
+      "note": "Extension from Farmington to Simon Bamberger's new Lagoon resort, which opened July 1896 ('a short extension ... will be built to it', Jan 1896). Lagoon was end of track 1896-1902 and the line's terminus for six years - not a branch: building resumed north from here in 1902. Two locomotives were bought in 1899 'for the Lagoon route'. Operated by the Great Salt Lake and Hot Springs Railway (1891-1896) and, after the October 1896 foreclosure sale, the Salt Lake and Ogden Railway - the same promoter, Simon Bamberger, throughout, drawn as one company (report: ownership_split NONE). Steam ended 27 May 1910; from 28 May 1910 the same track is drawn as the electric interurban feature (bamberger-salt-lake-city-ogden). Headway is an estimate and is NOT sourced; the only steam-era frequency found is five daily trains each way in 1908, after the Ogden extension (Utah History To Go).",
+      "sources": [
+       "Segment-level: research report block [6] (not re-checked at tracing) - Lagoon resort opened July 1896 with the extension built to it (utahrails.net). Headway is NOT sourced.",
+       "https://utahrails.net/utahrails/bamberger.php",
+       "https://utahrails.net/utahrails/great-salt-lake-hot-springs.php",
+       "research/branches/bamberger_railroad.txt in the companion site repo (2026-12-01)"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -111.891878,
+      40.98043
+     ],
+     [
+      -111.891906,
+      40.985968
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Bamberger",
+    "line": "Bamberger: Lagoon – Layton",
+    "id": "bamberger-steam-lagoon-layton",
+    "color": "#B856BF",
+    "mode": "commuter_rail",
+    "avg_speed_kmh": 25,
+    "speed_source": "estimated; not computed from a real timetable (Rule 3). Steam dummies with streetcar-style bodies on a short suburban line.",
+    "geometry_source": "OpenHistoricalMap (CC0) railway ways named \"Salt Lake & Ogden\" / \"Salt Lake & Hot Springs\" (description \"commonly known as \\\"The Bamberger Line\\\"\", source utahrails.net), fetched via the OHM Overpass API and routed with opstrace.py (the Wabash/Monon/M&StL method): ways named for the Bamberger costed 1x, untagged rail 1.25x, paths/cycleways 3x, any other named operator 12x; waypoints at the junctions of OHM's dated ways; each leg confined to a corridor round its own chord. Simplified with Douglas-Peucker at 8 m, reversals trimmed. OSM has no way tagged old_railway_operator for the Bamberger (probed \"Bamberger\", \"Salt Lake.*Ogden\", \"Hot Springs\").",
+    "geometry_quality": "Traced: 6.82 mi on OpenHistoricalMap's Bamberger ways (dated 30 May 1906 to Kaysville and 4 Sep 1906 to Layton), against ~3-4 mi Lagoon - Kaysville plus ~3 mi Kaysville - Layton (report estimates, NOT sourced). No straight-line legs. The Layton end is OHM's junction with its 1908 way.",
+    "segments": [
+     {
+      "start": 1906,
+      "end": 1910,
+      "headway_min": 60,
+      "note": "Construction north from Lagoon resumed in 1902 under the Salt Lake and Ogden Railway; track reached Kaysville 30 May 1906 and Layton 4 Sep 1906 (report blocks [7] and [8]). These are track-arrival dates: passenger service from 1906 is inferred, not separately stated, and 1908 (through trains to Ogden, which certainly served both towns) is the fully safe start. Kaysville's depot opened only 31 Jan 1921 after a franchise dispute; trains ran before it. Steam ended 27 May 1910; from 28 May 1910 the same track is drawn as the electric interurban feature (bamberger-salt-lake-city-ogden). Headway is an estimate and is NOT sourced; the only steam-era frequency found is five daily trains each way in 1908, after the Ogden extension (Utah History To Go).",
+      "sources": [
+       "Segment-level: research report blocks [7]-[8] (not re-checked at tracing) - Kaysville reached 30 May 1906, Layton reached 4 Sep 1906 (utahrails.net). Passenger service from those dates is INFERRED from track arrival. Headway is NOT sourced.",
+       "https://utahrails.net/utahrails/bamberger.php",
+       "research/branches/bamberger_railroad.txt in the companion site repo (2026-12-01)"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -111.891906,
+      40.985968
+     ],
+     [
+      -111.891911,
+      40.986985
+     ],
+     [
+      -111.892362,
+      40.989933
+     ],
+     [
+      -111.897318,
+      40.999585
+     ],
+     [
+      -111.897747,
+      41.000136
+     ],
+     [
+      -111.907221,
+      41.008346
+     ],
+     [
+      -111.913744,
+      41.012523
+     ],
+     [
+      -111.928679,
+      41.024828
+     ],
+     [
+      -111.936103,
+      41.031205
+     ],
+     [
+      -111.936382,
+      41.03199
+     ],
+     [
+      -111.936318,
+      41.03768
+     ],
+     [
+      -111.936532,
+      41.038311
+     ],
+     [
+      -111.937455,
+      41.039638
+     ],
+     [
+      -111.953945,
+      41.053167
+     ],
+     [
+      -111.962754,
+      41.059849
+     ],
+     [
+      -111.966863,
+      41.063547
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Bamberger",
+    "line": "Bamberger: Layton – Ogden (31st Street)",
+    "id": "bamberger-steam-layton-ogden",
+    "color": "#B856BF",
+    "mode": "commuter_rail",
+    "avg_speed_kmh": 30,
+    "speed_source": "estimated; not computed from a real timetable (Rule 3). Steam dummies with streetcar-style bodies on a short suburban line.",
+    "geometry_source": "OpenHistoricalMap (CC0) railway ways named \"Salt Lake & Ogden\" / \"Salt Lake & Hot Springs\" (description \"commonly known as \\\"The Bamberger Line\\\"\", source utahrails.net), fetched via the OHM Overpass API and routed with opstrace.py (the Wabash/Monon/M&StL method): ways named for the Bamberger costed 1x, untagged rail 1.25x, paths/cycleways 3x, any other named operator 12x; waypoints at the junctions of OHM's dated ways; each leg confined to a corridor round its own chord. Simplified with Douglas-Peucker at 8 m, reversals trimmed. OSM has no way tagged old_railway_operator for the Bamberger (probed \"Bamberger\", \"Salt Lake.*Ogden\", \"Hot Springs\").",
+    "geometry_quality": "Traced: 12.04 mi from Layton through Clearfield, Sunset and Roy to the depot at 31st Street and Lincoln Avenue, against ~10 mi (report estimate, NOT sourced). All on OpenHistoricalMap ways named for the Bamberger; no straight-line legs; the end lies about 0.1 km from the 31st and Lincoln intersection. LATER ALIGNMENT (Ogden approach): in 1914 the line into Ogden was rebuilt on a raised grade crossing OVER the Union Pacific at 31st Street, with new steel bridges over the Weber River and the UP; before that it crossed the UP at grade. This feature draws OHM's single grade for all its years, so 1908-1914 are drawn on the post-1914 approach (a local difference of a few hundred metres). In addition OHM has no way for the original 1908 line between Roy (about 41.158 N) and the Weber River crossing: the 3.5 mi drawn there is an OHM \"Salt Lake & Ogden\" way dated 1964/65, i.e. the later Union Pacific Hill Field lead as rebuilt after the Bamberger; whether and by how much it departs from the Bamberger's own grade is NOT known. At the Weber River OHM has both a 1908-1964 way and parallel 1964/65 bridges within about 50 m.",
+    "segments": [
+     {
+      "start": 1908,
+      "end": 1910,
+      "headway_min": 180,
+      "note": "The Ogden extension, from Layton through Clearfield, Sunset and Roy to a depot at 31st Street and Lincoln Avenue - well south of downtown. Union Pacific blocked the at-grade crossing with derailed cars on 21 Apr 1908; the interlocking went into service 22 Jul 1908, and regular trains began 8 Aug 1908 (utahrails.net; a 1908 newspaper item gives 5 Aug - the year agrees). 'In 1908 the Bamberger had five daily trains running both directions' (Utah History To Go) - hence a headway of about 180 min, an estimate from that count. Drawn as commuter_rail for consistency with the rest of the steam line (the report notes intercity_rail is defensible for these 21 months). Steam ended 27 May 1910; from 28 May 1910 the same track is drawn as the electric interurban feature (bamberger-salt-lake-city-ogden).",
+      "sources": [
+       "Segment-level: research report block [9] (not re-checked at tracing) - regular service from 8 Aug 1908 (utahrails.net; 5 Aug in a 1908 newspaper item, not opened); five daily trains each way in 1908 (Utah History To Go).",
+       "https://utahrails.net/ogden/ogden-electric-bam.php",
+       "https://historytogo.utah.gov/bamberger-electric-railway/",
+       "https://newspapers.lib.utah.edu/details?id=1017820 (cited by the report, not opened)",
+       "research/branches/bamberger_railroad.txt in the companion site repo (2026-12-01)"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -111.966863,
+      41.063547
+     ],
+     [
+      -111.966863,
+      41.063547
+     ],
+     [
+      -111.978128,
+      41.075493
+     ],
+     [
+      -111.985338,
+      41.083613
+     ],
+     [
+      -112.022775,
+      41.124413
+     ],
+     [
+      -112.023633,
+      41.125585
+     ],
+     [
+      -112.024405,
+      41.12759
+     ],
+     [
+      -112.024526,
+      41.129038
+     ],
+     [
+      -112.024553,
+      41.139877
+     ],
+     [
+      -112.024466,
+      41.162435
+     ],
+     [
+      -112.024182,
+      41.163932
+     ],
+     [
+      -112.020491,
+      41.176224
+     ],
+     [
+      -112.019677,
+      41.178398
+     ],
+     [
+      -112.018482,
+      41.179823
+     ],
+     [
+      -112.011088,
+      41.187049
+     ],
+     [
+      -111.997192,
+      41.200362
+     ],
+     [
+      -111.994831,
+      41.202421
+     ],
+     [
+      -111.993707,
+      41.203033
+     ],
+     [
+      -111.991936,
+      41.20364
+     ],
+     [
+      -111.977221,
+      41.206782
+     ],
+     [
+      -111.976604,
+      41.207206
+     ],
+     [
+      -111.976379,
+      41.207686
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Bamberger",
+    "line": "Bamberger: Salt Lake City – Ogden",
+    "id": "bamberger-salt-lake-city-ogden",
+    "color": "#B856BF",
+    "mode": "interurban",
+    "avg_speed_kmh": 50,
+    "speed_source": "estimated from the Jan 1952 Official Guide run time of 65-70 min Salt Lake City - Ogden over ~36 mi (about 50-53 km/h end to end); earlier decades NOT sourced (Rule 3)",
+    "geometry_source": "OpenHistoricalMap (CC0) railway ways named \"Salt Lake & Ogden\" / \"Salt Lake & Hot Springs\" (description \"commonly known as \\\"The Bamberger Line\\\"\", source utahrails.net), fetched via the OHM Overpass API and routed with opstrace.py (the Wabash/Monon/M&StL method): ways named for the Bamberger costed 1x, untagged rail 1.25x, paths/cycleways 3x, any other named operator 12x; waypoints at the junctions of OHM's dated ways; each leg confined to a corridor round its own chord. Simplified with Douglas-Peucker at 8 m, reversals trimmed. OSM has no way tagged old_railway_operator for the Bamberger (probed \"Bamberger\", \"Salt Lake.*Ogden\", \"Hot Springs\").",
+    "geometry_quality": "Traced: 34.5 mi from 400 West at about 50 North in Salt Lake City to 31st Street and Lincoln Avenue in Ogden, all on OpenHistoricalMap ways named for the Bamberger, with no straight-line legs. With the 1916-1952 West Temple terminal approach (0.52 mi, separate feature) and the Lincoln Avenue street trackage to the 24th Street terminal (1.19 mi, separate feature) the full 1916-1952 route is 36.2 mi, against the documented ~36-37 mi ('Utah's 37-mile Bamberger Railroad', Trains 1959). The trace keeps to the Bamberger's own right-of-way east of the Union Pacific (ex-Utah Central) / FrontRunner line; it runs within 0-300 m of the D&RGW/UP only along Beck Street in North Salt Lake and north of Centerville, on OHM's distinct Bamberger way. APPROXIMATED: the Salt Lake City end for 1910-1915 - where electric cars terminated before the West Temple terminal opened in Sep 1916 is NOT sourced, and this feature simply ends where OHM's line does, at 400 West and about 50 North (see the 1891 anchor feature). LATER ALIGNMENT (Ogden approach): in 1914 the line into Ogden was rebuilt on a raised grade crossing OVER the Union Pacific at 31st Street, with new steel bridges over the Weber River and the UP; before that it crossed the UP at grade. This feature draws OHM's single grade for all its years, so 1908-1914 are drawn on the post-1914 approach (a local difference of a few hundred metres). In addition OHM has no way for the original 1908 line between Roy (about 41.158 N) and the Weber River crossing: the 3.5 mi drawn there is an OHM \"Salt Lake & Ogden\" way dated 1964/65, i.e. the later Union Pacific Hill Field lead as rebuilt after the Bamberger; whether and by how much it departs from the Bamberger's own grade is NOT known. At the Weber River OHM has both a 1908-1964 way and parallel 1964/65 bridges within about 50 m.",
+    "segments": [
+     {
+      "start": 1910,
+      "end": 1951,
+      "headway_min": 60,
+      "note": "The Salt Lake and Ogden Railway began electric operation on 28 May 1910 (750 V DC overhead), renamed the Bamberger Electric Railroad on 14 Aug 1917 (utahrails.net; Utah History To Go instead puts the rename at 1910 - a recorded conflict that does not change the display name), in receivership 31 Jan 1933 - 20 Oct 1938 (receivers incl. Julian Bamberger), and reorganised as the Bamberger Railroad (incorporated 15 Feb 1939, ICC approval 7 Jun 1939) - one company under the Bamberger family throughout. Double track in part north of Lagoon by 1912. The Ogden carhouse fire of 7 May 1918 destroyed 21 cars; leased steam coaches kept service running, so no gap. Five Brill 'Bullet' cars arrived Mar 1939. Headway 60 min is an estimate: the only counts found are 35 through trains in 1948 (direction split unstated, utahrails.net); 1910-1947 frequency is NOT sourced.",
+      "sources": [
+       "Segment-level: research report block [1] (not re-checked at tracing) - electric operation from 28 May 1910 (utahrails.net, Utah History To Go); 1948 count of 35 through trains (utahrails.net). Headway for 1910-1947 is NOT sourced.",
+       "https://utahrails.net/utahrails/bamberger.php",
+       "https://historytogo.utah.gov/bamberger-electric-railway/",
+       "research/branches/bamberger_railroad.txt in the companion site repo (2026-12-01)"
+      ]
+     },
+     {
+      "start": 1952,
+      "end": 1952,
+      "headway_min": 90,
+      "note": "Last year of passenger service. The January 1952 Official Guide table is a mixed rail-and-bus schedule; the departures individually labelled 'Train' (about 11 each way, 65-70 min end to end) confirm rail passenger service over the whole line, via North Salt Lake, Bountiful, Centerville, Farmington, Lagoon, Kaysville, Layton, Clearfield, Arsenal, Sunset and Roy ('Hill Air Force Base South Gate' is marked Bus and is not rail evidence). After the North Salt Lake shop fire of 11 Mar 1952 service was cut to 3 round trips (30 Mar), restored to 4 plus an evening Lagoon trip (27 Apr); the PSC approved bus substitution 21 Aug 1952 and the last interurban trips ran 6 Sep 1952. Diesel freight continued to 31 Dec 1958 - context only, not drawn (Rule 1). Headway 90 min is the Jan 1952 count of about 11 trains each way; it fell to 3-4 round trips from late March.",
+      "sources": [
+       "Segment-level: Official Guide Feb 1952, Bamberger table dated January 1952, 'Train' entries with surviving times (read in the research report, not re-read at tracing); last trains 6 Sep 1952 per utahrails.net (per the report).",
+       "Official Guide of the Railways, Feb 1952 edition: Bamberger Railroad Company / Bamberger Transportation Co. table, \"SALT LAKE CITY - OGDEN. Rail and Bus Passenger Schedule\", January 1952 (research/sources/official_guide_1952.txt, lines ~238840-238889 in the companion site repo)",
+       "https://utahrails.net/utahrails/bamberger.php",
+       "research/branches/bamberger_railroad.txt in the companion site repo (2026-12-01)"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -111.902254,
+      40.770508
+     ],
+     [
+      -111.902479,
+      40.770776
+     ],
+     [
+      -111.902522,
+      40.771726
+     ],
+     [
+      -111.902543,
+      40.788641
+     ],
+     [
+      -111.902726,
+      40.790387
+     ],
+     [
+      -111.904936,
+      40.794213
+     ],
+     [
+      -111.908468,
+      40.797135
+     ],
+     [
+      -111.917596,
+      40.804186
+     ],
+     [
+      -111.918304,
+      40.804958
+     ],
+     [
+      -111.919216,
+      40.807508
+     ],
+     [
+      -111.919452,
+      40.808799
+     ],
+     [
+      -111.919366,
+      40.811698
+     ],
+     [
+      -111.918905,
+      40.814296
+     ],
+     [
+      -111.916813,
+      40.819322
+     ],
+     [
+      -111.916534,
+      40.820459
+     ],
+     [
+      -111.9156,
+      40.83314
+     ],
+     [
+      -111.915246,
+      40.835462
+     ],
+     [
+      -111.914474,
+      40.838124
+     ],
+     [
+      -111.912296,
+      40.84172
+     ],
+     [
+      -111.909099,
+      40.845916
+     ],
+     [
+      -111.901116,
+      40.855882
+     ],
+     [
+      -111.886257,
+      40.877829
+     ],
+     [
+      -111.885678,
+      40.879467
+     ],
+     [
+      -111.885603,
+      40.893062
+     ],
+     [
+      -111.885431,
+      40.893824
+     ],
+     [
+      -111.883274,
+      40.899509
+     ],
+     [
+      -111.882319,
+      40.903782
+     ],
+     [
+      -111.882051,
+      40.932425
+     ],
+     [
+      -111.882244,
+      40.933795
+     ],
+     [
+      -111.88777,
+      40.952013
+     ],
+     [
+      -111.889551,
+      40.958447
+     ],
+     [
+      -111.891836,
+      40.971838
+     ],
+     [
+      -111.891911,
+      40.986985
+     ],
+     [
+      -111.892362,
+      40.989933
+     ],
+     [
+      -111.897318,
+      40.999585
+     ],
+     [
+      -111.897747,
+      41.000136
+     ],
+     [
+      -111.907221,
+      41.008346
+     ],
+     [
+      -111.913744,
+      41.012523
+     ],
+     [
+      -111.928679,
+      41.024828
+     ],
+     [
+      -111.936103,
+      41.031205
+     ],
+     [
+      -111.936382,
+      41.03199
+     ],
+     [
+      -111.936318,
+      41.03768
+     ],
+     [
+      -111.936532,
+      41.038311
+     ],
+     [
+      -111.937455,
+      41.039638
+     ],
+     [
+      -111.953945,
+      41.053167
+     ],
+     [
+      -111.962754,
+      41.059849
+     ],
+     [
+      -111.966863,
+      41.063547
+     ],
+     [
+      -111.978128,
+      41.075493
+     ],
+     [
+      -111.985338,
+      41.083613
+     ],
+     [
+      -112.022775,
+      41.124413
+     ],
+     [
+      -112.023633,
+      41.125585
+     ],
+     [
+      -112.024405,
+      41.12759
+     ],
+     [
+      -112.024526,
+      41.129038
+     ],
+     [
+      -112.024553,
+      41.139877
+     ],
+     [
+      -112.024466,
+      41.162435
+     ],
+     [
+      -112.024182,
+      41.163932
+     ],
+     [
+      -112.020491,
+      41.176224
+     ],
+     [
+      -112.019677,
+      41.178398
+     ],
+     [
+      -112.018482,
+      41.179823
+     ],
+     [
+      -112.011088,
+      41.187049
+     ],
+     [
+      -111.997192,
+      41.200362
+     ],
+     [
+      -111.994831,
+      41.202421
+     ],
+     [
+      -111.993707,
+      41.203033
+     ],
+     [
+      -111.991936,
+      41.20364
+     ],
+     [
+      -111.977221,
+      41.206782
+     ],
+     [
+      -111.976604,
+      41.207206
+     ],
+     [
+      -111.976379,
+      41.207686
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Bamberger",
+    "line": "Bamberger: Salt Lake City terminal (West Temple)",
+    "id": "bamberger-salt-lake-city-west-temple-terminal",
+    "color": "#B856BF",
+    "mode": "interurban",
+    "avg_speed_kmh": 20,
+    "speed_source": "estimated from the Jan 1952 Official Guide run time of 65-70 min Salt Lake City - Ogden over ~36 mi (about 50-53 km/h end to end); earlier decades NOT sourced (Rule 3)",
+    "geometry_source": "OpenHistoricalMap (CC0) railway ways named \"Salt Lake & Ogden\" / \"Salt Lake & Hot Springs\" (description \"commonly known as \\\"The Bamberger Line\\\"\", source utahrails.net), fetched via the OHM Overpass API and routed with opstrace.py (the Wabash/Monon/M&StL method): ways named for the Bamberger costed 1x, untagged rail 1.25x, paths/cycleways 3x, any other named operator 12x; waypoints at the junctions of OHM's dated ways; each leg confined to a corridor round its own chord. Simplified with Douglas-Peucker at 8 m, reversals trimmed. OSM has no way tagged old_railway_operator for the Bamberger (probed \"Bamberger\", \"Salt Lake.*Ogden\", \"Hot Springs\").",
+    "geometry_quality": "Traced: 0.52 mi on OpenHistoricalMap's 'Salt Lake & Hot Springs' way (dated 1915 there) from 400 West at about 50 North to the terminal at the southwest corner of West Temple and South Temple. No straight-line legs. The streets this way follows are OHM's; the report found the passenger route through the city NOT sourced beyond the Bamberger-built track on 400 West.",
+    "segments": [
+     {
+      "start": 1916,
+      "end": 1952,
+      "headway_min": 60,
+      "note": "City street trackage to the Salt Lake interurban terminal at the southwest corner of South Temple and West Temple, opposite Temple Square. A temporary terminal station was completed there in Sep 1916; the permanent station opened 4 Oct 1923 at the same corner (Salt Lake Terminal Co., shared with the Salt Lake and Utah and Salt Lake, Garfield and Western interurbans; bought by the Bamberger 10 Dec 1946). OHM dates the way 1915; the 1916 terminal opening is used here. Ran to the last passenger trains, 6 Sep 1952. Headway follows the main line and is an estimate, NOT sourced.",
+      "sources": [
+       "Segment-level: research report block [12] (not re-checked at tracing) - temporary interurban terminal completed Sep 1916, permanent station 4 Oct 1923 (utahrails.net). Headway is NOT sourced.",
+       "https://utahrails.net/utahrails/bamberger.php",
+       "https://donsdepot.irm.org/dr246.htm (cited by the report, not opened)",
+       "research/branches/bamberger_railroad.txt in the companion site repo (2026-12-01)"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -111.902254,
+      40.770508
+     ],
+     [
+      -111.897243,
+      40.770418
+     ],
+     [
+      -111.896986,
+      40.770256
+     ],
+     [
+      -111.896825,
+      40.769841
+     ],
+     [
+      -111.896782,
+      40.768387
+     ],
+     [
+      -111.89631,
+      40.768175
+     ],
+     [
+      -111.894722,
+      40.768184
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Bamberger",
+    "line": "Bamberger: Ogden terminal (Lincoln Avenue, 31st – 24th St)",
+    "id": "bamberger-ogden-lincoln-avenue-terminal",
+    "color": "#B856BF",
+    "mode": "interurban",
+    "avg_speed_kmh": 15,
+    "speed_source": "estimated from the Jan 1952 Official Guide run time of 65-70 min Salt Lake City - Ogden over ~36 mi (about 50-53 km/h end to end); earlier decades NOT sourced (Rule 3)",
+    "geometry_source": "OpenHistoricalMap (CC0) railway ways named \"Salt Lake & Ogden\" / \"Salt Lake & Hot Springs\" (description \"commonly known as \\\"The Bamberger Line\\\"\", source utahrails.net), fetched via the OHM Overpass API and routed with opstrace.py (the Wabash/Monon/M&StL method): ways named for the Bamberger costed 1x, untagged rail 1.25x, paths/cycleways 3x, any other named operator 12x; waypoints at the junctions of OHM's dated ways; each leg confined to a corridor round its own chord. Simplified with Douglas-Peucker at 8 m, reversals trimmed. OSM has no way tagged old_railway_operator for the Bamberger (probed \"Bamberger\", \"Salt Lake.*Ogden\", \"Hot Springs\").",
+    "geometry_quality": "Traced: 1.19 mi on OpenHistoricalMap's Bamberger way from 31st Street up Lincoln Avenue (street running) to the interurban terminal in the block north of 24th Street between Lincoln and Grant, against ~1 mi (7 blocks; report estimate). No straight-line legs; the north end lies just inside the station block rather than at a sourced platform.",
+    "segments": [
+     {
+      "start": 1915,
+      "end": 1952,
+      "headway_min": 60,
+      "note": "Double-track street running on Lincoln Avenue from 31st Street to the Ogden interurban terminal just north of 24th Street, shared with the Utah Idaho Central (UIC owned the station building and wire; the Bamberger owned the tracks and land and took over the terminal after the UIC shut down in 1947). The 1952 Guide names 'Bamberger Depot' as the Ogden terminal. [OPEN START] 1915 is the EARLIEST CONFIRMED year, not a known start: the franchise came after 1910 electrification, the sharing agreement was made in 1914 and the station was finished for the UIC predecessor's start-up on 1 Jan 1915, but no source dates the first Bamberger car into the downtown terminal - it could be any year 1910-1915, and on a stricter reading the first positively evidenced Bamberger year here is 1918 (the 'Ogden station' in the May 1918 fire). Do not move the start earlier without evidence. Ran to the last passenger trains, 6 Sep 1952. Headway follows the main line and is an estimate, NOT sourced.",
+      "sources": [
+       "Segment-level: research report block [10] (not re-checked at tracing) - 1914 terminal-sharing agreement and 1 Jan 1915 terminal opening for the Ogden, Logan and Idaho (utahrails.net); 'Bamberger Depot' in the Jan 1952 Official Guide. The Bamberger's own first year at this terminal is NOT sourced (bracket 1910-1915). Headway is NOT sourced.",
+       "https://utahrails.net/ogden/ogden-electric-bam.php",
+       "https://utahrails.net/ogden/ogden-electric-terminal.php",
+       "https://historytogo.utah.gov/bamberger-electric-railway/",
+       "research/branches/bamberger_railroad.txt in the companion site repo (2026-12-01)"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -111.976379,
+      41.207686
+     ],
+     [
+      -111.975993,
+      41.223335
+     ],
+     [
+      -111.975671,
+      41.223835
+     ],
+     [
+      -111.974287,
+      41.223916
+     ]
+    ]
+   }
+  }
+ ]
+}
