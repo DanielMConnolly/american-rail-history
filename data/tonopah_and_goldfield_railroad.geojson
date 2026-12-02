@@ -1,0 +1,1168 @@
+{
+ "type": "FeatureCollection",
+ "metadata": {
+  "note": "Tonopah Railroad (1904-1905) and its successor the Tonopah and Goldfield Railroad (1905-1946), Mina - Tonopah Junction - Tonopah - Goldfield, Nevada. Drawn exactly to the research report's drawable: fields: [1] Tonopah Railroad, Tonopah Junction - Tonopah 1904-1905; [2] T&G Tonopah Junction - Tonopah 1905-1946; [3] T&G Tonopah - Goldfield 1905-1946; [4] T&G trains Mina - Tonopah Junction over SP track 1907-1946. [5] (the Tonopah reversing approach) is drawn as the meeting point of [2] and [3]: both end at Tonopah, so through Mina - Goldfield trains are drawn going into the town and out again, not over a cutoff. [2] and [3] are kept as two features rather than one so that the out-and-back at Tonopah does not become a spike that the router's despike/trim_reversals would cut or that layercheck would flag. No [OPEN] or [ANCHOR] spans.",
+  "rule_4": "Two companies, two NEW colours: Tonopah Railroad #D80068 and Tonopah and Goldfield #00C8B0, both checked by script against every colour in data/ (neither used; nearest existing colours about 33 RGB units away) and far from SP #C1272D, Carson and Colorado #A89700 and LV&T #891DBF. Ownership split at the 1 Nov 1905 consolidation: tonopah-rr-tonopah-junction-tonopah (1904-1905) and tg-tonopah-junction-tonopah (1905-) share identical geometry. Mina - Tonopah Junction is SP-owned track drawn in T&G colour because the trains were the T&G's; it overlaps SP's own narrow-gauge feature there. Not splits: the 1932-37 receivership and the 1939/1942 stock sale to Dulien Steel Products (same operating company). The Goldfield Railroad's two months in 1905 are not split out (report block [3]).",
+  "existing_layer_check": "None for this road on the dataset's main as of 2026-12-02 (the research report's grep for Tonopah, Goldfield, Bullfrog, Silver Peak; re-checked in this worktree: only las_vegas_and_tonopah_railroad.geojson and carson_and_colorado_railway.geojson mention Tonopah, and neither draws T&G track).",
+  "omitted": "[6] Bullfrog Goldfield Railroad - not the T&G (Amargosa Construction Co., then T&T / LV&T); drawable NONE as T&G. [7] the 1907 LV&T through Pullman Goldfield - Tonopah - evidence for [3], not a feature. [8] Silver Peak Railroad (Blair Junction - Blair, 1906-1918) - a separate company; drawable NONE as T&G. [9] Goldfield Consolidated Mill Railroad and the T&G mill/ore spurs at Tonopah and Millers - freight only (Rule 1). [10] no T&G - T&T connection to draw. The McSweeney - main line cutoff (OSM way 170816672) - no passenger evidence. 1947 (ICC authority Jan 1947, operation ceased Oct 1947) - no passenger proven. The Goldfield Railroad as its own 1905 feature.",
+  "horsecar_note": "None: steam from the start, gasoline motor cars from the 1920s.",
+  "freight_only_note": "Trimmed: Jan - Oct 1947, between the 1946 loss of motive power (Due) and the Oct 1947 legal end - not established that even freight ran; no passenger proven, so every segment ends 1946. Rail removal 1947-48 and SP's 1949 lifting of Mina - Tonopah Junction are not passenger years. Mixed trains of the later years count as passenger service.",
+  "not_yet_sourced": "1) Mina - Tonopah Junction start: drawn from 1907, the first primary evidence; 1905-1906 rests on secondary sources only (report UNRESOLVED 2). 2) Passenger end 1946 (Fowler, Due) vs October 1947 (Mojavedesert.net, Wikipedia): drawn to 1946; the ICC Finance Docket decision of Jan 1947 or a 1946-47 Tonopah newspaper would settle it. 3) Where the Tonopah Railroad's 1904-05 passengers met the SP: Tonopah Junction or Sodaville. 4) The eras of Goldfield/Main Line Junction and Columbia Junction/West Tonopah and of each Tonopah wye leg; Fowler's mileposts are not consistent with a single track path (see geometry_quality). 5) The location of each of Goldfield's three T&G stations and of the Tonopah depot. 6) headway_min values are estimates; the late-period frequency conflicts (Due: about six workings a week; Wikipedia: motor trains five days a week by 1931). avg_speed_kmh is computed from two end-to-end times only. 7) Myrick, Railroads of Nevada and Eastern California vol. 1, the UNR T&G correspondence 1905-1947 and the CSRM collection were not consulted.",
+  "sources": [
+   "https://www.branchline.uk/jfpdf/nevadarrs.pdf",
+   "https://en.wikipedia.org/wiki/Tonopah_and_Goldfield_Railroad",
+   "https://mojavedesert.baremetal.ca/railroads/tonopah-and-goldfield/",
+   "https://archive.org/download/longtermimpactof247duej/longtermimpactof247duej.pdf",
+   "Tonopah Bonanza / Tonopah Daily Bonanza (Chronicling America): https://www.loc.gov/resource/sn86076135/1904-07-30/ed-1/?sp=8, https://www.loc.gov/resource/sn86076142/1907-10-02/ed-1/?sp=1, https://www.loc.gov/resource/sn86076142/1907-10-04/ed-1/?sp=4, https://www.loc.gov/resource/sn86076142/1912-01-05/ed-1/?sp=4",
+   "Las Vegas Age 16 Nov 1907 p.6: https://www.loc.gov/resource/sn86076141/1907-11-16/ed-1/?sp=6",
+   "Lyon County Times 9 Sep 1905 p.4: https://www.loc.gov/resource/sn84022053/1905-09-09/ed-1/?sp=4",
+   "https://en.wikipedia.org/wiki/Bullfrog_Goldfield_Railroad"
+  ],
+  "research_report": "research/branches/tonopah_and_goldfield_railroad.txt"
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Tonopah Railroad",
+    "line": "Tonopah Railroad: Tonopah Junction – Tonopah",
+    "id": "tonopah-rr-tonopah-junction-tonopah",
+    "color": "#D80068",
+    "mode": "intercity_rail",
+    "avg_speed_kmh": 25,
+    "speed_source": "Estimate with no source: no Tonopah Railroad timetable or running time was read; 25 km/h is assumed for a 3 ft gauge desert line, slightly below the T&G's later ~26 km/h end-to-end figure.",
+    "geometry_source": "OpenStreetMap via Overpass (maps.mail.ru mirror) and OpenHistoricalMap (overpass-api.openhistoricalmap.org), fetched 2026-12-02, routed with opstrace.py (Graph / layered-DP trace between station pins), then douglas_peucker(8 m) and trim_reversals. No old_railway_operator tag exists for this road in OSM; the T&G grades carry it only in name=, so the tracing Operator was subclassed to own ways named 'Tonopah and Goldfield Railroad' (and the misspelt 'Tonopah aand Goldfield Railroad').",
+    "geometry_quality": "IDENTICAL GEOMETRY to tg-tonopah-junction-tonopah (Rule 4 ownership split at the 1 Nov 1905 consolidation). Real-traced, no straight-line legs. Traced 59.6 mi against 53.5 mi documented (Fowler mileposts Tonopah Jct 85.0 - Tonopah 31.5). Per-station check from Tonopah Junction: Coaldale 21.1 mi traced vs 20.0 by milepost, Blair Junction 27.3 vs 27.2, Millers 46.8 vs 46.8. The whole 6.1 mi excess lies between Millers and Tonopah (12.8 traced vs 6.7 by milepost difference); Nominatim's Millers locality is 12.5 mi from Tonopah as the crow flies, so the milepost difference cannot be a track distance. The mileposts west of Tonopah appear to be measured from Goldfield through the wye, bypassing the Tonopah stub: traced Goldfield - McSweeney - wye - Millers is about 37.3 mi vs Millers MP 38.2, and Tonopah Junction about 84.1 vs 85.0. Wikipedia's 100.4 mi Mina - Goldfield (91.4 mi south of Tonopah Junction) agrees with this layer's 59.6 + 30.6 = 90.2 mi; Due/Mojavedesert give 97 incl. the 9 SP miles. Ways: OSM 170002076 'Tonopah and Goldfield Railroad' (abandoned) from Tonopah Junction to its east end at (-117.256, 38.080), coincident within 40 m with unnamed OHM way 198543046; then 1.4 mi on unnamed OHM way 198543045 into Tonopah. About 0.3 mi of unnamed OSM rail and 0.1 mi of router connector. Pins: Tonopah Junction is the vertex where OSM 170002076 meets C&C way 784553633 (Nominatim's 'Tonopah Junction' is a type-'yes' road feature 0.7 km north; hand-pinned). TONOPAH IS HAND-PINNED to the OHM way 198543045 vertex at the foot of Tonopah's Depot Road (-117.2376, 38.0749), NOT a verified depot site (Nominatim's Tonopah is a census centroid 3.5 km off the line). Coaldale (0.3 km), Blair Junction and Millers (under 0.2 km) are Nominatim localities checked by type; Rock Hill (returned a Lincoln County peak), Redlich (no result) and Silver Peak station (returned the town of Silver Peak) were not used for routing and are pinned in the cache only by milepost interpolation. The Silver Peak Railroad (OHM way 198543050, mis-named T&G) leaves at Blair Junction and is not drawn. OMITTED GEOMETRY: OSM way 170816672 (7.1 mi, unnamed abandoned grade from the main line east of Millers to McSweeney) is a cutoff bypassing Tonopah; no source shows passenger trains on it, so it is not drawn. LATER ALIGNMENT: this 1904-1905 feature is drawn on the T&G grade as abandoned in 1947. The 1904 line was 3 ft gauge; it is assumed, not verified, that the 1905 standard-gauge relay kept the same alignment. The wye near Tonopah (built for the 1905 Goldfield line) did not exist in 1904; the line drawn simply runs through its location into Tonopah. Where the Tonopah RR's 1904-05 passengers met the SP - Tonopah Junction or Sodaville (Wikipedia: '60-mile' narrow gauge from 'Sodaville Junction') - is unresolved; Tonopah Junction is drawn.",
+    "segments": [
+     {
+      "start": 1904,
+      "end": 1905,
+      "headway_min": 1440,
+      "note": "Tonopah Railroad (Brock / Tonopah Mining Co. interests), 3 ft gauge, Tonopah Junction on the SP's ex-Carson and Colorado narrow-gauge line - Redlich [Summit] - Rock Hill - Coaldale - Blair Junction area - Millers - Tonopah, about 53.5 mi by T&G mileposts. Start 1904: rails reached Tonopah 23 Jul 1904 (Mojavedesert.net) and the Tonopah Bonanza of 30 Jul 1904 p.8 reports the three-day completion celebration with crowds riding 'the first trains into the famous Bonanza Camp' (primary); Fowler 'op.1904'. The exact first day of regular public service is not pinned. End 1905: consolidated into the Tonopah and Goldfield Railroad 1 Nov 1905 (Mojavedesert.net, Wikipedia); trains continued under the T&G name (feature tg-tonopah-junction-tonopah, which starts 1905 - shared boundary year). Standard-gauged during 1905, month not established. headway_min 1440 (one train each way daily) is an ESTIMATE with no timetable behind it.",
+      "sources": [
+       "Segment-level: start 1904 from the Tonopah Bonanza 30 Jul 1904 p.8 (first trains into Tonopah) and Mojavedesert.net (rails reached Tonopah 23 Jul 1904); end 1905 = the 1 Nov 1905 consolidation (Mojavedesert.net, Wikipedia). headway not sourced.",
+       "https://www.loc.gov/resource/sn86076135/1904-07-30/ed-1/?sp=8",
+       "https://mojavedesert.baremetal.ca/railroads/tonopah-and-goldfield/",
+       "https://en.wikipedia.org/wiki/Tonopah_and_Goldfield_Railroad",
+       "https://www.branchline.uk/jfpdf/nevadarrs.pdf"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -118.096192,
+      38.264115
+     ],
+     [
+      -118.095883,
+      38.263072
+     ],
+     [
+      -118.095372,
+      38.262467
+     ],
+     [
+      -118.091999,
+      38.25943
+     ],
+     [
+      -118.086853,
+      38.256568
+     ],
+     [
+      -118.085133,
+      38.255774
+     ],
+     [
+      -118.084017,
+      38.255521
+     ],
+     [
+      -118.058096,
+      38.25264
+     ],
+     [
+      -118.056937,
+      38.252286
+     ],
+     [
+      -118.055607,
+      38.251662
+     ],
+     [
+      -118.043143,
+      38.244317
+     ],
+     [
+      -118.034814,
+      38.239563
+     ],
+     [
+      -118.025459,
+      38.236327
+     ],
+     [
+      -118.024601,
+      38.235838
+     ],
+     [
+      -118.016168,
+      38.229079
+     ],
+     [
+      -118.014923,
+      38.227764
+     ],
+     [
+      -118.011361,
+      38.223078
+     ],
+     [
+      -118.009773,
+      38.221578
+     ],
+     [
+      -118.005375,
+      38.218105
+     ],
+     [
+      -118.004087,
+      38.216419
+     ],
+     [
+      -117.999606,
+      38.208885
+     ],
+     [
+      -117.995697,
+      38.202644
+     ],
+     [
+      -117.994946,
+      38.201936
+     ],
+     [
+      -117.993447,
+      38.201111
+     ],
+     [
+      -117.985354,
+      38.198496
+     ],
+     [
+      -117.971986,
+      38.192729
+     ],
+     [
+      -117.969973,
+      38.192058
+     ],
+     [
+      -117.968424,
+      38.191143
+     ],
+     [
+      -117.966794,
+      38.189727
+     ],
+     [
+      -117.961751,
+      38.182491
+     ],
+     [
+      -117.958532,
+      38.175879
+     ],
+     [
+      -117.949116,
+      38.155619
+     ],
+     [
+      -117.944649,
+      38.146438
+     ],
+     [
+      -117.941087,
+      38.138624
+     ],
+     [
+      -117.928581,
+      38.112294
+     ],
+     [
+      -117.919481,
+      38.092486
+     ],
+     [
+      -117.902915,
+      38.057419
+     ],
+     [
+      -117.897937,
+      38.049477
+     ],
+     [
+      -117.886288,
+      38.031937
+     ],
+     [
+      -117.885297,
+      38.03109
+     ],
+     [
+      -117.883946,
+      38.030313
+     ],
+     [
+      -117.864033,
+      38.023265
+     ],
+     [
+      -117.859058,
+      38.02232
+     ],
+     [
+      -117.84835,
+      38.021204
+     ],
+     [
+      -117.846784,
+      38.020629
+     ],
+     [
+      -117.84466,
+      38.019361
+     ],
+     [
+      -117.829958,
+      38.017365
+     ],
+     [
+      -117.812173,
+      38.014155
+     ],
+     [
+      -117.773187,
+      38.008108
+     ],
+     [
+      -117.771296,
+      38.007419
+     ],
+     [
+      -117.764837,
+      38.007071
+     ],
+     [
+      -117.758075,
+      38.007188
+     ],
+     [
+      -117.726728,
+      38.00817
+     ],
+     [
+      -117.725245,
+      38.008405
+     ],
+     [
+      -117.720012,
+      38.010283
+     ],
+     [
+      -117.690701,
+      38.021542
+     ],
+     [
+      -117.688166,
+      38.022656
+     ],
+     [
+      -117.686127,
+      38.02389
+     ],
+     [
+      -117.635358,
+      38.059159
+     ],
+     [
+      -117.620277,
+      38.069466
+     ],
+     [
+      -117.61753,
+      38.070851
+     ],
+     [
+      -117.527709,
+      38.107026
+     ],
+     [
+      -117.487023,
+      38.123248
+     ],
+     [
+      -117.469427,
+      38.129055
+     ],
+     [
+      -117.464664,
+      38.129899
+     ],
+     [
+      -117.460115,
+      38.130135
+     ],
+     [
+      -117.455995,
+      38.129899
+     ],
+     [
+      -117.44574,
+      38.127959
+     ],
+     [
+      -117.421319,
+      38.122775
+     ],
+     [
+      -117.337935,
+      38.099612
+     ],
+     [
+      -117.32742,
+      38.095829
+     ],
+     [
+      -117.300462,
+      38.088185
+     ],
+     [
+      -117.295986,
+      38.086171
+     ],
+     [
+      -117.294086,
+      38.085429
+     ],
+     [
+      -117.291575,
+      38.084702
+     ],
+     [
+      -117.279901,
+      38.081777
+     ],
+     [
+      -117.278303,
+      38.081491
+     ],
+     [
+      -117.274572,
+      38.081341
+     ],
+     [
+      -117.272724,
+      38.081086
+     ],
+     [
+      -117.271418,
+      38.080733
+     ],
+     [
+      -117.270109,
+      38.080597
+     ],
+     [
+      -117.265814,
+      38.080714
+     ],
+     [
+      -117.261132,
+      38.081377
+     ],
+     [
+      -117.26004,
+      38.081289
+     ],
+     [
+      -117.258383,
+      38.080579
+     ],
+     [
+      -117.256285,
+      38.080021
+     ],
+     [
+      -117.25511,
+      38.079957
+     ],
+     [
+      -117.250759,
+      38.078915
+     ],
+     [
+      -117.243317,
+      38.076356
+     ],
+     [
+      -117.237625,
+      38.074872
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Tonopah and Goldfield Railroad",
+    "line": "Tonopah and Goldfield: Tonopah Junction – Tonopah",
+    "id": "tg-tonopah-junction-tonopah",
+    "color": "#00C8B0",
+    "mode": "intercity_rail",
+    "avg_speed_kmh": 26,
+    "speed_source": "Estimate, not published: about 16 mph / 26 km/h, from two end-to-end figures only - Goldfield 7:00 pm to Tonopah 9:00 pm in an LV&T through-car schedule (Las Vegas Age 16 Nov 1907 p.6), 31.5 mi in 2 h including connection time; and the 1943 schedule of 14 h Hazen - Goldfield for 228 mi over SP and T&G (Wikipedia). No T&G public timetable was read.",
+    "geometry_source": "OpenStreetMap via Overpass (maps.mail.ru mirror) and OpenHistoricalMap (overpass-api.openhistoricalmap.org), fetched 2026-12-02, routed with opstrace.py (Graph / layered-DP trace between station pins), then douglas_peucker(8 m) and trim_reversals. No old_railway_operator tag exists for this road in OSM; the T&G grades carry it only in name=, so the tracing Operator was subclassed to own ways named 'Tonopah and Goldfield Railroad' (and the misspelt 'Tonopah aand Goldfield Railroad').",
+    "geometry_quality": "IDENTICAL GEOMETRY to tonopah-rr-tonopah-junction-tonopah (Rule 4 split at 1 Nov 1905). Real-traced, no straight-line legs. Tonopah Junction - Tonopah traced 59.6 mi against 53.5 mi documented (Fowler mileposts Tonopah Jct 85.0 - Tonopah 31.5). Per-station check from Tonopah Junction: Coaldale 21.1 mi traced vs 20.0 by milepost, Blair Junction 27.3 vs 27.2, Millers 46.8 vs 46.8. The whole 6.1 mi excess lies between Millers and Tonopah (12.8 traced vs 6.7 by milepost difference); Nominatim's Millers locality is 12.5 mi from Tonopah as the crow flies, so the milepost difference cannot be a track distance. The mileposts west of Tonopah appear to be measured from Goldfield through the wye, bypassing the Tonopah stub: traced Goldfield - McSweeney - wye - Millers is about 37.3 mi vs Millers MP 38.2, and Tonopah Junction about 84.1 vs 85.0. Wikipedia's 100.4 mi Mina - Goldfield (91.4 mi south of Tonopah Junction) agrees with this layer's 59.6 + 30.6 = 90.2 mi; Due/Mojavedesert give 97 incl. the 9 SP miles. Ways: OSM 170002076 'Tonopah and Goldfield Railroad' (abandoned) from Tonopah Junction to its east end at (-117.256, 38.080), coincident within 40 m with unnamed OHM way 198543046; then 1.4 mi on unnamed OHM way 198543045 into Tonopah. About 0.3 mi of unnamed OSM rail and 0.1 mi of router connector. Pins: Tonopah Junction is the vertex where OSM 170002076 meets C&C way 784553633 (Nominatim's 'Tonopah Junction' is a type-'yes' road feature 0.7 km north; hand-pinned). TONOPAH IS HAND-PINNED to the OHM way 198543045 vertex at the foot of Tonopah's Depot Road (-117.2376, 38.0749), NOT a verified depot site (Nominatim's Tonopah is a census centroid 3.5 km off the line). Coaldale (0.3 km), Blair Junction and Millers (under 0.2 km) are Nominatim localities checked by type; Rock Hill (returned a Lincoln County peak), Redlich (no result) and Silver Peak station (returned the town of Silver Peak) were not used for routing and are pinned in the cache only by milepost interpolation. The Silver Peak Railroad (OHM way 198543050, mis-named T&G) leaves at Blair Junction and is not drawn. OMITTED GEOMETRY: OSM way 170816672 (7.1 mi, unnamed abandoned grade from the main line east of Millers to McSweeney) is a cutoff bypassing Tonopah; no source shows passenger trains on it, so it is not drawn. TONOPAH APPROACH (research block [5]): Tonopah sat on a stub. Fowler: '* trains reversed to & from Columbia Junction' (1936 working timetable); the Goldfield line left at 'Goldfield Junction' (1905 Guide), later 'Main Line Junction'. This layer draws both legs into Tonopah, each as its own feature ending at the Tonopah pin, rather than any cutoff bypassing the town. The OSM wye at (-117.293, 38.083) is taken as the junction of the two legs; whether that is Fowler's Main Line Junction, Columbia Junction or both is NOT established, nor is the era of each wye leg. ERA: one alignment is drawn for every year. The 1904 narrow-gauge Tonopah Railroad and the post-1905 standard-gauge T&G are ASSUMED to share this grade (the 1905 regauging was a relay; local realignments are possible and not checked), and the grade drawn is the one abandoned in 1947 as mapped in OSM/OHM.",
+    "segments": [
+     {
+      "start": 1905,
+      "end": 1930,
+      "headway_min": 1440,
+      "note": "Tonopah and Goldfield main line, ex Tonopah Railroad: Tonopah Junction (MP 85.0) - Redlich 78.2 - Rock Hill 73.0 - Coaldale 65.0 - Silver Peak 61.0 - Blair Junction 57.8 - Gilbert Jct 49.8 - Company Wells 44 - Millers 38.2 - Main Line Jct 35.0 - Tonopah 31.5 (Fowler mileposts from Goldfield). Start 1905: Tonopah Railroad and Goldfield Railroad consolidated as the T&G 1 Nov 1905 (Mojavedesert.net, Wikipedia); the Tonopah RR's own 1904-1905 trains are feature tonopah-rr-tonopah-junction-tonopah. Interim evidence: 1905 Guide, Tonopah Daily Bonanza 2 Oct 1907 (through passengers and sleeper from Reno), 5 Jan 1912 (train No. 23 Tonopah - Coaldale - Mina), 1914 and 1923 Guides (Fowler). Through SP cars ran in T&G trains: SP trains 23/24 San Francisco - Goldfield with Pullmans from Sept 1905, 'Goldfield Passenger' from Feb 1917, unnamed under the USRA 1918-20, 'Tonopah Express' from 1920; the Pullman to Tonopah ended 1930 (Wikipedia; Mojavedesert.net), which is why this segment ends 1930. headway_min 1440 is an estimate: one through passenger train each way daily (Tonopah Daily Bonanza 2 Oct 1907: the train from Reno with passengers and a sleeper; Due: a daily train, later a daily mixed, carrying the San Francisco Pullman until the early 1930s); local workings were not counted.",
+      "sources": [
+       "Segment-level: start 1905 = consolidation (Mojavedesert.net, Wikipedia); service 1907 and 1912 from Tonopah Daily Bonanza 2 Oct 1907 p.1 and 5 Jan 1912 p.4; 1905/1914/1923 Guide station letters from Fowler table 30; 1930 Pullman end from Wikipedia/Mojavedesert.net.",
+       "https://www.loc.gov/resource/sn86076142/1907-10-02/ed-1/?sp=1",
+       "https://www.loc.gov/resource/sn86076142/1912-01-05/ed-1/?sp=4",
+       "https://www.branchline.uk/jfpdf/nevadarrs.pdf",
+       "https://en.wikipedia.org/wiki/Tonopah_and_Goldfield_Railroad",
+       "https://mojavedesert.baremetal.ca/railroads/tonopah-and-goldfield/"
+      ]
+     },
+     {
+      "start": 1931,
+      "end": 1946,
+      "headway_min": 1680,
+      "note": "Late period: gasoline motor trains and mixed trains, both carrying passengers (Rule 1), no through Pullman. Receivership 1932-1937 and the 1939/1942 sale to Dulien Steel Products of Seattle did not change the operating company. WWII traffic for Tonopah Army Air Field 1942-45. End 1946: John Fowler's Nevada list gives T&G passenger service '1905 > 1946', with stops still in a 1945 working timetable (letter d); John F. Due says the two diesels borrowed from the US Government were taken back in 1946 and the road 'was unable to operate'. Mojavedesert.net and Wikipedia say operation ceased October 1947 (ICC abandonment authority January 1947); no source read shows a 1947 train, passenger or otherwise, so 1947 is not drawn. This is a known shutdown whose month is unknown, not an open end. headway_min 1680 is an estimate: about six passenger workings a week - Due: a mixed train three times a week and a motor train the other three work days. SOURCE CONFLICT, recorded not resolved: Wikipedia says motor trains ran five days a week by 1931 (which would be about 2016).",
+      "sources": [
+       "Segment-level: 1931 motor-train and mixed-train service from Wikipedia and Due (pp.22-24); end 1946 from Fowler's table 30 header and 1945 working-timetable letter, and Due; 1947 closure per Mojavedesert.net/Wikipedia not drawn.",
+       "https://www.branchline.uk/jfpdf/nevadarrs.pdf",
+       "https://archive.org/download/longtermimpactof247duej/longtermimpactof247duej.pdf",
+       "https://en.wikipedia.org/wiki/Tonopah_and_Goldfield_Railroad",
+       "https://mojavedesert.baremetal.ca/railroads/tonopah-and-goldfield/"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -118.096192,
+      38.264115
+     ],
+     [
+      -118.095883,
+      38.263072
+     ],
+     [
+      -118.095372,
+      38.262467
+     ],
+     [
+      -118.091999,
+      38.25943
+     ],
+     [
+      -118.086853,
+      38.256568
+     ],
+     [
+      -118.085133,
+      38.255774
+     ],
+     [
+      -118.084017,
+      38.255521
+     ],
+     [
+      -118.058096,
+      38.25264
+     ],
+     [
+      -118.056937,
+      38.252286
+     ],
+     [
+      -118.055607,
+      38.251662
+     ],
+     [
+      -118.043143,
+      38.244317
+     ],
+     [
+      -118.034814,
+      38.239563
+     ],
+     [
+      -118.025459,
+      38.236327
+     ],
+     [
+      -118.024601,
+      38.235838
+     ],
+     [
+      -118.016168,
+      38.229079
+     ],
+     [
+      -118.014923,
+      38.227764
+     ],
+     [
+      -118.011361,
+      38.223078
+     ],
+     [
+      -118.009773,
+      38.221578
+     ],
+     [
+      -118.005375,
+      38.218105
+     ],
+     [
+      -118.004087,
+      38.216419
+     ],
+     [
+      -117.999606,
+      38.208885
+     ],
+     [
+      -117.995697,
+      38.202644
+     ],
+     [
+      -117.994946,
+      38.201936
+     ],
+     [
+      -117.993447,
+      38.201111
+     ],
+     [
+      -117.985354,
+      38.198496
+     ],
+     [
+      -117.971986,
+      38.192729
+     ],
+     [
+      -117.969973,
+      38.192058
+     ],
+     [
+      -117.968424,
+      38.191143
+     ],
+     [
+      -117.966794,
+      38.189727
+     ],
+     [
+      -117.961751,
+      38.182491
+     ],
+     [
+      -117.958532,
+      38.175879
+     ],
+     [
+      -117.949116,
+      38.155619
+     ],
+     [
+      -117.944649,
+      38.146438
+     ],
+     [
+      -117.941087,
+      38.138624
+     ],
+     [
+      -117.928581,
+      38.112294
+     ],
+     [
+      -117.919481,
+      38.092486
+     ],
+     [
+      -117.902915,
+      38.057419
+     ],
+     [
+      -117.897937,
+      38.049477
+     ],
+     [
+      -117.886288,
+      38.031937
+     ],
+     [
+      -117.885297,
+      38.03109
+     ],
+     [
+      -117.883946,
+      38.030313
+     ],
+     [
+      -117.864033,
+      38.023265
+     ],
+     [
+      -117.859058,
+      38.02232
+     ],
+     [
+      -117.84835,
+      38.021204
+     ],
+     [
+      -117.846784,
+      38.020629
+     ],
+     [
+      -117.84466,
+      38.019361
+     ],
+     [
+      -117.829958,
+      38.017365
+     ],
+     [
+      -117.812173,
+      38.014155
+     ],
+     [
+      -117.773187,
+      38.008108
+     ],
+     [
+      -117.771296,
+      38.007419
+     ],
+     [
+      -117.764837,
+      38.007071
+     ],
+     [
+      -117.758075,
+      38.007188
+     ],
+     [
+      -117.726728,
+      38.00817
+     ],
+     [
+      -117.725245,
+      38.008405
+     ],
+     [
+      -117.720012,
+      38.010283
+     ],
+     [
+      -117.690701,
+      38.021542
+     ],
+     [
+      -117.688166,
+      38.022656
+     ],
+     [
+      -117.686127,
+      38.02389
+     ],
+     [
+      -117.635358,
+      38.059159
+     ],
+     [
+      -117.620277,
+      38.069466
+     ],
+     [
+      -117.61753,
+      38.070851
+     ],
+     [
+      -117.527709,
+      38.107026
+     ],
+     [
+      -117.487023,
+      38.123248
+     ],
+     [
+      -117.469427,
+      38.129055
+     ],
+     [
+      -117.464664,
+      38.129899
+     ],
+     [
+      -117.460115,
+      38.130135
+     ],
+     [
+      -117.455995,
+      38.129899
+     ],
+     [
+      -117.44574,
+      38.127959
+     ],
+     [
+      -117.421319,
+      38.122775
+     ],
+     [
+      -117.337935,
+      38.099612
+     ],
+     [
+      -117.32742,
+      38.095829
+     ],
+     [
+      -117.300462,
+      38.088185
+     ],
+     [
+      -117.295986,
+      38.086171
+     ],
+     [
+      -117.294086,
+      38.085429
+     ],
+     [
+      -117.291575,
+      38.084702
+     ],
+     [
+      -117.279901,
+      38.081777
+     ],
+     [
+      -117.278303,
+      38.081491
+     ],
+     [
+      -117.274572,
+      38.081341
+     ],
+     [
+      -117.272724,
+      38.081086
+     ],
+     [
+      -117.271418,
+      38.080733
+     ],
+     [
+      -117.270109,
+      38.080597
+     ],
+     [
+      -117.265814,
+      38.080714
+     ],
+     [
+      -117.261132,
+      38.081377
+     ],
+     [
+      -117.26004,
+      38.081289
+     ],
+     [
+      -117.258383,
+      38.080579
+     ],
+     [
+      -117.256285,
+      38.080021
+     ],
+     [
+      -117.25511,
+      38.079957
+     ],
+     [
+      -117.250759,
+      38.078915
+     ],
+     [
+      -117.243317,
+      38.076356
+     ],
+     [
+      -117.237625,
+      38.074872
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Tonopah and Goldfield Railroad",
+    "line": "Tonopah and Goldfield: Tonopah – Goldfield",
+    "id": "tg-tonopah-goldfield",
+    "color": "#00C8B0",
+    "mode": "intercity_rail",
+    "avg_speed_kmh": 26,
+    "speed_source": "Estimate, not published: about 16 mph / 26 km/h, from two end-to-end figures only - Goldfield 7:00 pm to Tonopah 9:00 pm in an LV&T through-car schedule (Las Vegas Age 16 Nov 1907 p.6), 31.5 mi in 2 h including connection time; and the 1943 schedule of 14 h Hazen - Goldfield for 228 mi over SP and T&G (Wikipedia). No T&G public timetable was read.",
+    "geometry_source": "OpenStreetMap via Overpass (maps.mail.ru mirror) and OpenHistoricalMap (overpass-api.openhistoricalmap.org), fetched 2026-12-02, routed with opstrace.py (Graph / layered-DP trace between station pins), then douglas_peucker(8 m) and trim_reversals. No old_railway_operator tag exists for this road in OSM; the T&G grades carry it only in name=, so the tracing Operator was subclassed to own ways named 'Tonopah and Goldfield Railroad' (and the misspelt 'Tonopah aand Goldfield Railroad').",
+    "geometry_quality": "Real-traced, no straight-line legs. Tonopah - Goldfield traced 30.6 mi against 31.5 mi documented (Fowler mileposts; Wikipedia '31 miles'). Per-station check: McSweeney (junction of OSM 170816667 and 170816681) is 22.5 mi from the Goldfield end, exactly Fowler's McSweeney (2nd) 22.5; the wye is 3.1 mi from the Tonopah pin against Fowler's 3.2 for Columbia Junction / West Tonopah - Tonopah. Ways: from the Tonopah pin west on unnamed OHM way 198543045 / OSM 170002076's east end to the OSM wye (unnamed abandoned ways 170816683, 170816688), SW on unnamed OSM abandoned way 170816667 to McSweeney, then OSM 170816681 'Tonopah aand Goldfield Railroad' [sic] and 779935717 'Tonopah and Goldfield Railroad' into Goldfield; unnamed OHM way 198543045 (Goldfield - Tonopah, 31.9 mi) runs within 40 m of all of it. TONOPAH is the same hand-pinned point as the Tonopah Junction - Tonopah feature (foot of Depot Road, not a verified depot site). GOLDFIELD END: on OSM way 779935717 at (-117.2437, 37.7208), about 1.4 km NW of Nominatim's Goldfield village centre. Goldfield had three T&G stations over time (Fowler: 'TG 1st', 'TG 2nd/BG 1st', 'TG 3rd'); which one this point represents is NOT established. The Bullfrog Goldfield, LV&T, 'Tonopah and Tidewater'-named and Consolidated Mines ways in Goldfield were not used. Klondyke (Nominatim returned Klondyke Hills, a peak 10 km off) was not used for routing. ERA: one alignment for every year; McSweeney (1st) at 23.0 vs (2nd) 22.5 implies a small relocation near McSweeney (OSM way 958550323 may be the other alignment) - this layer draws the one OSM names T&G, era not checked. TONOPAH APPROACH (research block [5]): Tonopah sat on a stub. Fowler: '* trains reversed to & from Columbia Junction' (1936 working timetable); the Goldfield line left at 'Goldfield Junction' (1905 Guide), later 'Main Line Junction'. This layer draws both legs into Tonopah, each as its own feature ending at the Tonopah pin, rather than any cutoff bypassing the town. The OSM wye at (-117.293, 38.083) is taken as the junction of the two legs; whether that is Fowler's Main Line Junction, Columbia Junction or both is NOT established, nor is the era of each wye leg. ",
+    "segments": [
+     {
+      "start": 1905,
+      "end": 1930,
+      "headway_min": 1440,
+      "note": "Tonopah and Goldfield main line, ex Goldfield Railroad: Tonopah (MP 31.5) - Columbia Junction / West Tonopah 28.3 - McSweeney 22.5 - Klondyke 12.8 - Goldfield 0.0 (Fowler). Start 1905: through passenger service between the SP connection and Goldfield began September 1905 (Mojavedesert.net; Wikipedia, SP trains 23/24 San Francisco - Goldfield from Sept 1905); Goldfield, Klondike and McSweeney carry Fowler's 1905 Guide letter. The Goldfield Railroad Co. built the line and existed separately only until the 1 Nov 1905 consolidation; who ran the Sept-Oct 1905 trains is not established, and at year resolution a separate Goldfield Railroad feature would be a 1905-1905 sliver duplicating this one, so none is drawn (research report block [3]). 1907 confirmed by an LV&T schedule with a through Pullman Goldfield - Tonopah (Las Vegas Age 16 Nov 1907 p.6) and the Tonopah Daily Bonanza 2 Oct 1907 (mail train sent to Goldfield). Through SP cars ran in T&G trains: SP trains 23/24 San Francisco - Goldfield with Pullmans from Sept 1905, 'Goldfield Passenger' from Feb 1917, unnamed under the USRA 1918-20, 'Tonopah Express' from 1920; the Pullman to Tonopah ended 1930 (Wikipedia; Mojavedesert.net), which is why this segment ends 1930. headway_min 1440 is an estimate: one through passenger train each way daily (Tonopah Daily Bonanza 2 Oct 1907: the train from Reno with passengers and a sleeper; Due: a daily train, later a daily mixed, carrying the San Francisco Pullman until the early 1930s); local workings were not counted.",
+      "sources": [
+       "Segment-level: start 1905 from Mojavedesert.net and Wikipedia (Sept 1905 through service to Goldfield) and Fowler table 30 (1905 Guide); 1907 from Las Vegas Age 16 Nov 1907 p.6 and Tonopah Daily Bonanza 2 Oct 1907 p.1; 1930 Pullman end from Wikipedia/Mojavedesert.net.",
+       "https://mojavedesert.baremetal.ca/railroads/tonopah-and-goldfield/",
+       "https://en.wikipedia.org/wiki/Tonopah_and_Goldfield_Railroad",
+       "https://www.branchline.uk/jfpdf/nevadarrs.pdf",
+       "https://www.loc.gov/resource/sn86076141/1907-11-16/ed-1/?sp=6",
+       "https://www.loc.gov/resource/sn86076142/1907-10-02/ed-1/?sp=1"
+      ]
+     },
+     {
+      "start": 1931,
+      "end": 1946,
+      "headway_min": 1680,
+      "note": "Late period: gasoline motor trains and mixed trains, both carrying passengers (Rule 1), no through Pullman. Receivership 1932-1937 and the 1939/1942 sale to Dulien Steel Products of Seattle did not change the operating company. WWII traffic for Tonopah Army Air Field 1942-45. End 1946: John Fowler's Nevada list gives T&G passenger service '1905 > 1946', with stops still in a 1945 working timetable (letter d); John F. Due says the two diesels borrowed from the US Government were taken back in 1946 and the road 'was unable to operate'. Mojavedesert.net and Wikipedia say operation ceased October 1947 (ICC abandonment authority January 1947); no source read shows a 1947 train, passenger or otherwise, so 1947 is not drawn. This is a known shutdown whose month is unknown, not an open end. headway_min 1680 is an estimate: about six passenger workings a week - Due: a mixed train three times a week and a motor train the other three work days. SOURCE CONFLICT, recorded not resolved: Wikipedia says motor trains ran five days a week by 1931 (which would be about 2016).",
+      "sources": [
+       "Segment-level: 1931 motor-train and mixed-train service from Wikipedia and Due (pp.22-24); end 1946 from Fowler's table 30 header and 1945 working-timetable letter, and Due; 1947 closure per Mojavedesert.net/Wikipedia not drawn.",
+       "https://www.branchline.uk/jfpdf/nevadarrs.pdf",
+       "https://archive.org/download/longtermimpactof247duej/longtermimpactof247duej.pdf",
+       "https://en.wikipedia.org/wiki/Tonopah_and_Goldfield_Railroad",
+       "https://mojavedesert.baremetal.ca/railroads/tonopah-and-goldfield/"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -117.237625,
+      38.074872
+     ],
+     [
+      -117.243317,
+      38.076356
+     ],
+     [
+      -117.250759,
+      38.078915
+     ],
+     [
+      -117.260617,
+      38.081294
+     ],
+     [
+      -117.262161,
+      38.081354
+     ],
+     [
+      -117.264099,
+      38.081244
+     ],
+     [
+      -117.268585,
+      38.080749
+     ],
+     [
+      -117.270995,
+      38.080793
+     ],
+     [
+      -117.274563,
+      38.081322
+     ],
+     [
+      -117.279681,
+      38.081675
+     ],
+     [
+      -117.288143,
+      38.083895
+     ],
+     [
+      -117.289432,
+      38.084057
+     ],
+     [
+      -117.290609,
+      38.083969
+     ],
+     [
+      -117.291599,
+      38.083748
+     ],
+     [
+      -117.292757,
+      38.083013
+     ],
+     [
+      -117.333199,
+      38.053218
+     ],
+     [
+      -117.334563,
+      38.051983
+     ],
+     [
+      -117.335665,
+      38.050364
+     ],
+     [
+      -117.337272,
+      38.045231
+     ],
+     [
+      -117.341942,
+      38.029164
+     ],
+     [
+      -117.342129,
+      38.027752
+     ],
+     [
+      -117.341971,
+      38.025839
+     ],
+     [
+      -117.331726,
+      37.985361
+     ],
+     [
+      -117.330295,
+      37.982003
+     ],
+     [
+      -117.31348,
+      37.947811
+     ],
+     [
+      -117.312277,
+      37.945579
+     ],
+     [
+      -117.311317,
+      37.944194
+     ],
+     [
+      -117.261084,
+      37.893855
+     ],
+     [
+      -117.259556,
+      37.892186
+     ],
+     [
+      -117.25832,
+      37.890543
+     ],
+     [
+      -117.257458,
+      37.889158
+     ],
+     [
+      -117.25684,
+      37.887694
+     ],
+     [
+      -117.245034,
+      37.840167
+     ],
+     [
+      -117.239473,
+      37.787212
+     ],
+     [
+      -117.238692,
+      37.780863
+     ],
+     [
+      -117.238724,
+      37.778356
+     ],
+     [
+      -117.240156,
+      37.758534
+     ],
+     [
+      -117.239537,
+      37.755333
+     ],
+     [
+      -117.239407,
+      37.752671
+     ],
+     [
+      -117.241245,
+      37.74358
+     ],
+     [
+      -117.241619,
+      37.738449
+     ],
+     [
+      -117.243554,
+      37.734373
+     ],
+     [
+      -117.244941,
+      37.731966
+     ],
+     [
+      -117.245104,
+      37.731072
+     ],
+     [
+      -117.245177,
+      37.728255
+     ],
+     [
+      -117.24616,
+      37.725077
+     ],
+     [
+      -117.246026,
+      37.723761
+     ],
+     [
+      -117.245297,
+      37.722249
+     ],
+     [
+      -117.243728,
+      37.720801
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Tonopah and Goldfield Railroad",
+    "line": "Tonopah and Goldfield: Mina – Tonopah Junction (SP track)",
+    "id": "tg-mina-tonopah-junction",
+    "color": "#00C8B0",
+    "mode": "intercity_rail",
+    "avg_speed_kmh": 26,
+    "speed_source": "Estimate, not published: about 16 mph / 26 km/h, from two end-to-end figures only - Goldfield 7:00 pm to Tonopah 9:00 pm in an LV&T through-car schedule (Las Vegas Age 16 Nov 1907 p.6), 31.5 mi in 2 h including connection time; and the 1943 schedule of 14 h Hazen - Goldfield for 228 mi over SP and T&G (Wikipedia). No T&G public timetable was read.",
+    "geometry_source": "OpenStreetMap via Overpass (maps.mail.ru mirror) and OpenHistoricalMap (overpass-api.openhistoricalmap.org), fetched 2026-12-02, routed with opstrace.py (Graph / layered-DP trace between station pins), then douglas_peucker(8 m) and trim_reversals. No old_railway_operator tag exists for this road in OSM; the T&G grades carry it only in name=, so the tracing Operator was subclassed to own ways named 'Tonopah and Goldfield Railroad' (and the misspelt 'Tonopah aand Goldfield Railroad').",
+    "geometry_quality": "Real-traced, no straight-line legs. Mina - Tonopah Junction traced 8.9 mi against 9.0 mi documented (Fowler SP Line 5 mileposts Mina 417.0 - Tonopah Junction 426.0; Mojavedesert 'about 9 miles'). THIS IS SOUTHERN PACIFIC TRACK (Nevada and California Railway 1905-1912, then Central Pacific/SP), dual-gauge from 1905; it is drawn in T&G colour because the passenger trains on it in the drawn years were T&G trains (Rule 4 follows the operator). It overlaps, on the same rails, the SP narrow-gauge feature 'Southern Pacific: Mina - Benton' (sp-cc-mina-benton, 1900-1931) in carson_and_colorado_railway.geojson - correct, two companies' trains used it. Ways: the Mina - Tonopah Junction part of OSM way 170002076, which is MIS-NAMED 'Tonopah and Goldfield Railroad' along its whole length; its Luning - Mina part is the SP Mina Branch and is NOT used here. OHM 198543048 (also mis-named T&G, C&C/SP grade) coincides at the south end. Mina is the exact first vertex of the sp-cc-mina-benton feature, read from that file (also 0.1 km from Nominatim's Mina village); Sodaville (hamlet, 0.6 km off) and Rhodes (locality, on the line) were checked by type; Tonopah Junction is hand-pinned as in the T&G main line feature. SP lifted most of this track in 1949. ERA: drawn on the grade as abandoned in 1949; no relocation is known.",
+    "segments": [
+     {
+      "start": 1907,
+      "end": 1930,
+      "headway_min": 1440,
+      "note": "T&G trains over Southern Pacific track: Mina (SP Line 5 MP 417.0) - Sodaville 420.5 - Rhodes 425.0 - Tonopah Junction 426.0, where the T&G's own line began. Fowler: T&G 'Trains continued over Line 5 to Mina'; the Jan 1947 ICC order discontinued the T&G's trackage rights to Mina (Mojavedesert.net). START 1907 IS THE FIRST CONFIRMED YEAR, NOT A KNOWN START: the Tonopah Daily Bonanza of 2 Oct 1907 has the T&G sending a mail train 'to Mina in time to connect with the Southern Pacific for the north' and through passengers with a sleeper from Reno. A 1905 start is probable (Mina was the SP's new 1905 town, the third rail was laid in 1905, Wikipedia says the T&G 'extended' 9 mi to Mina in 1905) but the secondary sources say 'the Southern Pacific connection', not Mina, and the Tonopah RR's 1904-05 trains met the SP at Tonopah Junction or Sodaville. Do not move the start earlier without a 1905-06 T&G time card naming Mina. Tonopah Daily Bonanza 5 Jan 1912: train No. 23 Tonopah - Coaldale - Mina, SP conductor in charge from Mina north. Through SP cars ran in T&G trains: SP trains 23/24 San Francisco - Goldfield with Pullmans from Sept 1905, 'Goldfield Passenger' from Feb 1917, unnamed under the USRA 1918-20, 'Tonopah Express' from 1920; the Pullman to Tonopah ended 1930 (Wikipedia; Mojavedesert.net), which is why this segment ends 1930. headway_min 1440 is an estimate: one through passenger train each way daily (Tonopah Daily Bonanza 2 Oct 1907: the train from Reno with passengers and a sleeper; Due: a daily train, later a daily mixed, carrying the San Francisco Pullman until the early 1930s); local workings were not counted.",
+      "sources": [
+       "Segment-level: start 1907 from Tonopah Daily Bonanza 2 Oct 1907 p.1 (mail train to Mina; through passengers from Reno) and 4 Oct 1907 p.4 ('all trains from Mina to Rhyolite'); 1912 from Tonopah Daily Bonanza 5 Jan 1912 p.4; trackage rights to Mina from Fowler and Mojavedesert.net. 1905-1906 not drawn: secondary only.",
+       "https://www.loc.gov/resource/sn86076142/1907-10-02/ed-1/?sp=1",
+       "https://www.loc.gov/resource/sn86076142/1907-10-04/ed-1/?sp=4",
+       "https://www.loc.gov/resource/sn86076142/1912-01-05/ed-1/?sp=4",
+       "https://www.branchline.uk/jfpdf/nevadarrs.pdf",
+       "https://mojavedesert.baremetal.ca/railroads/tonopah-and-goldfield/",
+       "https://www.loc.gov/resource/sn84022053/1905-09-09/ed-1/?sp=4"
+      ]
+     },
+     {
+      "start": 1931,
+      "end": 1946,
+      "headway_min": 1680,
+      "note": "Late period: gasoline motor trains and mixed trains, both carrying passengers (Rule 1), no through Pullman. Receivership 1932-1937 and the 1939/1942 sale to Dulien Steel Products of Seattle did not change the operating company. WWII traffic for Tonopah Army Air Field 1942-45. End 1946: John Fowler's Nevada list gives T&G passenger service '1905 > 1946', with stops still in a 1945 working timetable (letter d); John F. Due says the two diesels borrowed from the US Government were taken back in 1946 and the road 'was unable to operate'. Mojavedesert.net and Wikipedia say operation ceased October 1947 (ICC abandonment authority January 1947); no source read shows a 1947 train, passenger or otherwise, so 1947 is not drawn. This is a known shutdown whose month is unknown, not an open end. headway_min 1680 is an estimate: about six passenger workings a week - Due: a mixed train three times a week and a motor train the other three work days. SOURCE CONFLICT, recorded not resolved: Wikipedia says motor trains ran five days a week by 1931 (which would be about 2016).",
+      "sources": [
+       "Segment-level: 1931 motor-train and mixed-train service from Wikipedia and Due (pp.22-24); end 1946 from Fowler's table 30 header and 1945 working-timetable letter, and Due; 1947 closure per Mojavedesert.net/Wikipedia not drawn.",
+       "https://www.branchline.uk/jfpdf/nevadarrs.pdf",
+       "https://archive.org/download/longtermimpactof247duej/longtermimpactof247duej.pdf",
+       "https://en.wikipedia.org/wiki/Tonopah_and_Goldfield_Railroad",
+       "https://mojavedesert.baremetal.ca/railroads/tonopah-and-goldfield/"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -118.107845,
+      38.391085
+     ],
+     [
+      -118.09907,
+      38.37647
+     ],
+     [
+      -118.097187,
+      38.370966
+     ],
+     [
+      -118.096786,
+      38.368553
+     ],
+     [
+      -118.095271,
+      38.349021
+     ],
+     [
+      -118.0958,
+      38.345853
+     ],
+     [
+      -118.095642,
+      38.342064
+     ],
+     [
+      -118.096577,
+      38.339697
+     ],
+     [
+      -118.096734,
+      38.338856
+     ],
+     [
+      -118.097064,
+      38.313882
+     ],
+     [
+      -118.097281,
+      38.280086
+     ],
+     [
+      -118.096192,
+      38.264115
+     ]
+    ]
+   }
+  }
+ ]
+}
