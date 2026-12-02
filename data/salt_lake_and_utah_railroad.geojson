@@ -1,0 +1,1206 @@
+{
+ "type": "FeatureCollection",
+ "metadata": {
+  "note": "The Salt Lake and Utah Railroad - 'the Orem Road' / 'The Orem Lines' - electric interurban from Salt Lake City to Provo and Payson with a branch to Magna, Utah, 1914-1946, converted on 2026-12-01 from the research report research/branches/salt_lake_and_utah_railroad.txt in the companion site repo. Before this layer the map drew no SL&U route. The main line is split into features by opening stage (1914 to Provo, 1915 to Springville, 1916 to Payson), plus the Magna Branch (1917) and the street trackage at each end, whose years differ. All trains stopped at 12:01 am 1 Mar 1946 by court order (last northbound train 28 Feb 1946); the ICC abandonment certificate followed 29 Apr 1946. The 1952 Official Guide is irrelevant to this road's span and is not used.",
+  "sources": [
+   "https://utahrails.net/utahrails/salt-lake-utah.html",
+   "https://utahrails.net/utahrails/swett-salt-lake-utah.html",
+   "https://utahrails.net/utahrails/salt-lake-utah-equipment.html",
+   "https://utahrails.net/utahrails/salt-lake-terminal-co.html",
+   "Electric Railway Journal 44:6, 8 Aug 1914, p.271 (quoted on utahrails.net)",
+   "Swett, Interurbans of Utah (1954/1974) pp.35-47, as transcribed on utahrails.net",
+   "https://www.provolibrary.gov/oreminterurbanelectricrailroad (snippet only, per the report)",
+   "research/branches/salt_lake_and_utah_railroad.txt in the companion site repo (2026-12-01)"
+  ],
+  "geometry_method": "OpenHistoricalMap (CC0) railway ways named \"Salt Lake and Utah\" (and the \"Magna Branch\" way with operator \"Salt Lake and Utah\"), source tag utahrails.net, fetched via the OHM Overpass API and routed with opstrace.py: ways named for the SL&U costed 1x, OHM 'Salt Lake & Hot Springs' (Salt Lake Terminal Co.) track 2x, untagged rail 1.25x, paths 3x, any other named operator 12x; waypoints sampled every ~3 km along OHM's own ways, cut points at OHM nodes. Simplified with Douglas-Peucker at 8 m, reversals trimmed. OSM has no way tagged old_railway_operator for the SL&U (probed \"Salt Lake.*Utah|Orem|SL&U\" over the whole corridor: none). OHM's way dates are track-existence dates and were NOT used for any segment year (OHM geometry only).",
+  "ownership_split": "NO Rule 4 split, following the report's recommendation: (a) the Orem-owned Interurban Construction Co. ran the gasoline-car service 23 Mar - 24 Jul 1914 before the SL&U assumed operation on electrification - same Orem interests and advertised name, four months inside one year; (b) on 1 May 1938 the property passed from the bankrupt Salt Lake & Utah Railroad Company to a new Salt Lake and Utah Railroad Corporation (Eccles-Browning / Utah Idaho Central interests), but the trains kept running as the Salt Lake & Utah on its own franchise and certificate; the UIC never leased, merged or operated the line. The receiverships (1925-1938; Dec 1945 - 1946) are not new operators. One company, one colour, 1914-1946. If a maintainer treats the 1938 corporation as a new company, split at 1938 - but do NOT recolour to the UIC.",
+  "not_yet_sourced": [
+   "slu-salt-lake-city-terminal: first SL&U train into the West Temple terminal - 1916 (Salt Lake Herald 20 Sep 1916, station completed) or 1917 (Salt Lake Telegram 4 Feb 1923, 'erected in 1917'); drawn from 1917.",
+   "slu-provo-center-street / slu-provo-depot-fifth-south: the last train into the Center Street depot (in or after Jul 1945, PSC Case 2861) is not dated; 1945 is the last confirmed year. How through trains got from the depot to the Springville line 1915-1945 is not sourced (OHM routing drawn). The 5th South replacement depot (Jul 1945 - Feb 1946) and its approach are not located and not drawn, which leaves a gap through downtown Provo in 1946.",
+   "slu-springville-payson: Spanish Fork opening 1 Jan 1916 (Swett) vs Nov 1915 (Provo City Library / Payson Historical Society snippets); Salem 24 Mar 1916 vs the same local sources' 'Payson 24 Mar 1916'. A 1915-16 Utah County newspaper would settle both.",
+   "slu-magna-branch: through Salt Lake City - Magna trains vs a shuttle from Granger, and the exact Granger junction.",
+   "Main-line mileage not reconciled: 66.6 (Swett/Drew), 66.95 (1945 application), 66.99 (1938), 66.01 (ICC 1946); Magna 9.15 (ICC) vs 9.7 (Swett).",
+   "All headway_min and avg_speed_kmh are estimates from trains-per-day counts and Swett's 1914 running times.",
+   "Not checked: ICC valuation reports, Middleton's The Interurban Era, Electric Traction Sept 1914, Electric Journal 2 Jan 1915, the Swett PDF's maps, and the Seguine/utahrails Google My Map of the route."
+  ],
+  "branches_deliberately_omitted": [
+   "Block [12] Provo city streetcar (SL&U local service, Fifth South / Academy Avenue, cars 11-12): drawable NONE - no single year positively dated (start 'probably' Oct 1914 per Swett; end 1917 vs Mar 1919 within Swett; U of U photo note says 1913-1919).",
+   "Block [13] Spanish Fork sugar-factory spur ('Car No. 11', c.1917/19 - c.1923): drawable NONE - no source says it carried the public; may have been a workers' or switching car.",
+   "Block [14] Pleasant Grove ore / fire-clay spur: freight only.",
+   "Block [15] industrial trackage (Lehi sugar factory, West Jordan, Springville and Spanish Fork sugar factories, 9th South spur in Salt Lake City): freight only.",
+   "Block [16] SL&U bus routes (Salt Lake City - Payson from 1 Jan 1939; Provo city from Apr 1940): buses, not rail."
+  ],
+  "freight_only_excluded": [
+   "Every use of former SL&U track after 1 Mar 1946: Bamberger on First West (6th South - Fayette Ave, 1946-1958), D&RGW on First West (1958-1977+), Orem (8th North) - Provo (~8.4 mi, ICC FD 15455), Salt Lake City Fayette Ave - 13th South - 8th West and the 'New London Track' (to 1990). OHM's later end dates on the First West ways (1958, 1964) reflect this freight use and are not drawn.",
+   "Pleasant Grove ore/fire-clay spur; Lehi, West Jordan, Springville and Spanish Fork industrial and sugar-factory trackage; 9th South spur east from First West (c.1919)."
+  ],
+  "horsecar_audit": "None: the SL&U never used animal traction in service. 23 Mar - 23 Jul 1914 used Hall-Scott gasoline motor cars 501-503 (mechanical traction, in scope under Rule 5); electric (1,500 V DC) from 24 Jul 1914."
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Salt Lake and Utah",
+    "line": "Salt Lake and Utah: Salt Lake City – Provo",
+    "id": "slu-salt-lake-city-provo",
+    "color": "#1F9E89",
+    "mode": "interurban",
+    "avg_speed_kmh": 41,
+    "speed_source": "41 estimated from Swett's 1914 running time of 1 h 55 min Salt Lake City - Provo over 48.5 mi (about 41 km/h end to end; the gasoline cars of Mar-Jul 1914 took 1 h 25 min for 33.4 mi to American Fork, about 38 km/h). Later decades NOT sourced (Rule 3).",
+    "geometry_source": "OpenHistoricalMap (CC0) railway ways named \"Salt Lake and Utah\" (and the \"Magna Branch\" way with operator \"Salt Lake and Utah\"), source tag utahrails.net, fetched via the OHM Overpass API and routed with opstrace.py: ways named for the SL&U costed 1x, OHM 'Salt Lake & Hot Springs' (Salt Lake Terminal Co.) track 2x, untagged rail 1.25x, paths 3x, any other named operator 12x; waypoints sampled every ~3 km along OHM's own ways, cut points at OHM nodes. Simplified with Douglas-Peucker at 8 m, reversals trimmed. OSM has no way tagged old_railway_operator for the SL&U (probed \"Salt Lake.*Utah|Orem|SL&U\" over the whole corridor: none).",
+    "geometry_quality": "Traced: 47.19 mi from First West and Third South in Salt Lake City (the 1914 temporary depot corner) to the point where the line reaches Center Street on the west side of Provo, all on OpenHistoricalMap's 'Salt Lake and Utah' ways, no straight-line legs, max 8 m from OHM's own line after simplification. With the Provo Center Street approach (1.07 mi, separate feature) the run from Third South to the Provo depot is 48.26 mi against the documented 48.5 mi (Electric Railway Journal, 8 Aug 1914); to American Fork OHM gives about 33.3 mi against 33.4 mi (Drew). Route: south on First West, turning southwest three or four blocks below Tenth South on OHM's way (the report's source says 'a short distance below Tenth South'), the Granger junction with the Magna Branch, the Redwood Road corridor, Riverton, the Jordan Narrows, Lehi, American Fork, Pleasant Grove, Lindon and across Provo Bench (Orem). Every town centre on the line geocodes within 0.5 km of the trace. APPROXIMATED: nothing by straight line; but the routing through the towns is OHM's (utahrails-sourced) and was not checked against the Seguine/utahrails Google My Map. The 3,000 ft trestle over the D&RG and marshes south of Salt Lake City (filled 1923) is drawn on the same alignment for all years - a structure change, not a realignment.",
+    "segments": [
+     {
+      "start": 1914,
+      "end": 1946,
+      "headway_min": 75,
+      "note": "Salt Lake City (temporary depot, First West & Third South) - American Fork from 23 Mar 1914 with Hall-Scott gasoline motor cars (eight trips a day), run by the Orem-owned Interurban Construction Co. until the SL&U assumed operation on electrification; extended to Pleasant Grove and Lindon in 1914 (3 Apr per Drew, 12 Jun per Swett - same year); electric service Salt Lake City - Provo inaugurated 24 Jul 1914 (Electric Railway Journal 8 Aug 1914, p.271). Swett's printed 'March 23, 1913' (copied by Wikipedia) is an evident misprint for 1914. Gasoline cars are mechanical traction (Rule 5 in scope); interurban mode kept for the whole span. Receiverships 1925-1938 and Dec 1945-1946 and the 1 May 1938 successor corporation of the same name are the same operating company for the map (no Rule 4 split). Ran to the end: last northbound train arrived Salt Lake City 28 Feb 1946; court-ordered stop 12:01 am 1 Mar 1946. From 1917 trains continued north on First West to the West Temple terminal (separate feature). Headway is an ESTIMATE, not a timetable reading: the only frequencies found are trains-per-day counts (Swett/Drew) - 14 electric trains a day Jul 1914, 16 Dec 1914, 20 May 1915, 24 to Payson May 1916, 26 Jul 1916 (peak), 16-18 a day in the 1920s, a low of 10 in 1937 - i.e. very roughly one train each way every 60-90 min, drawn as 75.",
+      "sources": [
+       "Segment-level: research report blocks [1]-[3] and [9] (not re-checked at tracing) - 23 Mar 1914 start (Drew; Swett), 24 Jul 1914 electric opening to Provo (Electric Railway Journal 8 Aug 1914 p.271), 28 Feb 1946 last train (Swett; Salt Lake Tribune 1 Mar 1946). Headway is NOT sourced (estimate from daily train counts).",
+       "https://utahrails.net/utahrails/salt-lake-utah.html",
+       "https://utahrails.net/utahrails/swett-salt-lake-utah.html",
+       "https://utahrails.net/utahrails/salt-lake-utah-equipment.html",
+       "research/branches/salt_lake_and_utah_railroad.txt in the companion site repo (2026-12-01)"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -111.896846,
+      40.762826
+     ],
+     [
+      -111.896728,
+      40.743046
+     ],
+     [
+      -111.89675,
+      40.740494
+     ],
+     [
+      -111.896986,
+      40.739966
+     ],
+     [
+      -111.897567,
+      40.739393
+     ],
+     [
+      -111.907513,
+      40.732442
+     ],
+     [
+      -111.940084,
+      40.710183
+     ],
+     [
+      -111.942508,
+      40.708085
+     ],
+     [
+      -111.94318,
+      40.707165
+     ],
+     [
+      -111.94355,
+      40.706285
+     ],
+     [
+      -111.943757,
+      40.704744
+     ],
+     [
+      -111.943467,
+      40.682268
+     ],
+     [
+      -111.943551,
+      40.670719
+     ],
+     [
+      -111.943422,
+      40.647155
+     ],
+     [
+      -111.94275,
+      40.644217
+     ],
+     [
+      -111.939464,
+      40.63661
+     ],
+     [
+      -111.939093,
+      40.635163
+     ],
+     [
+      -111.939171,
+      40.63222
+     ],
+     [
+      -111.940876,
+      40.627425
+     ],
+     [
+      -111.941172,
+      40.624852
+     ],
+     [
+      -111.941223,
+      40.609653
+     ],
+     [
+      -111.941104,
+      40.601728
+     ],
+     [
+      -111.941336,
+      40.588087
+     ],
+     [
+      -111.941255,
+      40.58082
+     ],
+     [
+      -111.940949,
+      40.570458
+     ],
+     [
+      -111.940165,
+      40.566911
+     ],
+     [
+      -111.939832,
+      40.566108
+     ],
+     [
+      -111.939426,
+      40.564344
+     ],
+     [
+      -111.939443,
+      40.562789
+     ],
+     [
+      -111.941152,
+      40.558493
+     ],
+     [
+      -111.941466,
+      40.556203
+     ],
+     [
+      -111.941433,
+      40.537372
+     ],
+     [
+      -111.941061,
+      40.523474
+     ],
+     [
+      -111.941174,
+      40.522061
+     ],
+     [
+      -111.941446,
+      40.521027
+     ],
+     [
+      -111.941832,
+      40.520286
+     ],
+     [
+      -111.946206,
+      40.514167
+     ],
+     [
+      -111.948264,
+      40.511974
+     ],
+     [
+      -111.953174,
+      40.507639
+     ],
+     [
+      -111.958835,
+      40.50215
+     ],
+     [
+      -111.95981,
+      40.50096
+     ],
+     [
+      -111.960341,
+      40.499695
+     ],
+     [
+      -111.960872,
+      40.492315
+     ],
+     [
+      -111.960802,
+      40.491211
+     ],
+     [
+      -111.960564,
+      40.490392
+     ],
+     [
+      -111.957444,
+      40.485065
+     ],
+     [
+      -111.954207,
+      40.482337
+     ],
+     [
+      -111.948688,
+      40.47895
+     ],
+     [
+      -111.94584,
+      40.476631
+     ],
+     [
+      -111.944713,
+      40.474782
+     ],
+     [
+      -111.940982,
+      40.463813
+     ],
+     [
+      -111.939677,
+      40.461125
+     ],
+     [
+      -111.938816,
+      40.459959
+     ],
+     [
+      -111.936374,
+      40.458307
+     ],
+     [
+      -111.935983,
+      40.457811
+     ],
+     [
+      -111.935228,
+      40.456028
+     ],
+     [
+      -111.934584,
+      40.453892
+     ],
+     [
+      -111.93392,
+      40.453076
+     ],
+     [
+      -111.930421,
+      40.449907
+     ],
+     [
+      -111.927358,
+      40.447732
+     ],
+     [
+      -111.926423,
+      40.446771
+     ],
+     [
+      -111.926148,
+      40.446334
+     ],
+     [
+      -111.925831,
+      40.442787
+     ],
+     [
+      -111.924823,
+      40.442062
+     ],
+     [
+      -111.921466,
+      40.440857
+     ],
+     [
+      -111.918037,
+      40.439945
+     ],
+     [
+      -111.917457,
+      40.439627
+     ],
+     [
+      -111.916987,
+      40.438927
+     ],
+     [
+      -111.916743,
+      40.437932
+     ],
+     [
+      -111.916838,
+      40.436435
+     ],
+     [
+      -111.917482,
+      40.432551
+     ],
+     [
+      -111.917191,
+      40.431855
+     ],
+     [
+      -111.9163,
+      40.430921
+     ],
+     [
+      -111.908486,
+      40.425019
+     ],
+     [
+      -111.899943,
+      40.418775
+     ],
+     [
+      -111.898971,
+      40.418256
+     ],
+     [
+      -111.898081,
+      40.417962
+     ],
+     [
+      -111.896226,
+      40.417645
+     ],
+     [
+      -111.887291,
+      40.417151
+     ],
+     [
+      -111.886213,
+      40.416804
+     ],
+     [
+      -111.874572,
+      40.40669
+     ],
+     [
+      -111.857305,
+      40.39205
+     ],
+     [
+      -111.856545,
+      40.39161
+     ],
+     [
+      -111.855837,
+      40.391354
+     ],
+     [
+      -111.85474,
+      40.391195
+     ],
+     [
+      -111.838729,
+      40.391446
+     ],
+     [
+      -111.83812,
+      40.391376
+     ],
+     [
+      -111.837338,
+      40.391084
+     ],
+     [
+      -111.836135,
+      40.390237
+     ],
+     [
+      -111.835589,
+      40.389385
+     ],
+     [
+      -111.833062,
+      40.381776
+     ],
+     [
+      -111.83074,
+      40.378891
+     ],
+     [
+      -111.829731,
+      40.377931
+     ],
+     [
+      -111.828752,
+      40.377398
+     ],
+     [
+      -111.827531,
+      40.377016
+     ],
+     [
+      -111.826636,
+      40.376917
+     ],
+     [
+      -111.786785,
+      40.376668
+     ],
+     [
+      -111.786116,
+      40.376538
+     ],
+     [
+      -111.785127,
+      40.376007
+     ],
+     [
+      -111.780684,
+      40.374586
+     ],
+     [
+      -111.771946,
+      40.372227
+     ],
+     [
+      -111.768087,
+      40.372036
+     ],
+     [
+      -111.752554,
+      40.372006
+     ],
+     [
+      -111.751566,
+      40.37193
+     ],
+     [
+      -111.75056,
+      40.371563
+     ],
+     [
+      -111.749903,
+      40.371122
+     ],
+     [
+      -111.749383,
+      40.370501
+     ],
+     [
+      -111.747293,
+      40.366398
+     ],
+     [
+      -111.746967,
+      40.365433
+     ],
+     [
+      -111.746218,
+      40.36448
+     ],
+     [
+      -111.743983,
+      40.362481
+     ],
+     [
+      -111.743628,
+      40.361949
+     ],
+     [
+      -111.743388,
+      40.361345
+     ],
+     [
+      -111.743194,
+      40.35853
+     ],
+     [
+      -111.742642,
+      40.357073
+     ],
+     [
+      -111.742051,
+      40.356274
+     ],
+     [
+      -111.741393,
+      40.355708
+     ],
+     [
+      -111.739424,
+      40.354634
+     ],
+     [
+      -111.73241,
+      40.352184
+     ],
+     [
+      -111.721623,
+      40.343199
+     ],
+     [
+      -111.72133,
+      40.342648
+     ],
+     [
+      -111.721211,
+      40.341669
+     ],
+     [
+      -111.7217,
+      40.338902
+     ],
+     [
+      -111.722991,
+      40.333942
+     ],
+     [
+      -111.723181,
+      40.332087
+     ],
+     [
+      -111.722888,
+      40.330806
+     ],
+     [
+      -111.720512,
+      40.326383
+     ],
+     [
+      -111.718635,
+      40.323782
+     ],
+     [
+      -111.717729,
+      40.322918
+     ],
+     [
+      -111.707069,
+      40.315096
+     ],
+     [
+      -111.706472,
+      40.314386
+     ],
+     [
+      -111.704648,
+      40.312747
+     ],
+     [
+      -111.703732,
+      40.31149
+     ],
+     [
+      -111.68828,
+      40.275851
+     ],
+     [
+      -111.68844,
+      40.274373
+     ],
+     [
+      -111.688679,
+      40.273673
+     ],
+     [
+      -111.689478,
+      40.272889
+     ],
+     [
+      -111.690488,
+      40.272238
+     ],
+     [
+      -111.698035,
+      40.269345
+     ],
+     [
+      -111.699254,
+      40.268559
+     ],
+     [
+      -111.700324,
+      40.267628
+     ],
+     [
+      -111.700989,
+      40.266715
+     ],
+     [
+      -111.701058,
+      40.266224
+     ],
+     [
+      -111.70079,
+      40.265451
+     ],
+     [
+      -111.700271,
+      40.264724
+     ],
+     [
+      -111.696624,
+      40.260718
+     ],
+     [
+      -111.696292,
+      40.260079
+     ],
+     [
+      -111.696025,
+      40.259011
+     ],
+     [
+      -111.695829,
+      40.253524
+     ],
+     [
+      -111.695134,
+      40.251568
+     ],
+     [
+      -111.69388,
+      40.249401
+     ],
+     [
+      -111.691641,
+      40.24651
+     ],
+     [
+      -111.683895,
+      40.237164
+     ],
+     [
+      -111.681189,
+      40.234355
+     ],
+     [
+      -111.680565,
+      40.23398
+     ],
+     [
+      -111.680212,
+      40.233942
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Salt Lake and Utah",
+    "line": "Salt Lake and Utah: Provo Center Street depot approach",
+    "id": "slu-provo-center-street",
+    "color": "#1F9E89",
+    "mode": "interurban",
+    "avg_speed_kmh": 15,
+    "speed_source": "15 estimated for street running; NOT sourced (Rule 3).",
+    "geometry_source": "OpenHistoricalMap (CC0) railway ways named \"Salt Lake and Utah\" (and the \"Magna Branch\" way with operator \"Salt Lake and Utah\"), source tag utahrails.net, fetched via the OHM Overpass API and routed with opstrace.py: ways named for the SL&U costed 1x, OHM 'Salt Lake & Hot Springs' (Salt Lake Terminal Co.) track 2x, untagged rail 1.25x, paths 3x, any other named operator 12x; waypoints sampled every ~3 km along OHM's own ways, cut points at OHM nodes. Simplified with Douglas-Peucker at 8 m, reversals trimmed. OSM has no way tagged old_railway_operator for the SL&U (probed \"Salt Lake.*Utah|Orem|SL&U\" over the whole corridor: none).",
+    "geometry_quality": "Traced: 1.07 mi on OpenHistoricalMap's 'Salt Lake and Utah' way, east along Center Street from about 900 West and a few metres down 100 West to the depot site on the west front of the Tabernacle block (between Center and 100 South), against ~1 mi (report estimate, NOT sourced). No straight-line legs. APPROXIMATED: the depot point is placed mid-block on OHM's line, not at a sourced platform; the report says trains came 'via University (Academy) Avenue / Center Street', and OHM's Center Street approach from the west is used as drawn.",
+    "segments": [
+     {
+      "start": 1914,
+      "end": 1945,
+      "headway_min": 75,
+      "note": "Street running into the Center Street depot, opened with electric service to Provo on 24 Jul 1914 (an electric car joined that day's Pioneer Day parade 'west on Center Street'). Utah PSC Case 2861 (2 Jul 1945; agreement with Provo City 4 Jan 1945) approved closing the Center Street depot and abandoning the tracks to it, with a replacement depot on the 5th South line. The actual last train into Center Street is NOT dated - it was in or after Jul 1945, so 1945 is the last confirmed year; do not extend into 1946 without evidence. The 5th South depot used Jul 1945 - Feb 1946, and how trains reached it, are NOT sourced and are not drawn, so in 1946 the map shows a gap through downtown Provo between this line's west end and Fifth South. Headway is an ESTIMATE, not a timetable reading: the only frequencies found are trains-per-day counts (Swett/Drew) - 14 electric trains a day Jul 1914, 16 Dec 1914, 20 May 1915, 24 to Payson May 1916, 26 Jul 1916 (peak), 16-18 a day in the 1920s, a low of 10 in 1937 - i.e. very roughly one train each way every 60-90 min, drawn as 75.",
+      "sources": [
+       "Segment-level: research report block [11] (not re-checked at tracing) - 24 Jul 1914 start (with block [3]); Utah PSC Case 2861, 2 Jul 1945, for the end (via utahrails.net). Headway is NOT sourced.",
+       "https://utahrails.net/utahrails/salt-lake-utah.html",
+       "https://utahrails.net/utahrails/swett-salt-lake-utah.html",
+       "https://archive.org/details/map-salt-lake-utah-provo-passenger-line/mode/1up (cited by the report, NOT opened)",
+       "research/branches/salt_lake_and_utah_railroad.txt in the companion site repo (2026-12-01)"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -111.680212,
+      40.233942
+     ],
+     [
+      -111.672734,
+      40.233776
+     ],
+     [
+      -111.660487,
+      40.233756
+     ],
+     [
+      -111.66029,
+      40.233399
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Salt Lake and Utah",
+    "line": "Salt Lake and Utah: Provo depot – Fifth South",
+    "id": "slu-provo-depot-fifth-south",
+    "color": "#1F9E89",
+    "mode": "interurban",
+    "avg_speed_kmh": 15,
+    "speed_source": "15 estimated for street running; NOT sourced (Rule 3).",
+    "geometry_source": "OpenHistoricalMap (CC0) railway ways named \"Salt Lake and Utah\" (and the \"Magna Branch\" way with operator \"Salt Lake and Utah\"), source tag utahrails.net, fetched via the OHM Overpass API and routed with opstrace.py: ways named for the SL&U costed 1x, OHM 'Salt Lake & Hot Springs' (Salt Lake Terminal Co.) track 2x, untagged rail 1.25x, paths 3x, any other named operator 12x; waypoints sampled every ~3 km along OHM's own ways, cut points at OHM nodes. Simplified with Douglas-Peucker at 8 m, reversals trimmed. OSM has no way tagged old_railway_operator for the SL&U (probed \"Salt Lake.*Utah|Orem|SL&U\" over the whole corridor: none).",
+    "geometry_quality": "Traced: 0.54 mi on OpenHistoricalMap's 'Salt Lake and Utah' way from the Center Street depot site south on 100 West, east on 100 South and south on University Avenue to Fifth South, where OHM's 1915 Springville extension begins. No straight-line legs. APPROXIMATED - ROUTING NOT SOURCED: the report could not establish how through trains got from the Center Street depot to the line south to Springville (1915-1945); this is OHM's routing, drawn so the through line is continuous, and it should be checked against the Western Crossroads Railway Museum maps of the SL&U in Provo (archive.org, not opened).",
+    "segments": [
+     {
+      "start": 1915,
+      "end": 1945,
+      "headway_min": 75,
+      "note": "Through trains between the Center Street depot and the Springville line, from the opening to Springville on Sunday 18 Jul 1915 until the Center Street depot and its tracks were given up under Utah PSC Case 2861 (2 Jul 1945). The street routing is OHM's and is NOT sourced (see geometry_quality). 1945 is the last confirmed year, as for the Center Street approach. Headway is an ESTIMATE, not a timetable reading: the only frequencies found are trains-per-day counts (Swett/Drew) - 14 electric trains a day Jul 1914, 16 Dec 1914, 20 May 1915, 24 to Payson May 1916, 26 Jul 1916 (peak), 16-18 a day in the 1920s, a low of 10 in 1937 - i.e. very roughly one train each way every 60-90 min, drawn as 75.",
+      "sources": [
+       "Segment-level: research report blocks [4] and [11] (not re-checked at tracing) - 18 Jul 1915 opening to Springville (company announcement in the American Fork Citizen 17 Jul 1915; Swett) and PSC Case 2861 (1945). The street routing and headway are NOT sourced.",
+       "https://utahrails.net/utahrails/salt-lake-utah.html",
+       "https://utahrails.net/utahrails/swett-salt-lake-utah.html",
+       "https://archive.org/details/sl-u-11-february-1916-provo-plat-map-5th-south-academy-ave/mode/1up (cited by the report, NOT opened)",
+       "research/branches/salt_lake_and_utah_railroad.txt in the companion site repo (2026-12-01)"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -111.66029,
+      40.233399
+     ],
+     [
+      -111.660136,
+      40.232522
+     ],
+     [
+      -111.65956,
+      40.232334
+     ],
+     [
+      -111.658691,
+      40.232329
+     ],
+     [
+      -111.658719,
+      40.227318
+     ],
+     [
+      -111.658149,
+      40.22667
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Salt Lake and Utah",
+    "line": "Salt Lake and Utah: Provo – Springville",
+    "id": "slu-provo-springville",
+    "color": "#1F9E89",
+    "mode": "interurban",
+    "avg_speed_kmh": 41,
+    "speed_source": "41 estimated from Swett's 1914 running time of 1 h 55 min Salt Lake City - Provo over 48.5 mi (about 41 km/h end to end; the gasoline cars of Mar-Jul 1914 took 1 h 25 min for 33.4 mi to American Fork, about 38 km/h). Later decades NOT sourced (Rule 3).",
+    "geometry_source": "OpenHistoricalMap (CC0) railway ways named \"Salt Lake and Utah\" (and the \"Magna Branch\" way with operator \"Salt Lake and Utah\"), source tag utahrails.net, fetched via the OHM Overpass API and routed with opstrace.py: ways named for the SL&U costed 1x, OHM 'Salt Lake & Hot Springs' (Salt Lake Terminal Co.) track 2x, untagged rail 1.25x, paths 3x, any other named operator 12x; waypoints sampled every ~3 km along OHM's own ways, cut points at OHM nodes. Simplified with Douglas-Peucker at 8 m, reversals trimmed. OSM has no way tagged old_railway_operator for the SL&U (probed \"Salt Lake.*Utah|Orem|SL&U\" over the whole corridor: none).",
+    "geometry_quality": "Traced: 5.63 mi on OpenHistoricalMap's 'Salt Lake and Utah' way (dated 18 Jul 1915) from University Avenue and Fifth South in Provo southeast to Springville, against ~6 mi (report estimate, NOT sourced). No straight-line legs. The Springville end is OHM's junction with its 1916 way, 0.07 km from the Springville town centre.",
+    "segments": [
+     {
+      "start": 1915,
+      "end": 1946,
+      "headway_min": 75,
+      "note": "Extension announced 9 Apr 1915 (Vernal Express); 20 trains a day inaugurated Sunday 18 Jul 1915 (company announcement dated 15 Jul 1915, printed in the American Fork Citizen 17 Jul 1915; Swett agrees). Ran to the last trains, 28 Feb 1946. Tracks were taken up from Springville's Main Street in Nov 1946; D&RGW kept some Springville industrial track for freight - context only (Rule 1). Headway is an ESTIMATE, not a timetable reading: the only frequencies found are trains-per-day counts (Swett/Drew) - 14 electric trains a day Jul 1914, 16 Dec 1914, 20 May 1915, 24 to Payson May 1916, 26 Jul 1916 (peak), 16-18 a day in the 1920s, a low of 10 in 1937 - i.e. very roughly one train each way every 60-90 min, drawn as 75.",
+      "sources": [
+       "Segment-level: research report block [4] (not re-checked at tracing) - 18 Jul 1915 (American Fork Citizen 17 Jul 1915; Swett) and 28 Feb 1946 (Swett). Headway is NOT sourced.",
+       "https://utahrails.net/utahrails/salt-lake-utah.html",
+       "https://utahrails.net/utahrails/swett-salt-lake-utah.html",
+       "research/branches/salt_lake_and_utah_railroad.txt in the companion site repo (2026-12-01)"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -111.658149,
+      40.22667
+     ],
+     [
+      -111.657221,
+      40.22627
+     ],
+     [
+      -111.654754,
+      40.226204
+     ],
+     [
+      -111.653349,
+      40.225971
+     ],
+     [
+      -111.651792,
+      40.225482
+     ],
+     [
+      -111.650764,
+      40.224907
+     ],
+     [
+      -111.633276,
+      40.208363
+     ],
+     [
+      -111.632049,
+      40.207444
+     ],
+     [
+      -111.629158,
+      40.204828
+     ],
+     [
+      -111.626508,
+      40.200686
+     ],
+     [
+      -111.622132,
+      40.193243
+     ],
+     [
+      -111.616812,
+      40.183544
+     ],
+     [
+      -111.610749,
+      40.173329
+     ],
+     [
+      -111.610651,
+      40.172742
+     ],
+     [
+      -111.610745,
+      40.158437
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Salt Lake and Utah",
+    "line": "Salt Lake and Utah: Springville – Payson",
+    "id": "slu-springville-payson",
+    "color": "#1F9E89",
+    "mode": "interurban",
+    "avg_speed_kmh": 41,
+    "speed_source": "41 estimated from Swett's 1914 running time of 1 h 55 min Salt Lake City - Provo over 48.5 mi (about 41 km/h end to end; the gasoline cars of Mar-Jul 1914 took 1 h 25 min for 33.4 mi to American Fork, about 38 km/h). Later decades NOT sourced (Rule 3).",
+    "geometry_source": "OpenHistoricalMap (CC0) railway ways named \"Salt Lake and Utah\" (and the \"Magna Branch\" way with operator \"Salt Lake and Utah\"), source tag utahrails.net, fetched via the OHM Overpass API and routed with opstrace.py: ways named for the SL&U costed 1x, OHM 'Salt Lake & Hot Springs' (Salt Lake Terminal Co.) track 2x, untagged rail 1.25x, paths 3x, any other named operator 12x; waypoints sampled every ~3 km along OHM's own ways, cut points at OHM nodes. Simplified with Douglas-Peucker at 8 m, reversals trimmed. OSM has no way tagged old_railway_operator for the SL&U (probed \"Salt Lake.*Utah|Orem|SL&U\" over the whole corridor: none).",
+    "geometry_quality": "Traced: 12.06 mi on OpenHistoricalMap's 'Salt Lake and Utah' way (dated 26 May 1916) from Springville through Spanish Fork and Salem to Payson, against ~5 + 3-4 + 4-5 mi (report estimates, NOT sourced). No straight-line legs. Whole main line, Third South in Salt Lake City to Payson via the Provo depot: 66.49 mi, against the documented 66.6 mi (Swett; Drew), 66.95 mi (1945 abandonment application), 66.99 mi (1938 transfer) and 66.01 mi (ICC FD 15153, 1946). OHM's single 1916 way is not split at Spanish Fork or Salem, and all three stages are drawn from 1916, so no cut is needed. The Payson end is 0.02 km from the town centre; the Payson shops on the east edge of town are not drawn separately.",
+    "segments": [
+     {
+      "start": 1916,
+      "end": 1946,
+      "headway_min": 75,
+      "note": "Opened in three stages, all in 1916: Spanish Fork 1 Jan 1916 (Swett: 'these runs were extended to Spanish Fork'; the Provo City Library and Payson Historical Society give Nov 1915 - probably track arrival - so the start is drawn at Swett's dated 1916, the later of the two); Salem 24 Mar 1916 (Swett; four-round-trip shuttle from Spanish Fork until May; the same two local sources give 24 Mar 1916 for Payson); Payson completed 20 May 1916, celebrated 26-27 May 1916, 'Immediately 24 trains a day made the complete run from Salt Lake to Payson' (Swett; Drew 26 May 1916). Salem agency closed 20 Dec 1934 (PSC Case 1660) - an agency closing, not an end of trains. Ran to the last trains, 28 Feb 1946; equipment deadheaded to Payson. A Nephi extension was surveyed, never built. Headway is an ESTIMATE, not a timetable reading: the only frequencies found are trains-per-day counts (Swett/Drew) - 14 electric trains a day Jul 1914, 16 Dec 1914, 20 May 1915, 24 to Payson May 1916, 26 Jul 1916 (peak), 16-18 a day in the 1920s, a low of 10 in 1937 - i.e. very roughly one train each way every 60-90 min, drawn as 75.",
+      "sources": [
+       "Segment-level: research report blocks [5]-[7] (not re-checked at tracing) - 1 Jan 1916 Spanish Fork, 24 Mar 1916 Salem, 20-27 May 1916 Payson (Swett; Drew; Wikipedia) and 28 Feb 1946 end (Swett). Spanish Fork conflict Nov 1915 (Provo City Library / Payson Historical Society, snippets only) recorded, not drawn. Headway is NOT sourced.",
+       "https://utahrails.net/utahrails/swett-salt-lake-utah.html",
+       "https://utahrails.net/utahrails/salt-lake-utah.html",
+       "https://www.provolibrary.gov/oreminterurbanelectricrailroad (snippet only, per the report)",
+       "https://paysonhistoricalsociety.blogspot.com/2016/08/pictures-tell-payson-story-salt-lake.html (snippet only, per the report)",
+       "research/branches/salt_lake_and_utah_railroad.txt in the companion site repo (2026-12-01)"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -111.610745,
+      40.158437
+     ],
+     [
+      -111.610673,
+      40.156053
+     ],
+     [
+      -111.609133,
+      40.150923
+     ],
+     [
+      -111.608785,
+      40.149141
+     ],
+     [
+      -111.608853,
+      40.148544
+     ],
+     [
+      -111.609708,
+      40.147252
+     ],
+     [
+      -111.610728,
+      40.146578
+     ],
+     [
+      -111.62276,
+      40.140393
+     ],
+     [
+      -111.632584,
+      40.135013
+     ],
+     [
+      -111.638833,
+      40.131848
+     ],
+     [
+      -111.645056,
+      40.128407
+     ],
+     [
+      -111.652469,
+      40.124615
+     ],
+     [
+      -111.653828,
+      40.123557
+     ],
+     [
+      -111.654278,
+      40.122927
+     ],
+     [
+      -111.654685,
+      40.121738
+     ],
+     [
+      -111.654875,
+      40.105074
+     ],
+     [
+      -111.656147,
+      40.075518
+     ],
+     [
+      -111.65655,
+      40.072997
+     ],
+     [
+      -111.657834,
+      40.068584
+     ],
+     [
+      -111.659334,
+      40.064416
+     ],
+     [
+      -111.659799,
+      40.063523
+     ],
+     [
+      -111.660416,
+      40.06277
+     ],
+     [
+      -111.661082,
+      40.062216
+     ],
+     [
+      -111.661841,
+      40.061836
+     ],
+     [
+      -111.67382,
+      40.056589
+     ],
+     [
+      -111.675381,
+      40.055654
+     ],
+     [
+      -111.67747,
+      40.054166
+     ],
+     [
+      -111.685309,
+      40.049796
+     ],
+     [
+      -111.687026,
+      40.049224
+     ],
+     [
+      -111.706659,
+      40.046024
+     ],
+     [
+      -111.716094,
+      40.044335
+     ],
+     [
+      -111.733185,
+      40.044582
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Salt Lake and Utah",
+    "line": "Salt Lake and Utah: Magna Branch",
+    "id": "slu-magna-branch",
+    "color": "#1F9E89",
+    "mode": "interurban",
+    "avg_speed_kmh": 35,
+    "speed_source": "35 estimated; no Magna Branch running time was found. NOT sourced (Rule 3).",
+    "geometry_source": "OpenHistoricalMap (CC0) railway ways named \"Salt Lake and Utah\" (and the \"Magna Branch\" way with operator \"Salt Lake and Utah\"), source tag utahrails.net, fetched via the OHM Overpass API and routed with opstrace.py: ways named for the SL&U costed 1x, OHM 'Salt Lake & Hot Springs' (Salt Lake Terminal Co.) track 2x, untagged rail 1.25x, paths 3x, any other named operator 12x; waypoints sampled every ~3 km along OHM's own ways, cut points at OHM nodes. Simplified with Douglas-Peucker at 8 m, reversals trimmed. OSM has no way tagged old_railway_operator for the SL&U (probed \"Salt Lake.*Utah|Orem|SL&U\" over the whole corridor: none).",
+    "geometry_quality": "Traced: 8.86 mi on OpenHistoricalMap's 'Magna Branch' way (operator 'Salt Lake and Utah', dated 10 Oct 1917) from its junction with the main line at Granger (OHM places it about 0.25 mi west of Redwood Road near 3500 South) west to Magna, against 9.15 mi (ICC FD 15153, 1946; Salt Lake Tribune 13 Dec 1945) or 9.7 mi (Swett; Drew) - 3-9% short. No straight-line legs. APPROXIMATED: the exact Granger junction is NOT sourced (OHM's), and the Magna depot, on the north leg of a wye near today's 2800 South and 9000 West, is not drawn - the line ends where OHM's way does, 0.09 km from the Magna town centre; the wye legs probably account for part of the shortfall.",
+    "segments": [
+     {
+      "start": 1917,
+      "end": 1946,
+      "headway_min": 120,
+      "note": "Put into service 10 Oct 1917 with eight trains a day (Swett; Drew). Passenger service ran to the end: 'grew to 18 trains a day, then fell to six during the Depression, and was back to ten at the end' (Swett); the Magna motorman's trolley episode on the next-to-last day of operation; car 611 ran until abandonment (28 Feb 1946). Much of the branch's coal was hauled by the regular passenger trains (mixed operation). Whether trains ran through from Salt Lake City or shuttled from Granger is NOT sourced. Headway is an ESTIMATE from those daily counts (8-18 trains a day, i.e. roughly one each way every 2-3 hours at most dates), not a timetable reading.",
+      "sources": [
+       "Segment-level: research report block [8] (not re-checked at tracing) - 10 Oct 1917 opening (Swett; Drew) and service to the 1946 end (Swett). Headway is NOT sourced.",
+       "https://utahrails.net/utahrails/swett-salt-lake-utah.html",
+       "https://utahrails.net/utahrails/salt-lake-utah.html",
+       "https://utahrails.net/utahrails/salt-lake-utah-equipment.html",
+       "research/branches/salt_lake_and_utah_railroad.txt in the companion site repo (2026-12-01)"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -111.943659,
+      40.693966
+     ],
+     [
+      -111.94389,
+      40.69326
+     ],
+     [
+      -111.944189,
+      40.693077
+     ],
+     [
+      -111.944861,
+      40.692985
+     ],
+     [
+      -111.974304,
+      40.693071
+     ],
+     [
+      -111.977999,
+      40.692927
+     ],
+     [
+      -112.024871,
+      40.692927
+     ],
+     [
+      -112.034018,
+      40.69284
+     ],
+     [
+      -112.035708,
+      40.693006
+     ],
+     [
+      -112.05392,
+      40.696519
+     ],
+     [
+      -112.063117,
+      40.698582
+     ],
+     [
+      -112.097777,
+      40.708841
+     ],
+     [
+      -112.099061,
+      40.708962
+     ],
+     [
+      -112.10833,
+      40.708962
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Salt Lake and Utah",
+    "line": "Salt Lake and Utah: Salt Lake City terminal (West Temple)",
+    "id": "slu-salt-lake-city-terminal",
+    "color": "#1F9E89",
+    "mode": "interurban",
+    "avg_speed_kmh": 15,
+    "speed_source": "15 estimated for street running; NOT sourced (Rule 3).",
+    "geometry_source": "OpenHistoricalMap (CC0) railway ways named \"Salt Lake and Utah\" (and the \"Magna Branch\" way with operator \"Salt Lake and Utah\"), source tag utahrails.net, fetched via the OHM Overpass API and routed with opstrace.py: ways named for the SL&U costed 1x, OHM 'Salt Lake & Hot Springs' (Salt Lake Terminal Co.) track 2x, untagged rail 1.25x, paths 3x, any other named operator 12x; waypoints sampled every ~3 km along OHM's own ways, cut points at OHM nodes. Simplified with Douglas-Peucker at 8 m, reversals trimmed. OSM has no way tagged old_railway_operator for the SL&U (probed \"Salt Lake.*Utah|Orem|SL&U\" over the whole corridor: none).",
+    "geometry_quality": "Traced: 0.47 mi from First West and Third South north on First West on OpenHistoricalMap's 'Salt Lake and Utah' way, then east through the middle of the block between South Temple and First South on OHM's 'Salt Lake & Hot Springs' way (the Salt Lake Terminal Co. track shared with the Bamberger, as in bamberger_railroad.geojson's West Temple terminal feature) to the station at the southwest corner of West Temple and South Temple, against ~0.5 mi (report estimate, NOT sourced). No straight-line legs. The east end is OHM's way end at West Temple, not a sourced platform.",
+    "segments": [
+     {
+      "start": 1917,
+      "end": 1946,
+      "headway_min": 75,
+      "note": "Salt Lake Terminal Co. station (owned jointly by the SL&U and the Bamberger, organized 29 Nov 1913) at West Temple and South Temple, reached north on First West and east on a private mid-block right of way (turnouts franchised 14 Dec 1915). Start drawn at 1917, the LATER of two dates: the Salt Lake Herald (20 Sep 1916) reported a temporary terminal station completed with tracks in place, and the Salt Lake Telegram (4 Feb 1923) said the temporary station 'was erected in 1917 and has served both the Bamberger and Orem lines ever since'. No dated first SL&U train into it was found; 1916 is possible. Do not move the start earlier without evidence. Before that, trains terminated at First West & Third South (temporary depot 1914; the Terminal Co.'s interim joint terminal there from 19 Jun 1915). Permanent station opened 4 Oct 1923. Ran to the last trains, 28 Feb 1946; SL&U's half of the terminal was sold to the Bamberger for $1 on 26 Jul 1946. Headway is an ESTIMATE, not a timetable reading: the only frequencies found are trains-per-day counts (Swett/Drew) - 14 electric trains a day Jul 1914, 16 Dec 1914, 20 May 1915, 24 to Payson May 1916, 26 Jul 1916 (peak), 16-18 a day in the 1920s, a low of 10 in 1937 - i.e. very roughly one train each way every 60-90 min, drawn as 75.",
+      "sources": [
+       "Segment-level: research report block [10] (not re-checked at tracing) - Salt Lake Telegram 4 Feb 1923 ('erected in 1917'), Salt Lake Herald 20 Sep 1916 (via utahrails.net); end with the line, 28 Feb 1946 (Swett). Headway is NOT sourced.",
+       "https://utahrails.net/utahrails/salt-lake-terminal-co.html",
+       "https://utahrails.net/utahrails/salt-lake-utah.html",
+       "research/branches/salt_lake_and_utah_railroad.txt in the companion site repo (2026-12-01)"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -111.896846,
+      40.762826
+     ],
+     [
+      -111.896852,
+      40.767773
+     ],
+     [
+      -111.896707,
+      40.768045
+     ],
+     [
+      -111.89631,
+      40.768175
+     ],
+     [
+      -111.894722,
+      40.768184
+     ]
+    ]
+   }
+  }
+ ]
+}
