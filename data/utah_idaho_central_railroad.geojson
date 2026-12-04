@@ -1,0 +1,4003 @@
+{
+ "type": "FeatureCollection",
+ "metadata": {
+  "note": "The Utah Idaho Central and its predecessors - one Eccles-family electric system around Ogden, Utah and Cache Valley - converted on 2026-12-02 from the research report research/branches/utah_idaho_central_railroad.txt in the companion site repo. Before this layer the map drew none of it. Features are split per drawable span and per operator (Rule 4): Ogden and Hot Springs (steam, 1890-1894), Ogden and Northwestern (steam, 1902-1907), Ogden Rapid Transit (electric, Nov 1907 - Oct 1914; Ogden Canyon 1909-1914), Logan Rapid Transit (1912-1914), the Ogden, Logan & Idaho / Utah Idaho Central (17 Oct 1914 - 15 Feb 1947; the 1918 change is a rename, so one company and colour, labelled 'Utah Idaho Central'), and Utah Rapid Transit (Ogden Canyon, 1920-1932). The Ogden - Preston main line is drawn as per-section features so it grows on the slider and so the 1914-1916 routing is right. Only the report's drawable: spans are drawn.",
+  "sources": [
+   "https://utahrails.net/utahrails/utah-idaho-central.php",
+   "https://utahrails.net/ogden/ogden-electric-uic.php",
+   "https://utahrails.net/utahrails/swett-utah-idaho-central.php",
+   "https://utahrails.net/utahrails/ogden-rapid-transit.php",
+   "https://utahrails.net/utahrails/logan-rapid-transit.php",
+   "https://utahrails.net/utahrails/ogden-northwestern.php",
+   "https://utahrails.net/utahrails/ogden-hot-springs.php",
+   "https://utahrails.net/ogden/ogden-electric-street.php",
+   "https://utahrails.net/utahrails/utah-idaho-central-branchlines.php",
+   "https://exhibits.usu.edu/exhibits/show/uicrailroad/davideccles/lrt",
+   "https://utahrails.net/pdf/Utah-Idaho-Central-abandonment_ICC-Return-to-Questionnaire_Jan-31-1947.pdf (ICC FD 15549, Applicant's Return to Questionnaire, 31 Jan 1947)",
+   "241 ICC 707 (1936); Shields v. Utah Idaho Central R. Co., 305 U.S. 177 (1938) - cited by the report via Ogden Rails, NOT checked",
+   "Swett, Interurbans of Utah (1974), pp. 67-90 - via the utahrails.net transcription",
+   "research/branches/utah_idaho_central_railroad.txt in the companion site repo (2026-12-02)"
+  ],
+  "geometry_method": "OpenHistoricalMap (CC0) railway ways named for the road (\"Ogden Logan and Idaho\", \"Canyon Line\" operator \"Ogden Rapid Transit\", \"Ogden & Hot Springs\", \"Ogden and Northwestern (to Ogden Rapid Transit)\", \"Ogden Electric Railway\"; source tag utahrails.net), routed with opstrace.py (own OHM ways 1x, untagged rail 1.25x, any other named operator 12x) and cut at stations by projection; OSM street centrelines (named highways) for street running. OHM dates were NOT used. OSM has no old_railway_operator tag for any of these lines (probed); the only OSM trace of the road is the Logan 'Boulevard Trail' footway tagged old_railway_operator=Ogden Logan and Idaho. Simplified with Douglas-Peucker at 8 m and reversals trimmed; despike left on (no hairpins on these lines; every piece checked spur-free).",
+  "not_yet_sourced": [
+   "uic-hot-springs-brigham-city-old-line: [OPEN END] 1915 is the last confirmed year; whether Ogden - Preston through trains used the old Willard line from Oct 1915 until the cutoff opened in Sep 1916 is not sourced.",
+   "uic-plain-city-branch: [OPEN START and END] only FY 1914-15 passenger counts date it (built 1909; last passenger train undated, before Jan 1947). UIC public timetables (donstrack smugmug, images) are the next source; Plain City - Warren (1918) is omitted until a passenger year is found.",
+   "lrt-logan-city-line: [OPEN START] cars ran in Logan in 1910, but the 1910-1911 route is not established.",
+   "uic-brigham-city-local-forest-street: [OPEN START] franchise 1910, first proven year 1914.",
+   "ohs-ogden-pleasant-view / ohs-pleasant-view-hot-springs: 1894 [ANCHOR]; 1895-1901 operation (seasonal, in trusteeship) unconfirmed.",
+   "North Ogden passenger service after 1915 (operator UIC or Utah Rapid Transit, end year) - not drawn.",
+   "Five Points - Harrisville (original Plain City line) 1915-1928: Swett says abandoned 1915, PSC case 1031 says Utah Rapid Transit streetcars ran over it until May 1928 - not drawn after 1915.",
+   "urt-ogden-canyon-ogden-huntsville: end 1932 rests on the Sep 1932 PSC discontinuance; no dated car after 1916; strict alternative 1931 [OPEN].",
+   "The 1910 direct Ogden - Pleasant View track and the 1915 Lincoln Ave (17th St) - Harrisville - Hot Springs right-of-way are untraced (route not in OSM/OHM).",
+   "Logan city line end: 1924 (Swett) vs 1926 (PSC case 902) - drawn 1924."
+  ],
+  "branches_deliberately_omitted": [
+   "Quinney Branch school train (Sugarton/Lewiston - Thain): only a 1919 [ANCHOR], and which part of the branch the two-car school train ran over is not stated - omitted per the report's recommendation until the run is sourced.",
+   "Plain City - Warren extension (1918): drawable NONE - no confirmable passenger year.",
+   "Ogden city streetcar system (Ogden Electric Ry / ORT / OL&I / UIC / Utah Rapid Transit, 1891-1935): deferred to its own layer (Rule 5 work needed on the mule/steam-dummy years).",
+   "Ogden & Hot Springs 1895-1901: not confirmed; omitted (see not_yet_sourced).",
+   "Logan 7th East one-block line (4th - 5th North): no dates."
+  ],
+  "freight_only_excluded": [
+   "Main line freight 16-28 Feb 1947 and the Bamberger's 1947 switching of UIC industries on Lincoln Ave.",
+   "Ogden Canyon freight to the Pine View dam site 1933-1935.",
+   "North Ogden track to its 13 Dec 1944 abandonment (freight spur to the cannery).",
+   "Plain City Branch after 1915 (freight to 1947; passenger end unknown).",
+   "Spurs: Logan sugar factory, Sugarton (Lewiston sugar plant), Brigham gravel pit, American Can (Ogden), Mills Spur (OHM 198745673), Quinney Branch, interchange tracks."
+  ],
+  "horsecar_audit": "Nothing drawn here used animal traction: the Hot Springs line was steam from its Oct 1890 opening and Logan and Brigham City were electric from the start. The Ogden City Railway's mule/horse cars (from 1883) on Ogden's streets are not drawn; the steam line is drawn only from the city limits at Five Points."
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Utah Idaho Central Railroad",
+    "line": "Utah Idaho Central: Ogden – Preston",
+    "id": "uic-ogden-harrisville-hot-springs",
+    "color": "#48C58A",
+    "mode": "interurban",
+    "avg_speed_kmh": 30,
+    "speed_source": "estimate: ~30 km/h from the Oct 1915 schedule of about 5 h for 94.6 mi Ogden - Preston (research report block [1]); not a measured figure, and later schedules NOT sourced (Rule 3)",
+    "geometry_source": "OpenHistoricalMap (CC0) railway ways named for the road (\"Ogden Logan and Idaho\", \"Canyon Line\" operator \"Ogden Rapid Transit\", \"Ogden & Hot Springs\", \"Ogden and Northwestern (to Ogden Rapid Transit)\", \"Ogden Electric Railway\"; source tag utahrails.net), routed with opstrace.py (own OHM ways 1x, untagged rail 1.25x, any other named operator 12x) and cut at stations by projection; OSM street centrelines (named highways) for street running. OHM dates were NOT used. OSM has no old_railway_operator tag for any of these lines (probed); the only OSM trace of the road is the Logan 'Boulevard Trail' footway tagged old_railway_operator=Ogden Logan and Idaho.",
+    "geometry_quality": "Drawn length 8.54 mi. Built from: Bamberger terminal point and Lincoln Ave, 24th-17th St, on OSM street vertices (1.05 mi); Lincoln Ave & 17th St - Harrisville (the OHM node where the 1909 Plain City line crossed it) (3.37 mi); Harrisville - Hot Springs (4.12 mi). STRAIGHT-LINE LEGS: Lincoln Ave & 17th St - Harrisville (the OHM node where the 1909 Plain City line crossed it), 3.37 mi; Harrisville - Hot Springs, 4.12 mi. The Ogden end starts at exactly the Bamberger layer's terminal point (-111.974287, 41.223916) and reuses its Lincoln Ave turn vertex, so the joint terminal is one node in both layers; Lincoln Ave 23rd-24th St is drawn once per company (identical track, two features). The 1915 private right-of-way from 17th St through Harrisville to Hot Springs is in neither OSM nor OpenHistoricalMap, so it is drawn as two straight legs through the one fixed point known on it (OHM's crossing node with the 1909 Plain City line, where the 1928 connection was made) - its real curvature is NOT traced. Documented mileage for this section: none (~9 mi estimated); drawn 8.54 mi. Whole Ogden - Preston main line as drawn (this feature + the cutoff + Brigham-Wellsville + Wellsville-Providence + Providence-Logan + Logan-Smithfield via Main St + Smithfield-Preston): 93.62 mi against 94.63 mi documented (241 ICC 707; 305 U.S. 177) - 1.1% short, of which 9.02 mi is straight-line legs.",
+    "segments": [
+     {
+      "start": 1915,
+      "end": 1918,
+      "headway_min": 70,
+      "note": "Ogden interurban terminal (Lincoln Ave just north of 24th St, shared with the Bamberger: Bamberger track and land, UIC station building and wire) north up Lincoln Ave (street running, 750 V south of 23rd St) to the car barns at 17th St, then private right-of-way north-west to Harrisville (junction with the Plain City Branch) and Hot Springs. Built by the OL&I right after the Oct 1914 merger; the Oct 1914 - Jun 1915 work list names the 'Harrisville-Hot Springs Cut-off', 'Lincoln Avenue Extension' and 'Ogden Terminal'. Start 1915 is the year of the first dated train over it (the first through Ogden - Preston train, 14 Oct 1915); the OL&I may have used parts of it earlier in 1915 - unproven. Mileage not separately documented (~9 mi, report estimate). Headway is an ESTIMATE derived from the Oct 1915 count of 16 trains each way Ogden - Preston plus 2 Ogden - Brigham (Ogden Rails / Swett, via the research report); NOT a timetable headway. Operated by the Ogden, Logan & Idaho Railway (incorporated 17 Oct 1914 from Ogden Rapid Transit and Logan Rapid Transit) until it was renamed Utah Idaho Central on 1 Jan 1918 - the same company, so one feature and one colour (the 1926 and 1939 successor corporations of the same name are not splits either).",
+      "sources": [
+       "Segment-level: research report block [2] (not re-checked at tracing) - Swett, Interurbans of Utah (OL&I statistics and work list) and the utahrails.net timeline (ERJ) for the 14 Oct 1915 first through train.",
+       "https://utahrails.net/utahrails/utah-idaho-central.php",
+       "https://utahrails.net/utahrails/swett-utah-idaho-central.php",
+       "https://utahrails.net/utahrails/ogden-rapid-transit.php",
+       "research/branches/utah_idaho_central_railroad.txt in the companion site repo (2026-12-02)"
+      ]
+     },
+     {
+      "start": 1919,
+      "end": 1946,
+      "headway_min": 150,
+      "note": "Utah Idaho Central. Headway is an ESTIMATE: 1919 had 6 daily Preston - Ogden trains (Hilton & Due pp.116-117 via Ogden Rails); the dates of later reductions are NOT sourced - stub runs Logan - Preston and Logan - Mendon and two Logan - Mendon school trains were dropped during 1942-46, and by 1946 the through service was nearer one train every 6-12 h (report estimate). Rail passengers 163,203 (1941), 188,113 (1942), 234,619 (1943), 233,767 (1944), 238,702 (1945), 115,322 (10 months 1946) - ICC FD 15549 questionnaire. The break at 1919 marks the dated count, not a known change of timetable.",
+      "sources": [
+       "Segment-level: research report block [1] (not re-checked at tracing) - passenger service every year to 1946 rests on the ICC FD 15549 questionnaire ridership 1941-46 and the 1936 ICC / 1938 Supreme Court record; 1919 train count Hilton & Due via Ogden Rails. Headway is an ESTIMATE, NOT sourced as a headway.",
+       "https://utahrails.net/ogden/ogden-electric-uic.php",
+       "https://utahrails.net/pdf/Utah-Idaho-Central-abandonment_ICC-Return-to-Questionnaire_Jan-31-1947.pdf",
+       "https://utahrails.net/utahrails/utah-idaho-central.php",
+       "research/branches/utah_idaho_central_railroad.txt in the companion site repo (2026-12-02)"
+      ]
+     },
+     {
+      "start": 1947,
+      "end": 1947,
+      "headway_min": 720,
+      "note": "Jan - 15 Feb 1947: two round trips until trains 2/3 were dropped on 5 Jan 1947 (Salt Lake Tribune), then one round trip (No.1/No.4, the mail train) to the end. Last passenger train Sat 15 Feb 1947; operations suspended by court order at 12:01 a.m. 16 Feb 1947. Freight ran only to 28 Feb 1947 and is not drawn (Rule 1).",
+      "sources": [
+       "Segment-level: research report block [1] (not re-checked at tracing) - last passenger train 15 Feb 1947, utahrails.net timeline and Ogden Rails citing the Salt Lake Tribune of 16 Feb 1947; ICC FD 15549 questionnaire (31 Jan 1947) 'one passenger schedule daily each way between Ogden, Utah, and Preston, Idaho'.",
+       "https://utahrails.net/utahrails/utah-idaho-central.php",
+       "https://utahrails.net/ogden/ogden-electric-uic.php",
+       "https://utahrails.net/pdf/Utah-Idaho-Central-abandonment_ICC-Return-to-Questionnaire_Jan-31-1947.pdf",
+       "research/branches/utah_idaho_central_railroad.txt in the companion site repo (2026-12-02)"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -111.974287,
+      41.223916
+     ],
+     [
+      -111.975671,
+      41.223835
+     ],
+     [
+      -111.97604,
+      41.22321
+     ],
+     [
+      -111.976,
+      41.22492
+     ],
+     [
+      -111.97595,
+      41.227
+     ],
+     [
+      -111.9759,
+      41.22911
+     ],
+     [
+      -111.97579,
+      41.23434
+     ],
+     [
+      -111.97578,
+      41.23463
+     ],
+     [
+      -111.97576,
+      41.23672
+     ],
+     [
+      -111.994286,
+      41.283391
+     ],
+     [
+      -112.029412,
+      41.336888
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Utah Idaho Central Railroad",
+    "line": "Utah Idaho Central: Ogden – Preston",
+    "id": "uic-hot-springs-brigham-cutoff",
+    "color": "#48C58A",
+    "mode": "interurban",
+    "avg_speed_kmh": 30,
+    "speed_source": "estimate: ~30 km/h from the Oct 1915 schedule of about 5 h for 94.6 mi Ogden - Preston (research report block [1]); not a measured figure, and later schedules NOT sourced (Rule 3)",
+    "geometry_source": "OpenHistoricalMap (CC0) railway ways named for the road (\"Ogden Logan and Idaho\", \"Canyon Line\" operator \"Ogden Rapid Transit\", \"Ogden & Hot Springs\", \"Ogden and Northwestern (to Ogden Rapid Transit)\", \"Ogden Electric Railway\"; source tag utahrails.net), routed with opstrace.py (own OHM ways 1x, untagged rail 1.25x, any other named operator 12x) and cut at stations by projection; OSM street centrelines (named highways) for street running. OHM dates were NOT used. OSM has no old_railway_operator tag for any of these lines (probed); the only OSM trace of the road is the Logan 'Boulevard Trail' footway tagged old_railway_operator=Ogden Logan and Idaho.",
+    "geometry_quality": "Drawn length 12.59 mi. Built from: Hot Springs - south end of the OHM cutoff way (1.53 mi); OHM \"Ogden Logan and Idaho\" way 198740367 (11.06 mi). STRAIGHT-LINE LEGS: Hot Springs - south end of the OHM cutoff way, 1.53 mi. Documented 12 3/4 mi (Roosevelt Standard 1916); drawn 12.59 mi - a close fit, which also confirms that OHM way 198740367 (which OHM dates 1907) is the 1916 cutoff and not the 1910 line through Willard. The OHM way stops 1.53 mi short of Hot Springs; that gap is a straight line. Hot Springs is placed at the west end of OHM's 'Ogden & Hot Springs' way (consistent with the documented 6.9-7 mi from Five Points); the resort site itself is NOT pinned by a source. The 1948 sale of the Hot Springs - Collinston right-of-way to the State Road Commission is context only. The 1916 start falls in late September; through trains Jan - Sep 1916 presumably still used the old line (UNRESOLVED in the report), which this layer ends in 1915 - so 1916 is drawn on the cutoff for the whole year.",
+    "segments": [
+     {
+      "start": 1916,
+      "end": 1918,
+      "headway_min": 70,
+      "note": "The 'limited' cutoff, Hot Springs - Brigham City (UIC station at 5th West), in a straight line through the fields west of the old county road, within two blocks of the Great Salt Lake shore at one point; brick station at Willard; Bushnell (later the Army hospital). Completed about 20 Sep 1916 (Roosevelt Standard, 20 Sep 1916), replacing the street/county-road line through Willard. ~$300,000. 12 3/4 mi documented. Headway is an ESTIMATE derived from the Oct 1915 count of 16 trains each way Ogden - Preston plus 2 Ogden - Brigham (Ogden Rails / Swett, via the research report); NOT a timetable headway. Operated by the Ogden, Logan & Idaho Railway (incorporated 17 Oct 1914 from Ogden Rapid Transit and Logan Rapid Transit) until it was renamed Utah Idaho Central on 1 Jan 1918 - the same company, so one feature and one colour (the 1926 and 1939 successor corporations of the same name are not splits either).",
+      "sources": [
+       "Segment-level: research report block [3] (not re-checked at tracing) - Roosevelt Standard 20 Sep 1916 via the utahrails.net timeline; Swett ride description.",
+       "https://utahrails.net/utahrails/utah-idaho-central.php",
+       "https://utahrails.net/utahrails/swett-utah-idaho-central.php",
+       "research/branches/utah_idaho_central_railroad.txt in the companion site repo (2026-12-02)"
+      ]
+     },
+     {
+      "start": 1919,
+      "end": 1946,
+      "headway_min": 150,
+      "note": "Utah Idaho Central. Headway is an ESTIMATE: 1919 had 6 daily Preston - Ogden trains (Hilton & Due pp.116-117 via Ogden Rails); the dates of later reductions are NOT sourced - stub runs Logan - Preston and Logan - Mendon and two Logan - Mendon school trains were dropped during 1942-46, and by 1946 the through service was nearer one train every 6-12 h (report estimate). Rail passengers 163,203 (1941), 188,113 (1942), 234,619 (1943), 233,767 (1944), 238,702 (1945), 115,322 (10 months 1946) - ICC FD 15549 questionnaire. The break at 1919 marks the dated count, not a known change of timetable.",
+      "sources": [
+       "Segment-level: research report block [1] (not re-checked at tracing) - passenger service every year to 1946 rests on the ICC FD 15549 questionnaire ridership 1941-46 and the 1936 ICC / 1938 Supreme Court record; 1919 train count Hilton & Due via Ogden Rails. Headway is an ESTIMATE, NOT sourced as a headway.",
+       "https://utahrails.net/ogden/ogden-electric-uic.php",
+       "https://utahrails.net/pdf/Utah-Idaho-Central-abandonment_ICC-Return-to-Questionnaire_Jan-31-1947.pdf",
+       "https://utahrails.net/utahrails/utah-idaho-central.php",
+       "research/branches/utah_idaho_central_railroad.txt in the companion site repo (2026-12-02)"
+      ]
+     },
+     {
+      "start": 1947,
+      "end": 1947,
+      "headway_min": 720,
+      "note": "Jan - 15 Feb 1947: two round trips until trains 2/3 were dropped on 5 Jan 1947 (Salt Lake Tribune), then one round trip (No.1/No.4, the mail train) to the end. Last passenger train Sat 15 Feb 1947; operations suspended by court order at 12:01 a.m. 16 Feb 1947. Freight ran only to 28 Feb 1947 and is not drawn (Rule 1).",
+      "sources": [
+       "Segment-level: research report block [1] (not re-checked at tracing) - last passenger train 15 Feb 1947, utahrails.net timeline and Ogden Rails citing the Salt Lake Tribune of 16 Feb 1947; ICC FD 15549 questionnaire (31 Jan 1947) 'one passenger schedule daily each way between Ogden, Utah, and Preston, Idaho'.",
+       "https://utahrails.net/utahrails/utah-idaho-central.php",
+       "https://utahrails.net/ogden/ogden-electric-uic.php",
+       "https://utahrails.net/pdf/Utah-Idaho-Central-abandonment_ICC-Return-to-Questionnaire_Jan-31-1947.pdf",
+       "research/branches/utah_idaho_central_railroad.txt in the companion site repo (2026-12-02)"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -112.029412,
+      41.336888
+     ],
+     [
+      -112.041457,
+      41.357166
+     ],
+     [
+      -112.042222,
+      41.359506
+     ],
+     [
+      -112.042372,
+      41.360754
+     ],
+     [
+      -112.040505,
+      41.3908
+     ],
+     [
+      -112.040591,
+      41.397174
+     ],
+     [
+      -112.040956,
+      41.402486
+     ],
+     [
+      -112.040742,
+      41.417597
+     ],
+     [
+      -112.040806,
+      41.41882
+     ],
+     [
+      -112.043317,
+      41.426479
+     ],
+     [
+      -112.043789,
+      41.428699
+     ],
+     [
+      -112.044711,
+      41.453165
+     ],
+     [
+      -112.04454,
+      41.457459
+     ],
+     [
+      -112.039561,
+      41.473362
+     ],
+     [
+      -112.038853,
+      41.475211
+     ],
+     [
+      -112.037869,
+      41.476782
+     ],
+     [
+      -112.036659,
+      41.478354
+     ],
+     [
+      -112.028768,
+      41.486528
+     ],
+     [
+      -112.025721,
+      41.489486
+     ],
+     [
+      -112.024238,
+      41.491335
+     ],
+     [
+      -112.02409,
+      41.491929
+     ],
+     [
+      -112.023577,
+      41.512886
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Utah Idaho Central Railroad",
+    "line": "Utah Idaho Central: Ogden – Preston",
+    "id": "uic-brigham-city-wellsville",
+    "color": "#48C58A",
+    "mode": "interurban",
+    "avg_speed_kmh": 30,
+    "speed_source": "estimate: ~30 km/h from the Oct 1915 schedule of about 5 h for 94.6 mi Ogden - Preston (research report block [1]); not a measured figure, and later schedules NOT sourced (Rule 3)",
+    "geometry_source": "OpenHistoricalMap (CC0) railway ways named for the road (\"Ogden Logan and Idaho\", \"Canyon Line\" operator \"Ogden Rapid Transit\", \"Ogden & Hot Springs\", \"Ogden and Northwestern (to Ogden Rapid Transit)\", \"Ogden Electric Railway\"; source tag utahrails.net), routed with opstrace.py (own OHM ways 1x, untagged rail 1.25x, any other named operator 12x) and cut at stations by projection; OSM street centrelines (named highways) for street running. OHM dates were NOT used. OSM has no old_railway_operator tag for any of these lines (probed); the only OSM trace of the road is the Logan 'Boulevard Trail' footway tagged old_railway_operator=Ogden Logan and Idaho.",
+    "geometry_quality": "Drawn length 35.09 mi. Built from: OHM \"Ogden Logan and Idaho\" way 198550449 (35.09 mi). No straight-line legs. Documented: the projected OL&I 'Logan Extension' Brigham - Logan was 44 mi (ERJ 1914); Swett puts Wellsville 11.5 mi from Logan. Drawn Brigham - Logan 46.60 mi, and Wellsville - Logan 11.51 mi (this layer's Wellsville and Providence features), matching Swett. Runs on OHM's own OL&I way the whole way - never on the Utah and Northern layer's geometry or the UP Cache Valley line, which run close by. The Wellsville cut is the point nearest Nominatim's Wellsville town centre (60 m off the line).",
+    "segments": [
+     {
+      "start": 1915,
+      "end": 1918,
+      "headway_min": 70,
+      "note": "Brigham City - Dewey (substation; UP interchange) - Collinston - over Collinston Divide (Summit) - Beaver Dam - Mendon - Wellsville, largely on the abandoned 1873 grade of the narrow-gauge Utah Northern over the divide; ~19 mi of 2% grade. Construction began 10 Apr 1915 (ERJ); first through Ogden - Preston train 14 Oct 1915, formal opening 27 Oct 1915. 1919: a daily Ogden - Dewey stub train. Headway is an ESTIMATE derived from the Oct 1915 count of 16 trains each way Ogden - Preston plus 2 Ogden - Brigham (Ogden Rails / Swett, via the research report); NOT a timetable headway. Operated by the Ogden, Logan & Idaho Railway (incorporated 17 Oct 1914 from Ogden Rapid Transit and Logan Rapid Transit) until it was renamed Utah Idaho Central on 1 Jan 1918 - the same company, so one feature and one colour (the 1926 and 1939 successor corporations of the same name are not splits either).",
+      "sources": [
+       "Segment-level: research report block [4] (not re-checked at tracing) - ERJ 45:17 and 46:18/46:22 via the utahrails.net timeline; Swett.",
+       "https://utahrails.net/utahrails/utah-idaho-central.php",
+       "https://utahrails.net/ogden/ogden-electric-uic.php",
+       "https://utahrails.net/utahrails/swett-utah-idaho-central.php",
+       "research/branches/utah_idaho_central_railroad.txt in the companion site repo (2026-12-02)"
+      ]
+     },
+     {
+      "start": 1919,
+      "end": 1946,
+      "headway_min": 150,
+      "note": "Utah Idaho Central. Headway is an ESTIMATE: 1919 had 6 daily Preston - Ogden trains (Hilton & Due pp.116-117 via Ogden Rails); the dates of later reductions are NOT sourced - stub runs Logan - Preston and Logan - Mendon and two Logan - Mendon school trains were dropped during 1942-46, and by 1946 the through service was nearer one train every 6-12 h (report estimate). Rail passengers 163,203 (1941), 188,113 (1942), 234,619 (1943), 233,767 (1944), 238,702 (1945), 115,322 (10 months 1946) - ICC FD 15549 questionnaire. The break at 1919 marks the dated count, not a known change of timetable.",
+      "sources": [
+       "Segment-level: research report block [1] (not re-checked at tracing) - passenger service every year to 1946 rests on the ICC FD 15549 questionnaire ridership 1941-46 and the 1936 ICC / 1938 Supreme Court record; 1919 train count Hilton & Due via Ogden Rails. Headway is an ESTIMATE, NOT sourced as a headway.",
+       "https://utahrails.net/ogden/ogden-electric-uic.php",
+       "https://utahrails.net/pdf/Utah-Idaho-Central-abandonment_ICC-Return-to-Questionnaire_Jan-31-1947.pdf",
+       "https://utahrails.net/utahrails/utah-idaho-central.php",
+       "research/branches/utah_idaho_central_railroad.txt in the companion site repo (2026-12-02)"
+      ]
+     },
+     {
+      "start": 1947,
+      "end": 1947,
+      "headway_min": 720,
+      "note": "Jan - 15 Feb 1947: two round trips until trains 2/3 were dropped on 5 Jan 1947 (Salt Lake Tribune), then one round trip (No.1/No.4, the mail train) to the end. Last passenger train Sat 15 Feb 1947; operations suspended by court order at 12:01 a.m. 16 Feb 1947. Freight ran only to 28 Feb 1947 and is not drawn (Rule 1).",
+      "sources": [
+       "Segment-level: research report block [1] (not re-checked at tracing) - last passenger train 15 Feb 1947, utahrails.net timeline and Ogden Rails citing the Salt Lake Tribune of 16 Feb 1947; ICC FD 15549 questionnaire (31 Jan 1947) 'one passenger schedule daily each way between Ogden, Utah, and Preston, Idaho'.",
+       "https://utahrails.net/utahrails/utah-idaho-central.php",
+       "https://utahrails.net/ogden/ogden-electric-uic.php",
+       "https://utahrails.net/pdf/Utah-Idaho-Central-abandonment_ICC-Return-to-Questionnaire_Jan-31-1947.pdf",
+       "research/branches/utah_idaho_central_railroad.txt in the companion site repo (2026-12-02)"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -112.023577,
+      41.512886
+     ],
+     [
+      -112.023404,
+      41.52458
+     ],
+     [
+      -112.022822,
+      41.526404
+     ],
+     [
+      -112.022457,
+      41.552364
+     ],
+     [
+      -112.022672,
+      41.55397
+     ],
+     [
+      -112.023594,
+      41.555575
+     ],
+     [
+      -112.051959,
+      41.593485
+     ],
+     [
+      -112.061443,
+      41.601396
+     ],
+     [
+      -112.066185,
+      41.605119
+     ],
+     [
+      -112.067608,
+      41.606586
+     ],
+     [
+      -112.069237,
+      41.608816
+     ],
+     [
+      -112.072692,
+      41.614578
+     ],
+     [
+      -112.07457,
+      41.618011
+     ],
+     [
+      -112.082144,
+      41.633674
+     ],
+     [
+      -112.083646,
+      41.636352
+     ],
+     [
+      -112.084462,
+      41.638148
+     ],
+     [
+      -112.08463,
+      41.638954
+     ],
+     [
+      -112.084755,
+      41.642056
+     ],
+     [
+      -112.084945,
+      41.655581
+     ],
+     [
+      -112.085147,
+      41.656558
+     ],
+     [
+      -112.087788,
+      41.661622
+     ],
+     [
+      -112.088298,
+      41.663865
+     ],
+     [
+      -112.088806,
+      41.667659
+     ],
+     [
+      -112.089726,
+      41.670523
+     ],
+     [
+      -112.09023,
+      41.709827
+     ],
+     [
+      -112.090388,
+      41.710512
+     ],
+     [
+      -112.090941,
+      41.711631
+     ],
+     [
+      -112.092797,
+      41.71368
+     ],
+     [
+      -112.097487,
+      41.723445
+     ],
+     [
+      -112.097773,
+      41.724336
+     ],
+     [
+      -112.098753,
+      41.731657
+     ],
+     [
+      -112.099712,
+      41.736106
+     ],
+     [
+      -112.099935,
+      41.737555
+     ],
+     [
+      -112.100026,
+      41.739751
+     ],
+     [
+      -112.099518,
+      41.74212
+     ],
+     [
+      -112.097994,
+      41.744582
+     ],
+     [
+      -112.097639,
+      41.745518
+     ],
+     [
+      -112.09803,
+      41.747324
+     ],
+     [
+      -112.097907,
+      41.748011
+     ],
+     [
+      -112.097479,
+      41.748819
+     ],
+     [
+      -112.097186,
+      41.749175
+     ],
+     [
+      -112.096859,
+      41.749326
+     ],
+     [
+      -112.093543,
+      41.7503
+     ],
+     [
+      -112.092742,
+      41.750674
+     ],
+     [
+      -112.091815,
+      41.751483
+     ],
+     [
+      -112.091432,
+      41.752253
+     ],
+     [
+      -112.090001,
+      41.760613
+     ],
+     [
+      -112.089953,
+      41.761294
+     ],
+     [
+      -112.090453,
+      41.763733
+     ],
+     [
+      -112.090381,
+      41.768041
+     ],
+     [
+      -112.089545,
+      41.772074
+     ],
+     [
+      -112.086133,
+      41.77729
+     ],
+     [
+      -112.085189,
+      41.778443
+     ],
+     [
+      -112.084328,
+      41.779199
+     ],
+     [
+      -112.083193,
+      41.779659
+     ],
+     [
+      -112.078966,
+      41.780459
+     ],
+     [
+      -112.077678,
+      41.780971
+     ],
+     [
+      -112.074031,
+      41.782987
+     ],
+     [
+      -112.068323,
+      41.787163
+     ],
+     [
+      -112.066692,
+      41.788219
+     ],
+     [
+      -112.064611,
+      41.789323
+     ],
+     [
+      -112.059139,
+      41.791595
+     ],
+     [
+      -112.055212,
+      41.793626
+     ],
+     [
+      -112.052938,
+      41.795114
+     ],
+     [
+      -112.051436,
+      41.79553
+     ],
+     [
+      -112.050425,
+      41.795434
+     ],
+     [
+      -112.049881,
+      41.795231
+     ],
+     [
+      -112.048631,
+      41.794341
+     ],
+     [
+      -112.048026,
+      41.794154
+     ],
+     [
+      -112.044054,
+      41.794154
+     ],
+     [
+      -112.042638,
+      41.793786
+     ],
+     [
+      -112.041994,
+      41.793434
+     ],
+     [
+      -112.040471,
+      41.791435
+     ],
+     [
+      -112.038568,
+      41.790257
+     ],
+     [
+      -112.038133,
+      41.789803
+     ],
+     [
+      -112.037703,
+      41.788331
+     ],
+     [
+      -112.037455,
+      41.787974
+     ],
+     [
+      -112.03667,
+      41.787532
+     ],
+     [
+      -112.033325,
+      41.786987
+     ],
+     [
+      -112.032295,
+      41.786651
+     ],
+     [
+      -112.03181,
+      41.786344
+     ],
+     [
+      -112.031137,
+      41.785019
+     ],
+     [
+      -112.026347,
+      41.780133
+     ],
+     [
+      -112.023855,
+      41.776551
+     ],
+     [
+      -112.022093,
+      41.771913
+     ],
+     [
+      -112.021851,
+      41.770122
+     ],
+     [
+      -112.021201,
+      41.768873
+     ],
+     [
+      -112.020208,
+      41.768177
+     ],
+     [
+      -112.019329,
+      41.767901
+     ],
+     [
+      -112.018594,
+      41.767978
+     ],
+     [
+      -112.017212,
+      41.768467
+     ],
+     [
+      -112.01626,
+      41.768565
+     ],
+     [
+      -112.015438,
+      41.768509
+     ],
+     [
+      -112.01484,
+      41.768314
+     ],
+     [
+      -112.014317,
+      41.767896
+     ],
+     [
+      -112.012206,
+      41.764636
+     ],
+     [
+      -112.011646,
+      41.763465
+     ],
+     [
+      -112.011421,
+      41.762602
+     ],
+     [
+      -112.010954,
+      41.758073
+     ],
+     [
+      -112.010723,
+      41.757376
+     ],
+     [
+      -112.009292,
+      41.754924
+     ],
+     [
+      -112.00266,
+      41.744761
+     ],
+     [
+      -111.992424,
+      41.735119
+     ],
+     [
+      -111.986029,
+      41.730027
+     ],
+     [
+      -111.979111,
+      41.725203
+     ],
+     [
+      -111.97511,
+      41.722707
+     ],
+     [
+      -111.97463,
+      41.722037
+     ],
+     [
+      -111.974342,
+      41.720648
+     ],
+     [
+      -111.974454,
+      41.719881
+     ],
+     [
+      -111.974697,
+      41.719309
+     ],
+     [
+      -111.975958,
+      41.718066
+     ],
+     [
+      -111.976116,
+      41.717678
+     ],
+     [
+      -111.976812,
+      41.701221
+     ],
+     [
+      -111.976691,
+      41.700712
+     ],
+     [
+      -111.949645,
+      41.665633
+     ],
+     [
+      -111.942591,
+      41.655044
+     ],
+     [
+      -111.939296,
+      41.652507
+     ],
+     [
+      -111.934438,
+      41.649175
+     ],
+     [
+      -111.934173,
+      41.648839
+     ],
+     [
+      -111.934303,
+      41.639919
+     ],
+     [
+      -111.934152,
+      41.639535
+     ],
+     [
+      -111.933807,
+      41.639215
+     ],
+     [
+      -111.933394,
+      41.638978
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Utah Idaho Central Railroad",
+    "line": "Utah Idaho Central: Ogden – Preston",
+    "id": "uic-wellsville-providence",
+    "color": "#48C58A",
+    "mode": "interurban",
+    "avg_speed_kmh": 30,
+    "speed_source": "estimate: ~30 km/h from the Oct 1915 schedule of about 5 h for 94.6 mi Ogden - Preston (research report block [1]); not a measured figure, and later schedules NOT sourced (Rule 3)",
+    "geometry_source": "OpenHistoricalMap (CC0) railway ways named for the road (\"Ogden Logan and Idaho\", \"Canyon Line\" operator \"Ogden Rapid Transit\", \"Ogden & Hot Springs\", \"Ogden and Northwestern (to Ogden Rapid Transit)\", \"Ogden Electric Railway\"; source tag utahrails.net), routed with opstrace.py (own OHM ways 1x, untagged rail 1.25x, any other named operator 12x) and cut at stations by projection; OSM street centrelines (named highways) for street running. OHM dates were NOT used. OSM has no old_railway_operator tag for any of these lines (probed); the only OSM trace of the road is the Logan 'Boulevard Trail' footway tagged old_railway_operator=Ogden Logan and Idaho.",
+    "geometry_quality": "Drawn length 9.52 mi. Built from: OHM \"Ogden Logan and Idaho\" way 198550449 (9.52 mi). No straight-line legs. Swett gives Wellsville 11.5 mi and Providence 1.5 mi from Logan (10 mi between); drawn 9.52 mi. The Providence cut is the point on the line nearest Nominatim's Providence town centre, 447 m east of the line - the station site is NOT pinned by a source.",
+    "segments": [
+     {
+      "start": 1915,
+      "end": 1918,
+      "headway_min": 70,
+      "note": "Wellsville - Hyrum (UP interchange; on a fill from Wellsville) - Millville - Providence. Swett: rails extended Providence - Wellsville 'in late 1914 and in 1915', and 500-class cars entered Providence - Preston service 'probably March, 1915' (his own 'probably'); no dated first train before the 14 Oct 1915 through train, so 1915 is the drawn start. 1919: a Sat-Mon Preston - Wellsville train. Headway is an ESTIMATE derived from the Oct 1915 count of 16 trains each way Ogden - Preston plus 2 Ogden - Brigham (Ogden Rails / Swett, via the research report); NOT a timetable headway. Operated by the Ogden, Logan & Idaho Railway (incorporated 17 Oct 1914 from Ogden Rapid Transit and Logan Rapid Transit) until it was renamed Utah Idaho Central on 1 Jan 1918 - the same company, so one feature and one colour (the 1926 and 1939 successor corporations of the same name are not splits either).",
+      "sources": [
+       "Segment-level: research report block [5] (not re-checked at tracing) - Swett; utahrails.net timeline. The month of first service in 1915 is NOT sourced.",
+       "https://utahrails.net/utahrails/utah-idaho-central.php",
+       "https://utahrails.net/utahrails/swett-utah-idaho-central.php",
+       "https://utahrails.net/utahrails/logan-rapid-transit.php",
+       "research/branches/utah_idaho_central_railroad.txt in the companion site repo (2026-12-02)"
+      ]
+     },
+     {
+      "start": 1919,
+      "end": 1946,
+      "headway_min": 150,
+      "note": "Utah Idaho Central. Headway is an ESTIMATE: 1919 had 6 daily Preston - Ogden trains (Hilton & Due pp.116-117 via Ogden Rails); the dates of later reductions are NOT sourced - stub runs Logan - Preston and Logan - Mendon and two Logan - Mendon school trains were dropped during 1942-46, and by 1946 the through service was nearer one train every 6-12 h (report estimate). Rail passengers 163,203 (1941), 188,113 (1942), 234,619 (1943), 233,767 (1944), 238,702 (1945), 115,322 (10 months 1946) - ICC FD 15549 questionnaire. The break at 1919 marks the dated count, not a known change of timetable.",
+      "sources": [
+       "Segment-level: research report block [1] (not re-checked at tracing) - passenger service every year to 1946 rests on the ICC FD 15549 questionnaire ridership 1941-46 and the 1936 ICC / 1938 Supreme Court record; 1919 train count Hilton & Due via Ogden Rails. Headway is an ESTIMATE, NOT sourced as a headway.",
+       "https://utahrails.net/ogden/ogden-electric-uic.php",
+       "https://utahrails.net/pdf/Utah-Idaho-Central-abandonment_ICC-Return-to-Questionnaire_Jan-31-1947.pdf",
+       "https://utahrails.net/utahrails/utah-idaho-central.php",
+       "research/branches/utah_idaho_central_railroad.txt in the companion site repo (2026-12-02)"
+      ]
+     },
+     {
+      "start": 1947,
+      "end": 1947,
+      "headway_min": 720,
+      "note": "Jan - 15 Feb 1947: two round trips until trains 2/3 were dropped on 5 Jan 1947 (Salt Lake Tribune), then one round trip (No.1/No.4, the mail train) to the end. Last passenger train Sat 15 Feb 1947; operations suspended by court order at 12:01 a.m. 16 Feb 1947. Freight ran only to 28 Feb 1947 and is not drawn (Rule 1).",
+      "sources": [
+       "Segment-level: research report block [1] (not re-checked at tracing) - last passenger train 15 Feb 1947, utahrails.net timeline and Ogden Rails citing the Salt Lake Tribune of 16 Feb 1947; ICC FD 15549 questionnaire (31 Jan 1947) 'one passenger schedule daily each way between Ogden, Utah, and Preston, Idaho'.",
+       "https://utahrails.net/utahrails/utah-idaho-central.php",
+       "https://utahrails.net/ogden/ogden-electric-uic.php",
+       "https://utahrails.net/pdf/Utah-Idaho-Central-abandonment_ICC-Return-to-Questionnaire_Jan-31-1947.pdf",
+       "research/branches/utah_idaho_central_railroad.txt in the companion site repo (2026-12-02)"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -111.933394,
+      41.638978
+     ],
+     [
+      -111.933193,
+      41.638863
+     ],
+     [
+      -111.932415,
+      41.638673
+     ],
+     [
+      -111.9059,
+      41.638336
+     ],
+     [
+      -111.896835,
+      41.639092
+     ],
+     [
+      -111.883209,
+      41.640711
+     ],
+     [
+      -111.879117,
+      41.640744
+     ],
+     [
+      -111.877412,
+      41.64067
+     ],
+     [
+      -111.876242,
+      41.640448
+     ],
+     [
+      -111.863137,
+      41.636533
+     ],
+     [
+      -111.861195,
+      41.636267
+     ],
+     [
+      -111.854317,
+      41.636097
+     ],
+     [
+      -111.853898,
+      41.636216
+     ],
+     [
+      -111.841846,
+      41.645878
+     ],
+     [
+      -111.830409,
+      41.65593
+     ],
+     [
+      -111.82983,
+      41.656957
+     ],
+     [
+      -111.826804,
+      41.673836
+     ],
+     [
+      -111.82617,
+      41.689429
+     ],
+     [
+      -111.825386,
+      41.693029
+     ],
+     [
+      -111.823595,
+      41.698527
+     ],
+     [
+      -111.823176,
+      41.700339
+     ],
+     [
+      -111.82301,
+      41.706353
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Utah Idaho Central Railroad",
+    "line": "Utah Idaho Central: Ogden – Preston",
+    "id": "uic-providence-logan",
+    "color": "#48C58A",
+    "mode": "interurban",
+    "avg_speed_kmh": 30,
+    "speed_source": "estimate: ~30 km/h from the Oct 1915 schedule of about 5 h for 94.6 mi Ogden - Preston (research report block [1]); not a measured figure, and later schedules NOT sourced (Rule 3)",
+    "geometry_source": "OpenHistoricalMap (CC0) railway ways named for the road (\"Ogden Logan and Idaho\", \"Canyon Line\" operator \"Ogden Rapid Transit\", \"Ogden & Hot Springs\", \"Ogden and Northwestern (to Ogden Rapid Transit)\", \"Ogden Electric Railway\"; source tag utahrails.net), routed with opstrace.py (own OHM ways 1x, untagged rail 1.25x, any other named operator 12x) and cut at stations by projection; OSM street centrelines (named highways) for street running. OHM dates were NOT used. OSM has no old_railway_operator tag for any of these lines (probed); the only OSM trace of the road is the Logan 'Boulevard Trail' footway tagged old_railway_operator=Ogden Logan and Idaho.",
+    "geometry_quality": "Drawn length 1.99 mi. Built from: OHM \"Ogden Logan and Idaho\" ways 198550449 + 198550448 (South Main St) (1.99 mi). No straight-line legs. Swett gives Providence 1.5 mi from Logan; drawn 1.99 mi to Main & Center, because the Providence cut is taken at the point nearest the town centre and the station site is NOT sourced.",
+    "segments": [
+     {
+      "start": 1914,
+      "end": 1918,
+      "headway_min": 60,
+      "note": "Providence - South Main St - Logan (Main & Center). Logan Rapid Transit's 1913 south line (separate feature); the OL&I took it over at the merger of 17 Oct 1914, so this Utah Idaho Central feature starts in 1914 (Rule 4 split). FY 17 Oct 1914 - 30 Jun 1915 OL&I statistics include it. Headway is an ESTIMATE derived from the Oct 1915 count of 16 trains each way Ogden - Preston plus 2 Ogden - Brigham (Ogden Rails / Swett, via the research report); NOT a timetable headway. Operated by the Ogden, Logan & Idaho Railway (incorporated 17 Oct 1914 from Ogden Rapid Transit and Logan Rapid Transit) until it was renamed Utah Idaho Central on 1 Jan 1918 - the same company, so one feature and one colour (the 1926 and 1939 successor corporations of the same name are not splits either).",
+      "sources": [
+       "Segment-level: research report block [6] (not re-checked at tracing) - Swett (OL&I formation and statistics from 17 Oct 1914); Logan Republican via utahrails.net (1913 opening).",
+       "https://utahrails.net/utahrails/swett-utah-idaho-central.php",
+       "https://utahrails.net/utahrails/logan-rapid-transit.php",
+       "https://exhibits.usu.edu/exhibits/show/uicrailroad/davideccles/lrt",
+       "research/branches/utah_idaho_central_railroad.txt in the companion site repo (2026-12-02)"
+      ]
+     },
+     {
+      "start": 1919,
+      "end": 1946,
+      "headway_min": 150,
+      "note": "Utah Idaho Central. Headway is an ESTIMATE: 1919 had 6 daily Preston - Ogden trains (Hilton & Due pp.116-117 via Ogden Rails); the dates of later reductions are NOT sourced - stub runs Logan - Preston and Logan - Mendon and two Logan - Mendon school trains were dropped during 1942-46, and by 1946 the through service was nearer one train every 6-12 h (report estimate). Rail passengers 163,203 (1941), 188,113 (1942), 234,619 (1943), 233,767 (1944), 238,702 (1945), 115,322 (10 months 1946) - ICC FD 15549 questionnaire. The break at 1919 marks the dated count, not a known change of timetable.",
+      "sources": [
+       "Segment-level: research report block [1] (not re-checked at tracing) - passenger service every year to 1946 rests on the ICC FD 15549 questionnaire ridership 1941-46 and the 1936 ICC / 1938 Supreme Court record; 1919 train count Hilton & Due via Ogden Rails. Headway is an ESTIMATE, NOT sourced as a headway.",
+       "https://utahrails.net/ogden/ogden-electric-uic.php",
+       "https://utahrails.net/pdf/Utah-Idaho-Central-abandonment_ICC-Return-to-Questionnaire_Jan-31-1947.pdf",
+       "https://utahrails.net/utahrails/utah-idaho-central.php",
+       "research/branches/utah_idaho_central_railroad.txt in the companion site repo (2026-12-02)"
+      ]
+     },
+     {
+      "start": 1947,
+      "end": 1947,
+      "headway_min": 720,
+      "note": "Jan - 15 Feb 1947: two round trips until trains 2/3 were dropped on 5 Jan 1947 (Salt Lake Tribune), then one round trip (No.1/No.4, the mail train) to the end. Last passenger train Sat 15 Feb 1947; operations suspended by court order at 12:01 a.m. 16 Feb 1947. Freight ran only to 28 Feb 1947 and is not drawn (Rule 1).",
+      "sources": [
+       "Segment-level: research report block [1] (not re-checked at tracing) - last passenger train 15 Feb 1947, utahrails.net timeline and Ogden Rails citing the Salt Lake Tribune of 16 Feb 1947; ICC FD 15549 questionnaire (31 Jan 1947) 'one passenger schedule daily each way between Ogden, Utah, and Preston, Idaho'.",
+       "https://utahrails.net/utahrails/utah-idaho-central.php",
+       "https://utahrails.net/ogden/ogden-electric-uic.php",
+       "https://utahrails.net/pdf/Utah-Idaho-Central-abandonment_ICC-Return-to-Questionnaire_Jan-31-1947.pdf",
+       "research/branches/utah_idaho_central_railroad.txt in the companion site repo (2026-12-02)"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -111.82301,
+      41.706353
+     ],
+     [
+      -111.822917,
+      41.709752
+     ],
+     [
+      -111.823085,
+      41.710158
+     ],
+     [
+      -111.823787,
+      41.710664
+     ],
+     [
+      -111.827337,
+      41.712522
+     ],
+     [
+      -111.830467,
+      41.714712
+     ],
+     [
+      -111.832919,
+      41.71691
+     ],
+     [
+      -111.834657,
+      41.718925
+     ],
+     [
+      -111.835064,
+      41.719578
+     ],
+     [
+      -111.835236,
+      41.720305
+     ],
+     [
+      -111.83495,
+      41.731379
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Utah Idaho Central Railroad",
+    "line": "Utah Idaho Central: Ogden – Preston",
+    "id": "uic-logan-smithfield-main-street",
+    "color": "#48C58A",
+    "mode": "interurban",
+    "avg_speed_kmh": 30,
+    "speed_source": "estimate: ~30 km/h from the Oct 1915 schedule of about 5 h for 94.6 mi Ogden - Preston (research report block [1]); not a measured figure, and later schedules NOT sourced (Rule 3)",
+    "geometry_source": "OpenHistoricalMap (CC0) railway ways named for the road (\"Ogden Logan and Idaho\", \"Canyon Line\" operator \"Ogden Rapid Transit\", \"Ogden & Hot Springs\", \"Ogden and Northwestern (to Ogden Rapid Transit)\", \"Ogden Electric Railway\"; source tag utahrails.net), routed with opstrace.py (own OHM ways 1x, untagged rail 1.25x, any other named operator 12x) and cut at stations by projection; OSM street centrelines (named highways) for street running. OHM dates were NOT used. OSM has no old_railway_operator tag for any of these lines (probed); the only OSM trace of the road is the Logan 'Boulevard Trail' footway tagged old_railway_operator=Ogden Logan and Idaho.",
+    "geometry_quality": "Drawn length 8.17 mi. Built from: Main Street / US 91, Logan - north of Hyde Park, on OSM vertices (6.17 mi); OHM \"Ogden Logan and Idaho\" way 198740365 (rejoin - Smithfield) (1.91 mi). No straight-line legs. Main Street (US 91) is straight from Logan to Smithfield; the 6.17 mi Logan - rejoin is drawn on OSM's US 91 centreline vertices (street running, 1915 alignment), and the last 1.91 mi on OHM's 1912 way. The rejoin point is where OHM's old line comes back to Main Street at about 2900 North. Logan - Smithfield documented only for the old line (7.4 mi from 6th East & 4th North); drawn 8.17 mi from Main & Center.",
+    "segments": [
+     {
+      "start": 1915,
+      "end": 1918,
+      "headway_min": 70,
+      "note": "Logan (Main & Center) straight north up Main Street, rejoining the 1912 Logan Rapid Transit line just north of Hyde Park, to Smithfield. Swett: the OL&I built this new straight track up Main Street for the 1915 through service; before it the cars left Logan by the city line's jog (Main - 4th North - 6th East), drawn as separate 1912-1914 features. The month the Main Street track opened in 1915 is NOT sourced, so early-1915 running may still have used the jog. Headway is an ESTIMATE derived from the Oct 1915 count of 16 trains each way Ogden - Preston plus 2 Ogden - Brigham (Ogden Rails / Swett, via the research report); NOT a timetable headway. Operated by the Ogden, Logan & Idaho Railway (incorporated 17 Oct 1914 from Ogden Rapid Transit and Logan Rapid Transit) until it was renamed Utah Idaho Central on 1 Jan 1918 - the same company, so one feature and one colour (the 1926 and 1939 successor corporations of the same name are not splits either).",
+      "sources": [
+       "Segment-level: research report block [7] (not re-checked at tracing) - Swett (new Main St track 'rejoining the old line near Hyde Park'). Opening month NOT sourced.",
+       "https://utahrails.net/utahrails/swett-utah-idaho-central.php",
+       "https://utahrails.net/utahrails/logan-rapid-transit.php",
+       "research/branches/utah_idaho_central_railroad.txt in the companion site repo (2026-12-02)"
+      ]
+     },
+     {
+      "start": 1919,
+      "end": 1946,
+      "headway_min": 150,
+      "note": "Utah Idaho Central. Headway is an ESTIMATE: 1919 had 6 daily Preston - Ogden trains (Hilton & Due pp.116-117 via Ogden Rails); the dates of later reductions are NOT sourced - stub runs Logan - Preston and Logan - Mendon and two Logan - Mendon school trains were dropped during 1942-46, and by 1946 the through service was nearer one train every 6-12 h (report estimate). Rail passengers 163,203 (1941), 188,113 (1942), 234,619 (1943), 233,767 (1944), 238,702 (1945), 115,322 (10 months 1946) - ICC FD 15549 questionnaire. The break at 1919 marks the dated count, not a known change of timetable.",
+      "sources": [
+       "Segment-level: research report block [1] (not re-checked at tracing) - passenger service every year to 1946 rests on the ICC FD 15549 questionnaire ridership 1941-46 and the 1936 ICC / 1938 Supreme Court record; 1919 train count Hilton & Due via Ogden Rails. Headway is an ESTIMATE, NOT sourced as a headway.",
+       "https://utahrails.net/ogden/ogden-electric-uic.php",
+       "https://utahrails.net/pdf/Utah-Idaho-Central-abandonment_ICC-Return-to-Questionnaire_Jan-31-1947.pdf",
+       "https://utahrails.net/utahrails/utah-idaho-central.php",
+       "research/branches/utah_idaho_central_railroad.txt in the companion site repo (2026-12-02)"
+      ]
+     },
+     {
+      "start": 1947,
+      "end": 1947,
+      "headway_min": 720,
+      "note": "Jan - 15 Feb 1947: two round trips until trains 2/3 were dropped on 5 Jan 1947 (Salt Lake Tribune), then one round trip (No.1/No.4, the mail train) to the end. Last passenger train Sat 15 Feb 1947; operations suspended by court order at 12:01 a.m. 16 Feb 1947. Freight ran only to 28 Feb 1947 and is not drawn (Rule 1).",
+      "sources": [
+       "Segment-level: research report block [1] (not re-checked at tracing) - last passenger train 15 Feb 1947, utahrails.net timeline and Ogden Rails citing the Salt Lake Tribune of 16 Feb 1947; ICC FD 15549 questionnaire (31 Jan 1947) 'one passenger schedule daily each way between Ogden, Utah, and Preston, Idaho'.",
+       "https://utahrails.net/utahrails/utah-idaho-central.php",
+       "https://utahrails.net/ogden/ogden-electric-uic.php",
+       "https://utahrails.net/pdf/Utah-Idaho-Central-abandonment_ICC-Return-to-Questionnaire_Jan-31-1947.pdf",
+       "research/branches/utah_idaho_central_railroad.txt in the companion site repo (2026-12-02)"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -111.83501,
+      41.73138
+     ],
+     [
+      -111.83455,
+      41.746599
+     ],
+     [
+      -111.834247,
+      41.76485
+     ],
+     [
+      -111.833221,
+      41.812744
+     ],
+     [
+      -111.833132,
+      41.81611
+     ],
+     [
+      -111.833064,
+      41.816268
+     ],
+     [
+      -111.833208,
+      41.816269
+     ],
+     [
+      -111.833051,
+      41.81706
+     ],
+     [
+      -111.833012,
+      41.818901
+     ],
+     [
+      -111.833152,
+      41.818903
+     ],
+     [
+      -111.832999,
+      41.819382
+     ],
+     [
+      -111.833141,
+      41.819594
+     ],
+     [
+      -111.832986,
+      41.820129
+     ],
+     [
+      -111.833128,
+      41.820133
+     ],
+     [
+      -111.833044,
+      41.820299
+     ],
+     [
+      -111.832922,
+      41.821562
+     ],
+     [
+      -111.83238,
+      41.849189
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Utah Idaho Central Railroad",
+    "line": "Utah Idaho Central: Ogden – Preston",
+    "id": "uic-smithfield-preston",
+    "color": "#48C58A",
+    "mode": "interurban",
+    "avg_speed_kmh": 30,
+    "speed_source": "estimate: ~30 km/h from the Oct 1915 schedule of about 5 h for 94.6 mi Ogden - Preston (research report block [1]); not a measured figure, and later schedules NOT sourced (Rule 3)",
+    "geometry_source": "OpenHistoricalMap (CC0) railway ways named for the road (\"Ogden Logan and Idaho\", \"Canyon Line\" operator \"Ogden Rapid Transit\", \"Ogden & Hot Springs\", \"Ogden and Northwestern (to Ogden Rapid Transit)\", \"Ogden Electric Railway\"; source tag utahrails.net), routed with opstrace.py (own OHM ways 1x, untagged rail 1.25x, any other named operator 12x) and cut at stations by projection; OSM street centrelines (named highways) for street running. OHM dates were NOT used. OSM has no old_railway_operator tag for any of these lines (probed); the only OSM trace of the road is the Logan 'Boulevard Trail' footway tagged old_railway_operator=Ogden Logan and Idaho.",
+    "geometry_quality": "Drawn length 17.72 mi. Built from: OHM \"Ogden Logan and Idaho\" way 198550447 (17.72 mi). No straight-line legs. Documented 21 mi (ERJ 1914 projection; Swett 'the 21 miles separating Smithfield and Preston'); drawn 17.72 mi on OHM's own way - 16% short. The 21 mi is a projection, and the line's Preston end in OHM sits about 1 mi south of the Preston town centre; whether the gap is OHM's or the projection's is NOT resolved.",
+    "segments": [
+     {
+      "start": 1915,
+      "end": 1918,
+      "headway_min": 70,
+      "note": "Smithfield - Richmond - Sugarton (Amalgamated sugar plant spur; Quinney Branch junction) - Lewiston - Idaline (state line) - Preston, Idaho. Completed and placed in service 1 May 1915, 'allowing through service between Logan and Preston' (ERJ 45:18). Ogden Rails' claim that Logan Rapid Transit reached Preston in 1912 is contradicted by ERJ, Swett and the LRT 1913 report, and is treated as an error. Headway is an ESTIMATE derived from the Oct 1915 count of 16 trains each way Ogden - Preston plus 2 Ogden - Brigham (Ogden Rails / Swett, via the research report); NOT a timetable headway. Operated by the Ogden, Logan & Idaho Railway (incorporated 17 Oct 1914 from Ogden Rapid Transit and Logan Rapid Transit) until it was renamed Utah Idaho Central on 1 Jan 1918 - the same company, so one feature and one colour (the 1926 and 1939 successor corporations of the same name are not splits either).",
+      "sources": [
+       "Segment-level: research report block [8] (not re-checked at tracing) - ERJ 45:18 (1 May 1915) via the utahrails.net timeline; Swett. Conflict with Ogden Rails (1912) recorded.",
+       "https://utahrails.net/utahrails/utah-idaho-central.php",
+       "https://utahrails.net/utahrails/swett-utah-idaho-central.php",
+       "https://utahrails.net/utahrails/logan-rapid-transit.php",
+       "https://utahrails.net/ogden/ogden-electric-uic.php",
+       "research/branches/utah_idaho_central_railroad.txt in the companion site repo (2026-12-02)"
+      ]
+     },
+     {
+      "start": 1919,
+      "end": 1946,
+      "headway_min": 150,
+      "note": "Utah Idaho Central. Headway is an ESTIMATE: 1919 had 6 daily Preston - Ogden trains (Hilton & Due pp.116-117 via Ogden Rails); the dates of later reductions are NOT sourced - stub runs Logan - Preston and Logan - Mendon and two Logan - Mendon school trains were dropped during 1942-46, and by 1946 the through service was nearer one train every 6-12 h (report estimate). Rail passengers 163,203 (1941), 188,113 (1942), 234,619 (1943), 233,767 (1944), 238,702 (1945), 115,322 (10 months 1946) - ICC FD 15549 questionnaire. The break at 1919 marks the dated count, not a known change of timetable.",
+      "sources": [
+       "Segment-level: research report block [1] (not re-checked at tracing) - passenger service every year to 1946 rests on the ICC FD 15549 questionnaire ridership 1941-46 and the 1936 ICC / 1938 Supreme Court record; 1919 train count Hilton & Due via Ogden Rails. Headway is an ESTIMATE, NOT sourced as a headway.",
+       "https://utahrails.net/ogden/ogden-electric-uic.php",
+       "https://utahrails.net/pdf/Utah-Idaho-Central-abandonment_ICC-Return-to-Questionnaire_Jan-31-1947.pdf",
+       "https://utahrails.net/utahrails/utah-idaho-central.php",
+       "research/branches/utah_idaho_central_railroad.txt in the companion site repo (2026-12-02)"
+      ]
+     },
+     {
+      "start": 1947,
+      "end": 1947,
+      "headway_min": 720,
+      "note": "Jan - 15 Feb 1947: two round trips until trains 2/3 were dropped on 5 Jan 1947 (Salt Lake Tribune), then one round trip (No.1/No.4, the mail train) to the end. Last passenger train Sat 15 Feb 1947; operations suspended by court order at 12:01 a.m. 16 Feb 1947. Freight ran only to 28 Feb 1947 and is not drawn (Rule 1).",
+      "sources": [
+       "Segment-level: research report block [1] (not re-checked at tracing) - last passenger train 15 Feb 1947, utahrails.net timeline and Ogden Rails citing the Salt Lake Tribune of 16 Feb 1947; ICC FD 15549 questionnaire (31 Jan 1947) 'one passenger schedule daily each way between Ogden, Utah, and Preston, Idaho'.",
+       "https://utahrails.net/utahrails/utah-idaho-central.php",
+       "https://utahrails.net/ogden/ogden-electric-uic.php",
+       "https://utahrails.net/pdf/Utah-Idaho-Central-abandonment_ICC-Return-to-Questionnaire_Jan-31-1947.pdf",
+       "research/branches/utah_idaho_central_railroad.txt in the companion site repo (2026-12-02)"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -111.83238,
+      41.849189
+     ],
+     [
+      -111.832138,
+      41.852918
+     ],
+     [
+      -111.831484,
+      41.857162
+     ],
+     [
+      -111.830214,
+      41.862435
+     ],
+     [
+      -111.827598,
+      41.874857
+     ],
+     [
+      -111.81991,
+      41.897532
+     ],
+     [
+      -111.815146,
+      41.91066
+     ],
+     [
+      -111.814717,
+      41.912273
+     ],
+     [
+      -111.814524,
+      41.914061
+     ],
+     [
+      -111.814266,
+      41.923497
+     ],
+     [
+      -111.813945,
+      41.924072
+     ],
+     [
+      -111.812442,
+      41.92519
+     ],
+     [
+      -111.811606,
+      41.926004
+     ],
+     [
+      -111.811498,
+      41.93954
+     ],
+     [
+      -111.812013,
+      41.942573
+     ],
+     [
+      -111.812936,
+      41.946372
+     ],
+     [
+      -111.813258,
+      41.948606
+     ],
+     [
+      -111.813,
+      41.951351
+     ],
+     [
+      -111.812847,
+      41.957694
+     ],
+     [
+      -111.813173,
+      41.958441
+     ],
+     [
+      -111.814008,
+      41.958989
+     ],
+     [
+      -111.821989,
+      41.960518
+     ],
+     [
+      -111.827723,
+      41.96225
+     ],
+     [
+      -111.831843,
+      41.963813
+     ],
+     [
+      -111.833045,
+      41.964436
+     ],
+     [
+      -111.84298,
+      41.970706
+     ],
+     [
+      -111.856734,
+      41.979144
+     ],
+     [
+      -111.858064,
+      41.980293
+     ],
+     [
+      -111.866454,
+      41.993419
+     ],
+     [
+      -111.867034,
+      41.995764
+     ],
+     [
+      -111.867076,
+      41.997039
+     ],
+     [
+      -111.866819,
+      42.013128
+     ],
+     [
+      -111.867012,
+      42.060859
+     ],
+     [
+      -111.866798,
+      42.074494
+     ],
+     [
+      -111.866874,
+      42.075425
+     ],
+     [
+      -111.8672,
+      42.07614
+     ],
+     [
+      -111.867964,
+      42.07698
+     ],
+     [
+      -111.873514,
+      42.08133
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Utah Idaho Central Railroad",
+    "line": "Utah Idaho Central: Logan – Smithfield (old 6th East line)",
+    "id": "uic-logan-smithfield-6th-east-1914",
+    "color": "#48C58A",
+    "mode": "interurban",
+    "avg_speed_kmh": 30,
+    "speed_source": "estimate: ~30 km/h from the Oct 1915 schedule of about 5 h for 94.6 mi Ogden - Preston (research report block [1]); not a measured figure, and later schedules NOT sourced (Rule 3)",
+    "geometry_source": "OpenHistoricalMap (CC0) railway ways named for the road (\"Ogden Logan and Idaho\", \"Canyon Line\" operator \"Ogden Rapid Transit\", \"Ogden & Hot Springs\", \"Ogden and Northwestern (to Ogden Rapid Transit)\", \"Ogden Electric Railway\"; source tag utahrails.net), routed with opstrace.py (own OHM ways 1x, untagged rail 1.25x, any other named operator 12x) and cut at stations by projection; OSM street centrelines (named highways) for street running. OHM dates were NOT used. OSM has no old_railway_operator tag for any of these lines (probed); the only OSM trace of the road is the Logan 'Boulevard Trail' footway tagged old_railway_operator=Ogden Logan and Idaho.",
+    "geometry_quality": "Drawn length 7.96 mi. Built from: OHM \"Ogden Logan and Idaho\" ways 198550448 (6th East, 400-800 N) + 198740365 (7.96 mi). No straight-line legs. Drawn on OHM's 'Ogden Logan and Idaho' ways dated 1912 - 600 East from 400 North to 800 North, then the private line north via Hyde Park to Smithfield - i.e. the ORIGINAL Logan Rapid Transit alignment, correct for these years (not the 1915 Main Street track). Documented 7.4 mi 'from 6th East and 4th North to Smithfield' (Swett, LRT line list); drawn 7.96 mi. The Main - 4th North - 6th East jog itself is drawn by the Logan city line features.",
+    "segments": [
+     {
+      "start": 1914,
+      "end": 1914,
+      "headway_min": 60,
+      "note": "The Logan Rapid Transit Smithfield line as run by the Ogden, Logan & Idaho from the merger of 17 Oct 1914 (Rule 4 split from the Logan Rapid Transit feature). From 1915 the OL&I's new straight Main Street track carried the interurban (separate feature); whether this jog route stayed in passenger use after that is not established, so it is drawn for 1914 only. Headway NOT sourced (estimate).",
+      "sources": [
+       "Segment-level: research report block [7] (not re-checked at tracing) - OL&I formation 17 Oct 1914 (Swett); OL&I FY 1914-15 statistics. Headway NOT sourced.",
+       "https://utahrails.net/utahrails/swett-utah-idaho-central.php",
+       "https://utahrails.net/utahrails/logan-rapid-transit.php",
+       "research/branches/utah_idaho_central_railroad.txt in the companion site repo (2026-12-02)"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -111.819509,
+      41.738806
+     ],
+     [
+      -111.819379,
+      41.738866
+     ],
+     [
+      -111.819144,
+      41.745942
+     ],
+     [
+      -111.81738,
+      41.749926
+     ],
+     [
+      -111.814172,
+      41.75496
+     ],
+     [
+      -111.814,
+      41.7556
+     ],
+     [
+      -111.813185,
+      41.778615
+     ],
+     [
+      -111.812953,
+      41.789434
+     ],
+     [
+      -111.813185,
+      41.790075
+     ],
+     [
+      -111.819042,
+      41.798343
+     ],
+     [
+      -111.819305,
+      41.799118
+     ],
+     [
+      -111.819158,
+      41.804138
+     ],
+     [
+      -111.819538,
+      41.805015
+     ],
+     [
+      -111.82439,
+      41.810511
+     ],
+     [
+      -111.832707,
+      41.820849
+     ],
+     [
+      -111.832922,
+      41.821562
+     ],
+     [
+      -111.83238,
+      41.849189
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Logan Rapid Transit Company",
+    "line": "Logan Rapid Transit: Smithfield Branch",
+    "id": "lrt-logan-smithfield-1912",
+    "color": "#CBC76F",
+    "mode": "interurban",
+    "avg_speed_kmh": 25,
+    "speed_source": "estimate, NOT sourced (Rule 3): no LRT schedule found",
+    "geometry_source": "OpenHistoricalMap (CC0) railway ways named for the road (\"Ogden Logan and Idaho\", \"Canyon Line\" operator \"Ogden Rapid Transit\", \"Ogden & Hot Springs\", \"Ogden and Northwestern (to Ogden Rapid Transit)\", \"Ogden Electric Railway\"; source tag utahrails.net), routed with opstrace.py (own OHM ways 1x, untagged rail 1.25x, any other named operator 12x) and cut at stations by projection; OSM street centrelines (named highways) for street running. OHM dates were NOT used. OSM has no old_railway_operator tag for any of these lines (probed); the only OSM trace of the road is the Logan 'Boulevard Trail' footway tagged old_railway_operator=Ogden Logan and Idaho.",
+    "geometry_quality": "Drawn length 7.96 mi. Built from: OHM \"Ogden Logan and Idaho\" ways 198550448 (6th East, 400-800 N) + 198740365 (7.96 mi). No straight-line legs. Drawn on OHM's 'Ogden Logan and Idaho' ways dated 1912 - 600 East from 400 North to 800 North, then the private line north via Hyde Park to Smithfield - i.e. the ORIGINAL Logan Rapid Transit alignment, correct for these years (not the 1915 Main Street track). Documented 7.4 mi 'from 6th East and 4th North to Smithfield' (Swett, LRT line list); drawn 7.96 mi. The Main - 4th North - 6th East jog itself is drawn by the Logan city line features.",
+    "segments": [
+     {
+      "start": 1912,
+      "end": 1914,
+      "headway_min": 60,
+      "note": "Logan (6th East & 4th North) - North Logan (car barn) - Hyde Park - Smithfield. Logan - Hyde Park track completed 17 Sep 1912; October 1912 was the Smithfield Branch's 'first complete month of operation' (LRT 1913 report). Ends 17 Oct 1914 when Logan Rapid Transit merged into the Ogden, Logan & Idaho. Headway NOT sourced (estimate).",
+      "sources": [
+       "Segment-level: research report block [7] (not re-checked at tracing) - Logan Republican 17 Sep 1912 via utahrails.net; LRT 1913 report via Swett. Headway NOT sourced.",
+       "https://utahrails.net/utahrails/logan-rapid-transit.php",
+       "https://utahrails.net/utahrails/swett-utah-idaho-central.php",
+       "https://exhibits.usu.edu/exhibits/show/uicrailroad/davideccles/lrt",
+       "research/branches/utah_idaho_central_railroad.txt in the companion site repo (2026-12-02)"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -111.819509,
+      41.738806
+     ],
+     [
+      -111.819379,
+      41.738866
+     ],
+     [
+      -111.819144,
+      41.745942
+     ],
+     [
+      -111.81738,
+      41.749926
+     ],
+     [
+      -111.814172,
+      41.75496
+     ],
+     [
+      -111.814,
+      41.7556
+     ],
+     [
+      -111.813185,
+      41.778615
+     ],
+     [
+      -111.812953,
+      41.789434
+     ],
+     [
+      -111.813185,
+      41.790075
+     ],
+     [
+      -111.819042,
+      41.798343
+     ],
+     [
+      -111.819305,
+      41.799118
+     ],
+     [
+      -111.819158,
+      41.804138
+     ],
+     [
+      -111.819538,
+      41.805015
+     ],
+     [
+      -111.82439,
+      41.810511
+     ],
+     [
+      -111.832707,
+      41.820849
+     ],
+     [
+      -111.832922,
+      41.821562
+     ],
+     [
+      -111.83238,
+      41.849189
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Logan Rapid Transit Company",
+    "line": "Logan Rapid Transit: Logan – Providence",
+    "id": "lrt-logan-providence-1913",
+    "color": "#CBC76F",
+    "mode": "interurban",
+    "avg_speed_kmh": 25,
+    "speed_source": "estimate, NOT sourced (Rule 3): no LRT schedule found",
+    "geometry_source": "OpenHistoricalMap (CC0) railway ways named for the road (\"Ogden Logan and Idaho\", \"Canyon Line\" operator \"Ogden Rapid Transit\", \"Ogden & Hot Springs\", \"Ogden and Northwestern (to Ogden Rapid Transit)\", \"Ogden Electric Railway\"; source tag utahrails.net), routed with opstrace.py (own OHM ways 1x, untagged rail 1.25x, any other named operator 12x) and cut at stations by projection; OSM street centrelines (named highways) for street running. OHM dates were NOT used. OSM has no old_railway_operator tag for any of these lines (probed); the only OSM trace of the road is the Logan 'Boulevard Trail' footway tagged old_railway_operator=Ogden Logan and Idaho.",
+    "geometry_quality": "Drawn length 1.99 mi. Built from: OHM \"Ogden Logan and Idaho\" ways 198550449 + 198550448 (South Main St) (1.99 mi). No straight-line legs. Same geometry as the Utah Idaho Central Providence - Logan feature (Rule 4 split at Oct 1914).",
+    "segments": [
+     {
+      "start": 1913,
+      "end": 1914,
+      "headway_min": 60,
+      "note": "Logan (Main & Center) - South Main St - Providence, 1.5 mi (Swett). Extension completed 20 May 1913 (Logan Republican); the USU exhibit says complete Smithfield - Logan - Providence operation from 1 Jan 1913 - CONFLICT on the day, both 1913. The LRT secretary's report calls the Smithfield - Providence 'Interurban' a paying line 'from the start'. Ends 17 Oct 1914 at the merger into the Ogden, Logan & Idaho. Headway NOT sourced (estimate).",
+      "sources": [
+       "Segment-level: research report block [6] (not re-checked at tracing) - Logan Republican 20 May 1913 via utahrails.net; USU exhibit (conflicting day, same year). Headway NOT sourced.",
+       "https://utahrails.net/utahrails/logan-rapid-transit.php",
+       "https://exhibits.usu.edu/exhibits/show/uicrailroad/davideccles/lrt",
+       "https://utahrails.net/utahrails/swett-utah-idaho-central.php",
+       "research/branches/utah_idaho_central_railroad.txt in the companion site repo (2026-12-02)"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -111.82301,
+      41.706353
+     ],
+     [
+      -111.822917,
+      41.709752
+     ],
+     [
+      -111.823085,
+      41.710158
+     ],
+     [
+      -111.823787,
+      41.710664
+     ],
+     [
+      -111.827337,
+      41.712522
+     ],
+     [
+      -111.830467,
+      41.714712
+     ],
+     [
+      -111.832919,
+      41.71691
+     ],
+     [
+      -111.834657,
+      41.718925
+     ],
+     [
+      -111.835064,
+      41.719578
+     ],
+     [
+      -111.835236,
+      41.720305
+     ],
+     [
+      -111.83495,
+      41.731379
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Logan Rapid Transit Company",
+    "line": "Logan Rapid Transit: Logan city line",
+    "id": "lrt-logan-city-line",
+    "color": "#CBC76F",
+    "mode": "streetcar",
+    "avg_speed_kmh": 13,
+    "speed_source": "estimate, NOT sourced (Rule 3)",
+    "geometry_source": "OpenHistoricalMap (CC0) railway ways named for the road (\"Ogden Logan and Idaho\", \"Canyon Line\" operator \"Ogden Rapid Transit\", \"Ogden & Hot Springs\", \"Ogden and Northwestern (to Ogden Rapid Transit)\", \"Ogden Electric Railway\"; source tag utahrails.net), routed with opstrace.py (own OHM ways 1x, untagged rail 1.25x, any other named operator 12x) and cut at stations by projection; OSM street centrelines (named highways) for street running. OHM dates were NOT used. OSM has no old_railway_operator tag for any of these lines (probed); the only OSM trace of the road is the Logan 'Boulevard Trail' footway tagged old_railway_operator=Ogden Logan and Idaho.",
+    "geometry_quality": "Drawn length 2.73 mi. Built from: Center St (600 West - Main), Main St, 400 North, 600 East to 900 North - OSM street vertices and OHM way 198550448 (2.73 mi). No straight-line legs. Street running drawn on OSM street vertices and OHM way 198550448: OSL depot corner (Center St & 600 West) - Center St - Main St - 400 North - 600 East - 900 North (Utah Agricultural College). Documented 2.3 mi (Swett line list; 'a little more than two miles', '18 blocks', LRT report); drawn 2.73 mi - about 3 blocks long; which end is over-drawn is NOT resolved (the depot may have stood east of 600 West, or the college stop south of 900 North). The one-block line on 7th East, 4th-5th North, is not drawn (no dates).",
+    "segments": [
+     {
+      "start": 1912,
+      "end": 1914,
+      "headway_min": 20,
+      "note": "Oregon Short Line depot - Center St - Main St - 4th North - 6th East - Utah Agricultural College. [OPEN START] 1912 is the first year the full depot - college route is proven (first rail for the college line laid 15 Jul 1912; 'the Logan Branch comprised the entire operation prior to September 1912'). Cars certainly ran in Logan in 1910 (the LRT 1913 report gives 1910 net earnings) but on streets that are NOT established, so 1910-1911 are withheld - do not move the start earlier without a source for the route. Ends 17 Oct 1914 at the merger. Headway NOT sourced (estimate).",
+      "sources": [
+       "Segment-level: research report block [14] (not re-checked at tracing) - Logan Republican 15 Jul 1912 via utahrails.net; LRT 1913 report via Swett. Start is the earliest CONFIRMED year for this route, not a known start. Headway NOT sourced.",
+       "https://utahrails.net/utahrails/logan-rapid-transit.php",
+       "https://utahrails.net/utahrails/swett-utah-idaho-central.php",
+       "https://exhibits.usu.edu/exhibits/show/uicrailroad/davideccles/lrt",
+       "research/branches/utah_idaho_central_railroad.txt in the companion site repo (2026-12-02)"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -111.84981,
+      41.73163
+     ],
+     [
+      -111.83501,
+      41.73138
+     ],
+     [
+      -111.834877,
+      41.735215
+     ],
+     [
+      -111.834756,
+      41.738867
+     ],
+     [
+      -111.834701,
+      41.739009
+     ],
+     [
+      -111.834575,
+      41.739072
+     ],
+     [
+      -111.826999,
+      41.738939
+     ],
+     [
+      -111.819509,
+      41.738806
+     ],
+     [
+      -111.81932,
+      41.74029
+     ],
+     [
+      -111.81929,
+      41.74113
+     ],
+     [
+      -111.81903,
+      41.74828
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Utah Idaho Central Railroad",
+    "line": "Utah Idaho Central: Logan city line",
+    "id": "uic-logan-city-line",
+    "color": "#48C58A",
+    "mode": "streetcar",
+    "avg_speed_kmh": 13,
+    "speed_source": "estimate, NOT sourced (Rule 3)",
+    "geometry_source": "OpenHistoricalMap (CC0) railway ways named for the road (\"Ogden Logan and Idaho\", \"Canyon Line\" operator \"Ogden Rapid Transit\", \"Ogden & Hot Springs\", \"Ogden and Northwestern (to Ogden Rapid Transit)\", \"Ogden Electric Railway\"; source tag utahrails.net), routed with opstrace.py (own OHM ways 1x, untagged rail 1.25x, any other named operator 12x) and cut at stations by projection; OSM street centrelines (named highways) for street running. OHM dates were NOT used. OSM has no old_railway_operator tag for any of these lines (probed); the only OSM trace of the road is the Logan 'Boulevard Trail' footway tagged old_railway_operator=Ogden Logan and Idaho.",
+    "geometry_quality": "Drawn length 2.73 mi. Built from: Center St (600 West - Main), Main St, 400 North, 600 East to 900 North - OSM street vertices and OHM way 198550448 (2.73 mi). No straight-line legs. Street running drawn on OSM street vertices and OHM way 198550448: OSL depot corner (Center St & 600 West) - Center St - Main St - 400 North - 600 East - 900 North (Utah Agricultural College). Documented 2.3 mi (Swett line list; 'a little more than two miles', '18 blocks', LRT report); drawn 2.73 mi - about 3 blocks long; which end is over-drawn is NOT resolved (the depot may have stood east of 600 West, or the college stop south of 900 North). The one-block line on 7th East, 4th-5th North, is not drawn (no dates).",
+    "segments": [
+     {
+      "start": 1914,
+      "end": 1924,
+      "headway_min": 20,
+      "note": "The Logan city streetcar line under the Ogden, Logan & Idaho (from 17 Oct 1914) and Utah Idaho Central (the same company renamed 1 Jan 1918); converted to 1,500 V. FY 1914-15 'Logan Local' 162,143 passengers (Swett). End: CONFLICT - Swett: 'by 1924 UIC gave up and substituted two gas buses'; PSC case 902 (approved 8 Sep 1926; ERJ 9 Oct 1926) records UIC applying in 1926 to abandon the line 'operated by two cars, #211 and #212'; USU exhibit 'mid-1920s'. Collapsed to the earlier year, 1924; 1925-26 withheld. Headway NOT sourced (estimate).",
+      "sources": [
+       "Segment-level: research report block [14] (not re-checked at tracing) - Swett (1924, FY1914-15 count); PSC case 902 via utahrails.net (1926) - conflict recorded, earlier end drawn. Headway NOT sourced.",
+       "https://utahrails.net/utahrails/swett-utah-idaho-central.php",
+       "https://utahrails.net/utahrails/utah-idaho-central.php",
+       "https://utahrails.net/utahrails/logan-rapid-transit.php",
+       "https://exhibits.usu.edu/exhibits/show/uicrailroad/davideccles/lrt",
+       "research/branches/utah_idaho_central_railroad.txt in the companion site repo (2026-12-02)"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -111.84981,
+      41.73163
+     ],
+     [
+      -111.83501,
+      41.73138
+     ],
+     [
+      -111.834877,
+      41.735215
+     ],
+     [
+      -111.834756,
+      41.738867
+     ],
+     [
+      -111.834701,
+      41.739009
+     ],
+     [
+      -111.834575,
+      41.739072
+     ],
+     [
+      -111.826999,
+      41.738939
+     ],
+     [
+      -111.819509,
+      41.738806
+     ],
+     [
+      -111.81932,
+      41.74029
+     ],
+     [
+      -111.81929,
+      41.74113
+     ],
+     [
+      -111.81903,
+      41.74828
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Ogden Rapid Transit Company",
+    "line": "Ogden Rapid Transit: Ogden Canyon",
+    "id": "ort-ogden-canyon-hermitage",
+    "color": "#2F46A1",
+    "mode": "interurban",
+    "avg_speed_kmh": 20,
+    "speed_source": "estimate, NOT sourced (Rule 3): no canyon-line run time found",
+    "geometry_source": "OpenHistoricalMap (CC0) railway ways named for the road (\"Ogden Logan and Idaho\", \"Canyon Line\" operator \"Ogden Rapid Transit\", \"Ogden & Hot Springs\", \"Ogden and Northwestern (to Ogden Rapid Transit)\", \"Ogden Electric Railway\"; source tag utahrails.net), routed with opstrace.py (own OHM ways 1x, untagged rail 1.25x, any other named operator 12x) and cut at stations by projection; OSM street centrelines (named highways) for street running. OHM dates were NOT used. OSM has no old_railway_operator tag for any of these lines (probed); the only OSM trace of the road is the Logan 'Boulevard Trail' footway tagged old_railway_operator=Ogden Logan and Idaho.",
+    "geometry_quality": "Drawn length 6.70 mi. Built from: 25th St, Wall Ave - Washington Blvd (straight street; two OSM vertices) (0.43 mi); OHM \"Ogden Electric Railway\" way 198746037 (Washington Ave, 25th St - Canyon Rd) (1.18 mi); OHM \"Canyon Line\" ways 198746272 + 198745604 (5.08 mi). No straight-line legs. Union Depot end of 25th St (25th & Wall) east on 25th St and north on Washington Ave are drawn on the OSM street line and OHM's 'Ogden Electric Railway' way; the city routing of canyon cars is NOT sourced beyond 'via Washington Ave / Canyon Road', so the 25th St leg is a plausible street, not a proven one. From Washington & Canyon Road the line is OHM's 'Canyon Line' (operator 'Ogden Rapid Transit') ways 198746272, 198745604, 198746045; OHM's end_date '1835-08' on two of them is a typo for 1935 and no OHM date is used. Documented: Depot - Hermitage 7 mi (ERJ 12 Nov 1910), drawn 6.70 mi; Idlewild - Huntsville 6 mi (ERJ 1914 projection), drawn 5.04 mi; Hermitage = OHM's 1909/1915 way junction, 0.1 km from the OSM 'Hermitage' locality; Idlewild = the point nearest the OSM 'Idlewild Townsite' locality (96 m off). Part of the canyon grade now lies under Pineview Reservoir; OHM draws it, OSM cannot.",
+    "segments": [
+     {
+      "start": 1909,
+      "end": 1914,
+      "headway_min": 20,
+      "note": "Ogden (Union Depot) - Washington Ave - Canyon Road - mouth of Ogden Canyon (Glenwood Park / sanitarium) - The Hermitage. Mouth - Hermitage placed in service summer 1909 (ERJ 12 Nov 1910: 'put in service a year ago last summer'); the Ogden - canyon-mouth branch may date from 1900-1906 (Swett: 'a branch to Glenwood Park was opened', no year; utahrails: 1906) but 1909 is the first firm year (ORT 31 Mar 1909 route list), so earlier years are withheld. Summer 1910 a car every 20 min, winter every 80 min (ERJ 12 Nov 1910 - documented; the summer figure is used). 7,000 riders on 4 Jul 1910. Ends at the Ogden, Logan & Idaho merger of 17 Oct 1914. Interurban (Rule 7): a resort/suburban line out of Ogden with 46-seat 'suburban' cars, called suburban/interurban by Swett and ERJ - a judgement call the report flags.",
+      "sources": [
+       "Segment-level: research report block [9] (not re-checked at tracing) - ERJ 12 Nov 1910 via Swett (opening and 1910 headways); ORT 1909 route list.",
+       "https://utahrails.net/utahrails/swett-utah-idaho-central.php",
+       "https://utahrails.net/utahrails/ogden-rapid-transit.php",
+       "https://utahrails.net/ogden/ogden-electric-street.php",
+       "research/branches/utah_idaho_central_railroad.txt in the companion site repo (2026-12-02)"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -111.97888,
+      41.22076
+     ],
+     [
+      -111.97052,
+      41.2207
+     ],
+     [
+      -111.970682,
+      41.220701
+     ],
+     [
+      -111.970589,
+      41.226992
+     ],
+     [
+      -111.970038,
+      41.237754
+     ],
+     [
+      -111.962324,
+      41.237818
+     ],
+     [
+      -111.946616,
+      41.238408
+     ],
+     [
+      -111.934695,
+      41.238133
+     ],
+     [
+      -111.932674,
+      41.238416
+     ],
+     [
+      -111.93156,
+      41.238311
+     ],
+     [
+      -111.930438,
+      41.237747
+     ],
+     [
+      -111.929699,
+      41.23685
+     ],
+     [
+      -111.928032,
+      41.23578
+     ],
+     [
+      -111.925495,
+      41.23558
+     ],
+     [
+      -111.923601,
+      41.235962
+     ],
+     [
+      -111.922951,
+      41.236868
+     ],
+     [
+      -111.921762,
+      41.237111
+     ],
+     [
+      -111.915978,
+      41.237257
+     ],
+     [
+      -111.914534,
+      41.238235
+     ],
+     [
+      -111.913651,
+      41.238276
+     ],
+     [
+      -111.912584,
+      41.237784
+     ],
+     [
+      -111.910649,
+      41.238399
+     ],
+     [
+      -111.90928,
+      41.23841
+     ],
+     [
+      -111.906737,
+      41.239731
+     ],
+     [
+      -111.901277,
+      41.241007
+     ],
+     [
+      -111.898861,
+      41.241993
+     ],
+     [
+      -111.89378,
+      41.245133
+     ],
+     [
+      -111.890761,
+      41.24729
+     ],
+     [
+      -111.888439,
+      41.248708
+     ],
+     [
+      -111.887121,
+      41.249219
+     ],
+     [
+      -111.884477,
+      41.249739
+     ],
+     [
+      -111.88207,
+      41.251391
+     ],
+     [
+      -111.881249,
+      41.251813
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Ogden Rapid Transit Company",
+    "line": "Ogden Rapid Transit: Ogden Canyon",
+    "id": "ort-ogden-canyon-hermitage-idlewild-1914",
+    "color": "#2F46A1",
+    "mode": "interurban",
+    "avg_speed_kmh": 20,
+    "speed_source": "estimate, NOT sourced (Rule 3): no canyon-line run time found",
+    "geometry_source": "OpenHistoricalMap (CC0) railway ways named for the road (\"Ogden Logan and Idaho\", \"Canyon Line\" operator \"Ogden Rapid Transit\", \"Ogden & Hot Springs\", \"Ogden and Northwestern (to Ogden Rapid Transit)\", \"Ogden Electric Railway\"; source tag utahrails.net), routed with opstrace.py (own OHM ways 1x, untagged rail 1.25x, any other named operator 12x) and cut at stations by projection; OSM street centrelines (named highways) for street running. OHM dates were NOT used. OSM has no old_railway_operator tag for any of these lines (probed); the only OSM trace of the road is the Logan 'Boulevard Trail' footway tagged old_railway_operator=Ogden Logan and Idaho.",
+    "geometry_quality": "Drawn length 1.38 mi. Built from: OHM \"Canyon Line\" way 198746045 (1.38 mi). No straight-line legs. Union Depot end of 25th St (25th & Wall) east on 25th St and north on Washington Ave are drawn on the OSM street line and OHM's 'Ogden Electric Railway' way; the city routing of canyon cars is NOT sourced beyond 'via Washington Ave / Canyon Road', so the 25th St leg is a plausible street, not a proven one. From Washington & Canyon Road the line is OHM's 'Canyon Line' (operator 'Ogden Rapid Transit') ways 198746272, 198745604, 198746045; OHM's end_date '1835-08' on two of them is a typo for 1935 and no OHM date is used. Documented: Depot - Hermitage 7 mi (ERJ 12 Nov 1910), drawn 6.70 mi; Idlewild - Huntsville 6 mi (ERJ 1914 projection), drawn 5.04 mi; Hermitage = OHM's 1909/1915 way junction, 0.1 km from the OSM 'Hermitage' locality; Idlewild = the point nearest the OSM 'Idlewild Townsite' locality (96 m off). Part of the canyon grade now lies under Pineview Reservoir; OHM draws it, OSM cannot.",
+    "segments": [
+     {
+      "start": 1914,
+      "end": 1914,
+      "headway_min": 20,
+      "note": "Extension The Hermitage - Idlewild resort. CONFLICT: Swett says 'added in 1910'; ERJ 44:14 (3 Oct 1914) says the company 'has placed into operation its extension from the Hermitage Hotel to the Idlewild resort', and ERJ in Nov 1910 still described it as planned. Collapsed to 1914. Ogden Rapid Transit ran it only until the merger of 17 Oct 1914. Headway follows the canyon line (estimate).",
+      "sources": [
+       "Segment-level: research report block [9] (not re-checked at tracing) - ERJ 44:14 (3 Oct 1914) via the utahrails.net timeline; Swett (conflicting 1910). Headway NOT sourced for this year.",
+       "https://utahrails.net/utahrails/utah-idaho-central.php",
+       "https://utahrails.net/utahrails/swett-utah-idaho-central.php",
+       "research/branches/utah_idaho_central_railroad.txt in the companion site repo (2026-12-02)"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -111.881249,
+      41.251813
+     ],
+     [
+      -111.880095,
+      41.252407
+     ],
+     [
+      -111.878291,
+      41.252954
+     ],
+     [
+      -111.87544,
+      41.254509
+     ],
+     [
+      -111.874074,
+      41.254753
+     ],
+     [
+      -111.872083,
+      41.254535
+     ],
+     [
+      -111.870325,
+      41.255215
+     ],
+     [
+      -111.869002,
+      41.255392
+     ],
+     [
+      -111.866786,
+      41.254875
+     ],
+     [
+      -111.863832,
+      41.25533
+     ],
+     [
+      -111.86255,
+      41.25534
+     ],
+     [
+      -111.860423,
+      41.254789
+     ],
+     [
+      -111.858698,
+      41.254702
+     ],
+     [
+      -111.856888,
+      41.254782
+     ],
+     [
+      -111.856315,
+      41.254668
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Utah Idaho Central Railroad",
+    "line": "Utah Idaho Central: Ogden Canyon",
+    "id": "uic-ogden-canyon-ogden-idlewild",
+    "color": "#48C58A",
+    "mode": "interurban",
+    "avg_speed_kmh": 20,
+    "speed_source": "estimate, NOT sourced (Rule 3): no canyon-line run time found",
+    "geometry_source": "OpenHistoricalMap (CC0) railway ways named for the road (\"Ogden Logan and Idaho\", \"Canyon Line\" operator \"Ogden Rapid Transit\", \"Ogden & Hot Springs\", \"Ogden and Northwestern (to Ogden Rapid Transit)\", \"Ogden Electric Railway\"; source tag utahrails.net), routed with opstrace.py (own OHM ways 1x, untagged rail 1.25x, any other named operator 12x) and cut at stations by projection; OSM street centrelines (named highways) for street running. OHM dates were NOT used. OSM has no old_railway_operator tag for any of these lines (probed); the only OSM trace of the road is the Logan 'Boulevard Trail' footway tagged old_railway_operator=Ogden Logan and Idaho.",
+    "geometry_quality": "Drawn length 8.08 mi. Built from: 25th St, Wall Ave - Washington Blvd (straight street; two OSM vertices) (0.43 mi); OHM \"Ogden Electric Railway\" way 198746037 (Washington Ave, 25th St - Canyon Rd) (1.18 mi); OHM \"Canyon Line\" ways 198746272 + 198745604 (5.08 mi); OHM \"Canyon Line\" way 198746045 (1.38 mi). No straight-line legs. Union Depot end of 25th St (25th & Wall) east on 25th St and north on Washington Ave are drawn on the OSM street line and OHM's 'Ogden Electric Railway' way; the city routing of canyon cars is NOT sourced beyond 'via Washington Ave / Canyon Road', so the 25th St leg is a plausible street, not a proven one. From Washington & Canyon Road the line is OHM's 'Canyon Line' (operator 'Ogden Rapid Transit') ways 198746272, 198745604, 198746045; OHM's end_date '1835-08' on two of them is a typo for 1935 and no OHM date is used. Documented: Depot - Hermitage 7 mi (ERJ 12 Nov 1910), drawn 6.70 mi; Idlewild - Huntsville 6 mi (ERJ 1914 projection), drawn 5.04 mi; Hermitage = OHM's 1909/1915 way junction, 0.1 km from the OSM 'Hermitage' locality; Idlewild = the point nearest the OSM 'Idlewild Townsite' locality (96 m off). Part of the canyon grade now lies under Pineview Reservoir; OHM draws it, OSM cannot.",
+    "segments": [
+     {
+      "start": 1914,
+      "end": 1919,
+      "headway_min": 60,
+      "note": "Ogden - The Hermitage - Idlewild under the Ogden, Logan & Idaho (from 17 Oct 1914) and Utah Idaho Central (renamed 1 Jan 1918). FY 17 Oct 1914 - 30 Jun 1915 the 'Canyon-Huntsville' line carried 71,886 passengers (OL&I statistics, Swett). Passed to Utah Rapid Transit with the Ogden city lines on 1 Jan 1920 (separate feature). Headway NOT sourced (estimate).",
+      "sources": [
+       "Segment-level: research report block [9] (not re-checked at tracing) - OL&I statistics via Swett; URT takeover 1 Jan 1920 (utahrails.net). Headway NOT sourced.",
+       "https://utahrails.net/utahrails/swett-utah-idaho-central.php",
+       "https://utahrails.net/utahrails/ogden-rapid-transit.php",
+       "https://utahrails.net/ogden/ogden-electric-street.php",
+       "research/branches/utah_idaho_central_railroad.txt in the companion site repo (2026-12-02)"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -111.97888,
+      41.22076
+     ],
+     [
+      -111.97052,
+      41.2207
+     ],
+     [
+      -111.970682,
+      41.220701
+     ],
+     [
+      -111.970589,
+      41.226992
+     ],
+     [
+      -111.970038,
+      41.237754
+     ],
+     [
+      -111.962324,
+      41.237818
+     ],
+     [
+      -111.946616,
+      41.238408
+     ],
+     [
+      -111.934695,
+      41.238133
+     ],
+     [
+      -111.932674,
+      41.238416
+     ],
+     [
+      -111.93156,
+      41.238311
+     ],
+     [
+      -111.930438,
+      41.237747
+     ],
+     [
+      -111.929699,
+      41.23685
+     ],
+     [
+      -111.928032,
+      41.23578
+     ],
+     [
+      -111.925495,
+      41.23558
+     ],
+     [
+      -111.923601,
+      41.235962
+     ],
+     [
+      -111.922951,
+      41.236868
+     ],
+     [
+      -111.921762,
+      41.237111
+     ],
+     [
+      -111.915978,
+      41.237257
+     ],
+     [
+      -111.914534,
+      41.238235
+     ],
+     [
+      -111.913651,
+      41.238276
+     ],
+     [
+      -111.912584,
+      41.237784
+     ],
+     [
+      -111.910649,
+      41.238399
+     ],
+     [
+      -111.90928,
+      41.23841
+     ],
+     [
+      -111.906737,
+      41.239731
+     ],
+     [
+      -111.901277,
+      41.241007
+     ],
+     [
+      -111.898861,
+      41.241993
+     ],
+     [
+      -111.89378,
+      41.245133
+     ],
+     [
+      -111.890761,
+      41.24729
+     ],
+     [
+      -111.888439,
+      41.248708
+     ],
+     [
+      -111.887121,
+      41.249219
+     ],
+     [
+      -111.884477,
+      41.249739
+     ],
+     [
+      -111.88207,
+      41.251391
+     ],
+     [
+      -111.881249,
+      41.251813
+     ],
+     [
+      -111.880095,
+      41.252407
+     ],
+     [
+      -111.878291,
+      41.252954
+     ],
+     [
+      -111.87544,
+      41.254509
+     ],
+     [
+      -111.874074,
+      41.254753
+     ],
+     [
+      -111.872083,
+      41.254535
+     ],
+     [
+      -111.870325,
+      41.255215
+     ],
+     [
+      -111.869002,
+      41.255392
+     ],
+     [
+      -111.866786,
+      41.254875
+     ],
+     [
+      -111.863832,
+      41.25533
+     ],
+     [
+      -111.86255,
+      41.25534
+     ],
+     [
+      -111.860423,
+      41.254789
+     ],
+     [
+      -111.858698,
+      41.254702
+     ],
+     [
+      -111.856888,
+      41.254782
+     ],
+     [
+      -111.856315,
+      41.254668
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Utah Idaho Central Railroad",
+    "line": "Utah Idaho Central: Ogden Canyon",
+    "id": "uic-ogden-canyon-idlewild-huntsville",
+    "color": "#48C58A",
+    "mode": "interurban",
+    "avg_speed_kmh": 20,
+    "speed_source": "estimate, NOT sourced (Rule 3): no canyon-line run time found",
+    "geometry_source": "OpenHistoricalMap (CC0) railway ways named for the road (\"Ogden Logan and Idaho\", \"Canyon Line\" operator \"Ogden Rapid Transit\", \"Ogden & Hot Springs\", \"Ogden and Northwestern (to Ogden Rapid Transit)\", \"Ogden Electric Railway\"; source tag utahrails.net), routed with opstrace.py (own OHM ways 1x, untagged rail 1.25x, any other named operator 12x) and cut at stations by projection; OSM street centrelines (named highways) for street running. OHM dates were NOT used. OSM has no old_railway_operator tag for any of these lines (probed); the only OSM trace of the road is the Logan 'Boulevard Trail' footway tagged old_railway_operator=Ogden Logan and Idaho.",
+    "geometry_quality": "Drawn length 5.04 mi. Built from: OHM \"Canyon Line\" way 198746045 (5.04 mi). No straight-line legs. Union Depot end of 25th St (25th & Wall) east on 25th St and north on Washington Ave are drawn on the OSM street line and OHM's 'Ogden Electric Railway' way; the city routing of canyon cars is NOT sourced beyond 'via Washington Ave / Canyon Road', so the 25th St leg is a plausible street, not a proven one. From Washington & Canyon Road the line is OHM's 'Canyon Line' (operator 'Ogden Rapid Transit') ways 198746272, 198745604, 198746045; OHM's end_date '1835-08' on two of them is a typo for 1935 and no OHM date is used. Documented: Depot - Hermitage 7 mi (ERJ 12 Nov 1910), drawn 6.70 mi; Idlewild - Huntsville 6 mi (ERJ 1914 projection), drawn 5.04 mi; Hermitage = OHM's 1909/1915 way junction, 0.1 km from the OSM 'Hermitage' locality; Idlewild = the point nearest the OSM 'Idlewild Townsite' locality (96 m off). Part of the canyon grade now lies under Pineview Reservoir; OHM draws it, OSM cannot.",
+    "segments": [
+     {
+      "start": 1915,
+      "end": 1919,
+      "headway_min": 60,
+      "note": "Idlewild - Wells - Huntsville (Ogden Valley), opened 14 Oct 1915 (Swett, quoting the motorman: 'not completed until October, 1915'), the same day as the first through Ogden - Preston train. To Utah Rapid Transit 1 Jan 1920. Headway NOT sourced (estimate).",
+      "sources": [
+       "Segment-level: research report block [9] (not re-checked at tracing) - Swett. Headway NOT sourced.",
+       "https://utahrails.net/utahrails/swett-utah-idaho-central.php",
+       "research/branches/utah_idaho_central_railroad.txt in the companion site repo (2026-12-02)"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -111.856315,
+      41.254668
+     ],
+     [
+      -111.855116,
+      41.254429
+     ],
+     [
+      -111.851791,
+      41.254011
+     ],
+     [
+      -111.850558,
+      41.254067
+     ],
+     [
+      -111.849148,
+      41.254776
+     ],
+     [
+      -111.845816,
+      41.254754
+     ],
+     [
+      -111.843159,
+      41.254401
+     ],
+     [
+      -111.840824,
+      41.255116
+     ],
+     [
+      -111.835361,
+      41.257298
+     ],
+     [
+      -111.830441,
+      41.258497
+     ],
+     [
+      -111.826396,
+      41.260621
+     ],
+     [
+      -111.817377,
+      41.264736
+     ],
+     [
+      -111.808105,
+      41.26834
+     ],
+     [
+      -111.799314,
+      41.271055
+     ],
+     [
+      -111.791682,
+      41.272737
+     ],
+     [
+      -111.786808,
+      41.272817
+     ],
+     [
+      -111.782051,
+      41.272337
+     ],
+     [
+      -111.778941,
+      41.270263
+     ],
+     [
+      -111.777115,
+      41.267203
+     ],
+     [
+      -111.773755,
+      41.264851
+     ],
+     [
+      -111.773663,
+      41.262291
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Utah Rapid Transit Company",
+    "line": "Utah Rapid Transit: Ogden Canyon (Ogden – Huntsville)",
+    "id": "urt-ogden-canyon-ogden-huntsville",
+    "color": "#D45F9E",
+    "mode": "interurban",
+    "avg_speed_kmh": 20,
+    "speed_source": "estimate, NOT sourced (Rule 3): no canyon-line run time found",
+    "geometry_source": "OpenHistoricalMap (CC0) railway ways named for the road (\"Ogden Logan and Idaho\", \"Canyon Line\" operator \"Ogden Rapid Transit\", \"Ogden & Hot Springs\", \"Ogden and Northwestern (to Ogden Rapid Transit)\", \"Ogden Electric Railway\"; source tag utahrails.net), routed with opstrace.py (own OHM ways 1x, untagged rail 1.25x, any other named operator 12x) and cut at stations by projection; OSM street centrelines (named highways) for street running. OHM dates were NOT used. OSM has no old_railway_operator tag for any of these lines (probed); the only OSM trace of the road is the Logan 'Boulevard Trail' footway tagged old_railway_operator=Ogden Logan and Idaho.",
+    "geometry_quality": "Drawn length 13.12 mi. Built from: 25th St, Wall Ave - Washington Blvd (straight street; two OSM vertices) (0.43 mi); OHM \"Ogden Electric Railway\" way 198746037 (Washington Ave, 25th St - Canyon Rd) (1.18 mi); OHM \"Canyon Line\" ways 198746272 + 198745604 (5.08 mi); OHM \"Canyon Line\" way 198746045 (1.38 mi); OHM \"Canyon Line\" way 198746045 (5.04 mi). No straight-line legs. Union Depot end of 25th St (25th & Wall) east on 25th St and north on Washington Ave are drawn on the OSM street line and OHM's 'Ogden Electric Railway' way; the city routing of canyon cars is NOT sourced beyond 'via Washington Ave / Canyon Road', so the 25th St leg is a plausible street, not a proven one. From Washington & Canyon Road the line is OHM's 'Canyon Line' (operator 'Ogden Rapid Transit') ways 198746272, 198745604, 198746045; OHM's end_date '1835-08' on two of them is a typo for 1935 and no OHM date is used. Documented: Depot - Hermitage 7 mi (ERJ 12 Nov 1910), drawn 6.70 mi; Idlewild - Huntsville 6 mi (ERJ 1914 projection), drawn 5.04 mi; Hermitage = OHM's 1909/1915 way junction, 0.1 km from the OSM 'Hermitage' locality; Idlewild = the point nearest the OSM 'Idlewild Townsite' locality (96 m off). Part of the canyon grade now lies under Pineview Reservoir; OHM draws it, OSM cannot.",
+    "segments": [
+     {
+      "start": 1920,
+      "end": 1932,
+      "headway_min": 60,
+      "note": "Utah Rapid Transit (Eccles; incorporated 29 Sep 1919) took the Ogden city lines and the Ogden Canyon line from the Utah Idaho Central on 1 Jan 1920 (Rule 4 split). Floods in summer 1932 damaged the line and PSC case 1281 (20 Sep 1932) approved discontinuing rail service and substituting buses; Swett: passenger service suspended 'about 1932'. 1932 is drawn as the last year on the strength of that discontinuance; no positively dated passenger car after 1916 has been found, and a stricter reading would end at 1931 [OPEN]. Freight to the Pine View dam site (Ogden - Black Rock Point) continued to 26 Dec 1935 and track above Black Rock Point was removed late 1934 (PSC 1671) - freight, not drawn (Rule 1). The Ogden Canyon bus route ran to 9 Nov 1940 - buses, out of scope. Headway NOT sourced (estimate).",
+      "sources": [
+       "Segment-level: research report block [9] (not re-checked at tracing) - PSC cases 1281, 1671, 1779 via utahrails.net (Ogden Rapid Transit and Ogden streetcar pages); Swett. Headway NOT sourced; the 1932 end is a discontinuance order, not a dated last car.",
+       "https://utahrails.net/utahrails/ogden-rapid-transit.php",
+       "https://utahrails.net/ogden/ogden-electric-street.php",
+       "https://utahrails.net/utahrails/swett-utah-idaho-central.php",
+       "research/branches/utah_idaho_central_railroad.txt in the companion site repo (2026-12-02)"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -111.97888,
+      41.22076
+     ],
+     [
+      -111.97052,
+      41.2207
+     ],
+     [
+      -111.970682,
+      41.220701
+     ],
+     [
+      -111.970589,
+      41.226992
+     ],
+     [
+      -111.970038,
+      41.237754
+     ],
+     [
+      -111.962324,
+      41.237818
+     ],
+     [
+      -111.946616,
+      41.238408
+     ],
+     [
+      -111.934695,
+      41.238133
+     ],
+     [
+      -111.932674,
+      41.238416
+     ],
+     [
+      -111.93156,
+      41.238311
+     ],
+     [
+      -111.930438,
+      41.237747
+     ],
+     [
+      -111.929699,
+      41.23685
+     ],
+     [
+      -111.928032,
+      41.23578
+     ],
+     [
+      -111.925495,
+      41.23558
+     ],
+     [
+      -111.923601,
+      41.235962
+     ],
+     [
+      -111.922951,
+      41.236868
+     ],
+     [
+      -111.921762,
+      41.237111
+     ],
+     [
+      -111.915978,
+      41.237257
+     ],
+     [
+      -111.914534,
+      41.238235
+     ],
+     [
+      -111.913651,
+      41.238276
+     ],
+     [
+      -111.912584,
+      41.237784
+     ],
+     [
+      -111.910649,
+      41.238399
+     ],
+     [
+      -111.90928,
+      41.23841
+     ],
+     [
+      -111.906737,
+      41.239731
+     ],
+     [
+      -111.901277,
+      41.241007
+     ],
+     [
+      -111.898861,
+      41.241993
+     ],
+     [
+      -111.89378,
+      41.245133
+     ],
+     [
+      -111.890761,
+      41.24729
+     ],
+     [
+      -111.888439,
+      41.248708
+     ],
+     [
+      -111.887121,
+      41.249219
+     ],
+     [
+      -111.884477,
+      41.249739
+     ],
+     [
+      -111.88207,
+      41.251391
+     ],
+     [
+      -111.881249,
+      41.251813
+     ],
+     [
+      -111.880095,
+      41.252407
+     ],
+     [
+      -111.878291,
+      41.252954
+     ],
+     [
+      -111.87544,
+      41.254509
+     ],
+     [
+      -111.874074,
+      41.254753
+     ],
+     [
+      -111.872083,
+      41.254535
+     ],
+     [
+      -111.870325,
+      41.255215
+     ],
+     [
+      -111.869002,
+      41.255392
+     ],
+     [
+      -111.866786,
+      41.254875
+     ],
+     [
+      -111.863832,
+      41.25533
+     ],
+     [
+      -111.86255,
+      41.25534
+     ],
+     [
+      -111.860423,
+      41.254789
+     ],
+     [
+      -111.858698,
+      41.254702
+     ],
+     [
+      -111.856888,
+      41.254782
+     ],
+     [
+      -111.856315,
+      41.254668
+     ],
+     [
+      -111.855116,
+      41.254429
+     ],
+     [
+      -111.851791,
+      41.254011
+     ],
+     [
+      -111.850558,
+      41.254067
+     ],
+     [
+      -111.849148,
+      41.254776
+     ],
+     [
+      -111.845816,
+      41.254754
+     ],
+     [
+      -111.843159,
+      41.254401
+     ],
+     [
+      -111.840824,
+      41.255116
+     ],
+     [
+      -111.835361,
+      41.257298
+     ],
+     [
+      -111.830441,
+      41.258497
+     ],
+     [
+      -111.826396,
+      41.260621
+     ],
+     [
+      -111.817377,
+      41.264736
+     ],
+     [
+      -111.808105,
+      41.26834
+     ],
+     [
+      -111.799314,
+      41.271055
+     ],
+     [
+      -111.791682,
+      41.272737
+     ],
+     [
+      -111.786808,
+      41.272817
+     ],
+     [
+      -111.782051,
+      41.272337
+     ],
+     [
+      -111.778941,
+      41.270263
+     ],
+     [
+      -111.777115,
+      41.267203
+     ],
+     [
+      -111.773755,
+      41.264851
+     ],
+     [
+      -111.773663,
+      41.262291
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Ogden and Hot Springs Railroad",
+    "line": "Ogden and Hot Springs: Ogden – Hot Springs",
+    "id": "ohs-ogden-pleasant-view",
+    "color": "#7A9A2A",
+    "mode": "commuter_rail",
+    "avg_speed_kmh": 20,
+    "speed_source": "estimate, NOT sourced (Rule 3)",
+    "geometry_source": "OpenHistoricalMap (CC0) railway ways named for the road (\"Ogden Logan and Idaho\", \"Canyon Line\" operator \"Ogden Rapid Transit\", \"Ogden & Hot Springs\", \"Ogden and Northwestern (to Ogden Rapid Transit)\", \"Ogden Electric Railway\"; source tag utahrails.net), routed with opstrace.py (own OHM ways 1x, untagged rail 1.25x, any other named operator 12x) and cut at stations by projection; OSM street centrelines (named highways) for street running. OHM dates were NOT used. OSM has no old_railway_operator tag for any of these lines (probed); the only OSM trace of the road is the Logan 'Boulevard Trail' footway tagged old_railway_operator=Ogden Logan and Idaho.",
+    "geometry_quality": "Drawn length 4.84 mi. Built from: OHM \"Ogden & Hot Springs\" ways 198745597 + 198746403 (4.84 mi). No straight-line legs. OHM 'Ogden & Hot Springs' ways 198745597 (Washington Ave, Five Points - North Ogden) and 198746403 (North Ogden - Pleasant View - Hot Springs), dates not used. Documented 'seven miles from the junction just below Five Points to the Springs' (Ogden Standard 1902) / 6.9 mi city limits - Hot Springs (ORT 1909); drawn Five Points - Hot Springs 7.33 mi. The Pleasant View cut is the point nearest Nominatim's Pleasant View (89 m off). The steam line began at Ogden's north city limits (Five Points); the city part (Ogden City Railway: mule/horse cars from 1883, steam dummies from 1889) is not drawn (Rule 5; separate Ogden streetcar layer).",
+    "segments": [
+     {
+      "start": 1890,
+      "end": 1893,
+      "headway_min": 90,
+      "note": "Ogden & Hot Springs Railroad and Health Resort Co. (Swan interests), steam 'motor' line from Ogden's north city limits up Washington Ave to North Ogden (complete 2 Oct 1890) and Pleasant View (16 Oct 1890); 30 Oct 1890 visitors could travel from the Broom Hotel 'taking the motor', nine departures a day (the headway is derived from that count). Receivership Jun 1891; sold to W. A. Paxton 23 Oct 1891 - same line and service, not split. On 8 Nov 1893 the 'Hot Springs Motor company ... ceased to make its daily runs'. Mode commuter_rail, not interurban: Rule 7's interurban is an ELECTRIC inter-city railway, and this was a steam 'motor' (dummy) suburban line from Ogden's city limits to a resort - the same choice the Bamberger layer makes for its 1891-1910 steam era.",
+      "sources": [
+       "Segment-level: research report block [11] (not re-checked at tracing) - Ogden Standard / Ogden Daily Commercial items 1890-1893 via utahrails.net. Headway derived from the documented count.",
+       "https://utahrails.net/utahrails/ogden-hot-springs.php",
+       "research/branches/utah_idaho_central_railroad.txt in the companion site repo (2026-12-02)"
+      ]
+     },
+     {
+      "start": 1894,
+      "end": 1894,
+      "headway_min": 90,
+      "note": "[ANCHOR] Reopened for the season 17 Apr 1894 (Ogden Standard). Service certainly ran in other years too - a 21 Jan 1898 notice that 'the motor service has been discontinued' implies some 1897 running - but no other year 1895-1901 is confirmed: the line was in receivership/trusteeship and ran seasonally at best, and the 1902 'service started' implies a lapse. Do not widen this anchor without a dated source. Headway NOT sourced for 1894 (carried from 1890).",
+      "sources": [
+       "Segment-level: research report block [11] (not re-checked at tracing) - Ogden Standard 17 Apr 1894 via utahrails.net. One proven year only.",
+       "https://utahrails.net/utahrails/ogden-hot-springs.php",
+       "research/branches/utah_idaho_central_railroad.txt in the companion site repo (2026-12-02)"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -111.96999,
+      41.259055
+     ],
+     [
+      -111.968606,
+      41.311299
+     ],
+     [
+      -111.968985,
+      41.312124
+     ],
+     [
+      -111.969893,
+      41.312976
+     ],
+     [
+      -111.980258,
+      41.31743
+     ],
+     [
+      -111.981729,
+      41.317817
+     ],
+     [
+      -111.989039,
+      41.319134
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Ogden and Hot Springs Railroad",
+    "line": "Ogden and Hot Springs: Ogden – Hot Springs",
+    "id": "ohs-pleasant-view-hot-springs",
+    "color": "#7A9A2A",
+    "mode": "commuter_rail",
+    "avg_speed_kmh": 20,
+    "speed_source": "estimate, NOT sourced (Rule 3)",
+    "geometry_source": "OpenHistoricalMap (CC0) railway ways named for the road (\"Ogden Logan and Idaho\", \"Canyon Line\" operator \"Ogden Rapid Transit\", \"Ogden & Hot Springs\", \"Ogden and Northwestern (to Ogden Rapid Transit)\", \"Ogden Electric Railway\"; source tag utahrails.net), routed with opstrace.py (own OHM ways 1x, untagged rail 1.25x, any other named operator 12x) and cut at stations by projection; OSM street centrelines (named highways) for street running. OHM dates were NOT used. OSM has no old_railway_operator tag for any of these lines (probed); the only OSM trace of the road is the Logan 'Boulevard Trail' footway tagged old_railway_operator=Ogden Logan and Idaho.",
+    "geometry_quality": "Drawn length 2.49 mi. Built from: OHM \"Ogden & Hot Springs\" way 198746403 (2.49 mi). No straight-line legs. OHM 'Ogden & Hot Springs' ways 198745597 (Washington Ave, Five Points - North Ogden) and 198746403 (North Ogden - Pleasant View - Hot Springs), dates not used. Documented 'seven miles from the junction just below Five Points to the Springs' (Ogden Standard 1902) / 6.9 mi city limits - Hot Springs (ORT 1909); drawn Five Points - Hot Springs 7.33 mi. The Pleasant View cut is the point nearest Nominatim's Pleasant View (89 m off). The steam line began at Ogden's north city limits (Five Points); the city part (Ogden City Railway: mule/horse cars from 1883, steam dummies from 1889) is not drawn (Rule 5; separate Ogden streetcar layer).",
+    "segments": [
+     {
+      "start": 1891,
+      "end": 1893,
+      "headway_min": 90,
+      "note": "Pleasant View - Utah Hot Springs resort. CONFLICT: a 30 Oct 1890 notice has visitors riding to the Hot Springs, but completion to the Springs was announced 11 Jan 1891 (Ogden Standard) and no completion date is found; the later year, 1891, is drawn. Daily runs ceased 8 Nov 1893. Mode commuter_rail, not interurban: Rule 7's interurban is an ELECTRIC inter-city railway, and this was a steam 'motor' (dummy) suburban line from Ogden's city limits to a resort - the same choice the Bamberger layer makes for its 1891-1910 steam era.",
+      "sources": [
+       "Segment-level: research report block [11] (not re-checked at tracing) - Ogden Standard 11 Jan 1891 and 1893 items via utahrails.net (conflict with 30 Oct 1890 recorded). Headway derived from the 1890 count.",
+       "https://utahrails.net/utahrails/ogden-hot-springs.php",
+       "research/branches/utah_idaho_central_railroad.txt in the companion site repo (2026-12-02)"
+      ]
+     },
+     {
+      "start": 1894,
+      "end": 1894,
+      "headway_min": 90,
+      "note": "[ANCHOR] Reopened for the season 17 Apr 1894. No other year 1895-1901 is confirmed (see the Ogden - Pleasant View feature); do not widen without a dated source.",
+      "sources": [
+       "Segment-level: research report block [11] (not re-checked at tracing) - Ogden Standard 17 Apr 1894 via utahrails.net. One proven year only.",
+       "https://utahrails.net/utahrails/ogden-hot-springs.php",
+       "research/branches/utah_idaho_central_railroad.txt in the companion site repo (2026-12-02)"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -111.989039,
+      41.319134
+     ],
+     [
+      -112.000261,
+      41.321156
+     ],
+     [
+      -112.004757,
+      41.322344
+     ],
+     [
+      -112.012025,
+      41.326362
+     ],
+     [
+      -112.018042,
+      41.328457
+     ],
+     [
+      -112.019522,
+      41.329334
+     ],
+     [
+      -112.02278,
+      41.332006
+     ],
+     [
+      -112.029412,
+      41.336888
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Ogden and Northwestern Railroad",
+    "line": "Ogden and Northwestern: Ogden – Hot Springs",
+    "id": "onw-ogden-hot-springs-steam",
+    "color": "#5FB8C9",
+    "mode": "commuter_rail",
+    "avg_speed_kmh": 20,
+    "speed_source": "estimate, NOT sourced (Rule 3)",
+    "geometry_source": "OpenHistoricalMap (CC0) railway ways named for the road (\"Ogden Logan and Idaho\", \"Canyon Line\" operator \"Ogden Rapid Transit\", \"Ogden & Hot Springs\", \"Ogden and Northwestern (to Ogden Rapid Transit)\", \"Ogden Electric Railway\"; source tag utahrails.net), routed with opstrace.py (own OHM ways 1x, untagged rail 1.25x, any other named operator 12x) and cut at stations by projection; OSM street centrelines (named highways) for street running. OHM dates were NOT used. OSM has no old_railway_operator tag for any of these lines (probed); the only OSM trace of the road is the Logan 'Boulevard Trail' footway tagged old_railway_operator=Ogden Logan and Idaho.",
+    "geometry_quality": "Drawn length 7.33 mi. Built from: OHM \"Ogden & Hot Springs\" ways 198745597 + 198746403 (7.33 mi). No straight-line legs. OHM 'Ogden & Hot Springs' ways 198745597 (Washington Ave, Five Points - North Ogden) and 198746403 (North Ogden - Pleasant View - Hot Springs), dates not used. Documented 'seven miles from the junction just below Five Points to the Springs' (Ogden Standard 1902) / 6.9 mi city limits - Hot Springs (ORT 1909); drawn Five Points - Hot Springs 7.33 mi. The Pleasant View cut is the point nearest Nominatim's Pleasant View (89 m off). The steam line began at Ogden's north city limits (Five Points); the city part (Ogden City Railway: mule/horse cars from 1883, steam dummies from 1889) is not drawn (Rule 5; separate Ogden streetcar layer).",
+    "segments": [
+     {
+      "start": 1902,
+      "end": 1907,
+      "headway_min": 90,
+      "note": "Eccles interests bought the line in 1901; as the Ogden & Northwestern (name in use by Mar 1902, organized 3 Oct 1903) service started on the renovated line 20 Apr 1902. Mar 1903: two steam motors and four cars; a new Porter engine's first public trip 17 Apr 1904. Public ELECTRIC service began 12 Sep 1907 and Ogden Rapid Transit operated the line from 1 Nov 1907 (separate feature), so 1907 is the last year here. Headway NOT sourced (estimate). Mode commuter_rail, not interurban: Rule 7's interurban is an ELECTRIC inter-city railway, and this was a steam 'motor' (dummy) suburban line from Ogden's city limits to a resort - the same choice the Bamberger layer makes for its 1891-1910 steam era.",
+      "sources": [
+       "Segment-level: research report block [11] (not re-checked at tracing) - Ogden Standard 1902-1907 items via utahrails.net (Ogden & Northwestern page). Headway NOT sourced.",
+       "https://utahrails.net/utahrails/ogden-northwestern.php",
+       "https://utahrails.net/utahrails/ogden-hot-springs.php",
+       "research/branches/utah_idaho_central_railroad.txt in the companion site repo (2026-12-02)"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -111.96999,
+      41.259055
+     ],
+     [
+      -111.968606,
+      41.311299
+     ],
+     [
+      -111.968985,
+      41.312124
+     ],
+     [
+      -111.969893,
+      41.312976
+     ],
+     [
+      -111.980258,
+      41.31743
+     ],
+     [
+      -111.981729,
+      41.317817
+     ],
+     [
+      -112.000261,
+      41.321156
+     ],
+     [
+      -112.004757,
+      41.322344
+     ],
+     [
+      -112.012025,
+      41.326362
+     ],
+     [
+      -112.018042,
+      41.328457
+     ],
+     [
+      -112.019522,
+      41.329334
+     ],
+     [
+      -112.02278,
+      41.332006
+     ],
+     [
+      -112.029412,
+      41.336888
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Ogden Rapid Transit Company",
+    "line": "Ogden Rapid Transit: Ogden – Hot Springs",
+    "id": "ort-ogden-hot-springs",
+    "color": "#2F46A1",
+    "mode": "interurban",
+    "avg_speed_kmh": 25,
+    "speed_source": "estimate, NOT sourced (Rule 3)",
+    "geometry_source": "OpenHistoricalMap (CC0) railway ways named for the road (\"Ogden Logan and Idaho\", \"Canyon Line\" operator \"Ogden Rapid Transit\", \"Ogden & Hot Springs\", \"Ogden and Northwestern (to Ogden Rapid Transit)\", \"Ogden Electric Railway\"; source tag utahrails.net), routed with opstrace.py (own OHM ways 1x, untagged rail 1.25x, any other named operator 12x) and cut at stations by projection; OSM street centrelines (named highways) for street running. OHM dates were NOT used. OSM has no old_railway_operator tag for any of these lines (probed); the only OSM trace of the road is the Logan 'Boulevard Trail' footway tagged old_railway_operator=Ogden Logan and Idaho.",
+    "geometry_quality": "Drawn length 9.98 mi. Built from: OHM \"Ogden Electric Railway\" way 198746037 (Washington Ave, 25th St - Five Points) (2.65 mi); OHM \"Ogden & Hot Springs\" ways 198745597 + 198746403 (7.33 mi). No straight-line legs. Ogden (25th St & Washington Ave) north on Washington Ave to Five Points on OHM's 'Ogden Electric Railway' way, then OHM's 'Ogden & Hot Springs' ways via North Ogden and Pleasant View to Hot Springs. EARLIER ALIGNMENT FOR LATER YEARS: from Oct 1910 the through cars used a NEW direct Ogden - Pleasant View track, and the old North Ogden route was left to 'a single car' (Salt Lake Herald, Oct 1910). That 1910 track is in neither OSM nor OHM and its route is NOT sourced, so this feature keeps drawing the 1890 North Ogden alignment for 1910-1915 - which also stands for the North Ogden local service those years. Documented: city limits - Hot Springs 6.9 mi + 3.3 mi in town (ORT 1909); drawn 9.98 mi (2.65 mi in town, 7.33 mi beyond).",
+    "segments": [
+     {
+      "start": 1907,
+      "end": 1909,
+      "headway_min": 90,
+      "note": "Electrified Ogden - Hot Springs: first public electric service 12 Sep 1907 (Ogden Standard 13 Sep 1907) under the Ogden & Northwestern; Ogden Rapid Transit operated it from 1 Nov 1907 (and bought the O&NW 22 Jun 1911) - Rule 4 split at operation, 1907. Aug 1908 a car every 40 min weekends / 90 min weekdays (Ogden Standard 25 Aug 1908 - documented; the weekday figure is used).",
+      "sources": [
+       "Segment-level: research report block [12] (not re-checked at tracing) - Ogden Standard 13 Sep 1907 and 25 Aug 1908 via utahrails.net.",
+       "https://utahrails.net/utahrails/ogden-northwestern.php",
+       "https://utahrails.net/utahrails/ogden-rapid-transit.php",
+       "research/branches/utah_idaho_central_railroad.txt in the companion site repo (2026-12-02)"
+      ]
+     },
+     {
+      "start": 1910,
+      "end": 1914,
+      "headway_min": 90,
+      "note": "From Oct 1910 through cars ran Ogden - new direct Ogden - Pleasant View track - Hot Springs - Brigham City; the old North Ogden route kept 'a single car' (North Ogden line: FY 1914-15 103,048 passengers). Ends at the Ogden, Logan & Idaho merger of 17 Oct 1914. Headway carried from 1908 - NOT sourced for these years.",
+      "sources": [
+       "Segment-level: research report blocks [12]-[13] (not re-checked at tracing) - Salt Lake Herald Oct 1910 via utahrails.net. Headway NOT sourced.",
+       "https://utahrails.net/utahrails/ogden-northwestern.php",
+       "https://utahrails.net/utahrails/ogden-rapid-transit.php",
+       "https://utahrails.net/utahrails/swett-utah-idaho-central.php",
+       "research/branches/utah_idaho_central_railroad.txt in the companion site repo (2026-12-02)"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -111.970682,
+      41.220701
+     ],
+     [
+      -111.970589,
+      41.226992
+     ],
+     [
+      -111.970038,
+      41.237754
+     ],
+     [
+      -111.970204,
+      41.250902
+     ],
+     [
+      -111.96999,
+      41.259055
+     ],
+     [
+      -111.968606,
+      41.311299
+     ],
+     [
+      -111.968985,
+      41.312124
+     ],
+     [
+      -111.969893,
+      41.312976
+     ],
+     [
+      -111.980258,
+      41.31743
+     ],
+     [
+      -111.981729,
+      41.317817
+     ],
+     [
+      -112.000261,
+      41.321156
+     ],
+     [
+      -112.004757,
+      41.322344
+     ],
+     [
+      -112.012025,
+      41.326362
+     ],
+     [
+      -112.018042,
+      41.328457
+     ],
+     [
+      -112.019522,
+      41.329334
+     ],
+     [
+      -112.02278,
+      41.332006
+     ],
+     [
+      -112.029412,
+      41.336888
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Ogden Rapid Transit Company",
+    "line": "Ogden Rapid Transit: Hot Springs – Brigham City",
+    "id": "ort-hot-springs-brigham-city",
+    "color": "#2F46A1",
+    "mode": "interurban",
+    "avg_speed_kmh": 25,
+    "speed_source": "estimate, NOT sourced (Rule 3)",
+    "geometry_source": "OpenHistoricalMap (CC0) railway ways named for the road (\"Ogden Logan and Idaho\", \"Canyon Line\" operator \"Ogden Rapid Transit\", \"Ogden & Hot Springs\", \"Ogden and Northwestern (to Ogden Rapid Transit)\", \"Ogden Electric Railway\"; source tag utahrails.net), routed with opstrace.py (own OHM ways 1x, untagged rail 1.25x, any other named operator 12x) and cut at stations by projection; OSM street centrelines (named highways) for street running. OHM dates were NOT used. OSM has no old_railway_operator tag for any of these lines (probed); the only OSM trace of the road is the Logan 'Boulevard Trail' footway tagged old_railway_operator=Ogden Logan and Idaho.",
+    "geometry_quality": "Drawn length 12.63 mi. Built from: US 89 (750 West / Willard Main St / Highway 89) and Brigham City Main St, used as a stand-in for the 1910 county-road line (12.63 mi). No straight-line legs. APPROXIMATED (stand-in alignment): US 89 (750 West / Willard Main St / Highway 89) and Brigham City Main St, used as a stand-in for the 1910 county-road line, 12.63 mi. APPROXIMATED: the 1910 line ran from Hot Springs along the old county road through Three Mile Creek, Willard and Fruitdale and up Brigham City's Main Street (street/county-road running). No trace of it survives in OSM or OHM, so it is drawn on today's US 89 (750 West, Willard Main St, 'Highway 89' through Perry) and Brigham City Main Street to Forest St, a LATER road used as a stand-in for the whole 12.63 mi. Documented: Fruitdale - Brigham 2.61 mi (PSC 205); the report also carries Swett's '~7 mi' Hot Springs - Brigham, which cannot be right for a 12-mile chord and is NOT used.",
+    "segments": [
+     {
+      "start": 1910,
+      "end": 1914,
+      "headway_min": 90,
+      "note": "Extension Hot Springs - Three Mile Creek - Willard - Fruitdale - Brigham City Main St. Willard reached 30 Jul 1910 (inspection trip, wire not yet strung); completed to within a mile of the Box Elder courthouse by 2 Oct 1910 (Salt Lake Herald). CONFLICT: Swett and Ogden Rails say the O&NW reached Brigham in 1907; the dated newspaper items show it surveyed Dec 1906 and built 1910 - 1910 is used. Ends at the merger of 17 Oct 1914. Headway NOT sourced (estimate).",
+      "sources": [
+       "Segment-level: research report block [12] (not re-checked at tracing) - Salt Lake Herald 2 Oct 1910 and 1910 Ogden items via utahrails.net (conflict with Swett's 1907 recorded). Headway NOT sourced.",
+       "https://utahrails.net/utahrails/ogden-northwestern.php",
+       "https://utahrails.net/utahrails/swett-utah-idaho-central.php",
+       "https://utahrails.net/ogden/ogden-electric-street.php",
+       "research/branches/utah_idaho_central_railroad.txt in the companion site repo (2026-12-02)"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -112.029412,
+      41.336888
+     ],
+     [
+      -112.030126,
+      41.339215
+     ],
+     [
+      -112.030901,
+      41.340561
+     ],
+     [
+      -112.033113,
+      41.345999
+     ],
+     [
+      -112.035285,
+      41.350887
+     ],
+     [
+      -112.035571,
+      41.351787
+     ],
+     [
+      -112.035728,
+      41.352691
+     ],
+     [
+      -112.035753,
+      41.354749
+     ],
+     [
+      -112.035376,
+      41.367053
+     ],
+     [
+      -112.035106,
+      41.368285
+     ],
+     [
+      -112.034091,
+      41.370732
+     ],
+     [
+      -112.033679,
+      41.372176
+     ],
+     [
+      -112.031985,
+      41.383191
+     ],
+     [
+      -112.031909,
+      41.384352
+     ],
+     [
+      -112.032027,
+      41.385377
+     ],
+     [
+      -112.032287,
+      41.386276
+     ],
+     [
+      -112.033986,
+      41.390096
+     ],
+     [
+      -112.034375,
+      41.39139
+     ],
+     [
+      -112.034483,
+      41.392662
+     ],
+     [
+      -112.034255,
+      41.395693
+     ],
+     [
+      -112.034307,
+      41.397151
+     ],
+     [
+      -112.036132,
+      41.40407
+     ],
+     [
+      -112.036364,
+      41.405265
+     ],
+     [
+      -112.036261,
+      41.413129
+     ],
+     [
+      -112.035868,
+      41.420747
+     ],
+     [
+      -112.035547,
+      41.431416
+     ],
+     [
+      -112.035827,
+      41.43448
+     ],
+     [
+      -112.038697,
+      41.45394
+     ],
+     [
+      -112.03869,
+      41.455458
+     ],
+     [
+      -112.038267,
+      41.457044
+     ],
+     [
+      -112.03708,
+      41.460206
+     ],
+     [
+      -112.03601,
+      41.461993
+     ],
+     [
+      -112.022429,
+      41.478315
+     ],
+     [
+      -112.017692,
+      41.483821
+     ],
+     [
+      -112.016693,
+      41.485341
+     ],
+     [
+      -112.016828,
+      41.485375
+     ],
+     [
+      -112.0166,
+      41.485562
+     ],
+     [
+      -112.016733,
+      41.485588
+     ],
+     [
+      -112.016499,
+      41.485847
+     ],
+     [
+      -112.016623,
+      41.4859
+     ],
+     [
+      -112.016467,
+      41.486387
+     ],
+     [
+      -112.016294,
+      41.486525
+     ],
+     [
+      -112.016433,
+      41.486528
+     ],
+     [
+      -112.016266,
+      41.486657
+     ],
+     [
+      -112.016217,
+      41.486973
+     ],
+     [
+      -112.016334,
+      41.487067
+     ],
+     [
+      -112.016204,
+      41.487075
+     ],
+     [
+      -112.016326,
+      41.487124
+     ],
+     [
+      -112.016176,
+      41.487287
+     ],
+     [
+      -112.016293,
+      41.487425
+     ],
+     [
+      -112.016155,
+      41.487704
+     ],
+     [
+      -112.016268,
+      41.487709
+     ],
+     [
+      -112.0157,
+      41.51285
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Utah Idaho Central Railroad",
+    "line": "Utah Idaho Central: Ogden – Hot Springs (old line)",
+    "id": "uic-ogden-hot-springs-old-line",
+    "color": "#48C58A",
+    "mode": "interurban",
+    "avg_speed_kmh": 25,
+    "speed_source": "estimate, NOT sourced (Rule 3)",
+    "geometry_source": "OpenHistoricalMap (CC0) railway ways named for the road (\"Ogden Logan and Idaho\", \"Canyon Line\" operator \"Ogden Rapid Transit\", \"Ogden & Hot Springs\", \"Ogden and Northwestern (to Ogden Rapid Transit)\", \"Ogden Electric Railway\"; source tag utahrails.net), routed with opstrace.py (own OHM ways 1x, untagged rail 1.25x, any other named operator 12x) and cut at stations by projection; OSM street centrelines (named highways) for street running. OHM dates were NOT used. OSM has no old_railway_operator tag for any of these lines (probed); the only OSM trace of the road is the Logan 'Boulevard Trail' footway tagged old_railway_operator=Ogden Logan and Idaho.",
+    "geometry_quality": "Drawn length 9.98 mi. Built from: OHM \"Ogden Electric Railway\" way 198746037 (Washington Ave, 25th St - Five Points) (2.65 mi); OHM \"Ogden & Hot Springs\" ways 198745597 + 198746403 (7.33 mi). No straight-line legs. Ogden (25th St & Washington Ave) north on Washington Ave to Five Points on OHM's 'Ogden Electric Railway' way, then OHM's 'Ogden & Hot Springs' ways via North Ogden and Pleasant View to Hot Springs. EARLIER ALIGNMENT FOR LATER YEARS: from Oct 1910 the through cars used a NEW direct Ogden - Pleasant View track, and the old North Ogden route was left to 'a single car' (Salt Lake Herald, Oct 1910). That 1910 track is in neither OSM nor OHM and its route is NOT sourced, so this feature keeps drawing the 1890 North Ogden alignment for 1910-1915 - which also stands for the North Ogden local service those years. Documented: city limits - Hot Springs 6.9 mi + 3.3 mi in town (ORT 1909); drawn 9.98 mi (2.65 mi in town, 7.33 mi beyond).",
+    "segments": [
+     {
+      "start": 1914,
+      "end": 1915,
+      "headway_min": 60,
+      "note": "The old Ogden - Hot Springs line under the Ogden, Logan & Idaho from 17 Oct 1914 (Rule 4 split from Ogden Rapid Transit). FY 1914-15: 'Brigham Interurban' 220,554 passengers and 'North Ogden' 103,048 (Swett). Superseded for through trains by the OL&I's Harrisville line in 1915 (Swett: 'the old Brigham line was abandoned soon after'). The North Ogden local service is confirmed only to 1915 [OPEN for North Ogden]: a 1928 PSC order implies cars to North Ogden then, operator unknown (perhaps Utah Rapid Transit), and the 1944 abandonment of the North Ogden track was of a freight spur - NOT a passenger end. Headway NOT sourced (estimate).",
+      "sources": [
+       "Segment-level: research report blocks [12]-[13] (not re-checked at tracing) - OL&I statistics via Swett. Headway NOT sourced. North Ogden after 1915 NOT sourced.",
+       "https://utahrails.net/utahrails/swett-utah-idaho-central.php",
+       "https://utahrails.net/utahrails/ogden-rapid-transit.php",
+       "https://utahrails.net/ogden/ogden-electric-street.php",
+       "research/branches/utah_idaho_central_railroad.txt in the companion site repo (2026-12-02)"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -111.970682,
+      41.220701
+     ],
+     [
+      -111.970589,
+      41.226992
+     ],
+     [
+      -111.970038,
+      41.237754
+     ],
+     [
+      -111.970204,
+      41.250902
+     ],
+     [
+      -111.96999,
+      41.259055
+     ],
+     [
+      -111.968606,
+      41.311299
+     ],
+     [
+      -111.968985,
+      41.312124
+     ],
+     [
+      -111.969893,
+      41.312976
+     ],
+     [
+      -111.980258,
+      41.31743
+     ],
+     [
+      -111.981729,
+      41.317817
+     ],
+     [
+      -112.000261,
+      41.321156
+     ],
+     [
+      -112.004757,
+      41.322344
+     ],
+     [
+      -112.012025,
+      41.326362
+     ],
+     [
+      -112.018042,
+      41.328457
+     ],
+     [
+      -112.019522,
+      41.329334
+     ],
+     [
+      -112.02278,
+      41.332006
+     ],
+     [
+      -112.029412,
+      41.336888
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Utah Idaho Central Railroad",
+    "line": "Utah Idaho Central: Hot Springs – Brigham City (old line)",
+    "id": "uic-hot-springs-brigham-city-old-line",
+    "color": "#48C58A",
+    "mode": "interurban",
+    "avg_speed_kmh": 25,
+    "speed_source": "estimate, NOT sourced (Rule 3)",
+    "geometry_source": "OpenHistoricalMap (CC0) railway ways named for the road (\"Ogden Logan and Idaho\", \"Canyon Line\" operator \"Ogden Rapid Transit\", \"Ogden & Hot Springs\", \"Ogden and Northwestern (to Ogden Rapid Transit)\", \"Ogden Electric Railway\"; source tag utahrails.net), routed with opstrace.py (own OHM ways 1x, untagged rail 1.25x, any other named operator 12x) and cut at stations by projection; OSM street centrelines (named highways) for street running. OHM dates were NOT used. OSM has no old_railway_operator tag for any of these lines (probed); the only OSM trace of the road is the Logan 'Boulevard Trail' footway tagged old_railway_operator=Ogden Logan and Idaho.",
+    "geometry_quality": "Drawn length 12.63 mi. Built from: US 89 (750 West / Willard Main St / Highway 89) and Brigham City Main St, used as a stand-in for the 1910 county-road line (12.63 mi). No straight-line legs. APPROXIMATED (stand-in alignment): US 89 (750 West / Willard Main St / Highway 89) and Brigham City Main St, used as a stand-in for the 1910 county-road line, 12.63 mi. APPROXIMATED: the 1910 line ran from Hot Springs along the old county road through Three Mile Creek, Willard and Fruitdale and up Brigham City's Main Street (street/county-road running). No trace of it survives in OSM or OHM, so it is drawn on today's US 89 (750 West, Willard Main St, 'Highway 89' through Perry) and Brigham City Main Street to Forest St, a LATER road used as a stand-in for the whole 12.63 mi. Documented: Fruitdale - Brigham 2.61 mi (PSC 205); the report also carries Swett's '~7 mi' Hot Springs - Brigham, which cannot be right for a 12-mile chord and is NOT used.",
+    "segments": [
+     {
+      "start": 1914,
+      "end": 1915,
+      "headway_min": 60,
+      "note": "The 1910 Hot Springs - Willard - Brigham City line under the Ogden, Logan & Idaho from 17 Oct 1914. [OPEN END] 1915 is the last CONFIRMED year (FY 1914-15 statistics), not a known end: through Ogden - Preston trains from 14 Oct 1915 presumably used this line until the cutoff opened in Sep 1916, but no source says so (report UNRESOLVED 4). Do not extend to 1916 without evidence. Headway NOT sourced (estimate).",
+      "sources": [
+       "Segment-level: research report block [12] (not re-checked at tracing) - OL&I statistics via Swett. End is the last confirmed year. Headway NOT sourced.",
+       "https://utahrails.net/utahrails/swett-utah-idaho-central.php",
+       "https://utahrails.net/utahrails/ogden-northwestern.php",
+       "research/branches/utah_idaho_central_railroad.txt in the companion site repo (2026-12-02)"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -112.029412,
+      41.336888
+     ],
+     [
+      -112.030126,
+      41.339215
+     ],
+     [
+      -112.030901,
+      41.340561
+     ],
+     [
+      -112.033113,
+      41.345999
+     ],
+     [
+      -112.035285,
+      41.350887
+     ],
+     [
+      -112.035571,
+      41.351787
+     ],
+     [
+      -112.035728,
+      41.352691
+     ],
+     [
+      -112.035753,
+      41.354749
+     ],
+     [
+      -112.035376,
+      41.367053
+     ],
+     [
+      -112.035106,
+      41.368285
+     ],
+     [
+      -112.034091,
+      41.370732
+     ],
+     [
+      -112.033679,
+      41.372176
+     ],
+     [
+      -112.031985,
+      41.383191
+     ],
+     [
+      -112.031909,
+      41.384352
+     ],
+     [
+      -112.032027,
+      41.385377
+     ],
+     [
+      -112.032287,
+      41.386276
+     ],
+     [
+      -112.033986,
+      41.390096
+     ],
+     [
+      -112.034375,
+      41.39139
+     ],
+     [
+      -112.034483,
+      41.392662
+     ],
+     [
+      -112.034255,
+      41.395693
+     ],
+     [
+      -112.034307,
+      41.397151
+     ],
+     [
+      -112.036132,
+      41.40407
+     ],
+     [
+      -112.036364,
+      41.405265
+     ],
+     [
+      -112.036261,
+      41.413129
+     ],
+     [
+      -112.035868,
+      41.420747
+     ],
+     [
+      -112.035547,
+      41.431416
+     ],
+     [
+      -112.035827,
+      41.43448
+     ],
+     [
+      -112.038697,
+      41.45394
+     ],
+     [
+      -112.03869,
+      41.455458
+     ],
+     [
+      -112.038267,
+      41.457044
+     ],
+     [
+      -112.03708,
+      41.460206
+     ],
+     [
+      -112.03601,
+      41.461993
+     ],
+     [
+      -112.022429,
+      41.478315
+     ],
+     [
+      -112.017692,
+      41.483821
+     ],
+     [
+      -112.016693,
+      41.485341
+     ],
+     [
+      -112.016828,
+      41.485375
+     ],
+     [
+      -112.0166,
+      41.485562
+     ],
+     [
+      -112.016733,
+      41.485588
+     ],
+     [
+      -112.016499,
+      41.485847
+     ],
+     [
+      -112.016623,
+      41.4859
+     ],
+     [
+      -112.016467,
+      41.486387
+     ],
+     [
+      -112.016294,
+      41.486525
+     ],
+     [
+      -112.016433,
+      41.486528
+     ],
+     [
+      -112.016266,
+      41.486657
+     ],
+     [
+      -112.016217,
+      41.486973
+     ],
+     [
+      -112.016334,
+      41.487067
+     ],
+     [
+      -112.016204,
+      41.487075
+     ],
+     [
+      -112.016326,
+      41.487124
+     ],
+     [
+      -112.016176,
+      41.487287
+     ],
+     [
+      -112.016293,
+      41.487425
+     ],
+     [
+      -112.016155,
+      41.487704
+     ],
+     [
+      -112.016268,
+      41.487709
+     ],
+     [
+      -112.0157,
+      41.51285
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Utah Idaho Central Railroad",
+    "line": "Utah Idaho Central: Brigham City local",
+    "id": "uic-brigham-city-local-forest-street",
+    "color": "#48C58A",
+    "mode": "streetcar",
+    "avg_speed_kmh": 13,
+    "speed_source": "estimate, NOT sourced (Rule 3)",
+    "geometry_source": "OpenHistoricalMap (CC0) railway ways named for the road (\"Ogden Logan and Idaho\", \"Canyon Line\" operator \"Ogden Rapid Transit\", \"Ogden & Hot Springs\", \"Ogden and Northwestern (to Ogden Rapid Transit)\", \"Ogden Electric Railway\"; source tag utahrails.net), routed with opstrace.py (own OHM ways 1x, untagged rail 1.25x, any other named operator 12x) and cut at stations by projection; OSM street centrelines (named highways) for street running. OHM dates were NOT used. OSM has no old_railway_operator tag for any of these lines (probed); the only OSM trace of the road is the Logan 'Boulevard Trail' footway tagged old_railway_operator=Ogden Logan and Idaho.",
+    "geometry_quality": "Drawn length 0.41 mi. Built from: Forest St (100 North), UIC station - Main St (straight street; two points) (0.41 mi). No straight-line legs. Forest St (100 North) is straight; drawn as one line from the UIC station node to Main St (0.41 mi). The line's west end at the OSL (UP) depot, a few blocks further west on Forest St, is NOT drawn - the report places it only loosely ('OSL depot / 5th West & Forest Ave'), with ~0.6 mi estimated for Forest Ave.",
+    "segments": [
+     {
+      "start": 1914,
+      "end": 1918,
+      "headway_min": 60,
+      "note": "Brigham City local streetcar ('Town Spur') on Forest Ave between the interurban station at 5th West and Main St. [OPEN START] 1914 is the first CONFIRMED year (FY 17 Oct 1914 - 30 Jun 1915 'Brigham Local' 31,962 passengers, Swett); the franchise dates from 9 Mar 1910 and the line was built 'at about the same time' by Ogden Rapid Transit, but no earlier passenger year is proven, so 1910-1913 are withheld. End: 16 Jul 1918 'only one car is intermittently operated in Brigham City' (PSC case 43); 6 Aug 1919 PSC approval to discontinue and dismantle (case 205) - 1918 is the last confirmed year. Headway NOT sourced (estimate).",
+      "sources": [
+       "Segment-level: research report block [15] (not re-checked at tracing) - PSC cases 43 and 205 via utahrails.net; Swett. Start is the earliest confirmed year. Headway NOT sourced.",
+       "https://utahrails.net/utahrails/utah-idaho-central.php",
+       "https://utahrails.net/utahrails/swett-utah-idaho-central.php",
+       "research/branches/utah_idaho_central_railroad.txt in the companion site repo (2026-12-02)"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -112.023577,
+      41.512886
+     ],
+     [
+      -112.0157,
+      41.51285
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Utah Idaho Central Railroad",
+    "line": "Utah Idaho Central: Brigham City local",
+    "id": "uic-brigham-city-local-main-street",
+    "color": "#48C58A",
+    "mode": "streetcar",
+    "avg_speed_kmh": 13,
+    "speed_source": "estimate, NOT sourced (Rule 3)",
+    "geometry_source": "OpenHistoricalMap (CC0) railway ways named for the road (\"Ogden Logan and Idaho\", \"Canyon Line\" operator \"Ogden Rapid Transit\", \"Ogden & Hot Springs\", \"Ogden and Northwestern (to Ogden Rapid Transit)\", \"Ogden Electric Railway\"; source tag utahrails.net), routed with opstrace.py (own OHM ways 1x, untagged rail 1.25x, any other named operator 12x) and cut at stations by projection; OSM street centrelines (named highways) for street running. OHM dates were NOT used. OSM has no old_railway_operator tag for any of these lines (probed); the only OSM trace of the road is the Logan 'Boulevard Trail' footway tagged old_railway_operator=Ogden Logan and Idaho.",
+    "geometry_quality": "Drawn length 2.61 mi. Built from: Brigham City Main St / US 89, Fruitdale - Forest St (OSM street vertices) (2.61 mi). No straight-line legs. APPROXIMATED (stand-in alignment): Brigham City Main St / US 89, Fruitdale - Forest St (OSM street vertices), 2.61 mi. Fruitdale is placed 2.61 mi south of Main & Forest along the drawn line (PSC 205 gives Fruitdale - Brigham 2.61 mi); the Fruitdale site itself is NOT pinned by a source.",
+    "segments": [
+     {
+      "start": 1916,
+      "end": 1918,
+      "headway_min": 60,
+      "note": "Fruitdale - Main St, Brigham City: the remnant of the 1910 Ogden Rapid Transit line to Brigham, 'used only for street car service' after the 1916 cutoff (before that it is drawn as the interurban). Brigham City wanted the centre-of-Main-St poles removed; 'one car intermittently operated' 16 Jul 1918; dismantling approved 6 Aug 1919 - 1918 is the last confirmed year. Headway NOT sourced (estimate).",
+      "sources": [
+       "Segment-level: research report block [15] (not re-checked at tracing) - PSC cases 43 and 205 via utahrails.net. Headway NOT sourced.",
+       "https://utahrails.net/utahrails/utah-idaho-central.php",
+       "https://utahrails.net/utahrails/swett-utah-idaho-central.php",
+       "research/branches/utah_idaho_central_railroad.txt in the companion site repo (2026-12-02)"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -112.023232,
+      41.47735
+     ],
+     [
+      -112.022429,
+      41.478315
+     ],
+     [
+      -112.017692,
+      41.483821
+     ],
+     [
+      -112.016693,
+      41.485341
+     ],
+     [
+      -112.016828,
+      41.485375
+     ],
+     [
+      -112.0166,
+      41.485562
+     ],
+     [
+      -112.016733,
+      41.485588
+     ],
+     [
+      -112.016499,
+      41.485847
+     ],
+     [
+      -112.016623,
+      41.4859
+     ],
+     [
+      -112.016467,
+      41.486387
+     ],
+     [
+      -112.016294,
+      41.486525
+     ],
+     [
+      -112.016433,
+      41.486528
+     ],
+     [
+      -112.016266,
+      41.486657
+     ],
+     [
+      -112.016217,
+      41.486973
+     ],
+     [
+      -112.016334,
+      41.487067
+     ],
+     [
+      -112.016204,
+      41.487075
+     ],
+     [
+      -112.016326,
+      41.487124
+     ],
+     [
+      -112.016176,
+      41.487287
+     ],
+     [
+      -112.016293,
+      41.487425
+     ],
+     [
+      -112.016155,
+      41.487704
+     ],
+     [
+      -112.016268,
+      41.487709
+     ],
+     [
+      -112.0157,
+      41.51285
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Utah Idaho Central Railroad",
+    "line": "Utah Idaho Central: Plain City Branch",
+    "id": "uic-plain-city-branch",
+    "color": "#48C58A",
+    "mode": "commuter_rail",
+    "avg_speed_kmh": 20,
+    "speed_source": "estimate, NOT sourced (Rule 3); a post-1918 employee-timetable rule limited passenger trains on the branch to 15 mph",
+    "geometry_source": "OpenHistoricalMap (CC0) railway ways named for the road (\"Ogden Logan and Idaho\", \"Canyon Line\" operator \"Ogden Rapid Transit\", \"Ogden & Hot Springs\", \"Ogden and Northwestern (to Ogden Rapid Transit)\", \"Ogden Electric Railway\"; source tag utahrails.net), routed with opstrace.py (own OHM ways 1x, untagged rail 1.25x, any other named operator 12x) and cut at stations by projection; OSM street centrelines (named highways) for street running. OHM dates were NOT used. OSM has no old_railway_operator tag for any of these lines (probed); the only OSM trace of the road is the Logan 'Boulevard Trail' footway tagged old_railway_operator=Ogden Logan and Idaho.",
+    "geometry_quality": "Drawn length 7.56 mi. Built from: OHM \"Ogden and Northwestern (to Ogden Rapid Transit)\" ways 198745728 + 198746164 (7.56 mi). No straight-line legs. OHM ways 198745728 (Five Points - Harrisville, along Harrisville Road) and 198746164 (Harrisville - Plain City), dates not used. Documented 8.5 mi Five Points - Plain City (Ogden Rails); drawn 7.56 mi - 11% short, OHM's way ending at the west edge of Plain City; the station site is NOT sourced. The 1918 Warren extension (OHM 198745484) is not drawn: no passenger year is confirmable.",
+    "segments": [
+     {
+      "start": 1914,
+      "end": 1915,
+      "headway_min": 120,
+      "note": "Five Points (2nd St & Washington, Ogden) - Harrisville Ave - Harrisville - Farr West - Plain City. Built 1909 as a 'steam railroad' (franchise 8 Mar 1909): a 15-ton Baldwin steam dummy pulling a 200-class wood trailer (Swett); electrified 1916. [OPEN START and OPEN END]: the ONLY dated passenger evidence is the OL&I count for FY 17 Oct 1914 - 30 Jun 1915, 'Plain City' 33,537 passengers, so 1914-1915 is drawn; service certainly ran wider (bracket 1909 - ?) but no other year is confirmed, and nothing dates the last passenger train (Jan 1947: 'no regular passenger or freight service on the branch lines'). The branch stayed in use for freight to the 1947 abandonment - context, not a passenger end. Do not widen without evidence. Mode commuter_rail for the steam dummy years this feature covers (Rule 7 interurban is electric; same choice as the Bamberger steam era). Headway NOT sourced (estimate).",
+      "sources": [
+       "Segment-level: research report block [10] (not re-checked at tracing) - OL&I FY1914-15 statistics via Swett; ICC FD 15549 questionnaire (Jan 1947). Both ends are confirmed-evidence limits, not known dates. Headway NOT sourced.",
+       "https://utahrails.net/utahrails/swett-utah-idaho-central.php",
+       "https://utahrails.net/ogden/ogden-electric-street.php",
+       "https://utahrails.net/utahrails/ogden-rapid-transit.php",
+       "https://utahrails.net/pdf/Utah-Idaho-Central-abandonment_ICC-Return-to-Questionnaire_Jan-31-1947.pdf",
+       "research/branches/utah_idaho_central_railroad.txt in the companion site repo (2026-12-02)"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -111.96999,
+      41.259055
+     ],
+     [
+      -111.976809,
+      41.270455
+     ],
+     [
+      -111.978167,
+      41.271487
+     ],
+     [
+      -111.981068,
+      41.272352
+     ],
+     [
+      -111.986735,
+      41.275925
+     ],
+     [
+      -111.988272,
+      41.277999
+     ],
+     [
+      -111.988274,
+      41.280822
+     ],
+     [
+      -111.988648,
+      41.281402
+     ],
+     [
+      -112.000879,
+      41.285716
+     ],
+     [
+      -112.002184,
+      41.285919
+     ],
+     [
+      -112.012169,
+      41.285877
+     ],
+     [
+      -112.014249,
+      41.286866
+     ],
+     [
+      -112.015843,
+      41.287905
+     ],
+     [
+      -112.017139,
+      41.289222
+     ],
+     [
+      -112.018966,
+      41.289572
+     ],
+     [
+      -112.030686,
+      41.289788
+     ],
+     [
+      -112.032466,
+      41.291008
+     ],
+     [
+      -112.035562,
+      41.292283
+     ],
+     [
+      -112.052593,
+      41.292099
+     ],
+     [
+      -112.056559,
+      41.293804
+     ],
+     [
+      -112.092563,
+      41.294071
+     ]
+    ]
+   }
+  }
+ ]
+}
