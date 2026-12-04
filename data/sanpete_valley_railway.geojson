@@ -1,0 +1,2161 @@
+{
+ "type": "FeatureCollection",
+ "metadata": {
+  "railroad": "San Pete Valley Railway (also printed 'Sanpete Valley Railway'), Nephi - Moroni - Ephraim - Manti, Utah, and its Rio Grande successor the San Pete Valley Branch",
+  "research_report": "research/branches/sanpete_valley_railway.txt (researched 2026-12-02; status ready)",
+  "traced": "2026-12-02 with opstrace.py over OpenHistoricalMap + OpenStreetMap; see each feature's geometry_quality",
+  "sources": [
+   "https://utahrails.net/utahrails/san-pete-valley-1874-1890.php -- utahrails.net San Pete Valley timeline 1874-1890 (newspaper transcriptions)",
+   "https://utahrails.net/utahrails/san-pete-valley-1890-1908.html -- utahrails.net San Pete Valley timeline 1890-1908 (newspaper transcriptions)",
+   "https://utahrails.net/utahrails/san-pete-railroads.html -- utahrails.net, San Pete railroads",
+   "https://utahrails.net/drgw/rg-in-utah-1908-1988.html -- utahrails.net, Rio Grande in Utah 1908-1988",
+   "https://utahrails.net/drgw/rg-utah-branches.html -- utahrails.net, Rio Grande Utah branches (mileposts; 1947/48 abandonment)",
+   "https://utahrails.net/utahrails/hilton-am-ng.html -- Hilton, American Narrow Gauge Railroads (1990) p.532, transcribed",
+   "https://www.branchline.uk/jfpdf/utahrrs.pdf -- Fowler, 'Utah Railroads', s.53 San Pete Valley Branch (Guide-presence letters)",
+   "https://utahrails.net/pdf/D&RGW-Branchline-Summary_1938.pdf -- D&RGW, Report on Branch Lines, 23 Sep 1938, pp.130-138",
+   "https://pscdocs.utah.gov/AnnualReports/1925.pdf -- Utah PUC Annual Report 1925, Case 742",
+   "https://pscdocs.utah.gov/AnnualReports/1924.pdf -- Utah PUC Annual Report 1924, Case 709",
+   "https://www.loc.gov/resource/sn83045555/1909-10-26/ed-1/?sp=11 -- Deseret Evening News 26 Oct 1909 p.11"
+  ],
+  "ownership_splits": "16 Sep 1907 SPV -> Rio Grande Western (not drawn: no RGW-era passenger evidence); 1 Aug 1908 -> Denver & Rio Grande; 1921 -> Denver and Rio Grande Western (boundary year 1921 drawn on both, the convention every D&RG/D&RGW layer in data/ follows). Union Pacific's 1890-91 option was never exercised and is not a split.",
+  "omitted": [
+   "SPV Nephi - Manti summary (report block 8): drawable NONE - summary only; drawn as its component spans.",
+   "Rio Grande Western Nephi - Ephraim, Sep 1907 - Jul 1908 (block 9): drawable NONE - no passenger train evidenced in the RGW months; the 1906 and 1909 data points are not bridged across an operator change. Leaves an intentional 1907-1908 hole.",
+   "D&RGW Moroni Spur 1948-1983 (block 13): freight only (Rule 1).",
+   "Mount Nebo quarry branch, Nebo Junction - Andrews Canyon, 1899 (block 14): freight only (Rule 1).",
+   "Nephi Plaster Mill Spur 1948-1953, UP (block 15): freight only (Rule 1).",
+   "The whole Nephi - Ephraim branch from its unknown passenger end (1925-1938) to 11 Jan 1948: freight only, not drawn."
+  ],
+  "not_yet_sourced": [
+   "OPEN ENDS (last confirmed year, not a known end): spv-nephi-freedom, spv-freedom-moroni, spv-moroni-chester end 1906 (SPV ran to Sep 1907); spv-chester-ephraim and spv-ephraim-manti end 1896 (last confirmed for those stretches); drgw-san-pete-valley-branch-nephi-chester ends 1925 (passenger end lies 1925-1938; Utah PUC reports 1933-34 returned 404 and are the most likely window).",
+   "OPEN START: drg-san-pete-valley-branch-nephi-chester starts 1909 (earliest confirmed D&RG year); a 1907-08 RGW time card or 'San Pete Valley' ad would test 1907-1908.",
+   "ANCHORS: spv-manti-morrison 1894 (inaugural train only); drgw-san-pete-valley-branch-chester-ephraim 1925 (PUC finding).",
+   "D&RG -> D&RGW split year 1921 taken from drgw_royal_gorge_route.geojson, not re-checked against a primary source.",
+   "Where Freedom (Draper) junction for Wales stood: OHM's junction lies ~1 mi beyond where MP 19.5 falls on the trace.",
+   "Freedom - Wales mileage and terminus (OHM-only geometry); Manti - Morrison traces 6.6 mi vs an '8 mile line' (OHM-only).",
+   "Headways for every Rio Grande-era span, and every speed except the 1882 timetable-derived SPV figure, are estimates.",
+   "Opening day 1882 conflicts (utahrails May/1 Jun vs Hilton 1 Apr); year agreed."
+  ]
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "San Pete Valley Railway",
+    "line": "San Pete Valley Railway: Nephi – Freedom",
+    "id": "spv-nephi-freedom",
+    "color": "#5F7F3A",
+    "mode": "intercity_rail",
+    "avg_speed_kmh": 20,
+    "speed_source": "~20 km/h: derived from the 1 Jun 1882 public timetable (Wales 9:05 am - Nephi 11:20 am, 2 h 15 min for 'some twenty-eight miles', Salt Lake Daily Herald 30 May 1882 via utahrails.net) - about 12 mph. Later SPV speeds not sourced; applied as an estimate to every SPV-era span.",
+    "geometry_source": "OpenHistoricalMap (CC0) ways named 'San Pete Valley Railway' / 'Sanpete Valley Railway' / 'California Short Line' (source tag utahrails.net), joined on OHM's own shared node ids and routed with opstrace.py; cross-checked against OpenStreetMap's abandoned 'San Pete Valley Branch' ways (old_railway_operator=D&RGW: 106645809, 10156398, 106645800) where those exist. OHM way dates were NOT used for any segment year.",
+    "geometry_quality": "Traced 20.5 mi vs D&RGW milepost 19.5 at Freedom (+1.0 mi). Intermediate check: Fountain Green falls at traced 14.3 vs MP 14.4. The extra ~1 mi is at the Freedom end: OHM puts the Wales-line junction ~1 mi beyond the point where MP 19.5 lands on the trace, and this feature ends at that OHM junction (Freedom - Moroni then traces 3.0 mi vs 3.9 documented; Nephi - Moroni together traces 23.5 vs 23.4). Which point was the 1882 Freedom/Draper junction is not resolved. OHM geometry agrees with OSM's abandoned 'San Pete Valley Branch' way 106645809 to a mean of 12 m (max 142 m, at the Nephi end); begins ~0.3 km east of the OSM way's Nephi end, so the last few hundred metres into the Nephi interchange are not drawn. The SPV was 3 ft gauge until 7-9 Jul 1896 and standard gauge after; the grade drawn is the one OSM/OHM record as abandoned in 1947-48, and whether the 1896 conversion realigned any curves is not known - treat the alignment as the line's later (standard-gauge) form. No straight-line leg; nothing approximated.",
+    "segments": [
+     {
+      "start": 1882,
+      "end": 1906,
+      "headway_min": 1440,
+      "note": "Salt Creek Canyon trunk: Nephi (connection with the Utah Southern, later LA&SL) - Gypsum - Nebo Junction - Divide - Fountain Green - Cedar Cliffs - Freedom (first called Draper, junction for Wales). Opened 1882: public timetable effective 1 Jun 1882, Wales - Nephi one round trip a day (Salt Lake Daily Herald 30 May 1882); utahrails says the road was 'not put into operation until May 1882', Hilton says 'opened on April 1, 1882' - opening day conflicts, the year agrees. One round trip a day in the 1882, 1885, 1887, 1893 and 1894 timetables (Sundays excepted 1884-85), hence headway 1440. The road shut each winter c.1891-93 (Dec - ~1 Apr) and an Oct 1898 item ('The old passenger schedule is to be resumed') implies a passenger lapse of unknown length in 1897-98 - neither is drawn at year resolution. Standard-gauged Jul 1896. This end year is the last CONFIRMED San Pete Valley-era passenger year (letter 'a' = 1906 Rocky Mountain Guide in branchline.uk s.53), NOT a known end: the SPV ran the road until its sale to the Rio Grande Western on 16 Sep 1907, and the RGW months (Sep 1907 - Jul 1908) and the first D&RG year are deliberately not drawn because no passenger train is evidenced in them. Do not extend without evidence.",
+      "sources": [
+       "Segment-level: Salt Lake Daily Herald 30 May 1882 (1 Jun 1882 timetable); Manti Home Sentinel 21 Aug 1885; Salt Lake Tribune 13 Sep 1893, 10 Jul 1896, 19 Oct 1898 - all as transcribed on utahrails.net; end year from branchline.uk utahrrs.pdf s.53 letter 'a' (1906 Rocky Mountain Guide) at every station Nephi - Freedom.",
+       "https://utahrails.net/utahrails/san-pete-valley-1874-1890.php",
+       "https://utahrails.net/utahrails/san-pete-valley-1890-1908.html",
+       "https://utahrails.net/utahrails/hilton-am-ng.html",
+       "https://www.branchline.uk/jfpdf/utahrrs.pdf"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -111.837181,
+      39.709984
+     ],
+     [
+      -111.819751,
+      39.710074
+     ],
+     [
+      -111.818814,
+      39.710236
+     ],
+     [
+      -111.809449,
+      39.712783
+     ],
+     [
+      -111.806531,
+      39.713476
+     ],
+     [
+      -111.804728,
+      39.713542
+     ],
+     [
+      -111.801767,
+      39.713146
+     ],
+     [
+      -111.800587,
+      39.713162
+     ],
+     [
+      -111.790459,
+      39.714648
+     ],
+     [
+      -111.785159,
+      39.714153
+     ],
+     [
+      -111.783099,
+      39.713641
+     ],
+     [
+      -111.778336,
+      39.711644
+     ],
+     [
+      -111.776877,
+      39.711561
+     ],
+     [
+      -111.776018,
+      39.711677
+     ],
+     [
+      -111.77531,
+      39.711957
+     ],
+     [
+      -111.773658,
+      39.712816
+     ],
+     [
+      -111.770396,
+      39.71478
+     ],
+     [
+      -111.768894,
+      39.715407
+     ],
+     [
+      -111.76707,
+      39.715853
+     ],
+     [
+      -111.765354,
+      39.716001
+     ],
+     [
+      -111.764152,
+      39.716249
+     ],
+     [
+      -111.761169,
+      39.717817
+     ],
+     [
+      -111.759753,
+      39.718196
+     ],
+     [
+      -111.758466,
+      39.718246
+     ],
+     [
+      -111.751084,
+      39.717437
+     ],
+     [
+      -111.748595,
+      39.71676
+     ],
+     [
+      -111.747136,
+      39.716777
+     ],
+     [
+      -111.742051,
+      39.717355
+     ],
+     [
+      -111.735528,
+      39.717668
+     ],
+     [
+      -111.732566,
+      39.717586
+     ],
+     [
+      -111.731622,
+      39.717371
+     ],
+     [
+      -111.730099,
+      39.716794
+     ],
+     [
+      -111.707268,
+      39.703951
+     ],
+     [
+      -111.706216,
+      39.703456
+     ],
+     [
+      -111.701882,
+      39.702416
+     ],
+     [
+      -111.700852,
+      39.702069
+     ],
+     [
+      -111.699758,
+      39.701409
+     ],
+     [
+      -111.697504,
+      39.698982
+     ],
+     [
+      -111.695445,
+      39.697843
+     ],
+     [
+      -111.693814,
+      39.697281
+     ],
+     [
+      -111.691368,
+      39.696819
+     ],
+     [
+      -111.689372,
+      39.696109
+     ],
+     [
+      -111.688621,
+      39.695729
+     ],
+     [
+      -111.683385,
+      39.691502
+     ],
+     [
+      -111.663323,
+      39.680753
+     ],
+     [
+      -111.661134,
+      39.679002
+     ],
+     [
+      -111.659267,
+      39.67702
+     ],
+     [
+      -111.655941,
+      39.671867
+     ],
+     [
+      -111.653107,
+      39.666907
+     ],
+     [
+      -111.650788,
+      39.661358
+     ],
+     [
+      -111.649942,
+      39.659786
+     ],
+     [
+      -111.648304,
+      39.65797
+     ],
+     [
+      -111.6477,
+      39.657025
+     ],
+     [
+      -111.647213,
+      39.655997
+     ],
+     [
+      -111.646823,
+      39.654136
+     ],
+     [
+      -111.64694,
+      39.650174
+     ],
+     [
+      -111.647103,
+      39.64907
+     ],
+     [
+      -111.647649,
+      39.647197
+     ],
+     [
+      -111.649434,
+      39.644225
+     ],
+     [
+      -111.652124,
+      39.642178
+     ],
+     [
+      -111.652795,
+      39.64153
+     ],
+     [
+      -111.653216,
+      39.640833
+     ],
+     [
+      -111.653496,
+      39.639675
+     ],
+     [
+      -111.653247,
+      39.638276
+     ],
+     [
+      -111.651095,
+      39.633364
+     ],
+     [
+      -111.650479,
+      39.631209
+     ],
+     [
+      -111.649988,
+      39.628645
+     ],
+     [
+      -111.650011,
+      39.627906
+     ],
+     [
+      -111.650354,
+      39.626495
+     ],
+     [
+      -111.65267,
+      39.622922
+     ],
+     [
+      -111.656755,
+      39.618952
+     ],
+     [
+      -111.658993,
+      39.616052
+     ],
+     [
+      -111.65992,
+      39.614424
+     ],
+     [
+      -111.66003,
+      39.613139
+     ],
+     [
+      -111.659928,
+      39.612652
+     ],
+     [
+      -111.659461,
+      39.611838
+     ],
+     [
+      -111.657036,
+      39.610012
+     ],
+     [
+      -111.656537,
+      39.609451
+     ],
+     [
+      -111.65509,
+      39.607229
+     ],
+     [
+      -111.654541,
+      39.605734
+     ],
+     [
+      -111.654367,
+      39.604653
+     ],
+     [
+      -111.654741,
+      39.602693
+     ],
+     [
+      -111.654716,
+      39.601916
+     ],
+     [
+      -111.653968,
+      39.600522
+     ],
+     [
+      -111.650778,
+      39.595971
+     ],
+     [
+      -111.649708,
+      39.593862
+     ],
+     [
+      -111.649544,
+      39.592562
+     ],
+     [
+      -111.649677,
+      39.591254
+     ],
+     [
+      -111.65014,
+      39.589843
+     ],
+     [
+      -111.650902,
+      39.588479
+     ],
+     [
+      -111.651118,
+      39.587852
+     ],
+     [
+      -111.651179,
+      39.586988
+     ],
+     [
+      -111.651056,
+      39.581366
+     ],
+     [
+      -111.650768,
+      39.579614
+     ],
+     [
+      -111.650408,
+      39.57871
+     ],
+     [
+      -111.649832,
+      39.577726
+     ],
+     [
+      -111.647393,
+      39.57484
+     ],
+     [
+      -111.64585,
+      39.572714
+     ],
+     [
+      -111.641622,
+      39.564934
+     ],
+     [
+      -111.641093,
+      39.564185
+     ],
+     [
+      -111.640458,
+      39.563462
+     ],
+     [
+      -111.635839,
+      39.559255
+     ],
+     [
+      -111.634697,
+      39.557954
+     ],
+     [
+      -111.628354,
+      39.547592
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "San Pete Valley Railway",
+    "line": "San Pete Valley Railway: Freedom – Wales",
+    "id": "spv-freedom-wales",
+    "color": "#5F7F3A",
+    "mode": "intercity_rail",
+    "avg_speed_kmh": 20,
+    "speed_source": "~20 km/h: derived from the 1 Jun 1882 public timetable (Wales 9:05 am - Nephi 11:20 am, 2 h 15 min for 'some twenty-eight miles', Salt Lake Daily Herald 30 May 1882 via utahrails.net) - about 12 mph. Later SPV speeds not sourced; applied as an estimate to every SPV-era span.",
+    "geometry_source": "OpenHistoricalMap (CC0) ways named 'San Pete Valley Railway' / 'Sanpete Valley Railway' / 'California Short Line' (source tag utahrails.net), joined on OHM's own shared node ids and routed with opstrace.py; cross-checked against OpenStreetMap's abandoned 'San Pete Valley Branch' ways (old_railway_operator=D&RGW: 106645809, 10156398, 106645800) where those exist. OHM way dates were NOT used for any segment year.",
+    "geometry_quality": "Traced 7.4 mi. Documented mileage NOT SOURCED directly: Nephi - Wales 'some twenty-eight miles' (1882) / 30 mi (Hilton) less Nephi - Freedom 19.5 gives ~8.5-10.5 mi; the trace fits the lower figure. Geometry is OpenHistoricalMap way 198746296 ONLY (dated there 1882-05 to 1885-06) - OSM has no trace of this grade, so the line could not be cross-checked. It ends ~2.4 mi south-west of Wales town, presumably at the mines; that terminus is OHM's, not independently verified. No straight-line leg; nothing approximated.",
+    "segments": [
+     {
+      "start": 1882,
+      "end": 1884,
+      "headway_min": 1440,
+      "note": "The original coal-field line, the reason the road was built: Freedom (Draper) - Wales (Central Pacific Coal & Coke mines). Wales was the terminus of the 1 Jun 1882 public timetable (lv Wales 9:05 am, arr Nephi 11:20; lv Nephi 2:05 pm, arr Wales 4:20). 'A new passenger coach has lately been added' (Tribune 1 Jan 1883). Hard end 1884: Salt Lake Herald 13 Nov 1884 reports headquarters moved to Moroni and 'The tracks from Freedom to Wales had been removed'; the Dec 1884 timetable runs Nephi - Moroni. Passengers cannot have outlasted the track. Headway one round trip a day per the 1882 timetable.",
+      "sources": [
+       "Segment-level: Salt Lake Daily Herald 30 May 1882; Salt Lake Tribune 1 Jan 1882 and 1 Jan 1883; Salt Lake Herald 13 Nov 1884 - as transcribed on utahrails.net; branchline.uk utahrrs.pdf s.53 ('Wales q (original terminus)', q = 1884 Guide).",
+       "https://utahrails.net/utahrails/san-pete-valley-1874-1890.php",
+       "https://www.branchline.uk/jfpdf/utahrrs.pdf"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -111.628354,
+      39.547592
+     ],
+     [
+      -111.628025,
+      39.546064
+     ],
+     [
+      -111.628025,
+      39.541597
+     ],
+     [
+      -111.628175,
+      39.539164
+     ],
+     [
+      -111.627617,
+      39.5271
+     ],
+     [
+      -111.628325,
+      39.524237
+     ],
+     [
+      -111.629269,
+      39.522979
+     ],
+     [
+      -111.6365,
+      39.518394
+     ],
+     [
+      -111.640041,
+      39.515298
+     ],
+     [
+      -111.640813,
+      39.513626
+     ],
+     [
+      -111.643925,
+      39.503378
+     ],
+     [
+      -111.644633,
+      39.500398
+     ],
+     [
+      -111.644676,
+      39.498262
+     ],
+     [
+      -111.643946,
+      39.494404
+     ],
+     [
+      -111.643281,
+      39.49298
+     ],
+     [
+      -111.642208,
+      39.491473
+     ],
+     [
+      -111.640534,
+      39.489569
+     ],
+     [
+      -111.639097,
+      39.487433
+     ],
+     [
+      -111.638389,
+      39.486274
+     ],
+     [
+      -111.63811,
+      39.485131
+     ],
+     [
+      -111.637809,
+      39.4742
+     ],
+     [
+      -111.638002,
+      39.472676
+     ],
+     [
+      -111.639075,
+      39.47044
+     ],
+     [
+      -111.641543,
+      39.467508
+     ],
+     [
+      -111.644204,
+      39.464725
+     ],
+     [
+      -111.644762,
+      39.463897
+     ],
+     [
+      -111.645105,
+      39.462936
+     ],
+     [
+      -111.645448,
+      39.46002
+     ],
+     [
+      -111.647594,
+      39.456143
+     ],
+     [
+      -111.648624,
+      39.454884
+     ],
+     [
+      -111.649396,
+      39.454321
+     ],
+     [
+      -111.650941,
+      39.453758
+     ],
+     [
+      -111.655984,
+      39.452714
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "San Pete Valley Railway",
+    "line": "San Pete Valley Railway: Freedom – Moroni",
+    "id": "spv-freedom-moroni",
+    "color": "#5F7F3A",
+    "mode": "intercity_rail",
+    "avg_speed_kmh": 20,
+    "speed_source": "~20 km/h: derived from the 1 Jun 1882 public timetable (Wales 9:05 am - Nephi 11:20 am, 2 h 15 min for 'some twenty-eight miles', Salt Lake Daily Herald 30 May 1882 via utahrails.net) - about 12 mph. Later SPV speeds not sourced; applied as an estimate to every SPV-era span.",
+    "geometry_source": "OpenHistoricalMap (CC0) ways named 'San Pete Valley Railway' / 'Sanpete Valley Railway' / 'California Short Line' (source tag utahrails.net), joined on OHM's own shared node ids and routed with opstrace.py; cross-checked against OpenStreetMap's abandoned 'San Pete Valley Branch' ways (old_railway_operator=D&RGW: 106645809, 10156398, 106645800) where those exist. OHM way dates were NOT used for any segment year.",
+    "geometry_quality": "Traced 3.0 mi vs 3.9 mi documented (D&RGW MP 19.5 - 23.4): short by ~0.9 mi because this feature starts at OpenHistoricalMap's Wales-line junction, ~1 mi east of where MP 19.5 falls (see spv-nephi-freedom). Geometry is OHM way 198746035 (which OHM names 'California Short Line', the 1882 paper extension company), agreeing with OSM way 106645809 to a mean of 11 m. The SPV was 3 ft gauge until 7-9 Jul 1896 and standard gauge after; the grade drawn is the one OSM/OHM record as abandoned in 1947-48, and whether the 1896 conversion realigned any curves is not known - treat the alignment as the line's later (standard-gauge) form. No straight-line leg; nothing approximated.",
+    "segments": [
+     {
+      "start": 1884,
+      "end": 1906,
+      "headway_min": 1440,
+      "note": "Extension from Freedom (Draper) south-east to Moroni, which became the SPV's headquarters and shop town from Nov 1884. 'Running into Moroni' by 6 Oct 1884 (Salt Lake Herald); first passenger timetable Nephi - Moroni dated 8 Dec 1884 (Manti Home Sentinel 15 May 1885). One round trip a day per the 1884-85 timetables. This end year is the last CONFIRMED San Pete Valley-era passenger year (letter 'a' = 1906 Rocky Mountain Guide in branchline.uk s.53), NOT a known end: the SPV ran the road until its sale to the Rio Grande Western on 16 Sep 1907, and the RGW months (Sep 1907 - Jul 1908) and the first D&RG year are deliberately not drawn because no passenger train is evidenced in them. Do not extend without evidence.",
+      "sources": [
+       "Segment-level: Salt Lake Herald 6 Oct 1884; Manti Home Sentinel 15 May 1885 (8 Dec 1884 timetable) - as transcribed on utahrails.net; branchline.uk utahrrs.pdf s.53 (Moroni 'ab' - 'a' = 1906 Rocky Mountain Guide).",
+       "https://utahrails.net/utahrails/san-pete-valley-1874-1890.php",
+       "https://www.branchline.uk/jfpdf/utahrrs.pdf"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -111.628354,
+      39.547592
+     ],
+     [
+      -111.626506,
+      39.544703
+     ],
+     [
+      -111.625429,
+      39.543914
+     ],
+     [
+      -111.600468,
+      39.530568
+     ],
+     [
+      -111.596496,
+      39.528574
+     ],
+     [
+      -111.592201,
+      39.526107
+     ],
+     [
+      -111.59172,
+      39.52555
+     ],
+     [
+      -111.591409,
+      39.524389
+     ],
+     [
+      -111.591296,
+      39.518623
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "San Pete Valley Railway",
+    "line": "San Pete Valley Railway: Moroni – Chester",
+    "id": "spv-moroni-chester",
+    "color": "#5F7F3A",
+    "mode": "intercity_rail",
+    "avg_speed_kmh": 20,
+    "speed_source": "~20 km/h: derived from the 1 Jun 1882 public timetable (Wales 9:05 am - Nephi 11:20 am, 2 h 15 min for 'some twenty-eight miles', Salt Lake Daily Herald 30 May 1882 via utahrails.net) - about 12 mph. Later SPV speeds not sourced; applied as an estimate to every SPV-era span.",
+    "geometry_source": "OpenHistoricalMap (CC0) ways named 'San Pete Valley Railway' / 'Sanpete Valley Railway' / 'California Short Line' (source tag utahrails.net), joined on OHM's own shared node ids and routed with opstrace.py; cross-checked against OpenStreetMap's abandoned 'San Pete Valley Branch' ways (old_railway_operator=D&RGW: 106645809, 10156398, 106645800) where those exist. OHM way dates were NOT used for any segment year.",
+    "geometry_quality": "Traced 3.0 mi vs 3.4 mi documented (MP 23.4 - 26.8). OpenHistoricalMap way 198745910, agreeing with OSM ways 106645809/10156398 to a mean of 2 m (max 10 m). Chester is drawn at the track (1.6 km west of the hamlet's geocode). The SPV was 3 ft gauge until 7-9 Jul 1896 and standard gauge after; the grade drawn is the one OSM/OHM record as abandoned in 1947-48, and whether the 1896 conversion realigned any curves is not known - treat the alignment as the line's later (standard-gauge) form. No straight-line leg; nothing approximated.",
+    "segments": [
+     {
+      "start": 1885,
+      "end": 1906,
+      "headway_min": 1440,
+      "note": "Moroni - Larsen - Chester. Timetable 'On and after August 17, 1885' (Manti Sentinel 21 Aug 1885: 'Leave Chester at 8:25 a.m. ... Stages connect at Chester for all parts of San Pete and Sevier'). Chester was the terminus 1885-1893; Aug 1887: 'one train a day from Nephi to Chester' (Home Sentinel 16 Dec 1887), hence headway 1440. This end year is the last CONFIRMED San Pete Valley-era passenger year (letter 'a' = 1906 Rocky Mountain Guide in branchline.uk s.53), NOT a known end: the SPV ran the road until its sale to the Rio Grande Western on 16 Sep 1907, and the RGW months (Sep 1907 - Jul 1908) and the first D&RG year are deliberately not drawn because no passenger train is evidenced in them. Do not extend without evidence.",
+      "sources": [
+       "Segment-level: Manti Sentinel 21 Aug 1885; Manti Home Sentinel 16 Dec 1887 - as transcribed on utahrails.net; branchline.uk utahrrs.pdf s.53 (Chester 'z(tm)ab' - z = 1888 public timetable, a = 1906 Rocky Mountain Guide).",
+       "https://utahrails.net/utahrails/san-pete-valley-1874-1890.php",
+       "https://www.branchline.uk/jfpdf/utahrrs.pdf"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -111.591296,
+      39.518623
+     ],
+     [
+      -111.591259,
+      39.51217
+     ],
+     [
+      -111.590999,
+      39.510634
+     ],
+     [
+      -111.586959,
+      39.49765
+     ],
+     [
+      -111.584208,
+      39.489542
+     ],
+     [
+      -111.581839,
+      39.481942
+     ],
+     [
+      -111.581617,
+      39.475888
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "San Pete Valley Railway",
+    "line": "San Pete Valley Railway: Chester – Ephraim",
+    "id": "spv-chester-ephraim",
+    "color": "#5F7F3A",
+    "mode": "intercity_rail",
+    "avg_speed_kmh": 20,
+    "speed_source": "~20 km/h: derived from the 1 Jun 1882 public timetable (Wales 9:05 am - Nephi 11:20 am, 2 h 15 min for 'some twenty-eight miles', Salt Lake Daily Herald 30 May 1882 via utahrails.net) - about 12 mph. Later SPV speeds not sourced; applied as an estimate to every SPV-era span.",
+    "geometry_source": "OpenHistoricalMap (CC0) ways named 'San Pete Valley Railway' / 'Sanpete Valley Railway' / 'California Short Line' (source tag utahrails.net), joined on OHM's own shared node ids and routed with opstrace.py; cross-checked against OpenStreetMap's abandoned 'San Pete Valley Branch' ways (old_railway_operator=D&RGW: 106645809, 10156398, 106645800) where those exist. OHM way dates were NOT used for any segment year.",
+    "geometry_quality": "Traced 8.1 mi vs 7.9 mi documented (MP 26.8 - 34.7). OpenHistoricalMap way 198746368, agreeing with OSM ways 10156398/106645800 to a mean of 1 m (max 6 m). Ends at the SPV's own Ephraim depot site per OHM. The SPV was 3 ft gauge until 7-9 Jul 1896 and standard gauge after; the grade drawn is the one OSM/OHM record as abandoned in 1947-48, and whether the 1896 conversion realigned any curves is not known - treat the alignment as the line's later (standard-gauge) form. No straight-line leg; nothing approximated.",
+    "segments": [
+     {
+      "start": 1893,
+      "end": 1896,
+      "headway_min": 1440,
+      "note": "Chester - Sand Ridge - Bagnall - Ephraim (SPV's own depot, built Nov 1893). Opening celebration at Ephraim 5 Sep 1893 ('Regular trains are now running', Tribune 6 Sep 1893); Timetable No. 11 eff. 11 Sep 1893; 'No. 1 runs Nephi to Ephraim' (Ephraim Enterprise 22 Nov 1893); Timetable No. 13 Sep 1894 (Sand Ridge, Ephraim); Jul 1896 through trains to Manti/Morrison. In Sep 1893 one freight and one passenger train ran daily (Tribune 13 Sep 1893) - headway 1440 for the passenger train. End 1896 is the last CONFIRMED year for THIS stretch, NOT a known end: branchline.uk s.53 gives no 'a' (1906) station between Chester and Ephraim, so later SPV years are unproven here although trains very likely ran to 1907. Do not extend without evidence.",
+      "sources": [
+       "Segment-level: Salt Lake Tribune 6 and 13 Sep 1893; Ephraim Enterprise 22 Nov 1893; Manti Messenger 7 Sep 1894 (Timetable No. 13); Salt Lake Tribune 7 and 10 Jul 1896 - as transcribed on utahrails.net.",
+       "https://utahrails.net/utahrails/san-pete-valley-1890-1908.html",
+       "https://www.branchline.uk/jfpdf/utahrrs.pdf"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -111.581617,
+      39.475888
+     ],
+     [
+      -111.58168,
+      39.461062
+     ],
+     [
+      -111.580836,
+      39.42772
+     ],
+     [
+      -111.582776,
+      39.416369
+     ],
+     [
+      -111.583942,
+      39.410608
+     ],
+     [
+      -111.591734,
+      39.380813
+     ],
+     [
+      -111.591997,
+      39.359155
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "San Pete Valley Railway",
+    "line": "San Pete Valley Railway: Ephraim – Manti",
+    "id": "spv-ephraim-manti",
+    "color": "#5F7F3A",
+    "mode": "intercity_rail",
+    "avg_speed_kmh": 20,
+    "speed_source": "~20 km/h: derived from the 1 Jun 1882 public timetable (Wales 9:05 am - Nephi 11:20 am, 2 h 15 min for 'some twenty-eight miles', Salt Lake Daily Herald 30 May 1882 via utahrails.net) - about 12 mph. Later SPV speeds not sourced; applied as an estimate to every SPV-era span.",
+    "geometry_source": "OpenHistoricalMap (CC0) ways named 'San Pete Valley Railway' / 'Sanpete Valley Railway' / 'California Short Line' (source tag utahrails.net), joined on OHM's own shared node ids and routed with opstrace.py; cross-checked against OpenStreetMap's abandoned 'San Pete Valley Branch' ways (old_railway_operator=D&RGW: 106645809, 10156398, 106645800) where those exist. OHM way dates were NOT used for any segment year.",
+    "geometry_quality": "Traced 7.3 mi vs ~7 mi documented ('a distance of seven miles'; D&RGW Morrison Branch MPs 34.7 - 42.0 = 7.3). OpenHistoricalMap way 198746133; agrees with OSM's abandoned 'San Pete Valley Branch' way 106645800 to a mean of 35 m where that exists (OSM stops ~1.7 mi short of Manti); the last ~1.7 mi into Manti, including the crossing of the Marysvale Branch, is OHM-only (deviates up to 360 m from the OSM grade's line where they overlap). Kept on its own grade, mean 371 m from the Marysvale Branch - not drawn on the RGW track. No straight-line leg; nothing approximated.",
+    "segments": [
+     {
+      "start": 1893,
+      "end": 1896,
+      "headway_min": 1440,
+      "note": "The SPV's own track, west of and parallel to the Rio Grande Western Marysvale Branch for ~7 mi, crossing it ~0.5 mi north of Manti to the SPV's Manti depot (built Dec 1893). First passenger train into Manti 4:00 pm Wednesday 29 Nov 1893 (Manti Messenger 1 Dec 1893); Timetable No. 12 eff. 14 Dec 1893 shows Manti; Jul 1896 through-train announcement. End 1896 is the last CONFIRMED year, NOT a known end - service very likely continued (a 1987 Richfield Reaper caption describes a Manti - Nephi train c.1904, not relied on). Hard outer bound: the D&RG discontinued operation south of Ephraim 'at once' on acquisition (1907/08, D&RGW 1938 Report on Branch Lines), so there was no Rio Grande-era passenger service here. Track removal 1925 (LeMassena) or 1926 (Hilton) - track history only. Do not extend without evidence.",
+      "sources": [
+       "Segment-level: Manti Messenger 1 Dec 1893 and 26 Jan 1894; Salt Lake Herald 15 Feb 1894; Manti Messenger 7 Sep 1894; Salt Lake Tribune 10 Jul 1896 - as transcribed on utahrails.net; D&RGW Report on Branch Lines, 23 Sep 1938 (discontinued south of Ephraim on acquisition).",
+       "https://utahrails.net/utahrails/san-pete-valley-1890-1908.html",
+       "https://utahrails.net/pdf/D&RGW-Branchline-Summary_1938.pdf",
+       "https://utahrails.net/drgw/rg-marysvale-branch-reaper.html"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -111.591997,
+      39.359155
+     ],
+     [
+      -111.592131,
+      39.352141
+     ],
+     [
+      -111.592418,
+      39.350647
+     ],
+     [
+      -111.593267,
+      39.349087
+     ],
+     [
+      -111.613145,
+      39.32729
+     ],
+     [
+      -111.628091,
+      39.310432
+     ],
+     [
+      -111.64607,
+      39.290518
+     ],
+     [
+      -111.646371,
+      39.289057
+     ],
+     [
+      -111.646478,
+      39.266135
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "San Pete Valley Railway",
+    "line": "San Pete Valley Railway: Manti – Morrison",
+    "id": "spv-manti-morrison",
+    "color": "#5F7F3A",
+    "mode": "intercity_rail",
+    "avg_speed_kmh": 20,
+    "speed_source": "~20 km/h: derived from the 1 Jun 1882 public timetable (Wales 9:05 am - Nephi 11:20 am, 2 h 15 min for 'some twenty-eight miles', Salt Lake Daily Herald 30 May 1882 via utahrails.net) - about 12 mph. Later SPV speeds not sourced; applied as an estimate to every SPV-era span.",
+    "geometry_source": "OpenHistoricalMap (CC0) ways named 'San Pete Valley Railway' / 'Sanpete Valley Railway' / 'California Short Line' (source tag utahrails.net), joined on OHM's own shared node ids and routed with opstrace.py; cross-checked against OpenStreetMap's abandoned 'San Pete Valley Branch' ways (old_railway_operator=D&RGW: 106645809, 10156398, 106645800) where those exist. OHM way dates were NOT used for any segment year.",
+    "geometry_quality": "Traced 6.6 mi vs ~8 mi documented ('eight mile line', Tribune 29 Jul 1894; 'five miles of the main line ... the spur of three miles to Morrison', Nov 1894) - ~18% short, NOT reconciled (the D&RGW Morrison Branch MP list, Manti 42.0 - Morrison 42.7, looks truncated). Geometry is OpenHistoricalMap way 198746162 ONLY (south past Sterling, then back east to the Morrison mine); OSM has no trace of this grade, so it could not be cross-checked. Starts 22 m from the end of spv-ephraim-manti (separate OHM nodes). No straight-line leg; nothing approximated.",
+    "segments": [
+     {
+      "start": 1894,
+      "end": 1894,
+      "headway_min": 1440,
+      "note": "[ANCHOR] Coal branch Manti - Sterling - Morrison (Sterling Coal & Coke mine, mouth of Six Mile Canyon), built Aug - 2 Nov 1894. The single proven passenger train is the invited inaugural 'First passenger train over new line to Morrison', 7 Nov 1894. Service certainly ran wider than this in some form (the Tribune spoke in Jul 1896 of operating 'between Nephi, Manti and Morrison'), but no other passenger year is confirmed and regular passenger service on the branch was never established; the branch and mine were 'inactive since about 1900' (Peterson; 1938 D&RGW report) and the D&RG never operated it. Never widen this anchor to look plausible. Headway 1440 is a placeholder: this is a single documented train, not a frequency.",
+      "sources": [
+       "Segment-level: Salt Lake Tribune 3, 8 and 11 Nov 1894; Manti Messenger 9 Nov 1894 - as transcribed on utahrails.net; D&RGW Report on Branch Lines, 23 Sep 1938.",
+       "https://utahrails.net/utahrails/san-pete-valley-1890-1908.html",
+       "https://utahrails.net/pdf/D&RGW-Branchline-Summary_1938.pdf",
+       "https://utahrails.net/drgw/rg-in-utah-1908-1988.html"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -111.6465,
+      39.265902
+     ],
+     [
+      -111.64665,
+      39.265005
+     ],
+     [
+      -111.646929,
+      39.264474
+     ],
+     [
+      -111.652894,
+      39.257678
+     ],
+     [
+      -111.65386,
+      39.25615
+     ],
+     [
+      -111.65431,
+      39.25512
+     ],
+     [
+      -111.655083,
+      39.2508
+     ],
+     [
+      -111.656284,
+      39.245914
+     ],
+     [
+      -111.657164,
+      39.24407
+     ],
+     [
+      -111.663751,
+      39.233422
+     ],
+     [
+      -111.666584,
+      39.227283
+     ],
+     [
+      -111.668687,
+      39.223527
+     ],
+     [
+      -111.672549,
+      39.21588
+     ],
+     [
+      -111.673729,
+      39.212505
+     ],
+     [
+      -111.677463,
+      39.205339
+     ],
+     [
+      -111.680081,
+      39.199835
+     ],
+     [
+      -111.680403,
+      39.198787
+     ],
+     [
+      -111.680295,
+      39.19754
+     ],
+     [
+      -111.679888,
+      39.196942
+     ],
+     [
+      -111.678922,
+      39.196293
+     ],
+     [
+      -111.67757,
+      39.196044
+     ],
+     [
+      -111.676562,
+      39.196143
+     ],
+     [
+      -111.675725,
+      39.196459
+     ],
+     [
+      -111.673343,
+      39.198056
+     ],
+     [
+      -111.672099,
+      39.198671
+     ],
+     [
+      -111.670554,
+      39.199203
+     ],
+     [
+      -111.668,
+      39.199303
+     ],
+     [
+      -111.666155,
+      39.19917
+     ],
+     [
+      -111.66534,
+      39.19897
+     ],
+     [
+      -111.664374,
+      39.198438
+     ],
+     [
+      -111.662915,
+      39.198172
+     ],
+     [
+      -111.662164,
+      39.198172
+     ],
+     [
+      -111.660726,
+      39.198571
+     ],
+     [
+      -111.658731,
+      39.2005
+     ],
+     [
+      -111.656928,
+      39.201963
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Denver & Rio Grande Railway",
+    "line": "Denver & Rio Grande: San Pete Valley Branch (Nephi – Chester)",
+    "id": "drg-san-pete-valley-branch-nephi-chester",
+    "color": "#8B5E3C",
+    "mode": "intercity_rail",
+    "avg_speed_kmh": 25,
+    "speed_source": "estimate, unsourced: a slow one-train-a-day branch over Salt Creek Canyon; no Rio Grande-era timetable times were found",
+    "geometry_source": "OpenHistoricalMap (CC0) ways named 'San Pete Valley Railway' / 'Sanpete Valley Railway' / 'California Short Line' (source tag utahrails.net), joined on OHM's own shared node ids and routed with opstrace.py; cross-checked against OpenStreetMap's abandoned 'San Pete Valley Branch' ways (old_railway_operator=D&RGW: 106645809, 10156398, 106645800) where those exist. OHM way dates were NOT used for any segment year.",
+    "geometry_quality": "Traced 26.5 mi vs 26.8 mi documented (D&RGW MP 0 - 26.8). Identical geometry to spv-nephi-freedom + spv-freedom-moroni + spv-moroni-chester joined (OpenHistoricalMap ways cross-checked against OSM 'San Pete Valley Branch' 106645809/10156398 to a mean of ~12 m). Station check: Fountain Green 14.3 traced vs MP 14.4; Moroni 23.5 vs 23.4. Same alignment as the Rio Grande-era branch (rail relaid 1907 and 1925-27 on the existing grade). Starts ~0.3 km short of the Nephi interchange. No straight-line leg; nothing approximated.",
+    "segments": [
+     {
+      "start": 1909,
+      "end": 1921,
+      "headway_min": 1440,
+      "note": "D&RG 'San Pete Valley Branch' after the Rio Grande Western bought the SPV (16 Sep 1907) and was consolidated into the D&RG (1 Aug 1908). START IS OPEN: 1909 is the earliest CONFIRMED D&RG passenger year, not a known start - Deseret Evening News 26 Oct 1909: the 'San Pete Valley branch train' was fired on a mile south of Moroni, the bullet passing near the head of county clerk O. D. Eliason, riding it, and Conductor George H. Bradley. The RGW months (Sep 1907 - Jul 1908) and 1908 are not drawn: no passenger train is evidenced there and the gap crosses an operator change. 1910-1920 are bridged within one operator between the 1909 item and the 1923 Official Guide (see the D&RGW feature). End 1921 is the D&RG -> D&RGW reorganization, as split in drgw_royal_gorge_route.geojson; following the repo-wide convention the boundary year 1921 is drawn on both features. Whether D&RG trains ran beyond Chester to Ephraim is unknown (branchline s.53 shows no station between). Headway NOT SOURCED: one train a day is likely but unproven.",
+      "sources": [
+       "Segment-level: start from Deseret Evening News 26 Oct 1909 p.11 (Chronicling America); interior bridged to the 1923 Official Guide (branchline.uk utahrrs.pdf s.53 letter 'b'); end year is the D&RG -> D&RGW operator date taken from drgw_royal_gorge_route.geojson, NOT re-checked; headway NOT SOURCED.",
+       "https://www.loc.gov/resource/sn83045555/1909-10-26/ed-1/?sp=11",
+       "https://www.branchline.uk/jfpdf/utahrrs.pdf",
+       "https://utahrails.net/drgw/rg-in-utah-1908-1988.html"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -111.837181,
+      39.709984
+     ],
+     [
+      -111.819751,
+      39.710074
+     ],
+     [
+      -111.818814,
+      39.710236
+     ],
+     [
+      -111.809449,
+      39.712783
+     ],
+     [
+      -111.806531,
+      39.713476
+     ],
+     [
+      -111.804728,
+      39.713542
+     ],
+     [
+      -111.801767,
+      39.713146
+     ],
+     [
+      -111.800587,
+      39.713162
+     ],
+     [
+      -111.790459,
+      39.714648
+     ],
+     [
+      -111.785159,
+      39.714153
+     ],
+     [
+      -111.783099,
+      39.713641
+     ],
+     [
+      -111.778336,
+      39.711644
+     ],
+     [
+      -111.776877,
+      39.711561
+     ],
+     [
+      -111.776018,
+      39.711677
+     ],
+     [
+      -111.77531,
+      39.711957
+     ],
+     [
+      -111.773658,
+      39.712816
+     ],
+     [
+      -111.770396,
+      39.71478
+     ],
+     [
+      -111.768894,
+      39.715407
+     ],
+     [
+      -111.76707,
+      39.715853
+     ],
+     [
+      -111.765354,
+      39.716001
+     ],
+     [
+      -111.764152,
+      39.716249
+     ],
+     [
+      -111.761169,
+      39.717817
+     ],
+     [
+      -111.759753,
+      39.718196
+     ],
+     [
+      -111.758466,
+      39.718246
+     ],
+     [
+      -111.751084,
+      39.717437
+     ],
+     [
+      -111.748595,
+      39.71676
+     ],
+     [
+      -111.747136,
+      39.716777
+     ],
+     [
+      -111.742051,
+      39.717355
+     ],
+     [
+      -111.735528,
+      39.717668
+     ],
+     [
+      -111.732566,
+      39.717586
+     ],
+     [
+      -111.731622,
+      39.717371
+     ],
+     [
+      -111.730099,
+      39.716794
+     ],
+     [
+      -111.707268,
+      39.703951
+     ],
+     [
+      -111.706216,
+      39.703456
+     ],
+     [
+      -111.701882,
+      39.702416
+     ],
+     [
+      -111.700852,
+      39.702069
+     ],
+     [
+      -111.699758,
+      39.701409
+     ],
+     [
+      -111.697504,
+      39.698982
+     ],
+     [
+      -111.695445,
+      39.697843
+     ],
+     [
+      -111.693814,
+      39.697281
+     ],
+     [
+      -111.691368,
+      39.696819
+     ],
+     [
+      -111.689372,
+      39.696109
+     ],
+     [
+      -111.688621,
+      39.695729
+     ],
+     [
+      -111.683385,
+      39.691502
+     ],
+     [
+      -111.663323,
+      39.680753
+     ],
+     [
+      -111.661134,
+      39.679002
+     ],
+     [
+      -111.659267,
+      39.67702
+     ],
+     [
+      -111.655941,
+      39.671867
+     ],
+     [
+      -111.653107,
+      39.666907
+     ],
+     [
+      -111.650788,
+      39.661358
+     ],
+     [
+      -111.649942,
+      39.659786
+     ],
+     [
+      -111.648304,
+      39.65797
+     ],
+     [
+      -111.6477,
+      39.657025
+     ],
+     [
+      -111.647213,
+      39.655997
+     ],
+     [
+      -111.646823,
+      39.654136
+     ],
+     [
+      -111.64694,
+      39.650174
+     ],
+     [
+      -111.647103,
+      39.64907
+     ],
+     [
+      -111.647649,
+      39.647197
+     ],
+     [
+      -111.649434,
+      39.644225
+     ],
+     [
+      -111.652124,
+      39.642178
+     ],
+     [
+      -111.652795,
+      39.64153
+     ],
+     [
+      -111.653216,
+      39.640833
+     ],
+     [
+      -111.653496,
+      39.639675
+     ],
+     [
+      -111.653247,
+      39.638276
+     ],
+     [
+      -111.651095,
+      39.633364
+     ],
+     [
+      -111.650479,
+      39.631209
+     ],
+     [
+      -111.649988,
+      39.628645
+     ],
+     [
+      -111.650011,
+      39.627906
+     ],
+     [
+      -111.650354,
+      39.626495
+     ],
+     [
+      -111.65267,
+      39.622922
+     ],
+     [
+      -111.656755,
+      39.618952
+     ],
+     [
+      -111.658993,
+      39.616052
+     ],
+     [
+      -111.65992,
+      39.614424
+     ],
+     [
+      -111.66003,
+      39.613139
+     ],
+     [
+      -111.659928,
+      39.612652
+     ],
+     [
+      -111.659461,
+      39.611838
+     ],
+     [
+      -111.657036,
+      39.610012
+     ],
+     [
+      -111.656537,
+      39.609451
+     ],
+     [
+      -111.65509,
+      39.607229
+     ],
+     [
+      -111.654541,
+      39.605734
+     ],
+     [
+      -111.654367,
+      39.604653
+     ],
+     [
+      -111.654741,
+      39.602693
+     ],
+     [
+      -111.654716,
+      39.601916
+     ],
+     [
+      -111.653968,
+      39.600522
+     ],
+     [
+      -111.650778,
+      39.595971
+     ],
+     [
+      -111.649708,
+      39.593862
+     ],
+     [
+      -111.649544,
+      39.592562
+     ],
+     [
+      -111.649677,
+      39.591254
+     ],
+     [
+      -111.65014,
+      39.589843
+     ],
+     [
+      -111.650902,
+      39.588479
+     ],
+     [
+      -111.651118,
+      39.587852
+     ],
+     [
+      -111.651179,
+      39.586988
+     ],
+     [
+      -111.651056,
+      39.581366
+     ],
+     [
+      -111.650768,
+      39.579614
+     ],
+     [
+      -111.650408,
+      39.57871
+     ],
+     [
+      -111.649832,
+      39.577726
+     ],
+     [
+      -111.647393,
+      39.57484
+     ],
+     [
+      -111.64585,
+      39.572714
+     ],
+     [
+      -111.641622,
+      39.564934
+     ],
+     [
+      -111.641093,
+      39.564185
+     ],
+     [
+      -111.640458,
+      39.563462
+     ],
+     [
+      -111.635839,
+      39.559255
+     ],
+     [
+      -111.634697,
+      39.557954
+     ],
+     [
+      -111.628354,
+      39.547592
+     ],
+     [
+      -111.626506,
+      39.544703
+     ],
+     [
+      -111.625429,
+      39.543914
+     ],
+     [
+      -111.600468,
+      39.530568
+     ],
+     [
+      -111.596496,
+      39.528574
+     ],
+     [
+      -111.592201,
+      39.526107
+     ],
+     [
+      -111.59172,
+      39.52555
+     ],
+     [
+      -111.591409,
+      39.524389
+     ],
+     [
+      -111.591296,
+      39.518623
+     ],
+     [
+      -111.591259,
+      39.51217
+     ],
+     [
+      -111.590999,
+      39.510634
+     ],
+     [
+      -111.586959,
+      39.49765
+     ],
+     [
+      -111.584208,
+      39.489542
+     ],
+     [
+      -111.581839,
+      39.481942
+     ],
+     [
+      -111.581617,
+      39.475888
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Denver and Rio Grande Western Railroad",
+    "line": "Denver and Rio Grande Western: San Pete Valley Branch (Nephi – Chester)",
+    "id": "drgw-san-pete-valley-branch-nephi-chester",
+    "color": "#B5451B",
+    "mode": "intercity_rail",
+    "avg_speed_kmh": 25,
+    "speed_source": "estimate, unsourced: a slow one-train-a-day branch over Salt Creek Canyon; no Rio Grande-era timetable times were found",
+    "geometry_source": "OpenHistoricalMap (CC0) ways named 'San Pete Valley Railway' / 'Sanpete Valley Railway' / 'California Short Line' (source tag utahrails.net), joined on OHM's own shared node ids and routed with opstrace.py; cross-checked against OpenStreetMap's abandoned 'San Pete Valley Branch' ways (old_railway_operator=D&RGW: 106645809, 10156398, 106645800) where those exist. OHM way dates were NOT used for any segment year.",
+    "geometry_quality": "Traced 26.5 mi vs 26.8 mi documented (D&RGW MP 0 - 26.8). Identical geometry to spv-nephi-freedom + spv-freedom-moroni + spv-moroni-chester joined (OpenHistoricalMap ways cross-checked against OSM 'San Pete Valley Branch' 106645809/10156398 to a mean of ~12 m). Station check: Fountain Green 14.3 traced vs MP 14.4; Moroni 23.5 vs 23.4. Same alignment as the Rio Grande-era branch (rail relaid 1907 and 1925-27 on the existing grade). Starts ~0.3 km short of the Nephi interchange. No straight-line leg; nothing approximated.",
+    "segments": [
+     {
+      "start": 1921,
+      "end": 1925,
+      "headway_min": 1440,
+      "note": "D&RGW operation from the 1921 reorganization (boundary year shared with the D&RG feature, repo convention). Passenger evidence: 1923 Official Guide (branchline.uk letter 'b' at Nephi, Gypsum, Nebo Jct, Divide, Fountain Green, Cedar Cliffs, Freedom, Moroni, Chester); 1924 Utah PUC Case 709 petition (allegation: the branch 'does not operate on Sunday'); 1925 Utah PUC Case 742, decided 22 May 1925, finding of fact that the D&RGW branch 'between Ephraim and Nephi ... serving Fountain Green, Moroni' carries 'both passengers and express'. END IS OPEN: 1925 is the last CONFIRMED year, not a known end. The end lies between 1925 and 23 Sep 1938, when the D&RGW Report on Branch Lines says 'PRESENT SERVICE - Freight service only' with Rio Grande Motor Way buses 'obviating the necessity of passenger service'. Do not extend without evidence, and NEVER to 1947/48 - that is the ICC abandonment (2 Dec 1947) and last operation (11 Jan 1948) of a freight-only line. Probably a weekday-only mixed train by the 1920s (NOT SOURCED); headway 1440 is an estimate.",
+      "sources": [
+       "Segment-level: branchline.uk utahrrs.pdf s.53 (b = 1923 Official Guide); Utah PUC Annual Report 1924, Case 709 (allegation); Utah PUC Annual Report 1925, Case 742 (finding of fact); D&RGW Report on Branch Lines 23 Sep 1938 (freight only by then); start year is the operator date from drgw_royal_gorge_route.geojson, NOT re-checked; headway NOT SOURCED.",
+       "https://www.branchline.uk/jfpdf/utahrrs.pdf",
+       "https://pscdocs.utah.gov/AnnualReports/1924.pdf",
+       "https://pscdocs.utah.gov/AnnualReports/1925.pdf",
+       "https://utahrails.net/pdf/D&RGW-Branchline-Summary_1938.pdf",
+       "https://pscdocs.utah.gov/AnnualReports/1935.pdf",
+       "https://utahrails.net/drgw/rg-utah-branches.html"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -111.837181,
+      39.709984
+     ],
+     [
+      -111.819751,
+      39.710074
+     ],
+     [
+      -111.818814,
+      39.710236
+     ],
+     [
+      -111.809449,
+      39.712783
+     ],
+     [
+      -111.806531,
+      39.713476
+     ],
+     [
+      -111.804728,
+      39.713542
+     ],
+     [
+      -111.801767,
+      39.713146
+     ],
+     [
+      -111.800587,
+      39.713162
+     ],
+     [
+      -111.790459,
+      39.714648
+     ],
+     [
+      -111.785159,
+      39.714153
+     ],
+     [
+      -111.783099,
+      39.713641
+     ],
+     [
+      -111.778336,
+      39.711644
+     ],
+     [
+      -111.776877,
+      39.711561
+     ],
+     [
+      -111.776018,
+      39.711677
+     ],
+     [
+      -111.77531,
+      39.711957
+     ],
+     [
+      -111.773658,
+      39.712816
+     ],
+     [
+      -111.770396,
+      39.71478
+     ],
+     [
+      -111.768894,
+      39.715407
+     ],
+     [
+      -111.76707,
+      39.715853
+     ],
+     [
+      -111.765354,
+      39.716001
+     ],
+     [
+      -111.764152,
+      39.716249
+     ],
+     [
+      -111.761169,
+      39.717817
+     ],
+     [
+      -111.759753,
+      39.718196
+     ],
+     [
+      -111.758466,
+      39.718246
+     ],
+     [
+      -111.751084,
+      39.717437
+     ],
+     [
+      -111.748595,
+      39.71676
+     ],
+     [
+      -111.747136,
+      39.716777
+     ],
+     [
+      -111.742051,
+      39.717355
+     ],
+     [
+      -111.735528,
+      39.717668
+     ],
+     [
+      -111.732566,
+      39.717586
+     ],
+     [
+      -111.731622,
+      39.717371
+     ],
+     [
+      -111.730099,
+      39.716794
+     ],
+     [
+      -111.707268,
+      39.703951
+     ],
+     [
+      -111.706216,
+      39.703456
+     ],
+     [
+      -111.701882,
+      39.702416
+     ],
+     [
+      -111.700852,
+      39.702069
+     ],
+     [
+      -111.699758,
+      39.701409
+     ],
+     [
+      -111.697504,
+      39.698982
+     ],
+     [
+      -111.695445,
+      39.697843
+     ],
+     [
+      -111.693814,
+      39.697281
+     ],
+     [
+      -111.691368,
+      39.696819
+     ],
+     [
+      -111.689372,
+      39.696109
+     ],
+     [
+      -111.688621,
+      39.695729
+     ],
+     [
+      -111.683385,
+      39.691502
+     ],
+     [
+      -111.663323,
+      39.680753
+     ],
+     [
+      -111.661134,
+      39.679002
+     ],
+     [
+      -111.659267,
+      39.67702
+     ],
+     [
+      -111.655941,
+      39.671867
+     ],
+     [
+      -111.653107,
+      39.666907
+     ],
+     [
+      -111.650788,
+      39.661358
+     ],
+     [
+      -111.649942,
+      39.659786
+     ],
+     [
+      -111.648304,
+      39.65797
+     ],
+     [
+      -111.6477,
+      39.657025
+     ],
+     [
+      -111.647213,
+      39.655997
+     ],
+     [
+      -111.646823,
+      39.654136
+     ],
+     [
+      -111.64694,
+      39.650174
+     ],
+     [
+      -111.647103,
+      39.64907
+     ],
+     [
+      -111.647649,
+      39.647197
+     ],
+     [
+      -111.649434,
+      39.644225
+     ],
+     [
+      -111.652124,
+      39.642178
+     ],
+     [
+      -111.652795,
+      39.64153
+     ],
+     [
+      -111.653216,
+      39.640833
+     ],
+     [
+      -111.653496,
+      39.639675
+     ],
+     [
+      -111.653247,
+      39.638276
+     ],
+     [
+      -111.651095,
+      39.633364
+     ],
+     [
+      -111.650479,
+      39.631209
+     ],
+     [
+      -111.649988,
+      39.628645
+     ],
+     [
+      -111.650011,
+      39.627906
+     ],
+     [
+      -111.650354,
+      39.626495
+     ],
+     [
+      -111.65267,
+      39.622922
+     ],
+     [
+      -111.656755,
+      39.618952
+     ],
+     [
+      -111.658993,
+      39.616052
+     ],
+     [
+      -111.65992,
+      39.614424
+     ],
+     [
+      -111.66003,
+      39.613139
+     ],
+     [
+      -111.659928,
+      39.612652
+     ],
+     [
+      -111.659461,
+      39.611838
+     ],
+     [
+      -111.657036,
+      39.610012
+     ],
+     [
+      -111.656537,
+      39.609451
+     ],
+     [
+      -111.65509,
+      39.607229
+     ],
+     [
+      -111.654541,
+      39.605734
+     ],
+     [
+      -111.654367,
+      39.604653
+     ],
+     [
+      -111.654741,
+      39.602693
+     ],
+     [
+      -111.654716,
+      39.601916
+     ],
+     [
+      -111.653968,
+      39.600522
+     ],
+     [
+      -111.650778,
+      39.595971
+     ],
+     [
+      -111.649708,
+      39.593862
+     ],
+     [
+      -111.649544,
+      39.592562
+     ],
+     [
+      -111.649677,
+      39.591254
+     ],
+     [
+      -111.65014,
+      39.589843
+     ],
+     [
+      -111.650902,
+      39.588479
+     ],
+     [
+      -111.651118,
+      39.587852
+     ],
+     [
+      -111.651179,
+      39.586988
+     ],
+     [
+      -111.651056,
+      39.581366
+     ],
+     [
+      -111.650768,
+      39.579614
+     ],
+     [
+      -111.650408,
+      39.57871
+     ],
+     [
+      -111.649832,
+      39.577726
+     ],
+     [
+      -111.647393,
+      39.57484
+     ],
+     [
+      -111.64585,
+      39.572714
+     ],
+     [
+      -111.641622,
+      39.564934
+     ],
+     [
+      -111.641093,
+      39.564185
+     ],
+     [
+      -111.640458,
+      39.563462
+     ],
+     [
+      -111.635839,
+      39.559255
+     ],
+     [
+      -111.634697,
+      39.557954
+     ],
+     [
+      -111.628354,
+      39.547592
+     ],
+     [
+      -111.626506,
+      39.544703
+     ],
+     [
+      -111.625429,
+      39.543914
+     ],
+     [
+      -111.600468,
+      39.530568
+     ],
+     [
+      -111.596496,
+      39.528574
+     ],
+     [
+      -111.592201,
+      39.526107
+     ],
+     [
+      -111.59172,
+      39.52555
+     ],
+     [
+      -111.591409,
+      39.524389
+     ],
+     [
+      -111.591296,
+      39.518623
+     ],
+     [
+      -111.591259,
+      39.51217
+     ],
+     [
+      -111.590999,
+      39.510634
+     ],
+     [
+      -111.586959,
+      39.49765
+     ],
+     [
+      -111.584208,
+      39.489542
+     ],
+     [
+      -111.581839,
+      39.481942
+     ],
+     [
+      -111.581617,
+      39.475888
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Denver and Rio Grande Western Railroad",
+    "line": "Denver and Rio Grande Western: San Pete Valley Branch (Chester – Ephraim)",
+    "id": "drgw-san-pete-valley-branch-chester-ephraim",
+    "color": "#B5451B",
+    "mode": "intercity_rail",
+    "avg_speed_kmh": 25,
+    "speed_source": "estimate, unsourced: a slow one-train-a-day branch over Salt Creek Canyon; no Rio Grande-era timetable times were found",
+    "geometry_source": "OpenHistoricalMap (CC0) ways named 'San Pete Valley Railway' / 'Sanpete Valley Railway' / 'California Short Line' (source tag utahrails.net), joined on OHM's own shared node ids and routed with opstrace.py; cross-checked against OpenStreetMap's abandoned 'San Pete Valley Branch' ways (old_railway_operator=D&RGW: 106645809, 10156398, 106645800) where those exist. OHM way dates were NOT used for any segment year.",
+    "geometry_quality": "Traced 8.1 mi vs 7.9 mi documented (MP 26.8 - 34.7). Identical geometry to spv-chester-ephraim (OHM way 198746368, matching OSM to a mean of 1 m). LATER/EARLIER-ALIGNMENT CAVEAT: drawn to the SPV's own 1893 Ephraim depot site. By the Rio Grande era the branch joined the Marysvale Branch at Ephraim (later 'Moroni Spur Junction', MP 52.8), apparently via the 0.2 mi OSM connector at ~39.376 N (way 106645806); if 1925 trains used that connector to reach the Marysvale Branch station, the last ~1.1 mi of this line overstates the route and the connector is not drawn. No straight-line leg; nothing approximated.",
+    "segments": [
+     {
+      "start": 1925,
+      "end": 1925,
+      "headway_min": 1440,
+      "note": "[ANCHOR] The only confirmed Rio Grande-era passenger year on Chester - Ephraim: Utah PUC Case 742 (decided 22 May 1925) finds the D&RGW 'operates a branch line of railway between Ephraim and Nephi ... and that all of the said railroad lines ... carry both passengers and express.' Service certainly ran wider both ways (the 1924 PUC petition, an allegation only, names a railroad between 'Manti, Ephraim, Moroni, Fountain Green and Nephi'), but no other year is confirmed for this stretch; whether D&RG/D&RGW trains ran past Chester before the 1920s is unknown. Never widen this anchor to look plausible. Headway NOT SOURCED (estimate).",
+      "sources": [
+       "Segment-level: Utah PUC Annual Report 1925, Case 742 (finding of fact); Utah PUC Annual Report 1924, Case 709 (allegation, not relied on for the drawn year); headway NOT SOURCED.",
+       "https://pscdocs.utah.gov/AnnualReports/1925.pdf",
+       "https://pscdocs.utah.gov/AnnualReports/1924.pdf",
+       "https://utahrails.net/pdf/D&RGW-Branchline-Summary_1938.pdf",
+       "https://www.branchline.uk/jfpdf/utahrrs.pdf"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -111.581617,
+      39.475888
+     ],
+     [
+      -111.58168,
+      39.461062
+     ],
+     [
+      -111.580836,
+      39.42772
+     ],
+     [
+      -111.582776,
+      39.416369
+     ],
+     [
+      -111.583942,
+      39.410608
+     ],
+     [
+      -111.591734,
+      39.380813
+     ],
+     [
+      -111.591997,
+      39.359155
+     ]
+    ]
+   }
+  }
+ ]
+}
