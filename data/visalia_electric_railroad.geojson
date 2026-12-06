@@ -1,0 +1,1153 @@
+{
+ "type": "FeatureCollection",
+ "metadata": {
+  "name": "Visalia Electric Railroad (Tulare County interurban)",
+  "pulled": "20261206",
+  "note": "The Visalia Electric was the Southern Pacific's experimental 3,300 V, 15 Hz single-phase AC interurban in Tulare County, incorporated 22 Apr 1904. It electrified SP's Visalia - Exeter track and built its own line Exeter - Lemon Cove, opened electrically 1 Mar 1908, then branches to Terminus Beach (1908), Woodlake and Redbanks (1909-10), Rose Street (1913) and Elderwood (1915), plus the unelectrified Wirts Jct - Strathmore line (Dec 1916) and the isolated East Porterville - Magnolia line (1916), both worked by a gas-electric car. All passenger service ended 31 Oct 1924. Research report: research/branches/visalia_electric_railroad.txt.",
+  "ownership_note": "Rule 4 judgment. SP owned 100% of the VE from 1904, but the VE ran its trains under its own name, timetables, tariffs and Railroad Commission applications throughout, so it has its own colour and nothing is drawn in SP red - as with the SP-owned Peninsular Railway. The Visalia - Exeter track was SP-owned and shared with SP steam trains; the VE electric trains are drawn as VE service. East Porterville - Magnolia was operated by SP steam for the VE from 27 Nov 1917 to Apr 1918; kept as one VE feature (see its note).",
+  "colour_note": "Visalia Electric #20DFDF (new). Chosen programmatically as the colour farthest (RGB distance ~34) from all ~1,046 colours used anywhere in data/; not SP red #C1272D and not a Peninsular green. Verified that every feature with company 'Visalia Electric' carries the identical colour.",
+  "mode_note": "Rule 7: every VE line linked separate communities, so all are interurban (dashed). The Strathmore and Magnolia lines were never electrified (gas-electric car; SP steam at the end on Magnolia) - kept as interurban for consistency with the company; a case exists for intercity_rail.",
+  "freight_only_audit": "Not drawn (Rule 1): the whole VE system 1 Nov 1924 - 6 Sep 1990 (freight only; Official Guide Feb 1952 'Freight service only'); Wirts - Strathmore after c.1920; Tule Jct - Magnolia after Apr 1918; the San Jose District (ex-Peninsular spurs) and Fresno Traction freight section operated by the VE 1934-1938; the Chowchilla Pacific under VE ownership 1924-1928 (no VE passenger evidence - research block [10], drawable NONE); citrus-packing and Sunland spurs. Steam Exeter - Lemon Cove 1906-1907 omitted as unconfirmed passenger service (Rule 3), not as freight.",
+  "horsecar_audit": "None - no animal traction anywhere on the VE.",
+  "not_yet_sourced": [
+   "[OPEN] Lemon Cove - Woodlake Junction start: drawn from 1912 (first passenger evidence, 1912 park circular); built May 1909 - Jun 1910 (Renovich) or 1909 (Wikipedia). Kauke (2004) likely gives the opening date.",
+   "[OPEN] Woodlake Junction - Rose Street start: drawn from 1914 (ETT No.19); completed 31 May 1913.",
+   "[OPEN] Redbanks branch: drawn 1914-1916; start bracket 1910-1914, last recoverable times May 1916 - did passengers run to Redbanks until 1924 or stop c.1916-1920?",
+   "[OPEN] Terminus Branch: drawn 1914-1919 from ETT on-demand passenger instructions; 1908-1913 and 1920-1924 unconfirmed.",
+   "System end day: 31 Oct 1924 (Renovich) vs 31 Aug 1924 (Wikipedia); Decision 14153 of 9 Oct 1924 favours 31 Oct. Year firm.",
+   "Electric opening day: 1, 3, 5 or 10 Mar 1908 (Renovich, Trolley Tuesdays, Wikipedia). Year firm.",
+   "Did the rented SP steam equipment carry passengers Exeter - Lemon Cove 1906-1908? If so [2] could start 1906. A Jul 1906 Visalia newspaper would settle it.",
+   "Elderwood opening: ETT No.23 (15 Jun 1915) prints Elderwood times before Renovich's 'first operated 31 Jul 1915'.",
+   "Strathmore and Magnolia rest on a single secondary source (Renovich 1959); Magnolia line mileage not established and its geometry is inferred from the later Santa Fe grade.",
+   "Strathmore Branch: the last ~2.1 mi into Strathmore is a straight-line approximation; the VE approach to Strathmore is not mapped.",
+   "Unverified claim (anonymous forum post) of a VE 'last passenger excursion train' on 20 Feb 1955 behind 44-tonner 502 - not drawn until sourced.",
+   "All headways and speeds are estimates from Renovich's undated round-trip counts and the 1914-1919 employee timetables; no public timetable was read. Wikipedia's '23 daily passenger trains through Exeter' (1912) may include SP steam trains.",
+   "Kauke, 'The Visalia Electric Railroad' (Signature Press 2004) was not consulted and would settle most of the above."
+  ],
+  "references": [
+   "https://archive.org/details/sim_western-railroader-the-western-railfan_1959-06_22_8",
+   "https://files.cpuc.ca.gov/LegacyCPUCDecisionsAndResolutions/Decisions/Decisions_D11601_to_D25900/D14153_19241009_A10451.pdf",
+   "https://files.cpuc.ca.gov/LegacyCPUCDecisionsAndResolutions/Decisions/Decisions_D11601_to_D25900/D14164_19241010_A10460.pdf",
+   "https://files.cpuc.ca.gov/LegacyCPUCDecisionsAndResolutions/Decisions/Decisions_D11601_to_D25900/D19696_19280502_A12880.pdf",
+   "https://archive.org/details/generalinformati1893unit",
+   "https://www.branchline.uk/jfpdf/californiainterurbanrlys1.pdf",
+   "https://en.wikipedia.org/wiki/Visalia_Electric_Railroad",
+   "https://trolleytuesdays.blogspot.com/2021/07/trolley-thursday-72221-visalia-electric.html",
+   "https://archive.org/details/cscrm_2021_02_000664",
+   "https://archive.org/details/cscrm_2021_02_000665",
+   "https://archive.org/details/cscrm_2021_02_000715",
+   "https://archive.org/details/cscrm_2021_02_000767",
+   "https://archive.org/details/cscrm_2021_02_000846",
+   "https://archive.org/details/cscrm_2021_02_000847",
+   "https://archive.org/details/cscrm_2021_02_000848",
+   "https://archive.org/details/cscrm_2021_02_000849",
+   "https://archive.org/details/cscrm_2021_02_000850",
+   "https://archive.org/details/cscrm_2021_02_000851"
+  ]
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Visalia Electric",
+    "line": "Visalia Electric: Visalia – Exeter",
+    "id": "ve-visalia-exeter",
+    "color": "#20DFDF",
+    "mode": "interurban",
+    "avg_speed_kmh": 36,
+    "speed_source": "ESTIMATE. Renovich (Western Railroader, June 1959, p.3) gives 56 min Lemon Cove - Visalia, 22.5 mph (~36 km/h) average, undated (reads as c.1910-1913). Applied to the whole span; later running times not checked.",
+    "geometry_source": "OpenStreetMap via Overpass (maps.mail.ru mirror), routed with opstrace.py preferring ways tagged old_railway_operator=VE / name 'Visalia Electric Railroad'; Douglas-Peucker 8 m then trim_reversals.",
+    "geometry_quality": "Traced 9.47 mi against a documented 10.1 mi (Fowler; ETT No.31; Wikipedia). No straight-line legs. Drawn on TODAY'S Southern Pacific (now San Joaquin Valley Railroad) Goshen Subdivision - the SP-owned ex-Visalia Railroad track the VE electrified and ran over jointly with SP steam trains - from about 0.3 mi east of the 1908 Oak & Garden Sts depot in Visalia (the 1916 Court & Main depot is not separately drawn) to the VE junction in Exeter, then the last 0.2 mi on OSM way 214606834 (old_railway_operator=VE) to the VE's Exeter station area. Spliced by hand from those two ways' OSM node coordinates where the router would not cross the connection. Present-day SP alignment; no evidence it differs from the 1908-1924 one, but not checked against period maps. Short of documented by ~0.6 mi, mostly the unrouted west end in Visalia.",
+    "segments": [
+     {
+      "start": 1908,
+      "end": 1924,
+      "headway_min": 120,
+      "note": "Visalia Electric electric passenger trains over SP-owned track: electric 'operation, both passenger and freight, began on March 1, 1908' (Renovich p.3; Trolley Tuesdays has trial trip 1 Mar, public opening 5 Mar; Wikipedia 5 or 10 Mar - year firm). Every VE passenger train started at Visalia; SP's own steam trains shared the track (ETT tables headed 'VISALIA ELECTRIC & S. P. CO.'). VE employee timetables 1914-1919 print the passenger trains with times; ETT No.31 (6 Jul 1919) shows seven eastbound VE passenger trains. Frequency was cut about 1920 (Renovich p.12; amount unknown). All Visalia Electric passenger service was discontinued 'as of October 31, 1924' (Renovich p.12), authorised by Railroad Commission of California Decision 14153 of 9 Oct 1924 on 10 days' notice; Wikipedia gives 31 Aug 1924, which the October authorisation contradicts. Stage lines took over (Decision 14164). Freight continued under the VE name to 6 Sep 1990 - context only, not drawn (Rule 1). Overhead removed 1925. headway_min 120 is an ESTIMATE from 7-10 daily round trips (Renovich's undated summary and the 1914-1919 ETTs), not a count from a dated public timetable, and does not reflect the c.1920 cut.",
+      "sources": [
+       "Segment-level: Renovich, Western Railroader June 1959, pp.3 and 12 (1908 start, 31 Oct 1924 end); Railroad Commission of California Decision 14153 (1924 discontinuance); VE employee timetables Nos.19-31 (1914-1919 trains and times); Wikipedia and Trolley Tuesdays for the conflicting opening days. Headway is an estimate.",
+       "https://archive.org/details/sim_western-railroader-the-western-railfan_1959-06_22_8",
+       "https://files.cpuc.ca.gov/LegacyCPUCDecisionsAndResolutions/Decisions/Decisions_D11601_to_D25900/D14153_19241009_A10451.pdf",
+       "https://files.cpuc.ca.gov/LegacyCPUCDecisionsAndResolutions/Decisions/Decisions_D11601_to_D25900/D14164_19241010_A10460.pdf",
+       "https://archive.org/details/cscrm_2021_02_000664",
+       "https://archive.org/details/cscrm_2021_02_000665",
+       "https://archive.org/details/cscrm_2021_02_000715",
+       "https://archive.org/details/cscrm_2021_02_000767",
+       "https://archive.org/details/cscrm_2021_02_000846",
+       "https://archive.org/details/cscrm_2021_02_000847",
+       "https://archive.org/details/cscrm_2021_02_000848",
+       "https://archive.org/details/cscrm_2021_02_000849",
+       "https://archive.org/details/cscrm_2021_02_000850",
+       "https://archive.org/details/cscrm_2021_02_000851",
+       "https://en.wikipedia.org/wiki/Visalia_Electric_Railroad",
+       "https://trolleytuesdays.blogspot.com/2021/07/trolley-thursday-72221-visalia-electric.html"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -119.2805798,
+      36.3318171
+     ],
+     [
+      -119.2813406,
+      36.3316639
+     ],
+     [
+      -119.2798641,
+      36.3304862
+     ],
+     [
+      -119.2792521,
+      36.3296691
+     ],
+     [
+      -119.2788639,
+      36.328593
+     ],
+     [
+      -119.278557,
+      36.3113157
+     ],
+     [
+      -119.2782498,
+      36.3098602
+     ],
+     [
+      -119.2774643,
+      36.3088373
+     ],
+     [
+      -119.2763267,
+      36.3081493
+     ],
+     [
+      -119.2687259,
+      36.3062287
+     ],
+     [
+      -119.266117,
+      36.3059313
+     ],
+     [
+      -119.2428603,
+      36.3055025
+     ],
+     [
+      -119.1763095,
+      36.3049638
+     ],
+     [
+      -119.1745377,
+      36.3051368
+     ],
+     [
+      -119.1717637,
+      36.3050253
+     ],
+     [
+      -119.1715419,
+      36.3049149
+     ],
+     [
+      -119.1525268,
+      36.3047053
+     ],
+     [
+      -119.1501578,
+      36.3044788
+     ],
+     [
+      -119.1480063,
+      36.3035855
+     ],
+     [
+      -119.1472674,
+      36.3030379
+     ],
+     [
+      -119.1464683,
+      36.3022203
+     ],
+     [
+      -119.1452696,
+      36.3002446
+     ],
+     [
+      -119.145339,
+      36.3004796
+     ],
+     [
+      -119.1443443,
+      36.2991092
+     ],
+     [
+      -119.1433699,
+      36.2986741
+     ],
+     [
+      -119.14233,
+      36.2987259
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Visalia Electric",
+    "line": "Visalia Electric: Exeter – Lemon Cove",
+    "id": "ve-exeter-lemon-cove",
+    "color": "#20DFDF",
+    "mode": "interurban",
+    "avg_speed_kmh": 36,
+    "speed_source": "ESTIMATE. Renovich (Western Railroader, June 1959, p.3) gives 56 min Lemon Cove - Visalia, 22.5 mph (~36 km/h) average, undated (reads as c.1910-1913). Applied to the whole span; later running times not checked.",
+    "geometry_source": "OpenStreetMap via Overpass (maps.mail.ru mirror), routed with opstrace.py preferring ways tagged old_railway_operator=VE / name 'Visalia Electric Railroad'; Douglas-Peucker 8 m then trim_reversals.",
+    "geometry_quality": "Traced 10.51 mi against a documented 10.9 mi (Exeter MP 10.1 - Lemon Cove MP 21.0, Fowler and ETT No.31; Wikipedia '11 miles'). No straight-line legs. Essentially all on OSM ways tagged old_railway_operator=VE / 'Visalia Electric Railroad' (abandoned grade, plus 0.6 mi of still-active track east of Exeter tagged VE), via Rocky Hill/Wirts, Yokohl and Lindcove; ends at Lemon Cove. Alignment is the VE's own 1906-1908 grade.",
+    "segments": [
+     {
+      "start": 1908,
+      "end": 1924,
+      "headway_min": 120,
+      "note": "The original VE line (50-lb rail). Steam equipment rented from SP worked the line from 1 Jul 1906 (Renovich p.3), but no source says those trains carried passengers, so 1906-1907 are NOT drawn; electric 'operation, both passenger and freight' began 1 Mar 1908 (Renovich p.3). Lemon Cove was a railhead for Sequoia National Park stages ('by way of the Visalia Electric Railway to Lemon Cove, thence 40 miles by stage', Interior Dept. 1912 park circular). From 1910 the Woodlake/Elderwood trains also ran through. All Visalia Electric passenger service was discontinued 'as of October 31, 1924' (Renovich p.12), authorised by Railroad Commission of California Decision 14153 of 9 Oct 1924 on 10 days' notice; Wikipedia gives 31 Aug 1924, which the October authorisation contradicts. Stage lines took over (Decision 14164). Freight continued under the VE name to 6 Sep 1990 - context only, not drawn (Rule 1). Decision 14153 names the service 'via Exeter and Lemon Cove'. headway_min 120 is an ESTIMATE, as Visalia - Exeter.",
+      "sources": [
+       "Segment-level: Renovich, Western Railroader June 1959, p.3 (1906 steam, 1908 electric passenger and freight), p.12 (1924 end); Decision 14153 (1924); VE employee timetables Nos.19-31; 1912 national-park circular. Headway is an estimate.",
+       "https://archive.org/details/sim_western-railroader-the-western-railfan_1959-06_22_8",
+       "https://files.cpuc.ca.gov/LegacyCPUCDecisionsAndResolutions/Decisions/Decisions_D11601_to_D25900/D14153_19241009_A10451.pdf",
+       "https://archive.org/details/generalinformati1893unit",
+       "https://archive.org/details/cscrm_2021_02_000664",
+       "https://archive.org/details/cscrm_2021_02_000665",
+       "https://archive.org/details/cscrm_2021_02_000715",
+       "https://archive.org/details/cscrm_2021_02_000767",
+       "https://archive.org/details/cscrm_2021_02_000846",
+       "https://archive.org/details/cscrm_2021_02_000847",
+       "https://archive.org/details/cscrm_2021_02_000848",
+       "https://archive.org/details/cscrm_2021_02_000849",
+       "https://archive.org/details/cscrm_2021_02_000850",
+       "https://archive.org/details/cscrm_2021_02_000851"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -119.14233,
+      36.2987259
+     ],
+     [
+      -119.1372418,
+      36.3005124
+     ],
+     [
+      -119.1361422,
+      36.3007648
+     ],
+     [
+      -119.1261548,
+      36.3006936
+     ],
+     [
+      -119.1185886,
+      36.3014924
+     ],
+     [
+      -119.112087,
+      36.3014966
+     ],
+     [
+      -119.1107739,
+      36.301743
+     ],
+     [
+      -119.1097186,
+      36.3022805
+     ],
+     [
+      -119.1088466,
+      36.3031846
+     ],
+     [
+      -119.1083922,
+      36.30453
+     ],
+     [
+      -119.1079323,
+      36.324069
+     ],
+     [
+      -119.1075799,
+      36.3249302
+     ],
+     [
+      -119.1068677,
+      36.3254934
+     ],
+     [
+      -119.1058564,
+      36.3258452
+     ],
+     [
+      -119.0806759,
+      36.3255934
+     ],
+     [
+      -119.0797927,
+      36.3257041
+     ],
+     [
+      -119.0789451,
+      36.3261316
+     ],
+     [
+      -119.0727766,
+      36.3321367
+     ],
+     [
+      -119.0684143,
+      36.3390567
+     ],
+     [
+      -119.0637368,
+      36.3429628
+     ],
+     [
+      -119.0632771,
+      36.3434476
+     ],
+     [
+      -119.0629273,
+      36.3440788
+     ],
+     [
+      -119.062692,
+      36.3448969
+     ],
+     [
+      -119.0626409,
+      36.3457051
+     ],
+     [
+      -119.062236,
+      36.3654414
+     ],
+     [
+      -119.0621127,
+      36.3664411
+     ],
+     [
+      -119.0616608,
+      36.3672857
+     ],
+     [
+      -119.0605983,
+      36.3682132
+     ],
+     [
+      -119.0583991,
+      36.3697189
+     ],
+     [
+      -119.0486447,
+      36.3760427
+     ],
+     [
+      -119.0460418,
+      36.3774511
+     ],
+     [
+      -119.0417564,
+      36.3791852
+     ],
+     [
+      -119.0398235,
+      36.3797356
+     ],
+     [
+      -119.0387403,
+      36.3799479
+     ],
+     [
+      -119.0358404,
+      36.380232
+     ],
+     [
+      -119.0285692,
+      36.3819698
+     ],
+     [
+      -119.0272818,
+      36.3825013
+     ],
+     [
+      -119.026668,
+      36.3832743
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Visalia Electric",
+    "line": "Visalia Electric: Lemon Cove – Woodlake Junction (via Woodlake)",
+    "id": "ve-lemon-cove-woodlake-junction",
+    "color": "#20DFDF",
+    "mode": "interurban",
+    "avg_speed_kmh": 36,
+    "speed_source": "ESTIMATE. Renovich (Western Railroader, June 1959, p.3) gives 56 min Lemon Cove - Visalia, 22.5 mph (~36 km/h) average, undated (reads as c.1910-1913). Applied to the whole span; later running times not checked.",
+    "geometry_source": "OpenStreetMap via Overpass (maps.mail.ru mirror), routed with opstrace.py preferring ways tagged old_railway_operator=VE / name 'Visalia Electric Railroad'; Douglas-Peucker 8 m then trim_reversals.",
+    "geometry_quality": "Traced 6.05 mi against a documented 5.9 mi from Lemon Cove (Fowler; 5.5 mi from Citro Jct, ETT No.31). No straight-line legs. All on OSM ways tagged old_railway_operator=VE ('Visalia Electric Railroad', abandoned), via Citro Junction, Naranjo and Woodlake to Woodlake Junction. Drawn from Lemon Cove so the system joins up: the 0.4 mi Lemon Cove - Citro Jct is shared with the Terminus Branch and is drawn here only from 1912.",
+    "segments": [
+     {
+      "start": 1912,
+      "end": 1924,
+      "headway_min": 120,
+      "note": "Built as part of the 'eight-mile extension from Lemon Cove to Redbanks' between 1 May 1909 and 30 Jun 1910 (Renovich p.3; Wikipedia says 1909). [OPEN start] The start is the first CONFIRMED passenger year, not a known opening - service may have begun earlier. Do not move earlier without evidence. The first positive passenger evidence is the 1912 Interior Department park circular ('by the Visalia Electric Railway to Woodlake, thence 30 miles by stage'); 1910-1911 are bracketed but unconfirmed. Woodlake was the main intermediate traffic point (Renovich: seven daily Visalia - Woodlake trains). Woodlake residents protested the 1924 discontinuance over loss of the mail (Decision 14153). All Visalia Electric passenger service was discontinued 'as of October 31, 1924' (Renovich p.12), authorised by Railroad Commission of California Decision 14153 of 9 Oct 1924 on 10 days' notice; Wikipedia gives 31 Aug 1924, which the October authorisation contradicts. Stage lines took over (Decision 14164). Freight continued under the VE name to 6 Sep 1990 - context only, not drawn (Rule 1). headway_min 120 is an ESTIMATE.",
+      "sources": [
+       "Segment-level: 1912 Interior Department park circular (start, first confirmed year); VE employee timetables Nos.19-31 (Woodlake times 1914-1919); Decision 14153 and Renovich p.12 (1924 end); Renovich p.3 (construction 1909-1910). Headway is an estimate.",
+       "https://archive.org/details/generalinformati1893unit",
+       "https://archive.org/details/sim_western-railroader-the-western-railfan_1959-06_22_8",
+       "https://files.cpuc.ca.gov/LegacyCPUCDecisionsAndResolutions/Decisions/Decisions_D11601_to_D25900/D14153_19241009_A10451.pdf",
+       "https://archive.org/details/cscrm_2021_02_000664",
+       "https://archive.org/details/cscrm_2021_02_000665",
+       "https://archive.org/details/cscrm_2021_02_000715",
+       "https://archive.org/details/cscrm_2021_02_000767",
+       "https://archive.org/details/cscrm_2021_02_000846",
+       "https://archive.org/details/cscrm_2021_02_000847",
+       "https://archive.org/details/cscrm_2021_02_000848",
+       "https://archive.org/details/cscrm_2021_02_000849",
+       "https://archive.org/details/cscrm_2021_02_000850",
+       "https://archive.org/details/cscrm_2021_02_000851"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -119.026668,
+      36.3832743
+     ],
+     [
+      -119.0265401,
+      36.383945
+     ],
+     [
+      -119.0267746,
+      36.3904331
+     ],
+     [
+      -119.0269354,
+      36.3912289
+     ],
+     [
+      -119.0276494,
+      36.3929958
+     ],
+     [
+      -119.0330509,
+      36.3973317
+     ],
+     [
+      -119.0355826,
+      36.3987482
+     ],
+     [
+      -119.0367808,
+      36.3992141
+     ],
+     [
+      -119.0377532,
+      36.3995151
+     ],
+     [
+      -119.0398924,
+      36.3999277
+     ],
+     [
+      -119.0445155,
+      36.4002752
+     ],
+     [
+      -119.0522269,
+      36.3998649
+     ],
+     [
+      -119.0535221,
+      36.3999018
+     ],
+     [
+      -119.0552718,
+      36.4001243
+     ],
+     [
+      -119.0560819,
+      36.4003659
+     ],
+     [
+      -119.0576214,
+      36.4011443
+     ],
+     [
+      -119.0590866,
+      36.4023517
+     ],
+     [
+      -119.0633165,
+      36.4054389
+     ],
+     [
+      -119.0650084,
+      36.4065037
+     ],
+     [
+      -119.0663067,
+      36.4070783
+     ],
+     [
+      -119.0755818,
+      36.4094053
+     ],
+     [
+      -119.093024,
+      36.4134105
+     ],
+     [
+      -119.0975827,
+      36.4136024
+     ],
+     [
+      -119.1169774,
+      36.4136183
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Visalia Electric",
+    "line": "Visalia Electric: Woodlake Junction – Rose Street",
+    "id": "ve-woodlake-junction-rose-street",
+    "color": "#20DFDF",
+    "mode": "interurban",
+    "avg_speed_kmh": 36,
+    "speed_source": "ESTIMATE. Renovich (Western Railroader, June 1959, p.3) gives 56 min Lemon Cove - Visalia, 22.5 mph (~36 km/h) average, undated (reads as c.1910-1913). Applied to the whole span; later running times not checked.",
+    "geometry_source": "OpenStreetMap via Overpass (maps.mail.ru mirror), routed with opstrace.py preferring ways tagged old_railway_operator=VE / name 'Visalia Electric Railroad'; Douglas-Peucker 8 m then trim_reversals.",
+    "geometry_quality": "Traced 2.2 mi against a documented 2.2 mi (ETT No.31: MP 26.9 - 29.1). No straight-line legs. On OSM way 214633782 (old_railway_operator=VE, abandoned), a straight north-south grade; Rose Street Station is placed by cutting that grade at the documented 2.2 mi, not from a located station site. First vertex is the Woodlake Junction node of the Woodlake line (0.2 mi of connection added so the two join).",
+    "segments": [
+     {
+      "start": 1914,
+      "end": 1924,
+      "headway_min": 300,
+      "note": "Branch 'completed on May 31, 1913' (Renovich p.3). [OPEN start] The start is the first CONFIRMED passenger year, not a known opening - service may have begun earlier. Do not move earlier without evidence. The first timetable seen, ETT No.19 of 27 May 1914, is already headed 'VISALIA - ROSE ST. STATION' with passenger trains; 1913 is bracketed but not confirmed. Rose Street was the terminus 1913/14 - 1915 and a stop on the Elderwood line thereafter (ETT No.23 onward). All Visalia Electric passenger service was discontinued 'as of October 31, 1924' (Renovich p.12), authorised by Railroad Commission of California Decision 14153 of 9 Oct 1924 on 10 days' notice; Wikipedia gives 31 Aug 1924, which the October authorisation contradicts. Stage lines took over (Decision 14164). Freight continued under the VE name to 6 Sep 1990 - context only, not drawn (Rule 1). headway_min 300 is an ESTIMATE from the three daily Elderwood trains in ETT No.23 (Jun 1915), not a count for each year.",
+      "sources": [
+       "Segment-level: VE employee timetables No.19 and No.20 (1914 Rose St. trains), Nos.23-31; Decision 14153 (1924); Renovich p.3 (1913 completion). Headway is an estimate.",
+       "https://archive.org/details/cscrm_2021_02_000664",
+       "https://archive.org/details/cscrm_2021_02_000665",
+       "https://files.cpuc.ca.gov/LegacyCPUCDecisionsAndResolutions/Decisions/Decisions_D11601_to_D25900/D14153_19241009_A10451.pdf",
+       "https://archive.org/details/sim_western-railroader-the-western-railfan_1959-06_22_8",
+       "https://archive.org/details/cscrm_2021_02_000715",
+       "https://archive.org/details/cscrm_2021_02_000767",
+       "https://archive.org/details/cscrm_2021_02_000846",
+       "https://archive.org/details/cscrm_2021_02_000847",
+       "https://archive.org/details/cscrm_2021_02_000848",
+       "https://archive.org/details/cscrm_2021_02_000849",
+       "https://archive.org/details/cscrm_2021_02_000850",
+       "https://archive.org/details/cscrm_2021_02_000851"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -119.1169774,
+      36.4136183
+     ],
+     [
+      -119.1167373,
+      36.4161358
+     ],
+     [
+      -119.1166578,
+      36.4454518
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Visalia Electric",
+    "line": "Visalia Electric: Rose Street – Elderwood",
+    "id": "ve-rose-street-elderwood",
+    "color": "#20DFDF",
+    "mode": "interurban",
+    "avg_speed_kmh": 36,
+    "speed_source": "ESTIMATE. Renovich (Western Railroader, June 1959, p.3) gives 56 min Lemon Cove - Visalia, 22.5 mph (~36 km/h) average, undated (reads as c.1910-1913). Applied to the whole span; later running times not checked.",
+    "geometry_source": "OpenStreetMap via Overpass (maps.mail.ru mirror), routed with opstrace.py preferring ways tagged old_railway_operator=VE / name 'Visalia Electric Railroad'; Douglas-Peucker 8 m then trim_reversals.",
+    "geometry_quality": "Traced 2.44 mi against a documented 2.3 mi (ETT No.31: 29.1 - 31.4; Fowler 29.2 - 31.4). No straight-line legs. On OSM way 214633782 (old_railway_operator=VE, abandoned) from the cut at Rose Street to the way's north end, taken as Elderwood (the Elderwood locality node lies 0.6 km south-west of it; the full Woodlake Jct - way end measures 4.64 mi against the documented 4.5 mi).",
+    "segments": [
+     {
+      "start": 1915,
+      "end": 1924,
+      "headway_min": 300,
+      "note": "Renovich p.3: 'first operated to Elderwood on July 31, 1915', but ETT No.23 (15 Jun 1915) is already headed 'VISALIA - ELDERWOOD' and prints Elderwood times (arr. 7.17 AM, 11.17 AM, 4.43 PM). Day conflict recorded; the year is firm. From 1915 the through route was Visalia - Exeter - Lemon Cove - Woodlake - Elderwood (ETT Nos.23-31; Decision 14153 names the service 'between Visalia, Woodlake and Elderwood'). All Visalia Electric passenger service was discontinued 'as of October 31, 1924' (Renovich p.12), authorised by Railroad Commission of California Decision 14153 of 9 Oct 1924 on 10 days' notice; Wikipedia gives 31 Aug 1924, which the October authorisation contradicts. Stage lines took over (Decision 14164). Freight continued under the VE name to 6 Sep 1990 - context only, not drawn (Rule 1). headway_min 300 is an ESTIMATE from ETT No.23's three trains.",
+      "sources": [
+       "Segment-level: VE employee timetable No.23 (Jun 1915 Elderwood times) and Nos.25-31; Decision 14153 (1924); Renovich p.3 (31 Jul 1915). Headway is an estimate.",
+       "https://archive.org/details/cscrm_2021_02_000715",
+       "https://files.cpuc.ca.gov/LegacyCPUCDecisionsAndResolutions/Decisions/Decisions_D11601_to_D25900/D14153_19241009_A10451.pdf",
+       "https://archive.org/details/sim_western-railroader-the-western-railfan_1959-06_22_8",
+       "https://archive.org/details/cscrm_2021_02_000767",
+       "https://archive.org/details/cscrm_2021_02_000846",
+       "https://archive.org/details/cscrm_2021_02_000847",
+       "https://archive.org/details/cscrm_2021_02_000848",
+       "https://archive.org/details/cscrm_2021_02_000849",
+       "https://archive.org/details/cscrm_2021_02_000850",
+       "https://archive.org/details/cscrm_2021_02_000851"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -119.1166578,
+      36.4454518
+     ],
+     [
+      -119.1165889,
+      36.4708849
+     ],
+     [
+      -119.1169693,
+      36.4725903
+     ],
+     [
+      -119.1165644,
+      36.4806698
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Visalia Electric",
+    "line": "Visalia Electric: Woodlake Junction – Redbanks",
+    "id": "ve-woodlake-junction-redbanks",
+    "color": "#20DFDF",
+    "mode": "interurban",
+    "avg_speed_kmh": 36,
+    "speed_source": "ESTIMATE. Renovich (Western Railroader, June 1959, p.3) gives 56 min Lemon Cove - Visalia, 22.5 mph (~36 km/h) average, undated (reads as c.1910-1913). Applied to the whole span; later running times not checked.",
+    "geometry_source": "OpenStreetMap via Overpass (maps.mail.ru mirror), routed with opstrace.py preferring ways tagged old_railway_operator=VE / name 'Visalia Electric Railroad'; Douglas-Peucker 8 m then trim_reversals.",
+    "geometry_quality": "Traced 2.09 mi against a documented 2.1 mi (ETT Nos.19-31; Fowler 26.9 - 29.0). No straight-line legs. All on OSM way 214618713 (old_railway_operator=VE, 'Visalia Electric Railroad', abandoned) west from Woodlake Junction to its end at Redbanks by the Santa Fe connection.",
+    "segments": [
+     {
+      "start": 1914,
+      "end": 1916,
+      "headway_min": 480,
+      "note": "Terminal of the 1909-1910 extension (Renovich p.3), whose undated service summary has two of the daily Woodlake trains 'running on to Redbanks'. [OPEN start] The start is the first CONFIRMED passenger year, not a known opening - service may have begun earlier. Do not move earlier without evidence. First dated passenger evidence is ETT No.19 (27 May 1914), with times at Redbanks; ETT No.20 (Oct 1914) adds 'No. 522 will go to Redbanks for five or more passengers'. [OPEN end] Times are recoverable at Redbanks in ETT Nos.19, 20, 23, 25 and 26 (May 1916). This is the last CONFIRMED year, not a known end - no source dates when passenger service actually stopped. Do not extend without evidence. ETT Nos.27-28 (1916-17) print the table without legible times and Nos.29-31 (1918-19) print no trains in the OCR - not evidence of an end; Decision 14153 (1924) does not mention Redbanks - also not evidence. Freight to Redbanks continued for decades (context, not drawn). headway_min 480 is an ESTIMATE from two daily trains.",
+      "sources": [
+       "Segment-level: VE employee timetables Nos.19, 20, 23, 25, 26 (Redbanks times 1914 - May 1916); Renovich p.3. Headway is an estimate.",
+       "https://archive.org/details/cscrm_2021_02_000664",
+       "https://archive.org/details/cscrm_2021_02_000665",
+       "https://archive.org/details/cscrm_2021_02_000715",
+       "https://archive.org/details/cscrm_2021_02_000767",
+       "https://archive.org/details/cscrm_2021_02_000846",
+       "https://archive.org/details/sim_western-railroader-the-western-railfan_1959-06_22_8"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -119.1169774,
+      36.4136183
+     ],
+     [
+      -119.1427004,
+      36.4136591
+     ],
+     [
+      -119.1434024,
+      36.41379
+     ],
+     [
+      -119.1439372,
+      36.4142024
+     ],
+     [
+      -119.1444133,
+      36.4153108
+     ],
+     [
+      -119.1443785,
+      36.4198014
+     ],
+     [
+      -119.1446325,
+      36.4209249
+     ],
+     [
+      -119.1446393,
+      36.4224481
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Visalia Electric",
+    "line": "Visalia Electric: Terminus Branch",
+    "id": "ve-terminus-branch",
+    "color": "#20DFDF",
+    "mode": "interurban",
+    "avg_speed_kmh": 30,
+    "speed_source": "ESTIMATE. No running time found for the branch; assumed somewhat below the main-line 22.5 mph (Renovich p.3) for an on-demand 1.6 mi stub.",
+    "geometry_source": "OpenStreetMap via Overpass (maps.mail.ru mirror), routed with opstrace.py preferring ways tagged old_railway_operator=VE / name 'Visalia Electric Railroad'; Douglas-Peucker 8 m then trim_reversals.",
+    "geometry_quality": "Traced 1.72 mi against a documented 1.64 mi (ETT Nos.19-31; Fowler Lemon Cove 21.0 - Citro 21.6 - Terminus 23.0; Wikipedia 1.4 mi). No straight-line legs. All on OSM way 226969372 (old_railway_operator=VE, 'Visalia Electric Railroad', abandoned) from Citro Junction north-east to its end near Terminus Dam. The Terminus Beach picnic grounds themselves lay on the Kaweah River and are now under or beside Lake Kaweah; the drawn end is where the surviving mapped grade stops, not a located station site.",
+    "segments": [
+     {
+      "start": 1914,
+      "end": 1919,
+      "headway_min": 360,
+      "note": "Branch constructed 1908 to Hammond's Kaweah River picnic grounds and bathing resort, the line's original raison d'etre (Renovich p.3; Wikipedia has the system first electrified to 'Lime Kiln (Terminus Beach)' 22 Feb 1908, which Trolley Tuesdays reads as Lemon Cove). [OPEN start] The start is the first CONFIRMED passenger year, not a known opening - service may have begun earlier. Do not move earlier without evidence. First dated passenger evidence: ETT No.20 (Oct 1914), 'TERMINUS BRANCH TRAINS. No. 504 will go to Terminus for one or more passengers' (four such trains). [OPEN end] The same on-demand passenger instructions appear in ETT Nos.23, 25-31, the last being No.31 of 6 Jul 1919 (Nos. 504 and 508 'for one or more passengers from points west of Merryman'). This is the last CONFIRMED year, not a known end - no source dates when passenger service actually stopped. Do not extend without evidence. Nothing found for 1920-1924. Regular service was flag/on-demand extensions of main-line trains, not a separate schedule. headway_min 360 is an ESTIMATE (2-4 conditional calls a day); not a meaningful headway.",
+      "sources": [
+       "Segment-level: VE employee timetables No.20 (Oct 1914) and Nos.23, 25-31 (to Jul 1919) - passenger instructions for Terminus; Renovich p.3 (1908 construction). Headway is an estimate.",
+       "https://archive.org/details/cscrm_2021_02_000665",
+       "https://archive.org/details/cscrm_2021_02_000715",
+       "https://archive.org/details/cscrm_2021_02_000767",
+       "https://archive.org/details/cscrm_2021_02_000846",
+       "https://archive.org/details/cscrm_2021_02_000847",
+       "https://archive.org/details/cscrm_2021_02_000848",
+       "https://archive.org/details/cscrm_2021_02_000849",
+       "https://archive.org/details/cscrm_2021_02_000850",
+       "https://archive.org/details/cscrm_2021_02_000851",
+       "https://archive.org/details/sim_western-railroader-the-western-railfan_1959-06_22_8"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -119.0267416,
+      36.3897107
+     ],
+     [
+      -119.026586,
+      36.3905793
+     ],
+     [
+      -119.0261075,
+      36.391509
+     ],
+     [
+      -119.022249,
+      36.3952703
+     ],
+     [
+      -119.0212857,
+      36.3964797
+     ],
+     [
+      -119.0200656,
+      36.39836
+     ],
+     [
+      -119.019171,
+      36.4001228
+     ],
+     [
+      -119.0152032,
+      36.4095078
+     ],
+     [
+      -119.0148528,
+      36.4108877
+     ],
+     [
+      -119.0147541,
+      36.4121995
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Visalia Electric",
+    "line": "Visalia Electric: Strathmore Branch",
+    "id": "ve-strathmore-branch",
+    "color": "#20DFDF",
+    "mode": "interurban",
+    "avg_speed_kmh": 40,
+    "speed_source": "ESTIMATE. No running time found; a gas-electric motor car on a level unelectrified branch, assumed ~25 mph.",
+    "geometry_source": "OpenStreetMap via Overpass (maps.mail.ru mirror), routed with opstrace.py preferring ways tagged old_railway_operator=VE / name 'Visalia Electric Railroad'; Douglas-Peucker 8 m then trim_reversals.",
+    "geometry_quality": "Traced 16.27 mi against a documented 16.36 mi Wirts Jct - Strathmore (ETT No.31; Wikipedia 16.4 or 17.877 mi). 14.2 mi on OSM ways tagged old_railway_operator=VE ('Visalia Electric Railroad', abandoned) from Wirts Junction south past Lindsay to where the mapped grade ends east of Strathmore (36.1457, -119.0241). APPROXIMATED: one straight-line leg of 2.09 mi from that point west to the SP line at Strathmore - the VE's own approach into Strathmore (abandoned 1942) is not mapped in OSM, and its documented length (16.36 mi) matches the traced grade plus this leg, so the route into town is plausible but not traced. Intermediate stations (Rocky Hill, Fayette, El Mirador, Prewitt etc.) were not individually located.",
+    "segments": [
+     {
+      "start": 1917,
+      "end": 1920,
+      "headway_min": 1440,
+      "note": "Line first operated December 1916, never electrified. Renovich p.12: 'Passenger service between Wirts Jct. and Strathmore was provided by one round trip daily during the period from 1917 to 1920 by a gas-electric combination motor car' (GE car ex-Dan Patch Road, acquired 1916). Single secondary source; medium-low confidence. ETT Nos.30-31 (1919) print a Wirts - Strathmore station list without recoverable times (proves nothing either way). By 1928 the VE 'maintains no passenger service at Strathmore' (Decision 19696). Mode left as interurban to match the rest of the company although the branch was worked by a gas-electric car, not electric traction - see metadata. Freight continued; El Mirador - Strathmore abandoned 10 Jun 1942 (context, not drawn). headway_min 1440 = one round trip daily per Renovich.",
+      "sources": [
+       "Segment-level: Renovich, Western Railroader June 1959, p.12 (passenger 1917-1920, one round trip daily); Railroad Commission Decision 19696 (no passenger service at Strathmore by 1928).",
+       "https://archive.org/details/sim_western-railroader-the-western-railfan_1959-06_22_8",
+       "https://files.cpuc.ca.gov/LegacyCPUCDecisionsAndResolutions/Decisions/Decisions_D11601_to_D25900/D19696_19280502_A12880.pdf",
+       "https://archive.org/details/cscrm_2021_02_000850",
+       "https://archive.org/details/cscrm_2021_02_000851"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -119.1201173,
+      36.3013579
+     ],
+     [
+      -119.1190761,
+      36.3012731
+     ],
+     [
+      -119.11845,
+      36.3010342
+     ],
+     [
+      -119.1180438,
+      36.3006232
+     ],
+     [
+      -119.1178145,
+      36.3000115
+     ],
+     [
+      -119.1177653,
+      36.2974877
+     ],
+     [
+      -119.1174754,
+      36.2962631
+     ],
+     [
+      -119.1176446,
+      36.2892461
+     ],
+     [
+      -119.1173215,
+      36.2883071
+     ],
+     [
+      -119.116221,
+      36.2869996
+     ],
+     [
+      -119.1157869,
+      36.2861162
+     ],
+     [
+      -119.115756,
+      36.2813295
+     ],
+     [
+      -119.1155018,
+      36.2798249
+     ],
+     [
+      -119.1151023,
+      36.2791297
+     ],
+     [
+      -119.114075,
+      36.2780505
+     ],
+     [
+      -119.1059124,
+      36.2717147
+     ],
+     [
+      -119.1053733,
+      36.2710497
+     ],
+     [
+      -119.1049659,
+      36.2701842
+     ],
+     [
+      -119.1050289,
+      36.2599243
+     ],
+     [
+      -119.1049256,
+      36.2590429
+     ],
+     [
+      -119.104755,
+      36.2587123
+     ],
+     [
+      -119.1037216,
+      36.2578468
+     ],
+     [
+      -119.1005692,
+      36.2561322
+     ],
+     [
+      -119.0912216,
+      36.2505961
+     ],
+     [
+      -119.0797955,
+      36.2413913
+     ],
+     [
+      -119.0790689,
+      36.2407323
+     ],
+     [
+      -119.0785563,
+      36.2399747
+     ],
+     [
+      -119.0781604,
+      36.2385971
+     ],
+     [
+      -119.0781361,
+      36.2358964
+     ],
+     [
+      -119.0779164,
+      36.2348516
+     ],
+     [
+      -119.0727513,
+      36.2260669
+     ],
+     [
+      -119.0721328,
+      36.2252213
+     ],
+     [
+      -119.0697038,
+      36.2225369
+     ],
+     [
+      -119.0694054,
+      36.2219639
+     ],
+     [
+      -119.0688632,
+      36.2036977
+     ],
+     [
+      -119.0687777,
+      36.2030788
+     ],
+     [
+      -119.0684551,
+      36.2025616
+     ],
+     [
+      -119.0677791,
+      36.2021212
+     ],
+     [
+      -119.0662121,
+      36.2017371
+     ],
+     [
+      -119.05552,
+      36.2017388
+     ],
+     [
+      -119.0522936,
+      36.2013007
+     ],
+     [
+      -119.0513522,
+      36.2007648
+     ],
+     [
+      -119.0510046,
+      36.2003303
+     ],
+     [
+      -119.0508778,
+      36.1997437
+     ],
+     [
+      -119.0501857,
+      36.1851453
+     ],
+     [
+      -119.0500833,
+      36.1847826
+     ],
+     [
+      -119.0497162,
+      36.1843259
+     ],
+     [
+      -119.048837,
+      36.183771
+     ],
+     [
+      -119.0477845,
+      36.1835524
+     ],
+     [
+      -119.0266106,
+      36.183572
+     ],
+     [
+      -119.0248521,
+      36.1833671
+     ],
+     [
+      -119.0242546,
+      36.1831281
+     ],
+     [
+      -119.0237392,
+      36.1826695
+     ],
+     [
+      -119.0235472,
+      36.1821915
+     ],
+     [
+      -119.0234394,
+      36.180849
+     ],
+     [
+      -119.0225753,
+      36.1475438
+     ],
+     [
+      -119.022648,
+      36.1467972
+     ],
+     [
+      -119.0228265,
+      36.1464595
+     ],
+     [
+      -119.0231953,
+      36.1460869
+     ],
+     [
+      -119.0240829,
+      36.1456913
+     ],
+     [
+      -119.0615,
+      36.1458
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Visalia Electric",
+    "line": "Visalia Electric: East Porterville – Magnolia",
+    "id": "ve-east-porterville-magnolia",
+    "color": "#20DFDF",
+    "mode": "interurban",
+    "avg_speed_kmh": 40,
+    "speed_source": "ESTIMATE. No running time found; gas-electric car (later SP steam) on a short branch, assumed ~25 mph.",
+    "geometry_source": "OpenStreetMap via Overpass (maps.mail.ru mirror), routed with opstrace.py preferring ways tagged old_railway_operator=VE / name 'Visalia Electric Railroad'; Douglas-Peucker 8 m then trim_reversals.",
+    "geometry_quality": "Traced 2.47 mi; the documented mileage is NOT ESTABLISHED (Renovich gives only the 2-mi Sunland spur and 8 mi of unfinished grading beyond). No straight-line legs. Drawn on the OSM abandoned grade tagged old_railway_operator=AT&SF ('Porterville-Orosi District') from Tule Junction (pinned by hand at the crossing of the Porterville Northeastern, ~1 mi east of Porterville, per Wikipedia) south to the point nearest Magnolia (USGS GNIS populated place, 36.02273, -118.99510; drawn end 0.05 km from it). This is a LATER OWNER'S LINE: the VE sold the railroad to the Santa Fe's Minkler Southern in 1919 and the Santa Fe later extended it south; that the Santa Fe grade follows the VE's 1916 track between Tule Jct and Magnolia is inferred (the sale included the track, and the grade passes through Magnolia) but not checked against a period map. The 2-mi Sunland spur is not drawn (no passenger evidence for it specifically).",
+    "segments": [
+     {
+      "start": 1917,
+      "end": 1918,
+      "headway_min": 1440,
+      "note": "Built 1916 (Renovich p.3; Wikipedia), isolated from the rest of the VE and never electrified. The Strathmore gas-electric car 'was also operated between East Porterville and Magnolia until Nov., 1917', deadheading daily via SP between Strathmore and East Porterville (Renovich p.12); 1917 is the earliest confirmed passenger year - 1916 is not confirmed. From 27 Nov 1917 'Passenger and express service was provided between East Porterville to Magnolia for the Visalia Electric by the Southern Pacific once daily using steam equipment ... until April, 1918': for the last five months SP crews and steam equipment operated the service on the VE's behalf, but the VE still held it out, so the feature is not split by operator (Rule 4 judgment). 'After April 30, 1918, all service south of Porterville was discontinued' (Renovich p.12). Sold 1919 to the Minkler Southern (Santa Fe). Single secondary source. headway_min 1440 = once daily per Renovich.",
+      "sources": [
+       "Segment-level: Renovich, Western Railroader June 1959, pp.3 and 12 (1916 construction; motor car to Nov 1917; SP steam for the VE 27 Nov 1917 - Apr 1918; ended 30 Apr 1918).",
+       "https://archive.org/details/sim_western-railroader-the-western-railfan_1959-06_22_8",
+       "https://en.wikipedia.org/wiki/Visalia_Electric_Railroad"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -119.0030512,
+      36.05452
+     ],
+     [
+      -119.0020268,
+      36.0530671
+     ],
+     [
+      -118.9946399,
+      36.0468075
+     ],
+     [
+      -118.9937172,
+      36.0458278
+     ],
+     [
+      -118.9929601,
+      36.0442566
+     ],
+     [
+      -118.9914051,
+      36.0397491
+     ],
+     [
+      -118.9911473,
+      36.0386202
+     ],
+     [
+      -118.9910978,
+      36.0283456
+     ],
+     [
+      -118.9912052,
+      36.0274591
+     ],
+     [
+      -118.9915429,
+      36.0267261
+     ],
+     [
+      -118.9940736,
+      36.0237771
+     ],
+     [
+      -118.9944399,
+      36.0230173
+     ],
+     [
+      -118.9945213,
+      36.0226478
+     ]
+    ]
+   }
+  }
+ ]
+}
