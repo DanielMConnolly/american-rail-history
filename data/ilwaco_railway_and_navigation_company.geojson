@@ -1,0 +1,1206 @@
+{
+ "type": "FeatureCollection",
+ "metadata": {
+  "name": "Ilwaco Railway and Navigation Company (the 'Clamshell Railroad')",
+  "note": "3 ft gauge steam railroad on the Long Beach Peninsula, Washington, with no physical connection to any other railroad: Ilwaco - Long Beach (1888), Long Beach - Nahcotta (1889), and the Megler extension east along the Columbia to the Astoria ferry (1908). Operators: Ilwaco Railway and Navigation Co. 1888-1907, Ilwaco Railroad Co. 12 Jun 1907 - 23 Dec 1910, Oregon-Washington Railroad & Navigation Co. (Union Pacific) 1910-1930. Abandoned 1930.",
+  "ownership_split": "Rule 4: split at 1907 (IRy&N -> Ilwaco Railroad Company, a different operating corporation, though UP-controlled throughout) and at 1910 (-> OWR&N, drawn as 'Union Pacific Railroad' with the repo's existing Union Pacific colour, pulled programmatically). The Aug 1900 OR&N stock purchase did NOT change who ran the trains (ICC: operated by its own organization) and is not a split. The Megler block opened in 1908, so it has no IRy&N feature. The Columbia Valley Railroad never operated and has no feature.",
+  "freight_only_audit": "Nothing excluded: no freight-only branch identified; logging traffic used the main line. Steamboat services (Astoria-Ilwaco, Megler ferry, Nahcotta-South Bend) are not rail and are not drawn.",
+  "horsecar_audit": "None: steam from the first train in 1888.",
+  "geometry_note": "All three lines traced whole from OpenHistoricalMap railway ways; no straight-line legs. Traced 27.2 mi vs ICC 28.65 mi / Fowler 27.5 mi.",
+  "not_yet_sourced": [
+   "First regular passenger train in 1888 (only the opening trip is sourced) and first passenger train to Nahcotta in 1889 (completion 29 May 1889 is sourced).",
+   "Ilwaco - Long Beach mileage conflict: 4.1 (utahrails) vs ~3.3 (Fowler mileposts, matches trace) vs 2.4 (Daily Astorian).",
+   "IRy&N rename date: 6 Aug / 16 Aug / 2 Oct 1888.",
+   "OWR&N conveyance: 23 Dec 1910 (ICC, utahrails entry) vs 23 Nov 1910 (utahrails overview).",
+   "Last train 9 vs 10 Sep 1930.",
+   "Whether the 1907 Ilwaco Railroad reorganization changed the public name (bears on the Rule 4 split).",
+   "All headway_min and avg_speed_kmh values are estimates; no timetable running times checked. Feagans (1972) and Asay (1991) not consulted directly."
+  ]
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Ilwaco Railway and Navigation Company",
+    "line": "Ilwaco Railway and Navigation: Ilwaco – Long Beach",
+    "id": "ilwaco-railway-navigation-ilwaco-long-beach",
+    "color": "#3A7CA5",
+    "mode": "intercity_rail",
+    "avg_speed_kmh": 22,
+    "speed_source": "estimated, unsourced: 3 ft gauge steam boat-train branch with many flag stops; no timetable running time checked",
+    "gauge": "3 ft narrow gauge",
+    "geometry_source": "OpenHistoricalMap (CC0) railway ways, routed with opstrace.py over OSM + OHM; Douglas-Peucker 8 m, trim_reversals",
+    "geometry_quality": "Traced whole from OpenHistoricalMap way 204883003 (railway=rail, usage=main, start 1889 / end 1930; OHM dates not copied), Ilwaco - Ilwaco Junction - Seaview - Long Beach. No straight-line or approximated leg. Traced 3.3 mi against Fowler's mileposts (Ilwaco 14.3 / Ilwaco Jct 13.4 -> Long Beach 15.8 = ~3.3 mi); utahrails/Strack's 4.1 mi and a Daily Astorian retrospective's 2.4 mi conflict with it and are recorded, not resolved. The south end stops at the Ilwaco townsite (46.307 N); the original 1888 track ran onto the Baker Bay wharf, which is not drawn. Same track in every era: pre-1908 this was simply the south end of the main line; after 1908 Ilwaco - Ilwaco Junction became a ~0.9 mi stub off the Megler - Nahcotta through route. Corroborated by OSM railway=razed on L Street/L Place, Seaview.",
+    "segments": [
+     {
+      "start": 1888,
+      "end": 1907,
+      "headway_min": 720,
+      "note": "Original 1888 line of the 'Clamshell Railroad', steam from the first train (rails and an early engine second-hand from the Utah & Northern). Track reached Long Beach 12 Jul 1888 (utahrails) / 19 Jul 1888 (Wikipedia citing Feagans); an opening trip on canopied flatcars carried passengers. Whether scheduled service followed in summer 1888 is not directly sourced, but the year is. The OR&N bought control in Aug 1900, but the ICC valuation says the IRy&N was 'operated by its own organization' until 12 Jun 1907, so the feature stays in its own colour to then. Rename of the Ilwaco Steam Navigation Co. to IRy&N dated three ways in 1888 (6 Aug / 16 Aug / 2 Oct) - unresolved. Until 1908 trains ran by the tide - departures were keyed to the steamer's arrival at the tidal Ilwaco wharf, so the schedule shifted daily and no fixed headway existed. headway_min is an ESTIMATE, not sourced to any timetable: roughly one or two boat-connecting round trips a day, more in summer.",
+      "sources": [
+       "Segment-level: dates from the research report research/branches/ilwaco_railway_and_navigation_company.txt, which cites the sources below for this line's opening, ownership and closing years (via Wikipedia's citations of Feagans 1972 and Asay 1991, Strack/utahrails, the ICC valuation summary and Fowler's table 100). Headway and speed are NOT sourced.",
+       "https://en.wikipedia.org/wiki/Ilwaco_Railway_and_Navigation_Company",
+       "https://utahrails.net/up/ilwaco.php",
+       "https://en.wikipedia.org/wiki/Wikipedia:WikiProject_Trains/ICC_valuations/Oregon%E2%80%93Washington_Railroad_and_Navigation_Company",
+       "https://www.branchline.uk/jfpdf/washingtonstaterrs.pdf"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -124.043539,
+      46.308798
+     ],
+     [
+      -124.044137,
+      46.310891
+     ],
+     [
+      -124.044081,
+      46.31163
+     ],
+     [
+      -124.043012,
+      46.313805
+     ],
+     [
+      -124.042933,
+      46.314541
+     ],
+     [
+      -124.043806,
+      46.316306
+     ],
+     [
+      -124.045488,
+      46.318719
+     ],
+     [
+      -124.047042,
+      46.320519
+     ],
+     [
+      -124.052455,
+      46.322194
+     ],
+     [
+      -124.054258,
+      46.323098
+     ],
+     [
+      -124.055094,
+      46.324224
+     ],
+     [
+      -124.054322,
+      46.344625
+     ],
+     [
+      -124.055545,
+      46.351587
+     ],
+     [
+      -124.055824,
+      46.352372
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Ilwaco Railroad Company",
+    "line": "Ilwaco Railroad: Ilwaco – Long Beach",
+    "id": "ilwaco-railroad-ilwaco-long-beach",
+    "color": "#6A8D73",
+    "mode": "intercity_rail",
+    "avg_speed_kmh": 22,
+    "speed_source": "estimated, unsourced: 3 ft gauge steam boat-train branch with many flag stops; no timetable running time checked",
+    "gauge": "3 ft narrow gauge",
+    "geometry_source": "OpenHistoricalMap (CC0) railway ways, routed with opstrace.py over OSM + OHM; Douglas-Peucker 8 m, trim_reversals",
+    "geometry_quality": "Traced whole from OpenHistoricalMap way 204883003 (railway=rail, usage=main, start 1889 / end 1930; OHM dates not copied), Ilwaco - Ilwaco Junction - Seaview - Long Beach. No straight-line or approximated leg. Traced 3.3 mi against Fowler's mileposts (Ilwaco 14.3 / Ilwaco Jct 13.4 -> Long Beach 15.8 = ~3.3 mi); utahrails/Strack's 4.1 mi and a Daily Astorian retrospective's 2.4 mi conflict with it and are recorded, not resolved. The south end stops at the Ilwaco townsite (46.307 N); the original 1888 track ran onto the Baker Bay wharf, which is not drawn. Same track in every era: pre-1908 this was simply the south end of the main line; after 1908 Ilwaco - Ilwaco Junction became a ~0.9 mi stub off the Megler - Nahcotta through route. Corroborated by OSM railway=razed on L Street/L Place, Seaview.",
+    "segments": [
+     {
+      "start": 1907,
+      "end": 1910,
+      "headway_min": 480,
+      "note": "The Ilwaco Railroad Company (inc. 6 May 1907, Oregon; UP-controlled) bought the IRy&N 12 Jun 1907 and operated it by its own organization until 23 Dec 1910 (ICC valuation). Drawn as a separate company per the research report's Rule 4 recommendation; whether the public timetables changed name in 1907 is not established. From June 1908 Ilwaco was a stub off the Megler - Nahcotta through route and the tide-dependent schedule ended. headway_min is an ESTIMATE, not sourced to any timetable: roughly one or two boat-connecting round trips a day, more in summer.",
+      "sources": [
+       "Segment-level: dates from the research report research/branches/ilwaco_railway_and_navigation_company.txt, which cites the sources below for this line's opening, ownership and closing years (via Wikipedia's citations of Feagans 1972 and Asay 1991, Strack/utahrails, the ICC valuation summary and Fowler's table 100). Headway and speed are NOT sourced.",
+       "https://en.wikipedia.org/wiki/Ilwaco_Railway_and_Navigation_Company",
+       "https://utahrails.net/up/ilwaco.php",
+       "https://en.wikipedia.org/wiki/Wikipedia:WikiProject_Trains/ICC_valuations/Oregon%E2%80%93Washington_Railroad_and_Navigation_Company",
+       "https://www.branchline.uk/jfpdf/washingtonstaterrs.pdf"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -124.043539,
+      46.308798
+     ],
+     [
+      -124.044137,
+      46.310891
+     ],
+     [
+      -124.044081,
+      46.31163
+     ],
+     [
+      -124.043012,
+      46.313805
+     ],
+     [
+      -124.042933,
+      46.314541
+     ],
+     [
+      -124.043806,
+      46.316306
+     ],
+     [
+      -124.045488,
+      46.318719
+     ],
+     [
+      -124.047042,
+      46.320519
+     ],
+     [
+      -124.052455,
+      46.322194
+     ],
+     [
+      -124.054258,
+      46.323098
+     ],
+     [
+      -124.055094,
+      46.324224
+     ],
+     [
+      -124.054322,
+      46.344625
+     ],
+     [
+      -124.055545,
+      46.351587
+     ],
+     [
+      -124.055824,
+      46.352372
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Union Pacific Railroad",
+    "line": "Union Pacific: Ilwaco Division (Ilwaco – Long Beach)",
+    "id": "union-pacific-ilwaco-long-beach",
+    "color": "#F2A900",
+    "mode": "intercity_rail",
+    "avg_speed_kmh": 22,
+    "speed_source": "estimated, unsourced: 3 ft gauge steam boat-train branch with many flag stops; no timetable running time checked",
+    "gauge": "3 ft narrow gauge",
+    "geometry_source": "OpenHistoricalMap (CC0) railway ways, routed with opstrace.py over OSM + OHM; Douglas-Peucker 8 m, trim_reversals",
+    "geometry_quality": "Traced whole from OpenHistoricalMap way 204883003 (railway=rail, usage=main, start 1889 / end 1930; OHM dates not copied), Ilwaco - Ilwaco Junction - Seaview - Long Beach. No straight-line or approximated leg. Traced 3.3 mi against Fowler's mileposts (Ilwaco 14.3 / Ilwaco Jct 13.4 -> Long Beach 15.8 = ~3.3 mi); utahrails/Strack's 4.1 mi and a Daily Astorian retrospective's 2.4 mi conflict with it and are recorded, not resolved. The south end stops at the Ilwaco townsite (46.307 N); the original 1888 track ran onto the Baker Bay wharf, which is not drawn. Same track in every era: pre-1908 this was simply the south end of the main line; after 1908 Ilwaco - Ilwaco Junction became a ~0.9 mi stub off the Megler - Nahcotta through route. Corroborated by OSM railway=razed on L Street/L Place, Seaview.",
+    "segments": [
+     {
+      "start": 1910,
+      "end": 1930,
+      "headway_min": 480,
+      "note": "Conveyed 23 Dec 1910 (ICC; utahrails' overview says 23 Nov) to the Oregon-Washington Railroad & Navigation Co., Union Pacific system, which ran it as its Ilwaco Division / Ilwaco Branch; drawn in Union Pacific colour as the repo's other UP-system lines are. Summer peak 1913; undercut from 1 May 1921 by the Astoria - McGowan auto ferry and the highway; 10,700 passengers in 1929 against ~33,000 in 1924 (Asay). OWR&N applied to abandon 8 Oct 1929. Abandonment approved by the ICC 12 Jul 1930; last train 9 Sep 1930 (Feagans via Wikipedia; Columbia Pacific Heritage Museum) - one Chinook Observer piece says 10 Sep. Fowler letters every terminal in both the 1911 (OWR&N) and 1929 public timetables. Rails lifted 1931; no freight service survived the passenger trains. headway_min is an ESTIMATE, not sourced to any timetable: roughly one or two boat-connecting round trips a day, more in summer.",
+      "sources": [
+       "Segment-level: dates from the research report research/branches/ilwaco_railway_and_navigation_company.txt, which cites the sources below for this line's opening, ownership and closing years (via Wikipedia's citations of Feagans 1972 and Asay 1991, Strack/utahrails, the ICC valuation summary and Fowler's table 100). Headway and speed are NOT sourced.",
+       "https://en.wikipedia.org/wiki/Ilwaco_Railway_and_Navigation_Company",
+       "https://utahrails.net/up/ilwaco.php",
+       "https://en.wikipedia.org/wiki/Wikipedia:WikiProject_Trains/ICC_valuations/Oregon%E2%80%93Washington_Railroad_and_Navigation_Company",
+       "https://www.branchline.uk/jfpdf/washingtonstaterrs.pdf"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -124.043539,
+      46.308798
+     ],
+     [
+      -124.044137,
+      46.310891
+     ],
+     [
+      -124.044081,
+      46.31163
+     ],
+     [
+      -124.043012,
+      46.313805
+     ],
+     [
+      -124.042933,
+      46.314541
+     ],
+     [
+      -124.043806,
+      46.316306
+     ],
+     [
+      -124.045488,
+      46.318719
+     ],
+     [
+      -124.047042,
+      46.320519
+     ],
+     [
+      -124.052455,
+      46.322194
+     ],
+     [
+      -124.054258,
+      46.323098
+     ],
+     [
+      -124.055094,
+      46.324224
+     ],
+     [
+      -124.054322,
+      46.344625
+     ],
+     [
+      -124.055545,
+      46.351587
+     ],
+     [
+      -124.055824,
+      46.352372
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Ilwaco Railway and Navigation Company",
+    "line": "Ilwaco Railway and Navigation: Long Beach – Nahcotta",
+    "id": "ilwaco-railway-navigation-long-beach-nahcotta",
+    "color": "#3A7CA5",
+    "mode": "intercity_rail",
+    "avg_speed_kmh": 22,
+    "speed_source": "estimated, unsourced: 3 ft gauge steam boat-train branch with many flag stops; no timetable running time checked",
+    "gauge": "3 ft narrow gauge",
+    "geometry_source": "OpenHistoricalMap (CC0) railway ways, routed with opstrace.py over OSM + OHM; Douglas-Peucker 8 m, trim_reversals",
+    "geometry_quality": "Traced whole from OpenHistoricalMap way 204883003 (railway=rail, usage=main), Long Beach - Breakers - Klipsan Beach - Ocean Park - Nahcotta, running alongside today's Pacific Hwy (WA-103) / Sandridge Rd corridor and turning east into Nahcotta on Willapa Bay. No straight-line or approximated leg. Traced 10.8 mi against Fowler's mileposts (Long Beach 15.8 -> Nahcotta 26.6 = 10.8 mi); utahrails gives 11.9 mi (conflict recorded). Station geocodes all lie within 0.4 km of the drawn line.",
+    "segments": [
+     {
+      "start": 1889,
+      "end": 1907,
+      "headway_min": 720,
+      "note": "Track completed to Nahcotta 29 May 1889 (utahrails; Wikipedia 'May 1889'). 1889 is the completion year; no source seen gives the first passenger train to Nahcotta, and trains may have reached Ocean Park first (funds ran out there in Jan 1889) - not established. Nahcotta, on Willapa (Shoalwater) Bay, replaced the intended terminus at New Saratoga; the steamers Shamrock and Reliable met trains for South Bend. Operated by the IRy&N's own organization to 12 Jun 1907 (ICC). Until 1908 trains ran by the tide - departures were keyed to the steamer's arrival at the tidal Ilwaco wharf, so the schedule shifted daily and no fixed headway existed. headway_min is an ESTIMATE, not sourced to any timetable: roughly one or two boat-connecting round trips a day, more in summer.",
+      "sources": [
+       "Segment-level: dates from the research report research/branches/ilwaco_railway_and_navigation_company.txt, which cites the sources below for this line's opening, ownership and closing years (via Wikipedia's citations of Feagans 1972 and Asay 1991, Strack/utahrails, the ICC valuation summary and Fowler's table 100). Headway and speed are NOT sourced.",
+       "https://en.wikipedia.org/wiki/Ilwaco_Railway_and_Navigation_Company",
+       "https://utahrails.net/up/ilwaco.php",
+       "https://en.wikipedia.org/wiki/Wikipedia:WikiProject_Trains/ICC_valuations/Oregon%E2%80%93Washington_Railroad_and_Navigation_Company",
+       "https://www.branchline.uk/jfpdf/washingtonstaterrs.pdf"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -124.055824,
+      46.352372
+     ],
+     [
+      -124.055888,
+      46.356
+     ],
+     [
+      -124.055352,
+      46.361287
+     ],
+     [
+      -124.054751,
+      46.370822
+     ],
+     [
+      -124.054215,
+      46.390377
+     ],
+     [
+      -124.053743,
+      46.392271
+     ],
+     [
+      -124.053828,
+      46.397155
+     ],
+     [
+      -124.053528,
+      46.405708
+     ],
+     [
+      -124.053442,
+      46.415606
+     ],
+     [
+      -124.053185,
+      46.425842
+     ],
+     [
+      -124.05267,
+      46.436046
+     ],
+     [
+      -124.05252,
+      46.450329
+     ],
+     [
+      -124.05282,
+      46.458519
+     ],
+     [
+      -124.052219,
+      46.47021
+     ],
+     [
+      -124.052284,
+      46.47321
+     ],
+     [
+      -124.049859,
+      46.475648
+     ],
+     [
+      -124.049945,
+      46.479697
+     ],
+     [
+      -124.049258,
+      46.486642
+     ],
+     [
+      -124.048793,
+      46.496492
+     ],
+     [
+      -124.0485,
+      46.497153
+     ],
+     [
+      -124.046855,
+      46.497677
+     ],
+     [
+      -124.033594,
+      46.497455
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Ilwaco Railroad Company",
+    "line": "Ilwaco Railroad: Long Beach – Nahcotta",
+    "id": "ilwaco-railroad-long-beach-nahcotta",
+    "color": "#6A8D73",
+    "mode": "intercity_rail",
+    "avg_speed_kmh": 22,
+    "speed_source": "estimated, unsourced: 3 ft gauge steam boat-train branch with many flag stops; no timetable running time checked",
+    "gauge": "3 ft narrow gauge",
+    "geometry_source": "OpenHistoricalMap (CC0) railway ways, routed with opstrace.py over OSM + OHM; Douglas-Peucker 8 m, trim_reversals",
+    "geometry_quality": "Traced whole from OpenHistoricalMap way 204883003 (railway=rail, usage=main), Long Beach - Breakers - Klipsan Beach - Ocean Park - Nahcotta, running alongside today's Pacific Hwy (WA-103) / Sandridge Rd corridor and turning east into Nahcotta on Willapa Bay. No straight-line or approximated leg. Traced 10.8 mi against Fowler's mileposts (Long Beach 15.8 -> Nahcotta 26.6 = 10.8 mi); utahrails gives 11.9 mi (conflict recorded). Station geocodes all lie within 0.4 km of the drawn line.",
+    "segments": [
+     {
+      "start": 1907,
+      "end": 1910,
+      "headway_min": 480,
+      "note": "Ilwaco Railroad Company ownership and operation 12 Jun 1907 - 23 Dec 1910 (ICC). Oceanside became an unscheduled stop from 1908. headway_min is an ESTIMATE, not sourced to any timetable: roughly one or two boat-connecting round trips a day, more in summer.",
+      "sources": [
+       "Segment-level: dates from the research report research/branches/ilwaco_railway_and_navigation_company.txt, which cites the sources below for this line's opening, ownership and closing years (via Wikipedia's citations of Feagans 1972 and Asay 1991, Strack/utahrails, the ICC valuation summary and Fowler's table 100). Headway and speed are NOT sourced.",
+       "https://en.wikipedia.org/wiki/Ilwaco_Railway_and_Navigation_Company",
+       "https://utahrails.net/up/ilwaco.php",
+       "https://en.wikipedia.org/wiki/Wikipedia:WikiProject_Trains/ICC_valuations/Oregon%E2%80%93Washington_Railroad_and_Navigation_Company",
+       "https://www.branchline.uk/jfpdf/washingtonstaterrs.pdf"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -124.055824,
+      46.352372
+     ],
+     [
+      -124.055888,
+      46.356
+     ],
+     [
+      -124.055352,
+      46.361287
+     ],
+     [
+      -124.054751,
+      46.370822
+     ],
+     [
+      -124.054215,
+      46.390377
+     ],
+     [
+      -124.053743,
+      46.392271
+     ],
+     [
+      -124.053828,
+      46.397155
+     ],
+     [
+      -124.053528,
+      46.405708
+     ],
+     [
+      -124.053442,
+      46.415606
+     ],
+     [
+      -124.053185,
+      46.425842
+     ],
+     [
+      -124.05267,
+      46.436046
+     ],
+     [
+      -124.05252,
+      46.450329
+     ],
+     [
+      -124.05282,
+      46.458519
+     ],
+     [
+      -124.052219,
+      46.47021
+     ],
+     [
+      -124.052284,
+      46.47321
+     ],
+     [
+      -124.049859,
+      46.475648
+     ],
+     [
+      -124.049945,
+      46.479697
+     ],
+     [
+      -124.049258,
+      46.486642
+     ],
+     [
+      -124.048793,
+      46.496492
+     ],
+     [
+      -124.0485,
+      46.497153
+     ],
+     [
+      -124.046855,
+      46.497677
+     ],
+     [
+      -124.033594,
+      46.497455
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Union Pacific Railroad",
+    "line": "Union Pacific: Ilwaco Division (Long Beach – Nahcotta)",
+    "id": "union-pacific-long-beach-nahcotta",
+    "color": "#F2A900",
+    "mode": "intercity_rail",
+    "avg_speed_kmh": 22,
+    "speed_source": "estimated, unsourced: 3 ft gauge steam boat-train branch with many flag stops; no timetable running time checked",
+    "gauge": "3 ft narrow gauge",
+    "geometry_source": "OpenHistoricalMap (CC0) railway ways, routed with opstrace.py over OSM + OHM; Douglas-Peucker 8 m, trim_reversals",
+    "geometry_quality": "Traced whole from OpenHistoricalMap way 204883003 (railway=rail, usage=main), Long Beach - Breakers - Klipsan Beach - Ocean Park - Nahcotta, running alongside today's Pacific Hwy (WA-103) / Sandridge Rd corridor and turning east into Nahcotta on Willapa Bay. No straight-line or approximated leg. Traced 10.8 mi against Fowler's mileposts (Long Beach 15.8 -> Nahcotta 26.6 = 10.8 mi); utahrails gives 11.9 mi (conflict recorded). Station geocodes all lie within 0.4 km of the drawn line.",
+    "segments": [
+     {
+      "start": 1910,
+      "end": 1930,
+      "headway_min": 480,
+      "note": "OWR&N (Union Pacific system) from 23 Dec 1910. Loomis station, L.A. Loomis's private stop, was discontinued after his death in 1913; Nahcotta's business district burned 27 Jan 1915. Nahcotta and Ocean Park are lettered in both the 1911 and 1929 public timetables (Fowler). Abandonment approved by the ICC 12 Jul 1930; last train 9 Sep 1930 (Feagans via Wikipedia; Columbia Pacific Heritage Museum) - one Chinook Observer piece says 10 Sep. Fowler letters every terminal in both the 1911 (OWR&N) and 1929 public timetables. Rails lifted 1931; no freight service survived the passenger trains. headway_min is an ESTIMATE, not sourced to any timetable: roughly one or two boat-connecting round trips a day, more in summer.",
+      "sources": [
+       "Segment-level: dates from the research report research/branches/ilwaco_railway_and_navigation_company.txt, which cites the sources below for this line's opening, ownership and closing years (via Wikipedia's citations of Feagans 1972 and Asay 1991, Strack/utahrails, the ICC valuation summary and Fowler's table 100). Headway and speed are NOT sourced.",
+       "https://en.wikipedia.org/wiki/Ilwaco_Railway_and_Navigation_Company",
+       "https://utahrails.net/up/ilwaco.php",
+       "https://en.wikipedia.org/wiki/Wikipedia:WikiProject_Trains/ICC_valuations/Oregon%E2%80%93Washington_Railroad_and_Navigation_Company",
+       "https://www.branchline.uk/jfpdf/washingtonstaterrs.pdf"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -124.055824,
+      46.352372
+     ],
+     [
+      -124.055888,
+      46.356
+     ],
+     [
+      -124.055352,
+      46.361287
+     ],
+     [
+      -124.054751,
+      46.370822
+     ],
+     [
+      -124.054215,
+      46.390377
+     ],
+     [
+      -124.053743,
+      46.392271
+     ],
+     [
+      -124.053828,
+      46.397155
+     ],
+     [
+      -124.053528,
+      46.405708
+     ],
+     [
+      -124.053442,
+      46.415606
+     ],
+     [
+      -124.053185,
+      46.425842
+     ],
+     [
+      -124.05267,
+      46.436046
+     ],
+     [
+      -124.05252,
+      46.450329
+     ],
+     [
+      -124.05282,
+      46.458519
+     ],
+     [
+      -124.052219,
+      46.47021
+     ],
+     [
+      -124.052284,
+      46.47321
+     ],
+     [
+      -124.049859,
+      46.475648
+     ],
+     [
+      -124.049945,
+      46.479697
+     ],
+     [
+      -124.049258,
+      46.486642
+     ],
+     [
+      -124.048793,
+      46.496492
+     ],
+     [
+      -124.0485,
+      46.497153
+     ],
+     [
+      -124.046855,
+      46.497677
+     ],
+     [
+      -124.033594,
+      46.497455
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Ilwaco Railroad Company",
+    "line": "Ilwaco Railroad: Megler – Ilwaco Junction",
+    "id": "ilwaco-railroad-megler-ilwaco-junction",
+    "color": "#6A8D73",
+    "mode": "intercity_rail",
+    "avg_speed_kmh": 22,
+    "speed_source": "estimated, unsourced: 3 ft gauge steam boat-train branch with many flag stops; no timetable running time checked",
+    "gauge": "3 ft narrow gauge",
+    "geometry_source": "OpenHistoricalMap (CC0) railway ways, routed with opstrace.py over OSM + OHM; Douglas-Peucker 8 m, trim_reversals",
+    "geometry_quality": "Traced whole from OpenHistoricalMap ways 204883002, 204883001 (the 910-ft Fort Columbia tunnel under Scarborough Head) and 204882999 (railway=rail, usage=branch, 1908-06 to 1930), Megler - McGowan - Fort Columbia - Chinook - Wallicut - Ilwaco Junction. No straight-line or approximated leg. Traced 13.2 mi against 13.39 mi (ICC valuation) / 13.4 mi (Fowler). East of Chinook it is corroborated by OSM railway=razed ways along US 101, which reuses the grade and the widened tunnel; the drawn line is the OHM railway trace, not the later highway. Whole road traced 27.2 mi (3.3 + 10.8 + 13.2) against the ICC's 28.65 mi at the 1910 consolidation and Fowler's 26.6 mi Megler - Nahcotta plus 0.9 mi Ilwaco stub = 27.5 mi; the difference is plausibly wharf trackage at Ilwaco and Nahcotta, not drawn.",
+    "segments": [
+     {
+      "start": 1908,
+      "end": 1910,
+      "headway_min": 480,
+      "note": "Megler extension, graded 1906-07 by the Columbia Valley Railroad (absorbed by the Ilwaco Railroad 3 Jun 1907 before any train ran), completed 1 Jun 1908 (utahrails; Wikipedia 'June 1908'). Built to standard-gauge clearances but laid 3 ft; 910-ft tunnel at Fort Columbia. The steamer Nahcotta moved to the new Megler ferry slip the same year, ending tide-dependent operation. headway_min is an ESTIMATE, not sourced to any timetable: roughly one or two boat-connecting round trips a day, more in summer.",
+      "sources": [
+       "Segment-level: dates from the research report research/branches/ilwaco_railway_and_navigation_company.txt, which cites the sources below for this line's opening, ownership and closing years (via Wikipedia's citations of Feagans 1972 and Asay 1991, Strack/utahrails, the ICC valuation summary and Fowler's table 100). Headway and speed are NOT sourced.",
+       "https://en.wikipedia.org/wiki/Ilwaco_Railway_and_Navigation_Company",
+       "https://utahrails.net/up/ilwaco.php",
+       "https://en.wikipedia.org/wiki/Wikipedia:WikiProject_Trains/ICC_valuations/Oregon%E2%80%93Washington_Railroad_and_Navigation_Company",
+       "https://www.branchline.uk/jfpdf/washingtonstaterrs.pdf"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -123.858652,
+      46.249746
+     ],
+     [
+      -123.861759,
+      46.248869
+     ],
+     [
+      -123.863838,
+      46.249343
+     ],
+     [
+      -123.864644,
+      46.249384
+     ],
+     [
+      -123.865449,
+      46.249272
+     ],
+     [
+      -123.866405,
+      46.24889
+     ],
+     [
+      -123.868097,
+      46.246705
+     ],
+     [
+      -123.869575,
+      46.243828
+     ],
+     [
+      -123.871451,
+      46.242334
+     ],
+     [
+      -123.872658,
+      46.241534
+     ],
+     [
+      -123.873389,
+      46.241306
+     ],
+     [
+      -123.876844,
+      46.241077
+     ],
+     [
+      -123.886532,
+      46.242599
+     ],
+     [
+      -123.893738,
+      46.243285
+     ],
+     [
+      -123.904407,
+      46.245504
+     ],
+     [
+      -123.908512,
+      46.245824
+     ],
+     [
+      -123.910062,
+      46.24646
+     ],
+     [
+      -123.914582,
+      46.249669
+     ],
+     [
+      -123.915616,
+      46.250238
+     ],
+     [
+      -123.922708,
+      46.253351
+     ],
+     [
+      -123.923732,
+      46.254447
+     ],
+     [
+      -123.924967,
+      46.256731
+     ],
+     [
+      -123.929272,
+      46.261298
+     ],
+     [
+      -123.930729,
+      46.262609
+     ],
+     [
+      -123.942215,
+      46.274792
+     ],
+     [
+      -123.943012,
+      46.275988
+     ],
+     [
+      -123.943012,
+      46.276926
+     ],
+     [
+      -123.942458,
+      46.278031
+     ],
+     [
+      -123.939183,
+      46.283328
+     ],
+     [
+      -123.937162,
+      46.285452
+     ],
+     [
+      -123.936815,
+      46.287132
+     ],
+     [
+      -123.93631,
+      46.288452
+     ],
+     [
+      -123.936393,
+      46.289351
+     ],
+     [
+      -123.936552,
+      46.28993
+     ],
+     [
+      -123.947445,
+      46.311937
+     ],
+     [
+      -123.948131,
+      46.312827
+     ],
+     [
+      -123.949097,
+      46.313642
+     ],
+     [
+      -123.9515,
+      46.314665
+     ],
+     [
+      -123.961523,
+      46.318109
+     ],
+     [
+      -123.963163,
+      46.318908
+     ],
+     [
+      -123.96394,
+      46.319139
+     ],
+     [
+      -123.994108,
+      46.322887
+     ],
+     [
+      -124.004207,
+      46.323297
+     ],
+     [
+      -124.005783,
+      46.323115
+     ],
+     [
+      -124.007783,
+      46.322625
+     ],
+     [
+      -124.014494,
+      46.322013
+     ],
+     [
+      -124.015956,
+      46.322061
+     ],
+     [
+      -124.023364,
+      46.323119
+     ],
+     [
+      -124.029069,
+      46.324212
+     ],
+     [
+      -124.030793,
+      46.324403
+     ],
+     [
+      -124.031949,
+      46.324097
+     ],
+     [
+      -124.033737,
+      46.324052
+     ],
+     [
+      -124.034151,
+      46.323926
+     ],
+     [
+      -124.035492,
+      46.323227
+     ],
+     [
+      -124.037698,
+      46.321805
+     ],
+     [
+      -124.039246,
+      46.321224
+     ],
+     [
+      -124.045303,
+      46.319864
+     ],
+     [
+      -124.046162,
+      46.319941
+     ],
+     [
+      -124.047042,
+      46.320519
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Union Pacific Railroad",
+    "line": "Union Pacific: Ilwaco Division (Megler – Ilwaco Junction)",
+    "id": "union-pacific-megler-ilwaco-junction",
+    "color": "#F2A900",
+    "mode": "intercity_rail",
+    "avg_speed_kmh": 22,
+    "speed_source": "estimated, unsourced: 3 ft gauge steam boat-train branch with many flag stops; no timetable running time checked",
+    "gauge": "3 ft narrow gauge",
+    "geometry_source": "OpenHistoricalMap (CC0) railway ways, routed with opstrace.py over OSM + OHM; Douglas-Peucker 8 m, trim_reversals",
+    "geometry_quality": "Traced whole from OpenHistoricalMap ways 204883002, 204883001 (the 910-ft Fort Columbia tunnel under Scarborough Head) and 204882999 (railway=rail, usage=branch, 1908-06 to 1930), Megler - McGowan - Fort Columbia - Chinook - Wallicut - Ilwaco Junction. No straight-line or approximated leg. Traced 13.2 mi against 13.39 mi (ICC valuation) / 13.4 mi (Fowler). East of Chinook it is corroborated by OSM railway=razed ways along US 101, which reuses the grade and the widened tunnel; the drawn line is the OHM railway trace, not the later highway. Whole road traced 27.2 mi (3.3 + 10.8 + 13.2) against the ICC's 28.65 mi at the 1910 consolidation and Fowler's 26.6 mi Megler - Nahcotta plus 0.9 mi Ilwaco stub = 27.5 mi; the difference is plausibly wharf trackage at Ilwaco and Nahcotta, not drawn.",
+    "segments": [
+     {
+      "start": 1910,
+      "end": 1930,
+      "headway_min": 480,
+      "note": "OWR&N (Union Pacific system) from 23 Dec 1910. Megler, McGowan, Fort Columbia and Chinook are lettered in both the 1911 and 1929 public timetables (Fowler). UP ended its Megler ferry in Sept 1930, the month of the last train. Abandonment approved by the ICC 12 Jul 1930; last train 9 Sep 1930 (Feagans via Wikipedia; Columbia Pacific Heritage Museum) - one Chinook Observer piece says 10 Sep. Fowler letters every terminal in both the 1911 (OWR&N) and 1929 public timetables. Rails lifted 1931; no freight service survived the passenger trains. headway_min is an ESTIMATE, not sourced to any timetable: roughly one or two boat-connecting round trips a day, more in summer.",
+      "sources": [
+       "Segment-level: dates from the research report research/branches/ilwaco_railway_and_navigation_company.txt, which cites the sources below for this line's opening, ownership and closing years (via Wikipedia's citations of Feagans 1972 and Asay 1991, Strack/utahrails, the ICC valuation summary and Fowler's table 100). Headway and speed are NOT sourced.",
+       "https://en.wikipedia.org/wiki/Ilwaco_Railway_and_Navigation_Company",
+       "https://utahrails.net/up/ilwaco.php",
+       "https://en.wikipedia.org/wiki/Wikipedia:WikiProject_Trains/ICC_valuations/Oregon%E2%80%93Washington_Railroad_and_Navigation_Company",
+       "https://www.branchline.uk/jfpdf/washingtonstaterrs.pdf"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -123.858652,
+      46.249746
+     ],
+     [
+      -123.861759,
+      46.248869
+     ],
+     [
+      -123.863838,
+      46.249343
+     ],
+     [
+      -123.864644,
+      46.249384
+     ],
+     [
+      -123.865449,
+      46.249272
+     ],
+     [
+      -123.866405,
+      46.24889
+     ],
+     [
+      -123.868097,
+      46.246705
+     ],
+     [
+      -123.869575,
+      46.243828
+     ],
+     [
+      -123.871451,
+      46.242334
+     ],
+     [
+      -123.872658,
+      46.241534
+     ],
+     [
+      -123.873389,
+      46.241306
+     ],
+     [
+      -123.876844,
+      46.241077
+     ],
+     [
+      -123.886532,
+      46.242599
+     ],
+     [
+      -123.893738,
+      46.243285
+     ],
+     [
+      -123.904407,
+      46.245504
+     ],
+     [
+      -123.908512,
+      46.245824
+     ],
+     [
+      -123.910062,
+      46.24646
+     ],
+     [
+      -123.914582,
+      46.249669
+     ],
+     [
+      -123.915616,
+      46.250238
+     ],
+     [
+      -123.922708,
+      46.253351
+     ],
+     [
+      -123.923732,
+      46.254447
+     ],
+     [
+      -123.924967,
+      46.256731
+     ],
+     [
+      -123.929272,
+      46.261298
+     ],
+     [
+      -123.930729,
+      46.262609
+     ],
+     [
+      -123.942215,
+      46.274792
+     ],
+     [
+      -123.943012,
+      46.275988
+     ],
+     [
+      -123.943012,
+      46.276926
+     ],
+     [
+      -123.942458,
+      46.278031
+     ],
+     [
+      -123.939183,
+      46.283328
+     ],
+     [
+      -123.937162,
+      46.285452
+     ],
+     [
+      -123.936815,
+      46.287132
+     ],
+     [
+      -123.93631,
+      46.288452
+     ],
+     [
+      -123.936393,
+      46.289351
+     ],
+     [
+      -123.936552,
+      46.28993
+     ],
+     [
+      -123.947445,
+      46.311937
+     ],
+     [
+      -123.948131,
+      46.312827
+     ],
+     [
+      -123.949097,
+      46.313642
+     ],
+     [
+      -123.9515,
+      46.314665
+     ],
+     [
+      -123.961523,
+      46.318109
+     ],
+     [
+      -123.963163,
+      46.318908
+     ],
+     [
+      -123.96394,
+      46.319139
+     ],
+     [
+      -123.994108,
+      46.322887
+     ],
+     [
+      -124.004207,
+      46.323297
+     ],
+     [
+      -124.005783,
+      46.323115
+     ],
+     [
+      -124.007783,
+      46.322625
+     ],
+     [
+      -124.014494,
+      46.322013
+     ],
+     [
+      -124.015956,
+      46.322061
+     ],
+     [
+      -124.023364,
+      46.323119
+     ],
+     [
+      -124.029069,
+      46.324212
+     ],
+     [
+      -124.030793,
+      46.324403
+     ],
+     [
+      -124.031949,
+      46.324097
+     ],
+     [
+      -124.033737,
+      46.324052
+     ],
+     [
+      -124.034151,
+      46.323926
+     ],
+     [
+      -124.035492,
+      46.323227
+     ],
+     [
+      -124.037698,
+      46.321805
+     ],
+     [
+      -124.039246,
+      46.321224
+     ],
+     [
+      -124.045303,
+      46.319864
+     ],
+     [
+      -124.046162,
+      46.319941
+     ],
+     [
+      -124.047042,
+      46.320519
+     ]
+    ]
+   }
+  }
+ ]
+}
