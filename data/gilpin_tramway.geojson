@@ -1,0 +1,801 @@
+{
+ "type": "FeatureCollection",
+ "metadata": {
+  "note": "Gilpin Tramway (1887-1906) and its successor the Gilpin Railroad (Colorado and Southern subsidiary, 1906-1917), a 2 ft gauge Shay-worked ore tramway from Black Hawk to the mines above Central City, Nevadaville and Russell Gulch, Gilpin County, Colorado. It never ran scheduled passenger trains; it is on the map only for its positively dated excursions and specials (Rule 1: 'charters and one-off passenger specials'), as mode tourist_rail, on the main line only, to the research report's drawable: fields - block [1] Black Hawk - Eureka Gulch 1887-1888 and 1908 [ANCHOR], block [2] Eureka Gulch - Frontenac 1908 [ANCHOR]. Features are one per drawable span x operator; the two block [1] features share identical geometry.",
+  "rule_4": "Two companies, two NEW colours, neither used by any feature in data/ (checked by script against every colour in data/; nearest existing about 14 and 15 RGB units away): Gilpin Tramway #C4972F, Gilpin Railroad #8B5E1A. Split at the 27 Jun 1906 sale to the Colorado and Southern (charter expired 29 Jul 1906); no passenger year falls 1889-1907, so the split falls in a gap. The 1908 trains are labelled and coloured Gilpin Railroad, not Colorado and Southern (#8E1B3C): the report found the C&S owning and controlling it ('under the control of the C. & S. railway', Gilpin Observer 8 Jun 1911 p1) as a separately run 2 ft subsidiary, not a lease, and the one 1908 account of the equipment calls it 'the different cars of the Gilpin Tramway company' (Register-Call 17 Jul 1908). No source shows the C&S itself crewing or operating the tram trains, which the report set as the test for using the C&S colour. If an ICC or C&S annual report shows the Gilpin Railroad was not operated separately, recolour the two 1908 features to the C&S colour pulled from colorado_southern_denver_orin_junction.geojson.",
+  "existing_layer_check": "None: no Gilpin Tramway / Gilpin Railroad feature in data/ (grep -ril gilpin, re-checked in this worktree). union_pacific_denver_and_gulf_railway.geojson's Forks Creek - Central City features (1890-1898) are the 3 ft Colorado Central branch, a different railroad, and are not touched; they share some OHM ways with this layer (see geometry_quality) but no years.",
+  "omitted": "Report blocks [3]-[7], all drawable NONE as ore-only: [3] Black Hawk third-rail mill spur (Iron City - Polar Star, 0.92 mi; its 3 ft passenger trains are the Colorado Central/C&S's); [4] Fullerton Mill Branch / Martin Extension (0.82 mi); [5] Quartz Hill Branch to the Topeka mine (2.10 mi); [6] Concrete, Pease-Kansas and Phoenix-Burroughs branches (about 2.7 mi); [7] Saratoga, Red Cloud and Banta Hill branches. On the main line every year except 1887, 1888 and 1908 is left undrawn - the 'omit rather than invent' collapse, not a finding that no excursions ran. Block [2] in 1888 is omitted because no 1888 excursion is located above Eureka Gulch.",
+  "horsecar_note": "None: Shay-powered from the first run (1 Sep 1887). Ore had previously moved by road wagon.",
+  "freight_only_note": "The tram was an ore carrier throughout; only the dated passenger excursion years are drawn. Ore traffic 1887-1917 is context, not drawn.",
+  "not_yet_sourced": [
+   "1889-1905 excursions: gilpintram.com (after Ferrell) says excursions ran 'throughout each summer' with no year; no dated excursion found. Best next sources: Central City Daily Register-Call 1880s-90s (coloradohistoricnewspapers.org, blocked automated access), Ferrell (1970), Abbott & McCoy, The Gilpin Railroad Era (2009). The 1887-1888 span's 1888 end is the last CONFIRMED year, not a known end.",
+   "Where on the line the 30 Aug 1888 picnic ran; if above Eureka Gulch, the Central City - Russell Gulch section gains a Gilpin Tramway Co. 1888 span.",
+   "Whether the Odd Fellows' excursion announced for 19 Sep 1908 actually ran (1908 is proven by 11 Jul and 3 Oct regardless).",
+   "1909-1916 excursions under the C&S: none dated; 'Glimpses of Golden Gilpin' (1909) photos appear to be the 1908 convention trip.",
+   "[ANCHOR] years: 1908 on both sections is the single proven C&S-era year.",
+   "1908 operator for Rule 4: Gilpin Railroad Co. as a separately run C&S subsidiary (drawn) vs the C&S itself.",
+   "avg_speed_kmh (10) is an estimate; headway_min is null because there was no schedule.",
+   "Geometry: Gettysburg - Frontenac is a chord; the end of track and the 1908 Pewabic Mountain lunch site are not located; the OHM ways are identified as the tram's by coincidence with named OSM 2 ft ways and mileposts, not by any tag."
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gilpin_Railroad",
+   "http://gilpintram.com/gilpintram.html",
+   "http://gilpintram.com/excursions.html",
+   "http://gilpintram.com/1908_democratic_convention.html",
+   "http://gilpintram.com/route.html",
+   "https://www.varails.com/non-virginia-railroads/the-gilpin-tramway",
+   "Gilpin Observer (Central City), Chronicling America sn90051548: 1908-07-09 p8, 1908-07-16 p4 and p8, 1908-09-17 p1, 1908-09-24 p1, 1908-10-01 p1, 1908-10-08 p1, 1911-06-08 p1",
+   "https://www.loc.gov/resource/sn90051548/1908-10-08/ed-1/?sp=1",
+   "Ferrell, Mallory Hope. The Gilpin Gold Tram. Pruett, 1970 (cited via Wikipedia and gilpintram.com)"
+  ],
+  "research_report": "research/branches/gilpin_tramway.txt (researched 2026-12-14)"
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Gilpin Tramway",
+    "line": "Gilpin Tramway: Black Hawk – Central City (Eureka Gulch)",
+    "id": "gilpin-tramway-black-hawk-eureka-gulch",
+    "color": "#C4972F",
+    "mode": "tourist_rail",
+    "avg_speed_kmh": 10,
+    "speed_source": "Estimate only, not sourced: a Shay-geared 2 ft ore tramway on grades to 6 per cent, 50 ft curves and switchbacks; about 10 km/h assumed. No timetable existed - the line never ran scheduled passenger trains.",
+    "geometry_source": "OpenHistoricalMap ways -198593717 (north of Black Hawk only), -198594025, -198594026 and -198594024 (OHM ids negated by opstrace; railway=rail, start_date=1899, no name, operator or gauge), with OSM way 332622756 (railway=abandoned, gauge=610) bridging the Eureka Gulch - Gunnell Hill gap; fetched 2026-12-14 via the maps.mail.ru Overpass mirror and overpass-api.openhistoricalmap.org with opstrace.fetch_gap, routed leg by leg with opstrace's Graph.dijkstra between hand-placed waypoints on those ways, douglas_peucker(8 m).",
+    "geometry_quality": "Traced 4.29 mi Black Hawk - Eureka Gulch against 4.06 mi documented (C&S station list 1 Jan 1905, MP 35.95 -> 40.01): +6 per cent. No straight-line leg. Identification of the OHM ways: they carry no name, operator or gauge, but they coincide with the OSM 2 ft (gauge=610, railway=abandoned) ways named for the tram - OSM 946894686 'Historic Gilpin Tramway' lies within 49 m (median 11 m) of the drawn line, OSM 558122463 (TIGER 'Old Tram Rd') and 17053626 'Old Tram Road' within 16 m - and the traced distances fit the C&S 1 Jan 1905 mileposts (Switchback No. 1 at 1.07 mi from Black Hawk vs 1.00; Chase Gulch switchback 2.78 vs 2.61; Eureka Gulch 4.29 vs 4.06; the Gettysburg end 6.37 vs 6.06). The research report said OHM had no 2 ft ways; it looked only at the untagged 1899-dated ways and took them all for the 3 ft Colorado Central. Shared/parallel track: the first 1.07 mi, Black Hawk - Switchback No. 1 up North Clear Creek, is drawn on the OHM way that also carries the Colorado Central's 3 ft grade from Forks Creek; through Black Hawk (to the Polar Star mill, MP 36.35) the tram genuinely ran on Colorado Central/C&S track with a 2 ft third rail, and above that the report says the Colorado Central's own switchback 'paralleled the tram's lowest mile', so the two lines may lie a few tens of metres apart there and only one is mapped. The same OHM ways between the hillside foot and Central City are also used by the UP and UPD&G Forks Creek - Central City features (1890-1898), which drew the Colorado Central's unmapped switchback on them; their years do not overlap these. Black Hawk end: NOT a located station - it is the point 1.00 mi back down North Clear Creek from the Switchback No. 1 junction (the 1905 milepost interval), which falls in Black Hawk where the UPD&G trace also ends (Nominatim returned Black Hawk as an administrative area, so it was not used). Eureka Gulch end: the head of the Eureka Gulch hairpin, not a located water tank. Switchbacks: Switchback No. 1 and the Chase Gulch switchback are drawn as true reversals. opstrace.trim_reversals was NOT applied: it deleted exactly those two apexes, which are the real switchbacks, not router artefacts (the Georgetown Loop precedent, research/notes/osm-georgetown-loop-colorado.md). Instead 8 vertices were thinned so the parallel switchback strands (about 50-100 m apart on the hillside above North Clear Creek) pass the out-and-back check; that rounds the line by up to 61 m, the worst at the Chase Gulch switchback apex. Era: OHM dates these ways from 1899 with 'start date unknown'; the alignment is the 1905 one, and whether the 1887-1888 line differed in detail is not known.",
+    "segments": [
+     {
+      "start": 1887,
+      "end": 1888,
+      "headway_min": null,
+      "note": "Excursions only - the Gilpin Tramway was an ore tramway with no public timetable and no mixed trains. 1887: on 29 Sep 1887 an excursion train for Central City residents ran from where the tram crossed Eureka Gulch (then the end of track) down to Black Hawk, four weeks after the first run of 1 Sep 1887 (Ferrell, The Gilpin Gold Tram, 1970, via Wikipedia and gilpintram.com). 1888: six excursion passenger cars, Nos. 500-505, were delivered 23 May 1888 (Wikipedia roster), and a picnic party given by the company was photographed with bunting-draped open passenger cars on 30 Aug 1888 (W. C. Steele, Denver Public Library Z-3477) - its place on the line is not stated, but every excursion started at Black Hawk, so it covers this section. Shay-powered from the first run, so no animal-power era to trim (Rule 5). 1888 is the last CONFIRMED year, not a known end: gilpintram.com says excursions ran 'throughout each summer' (75 cents from Black Hawk with lunch), but gives no year, and no dated excursion 1889-1905 was found. Do not extend without a dated source. headway_min is null: these were unscheduled specials and charters, not a schedule.",
+      "sources": [
+       "Segment-level: (per the research report research/branches/gilpin_tramway.txt, 2026-12-14; not re-read while tracing) 29 Sep 1887 Eureka Gulch - Black Hawk excursion and 23 May 1888 delivery of excursion cars 500-505 from Ferrell, The Gilpin Gold Tram (Pruett, 1970), as reported by Wikipedia and gilpintram.com - Ferrell not read directly; 30 Aug 1888 picnic photograph, Denver Public Library Z-3477 (W. C. Steele), reproduced on gilpintram.com/excursions.html.",
+       "https://en.wikipedia.org/wiki/Gilpin_Railroad",
+       "http://gilpintram.com/gilpintram.html",
+       "http://gilpintram.com/excursions.html"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -105.4914755,
+      39.8007491
+     ],
+     [
+      -105.4942659,
+      39.8025052
+     ],
+     [
+      -105.4953701,
+      39.8034079
+     ],
+     [
+      -105.4974229,
+      39.8041909
+     ],
+     [
+      -105.4980458,
+      39.804626
+     ],
+     [
+      -105.4982864,
+      39.8051589
+     ],
+     [
+      -105.4973147,
+      39.8070909
+     ],
+     [
+      -105.4976696,
+      39.808899
+     ],
+     [
+      -105.4968664,
+      39.8111949
+     ],
+     [
+      -105.4970532,
+      39.8121132
+     ],
+     [
+      -105.4983982,
+      39.8129454
+     ],
+     [
+      -105.4983048,
+      39.8124145
+     ],
+     [
+      -105.4974081,
+      39.811611
+     ],
+     [
+      -105.4974268,
+      39.8113958
+     ],
+     [
+      -105.4978004,
+      39.8112953
+     ],
+     [
+      -105.4989025,
+      39.8103196
+     ],
+     [
+      -105.4988652,
+      39.8067178
+     ],
+     [
+      -105.4988465,
+      39.8064595
+     ],
+     [
+      -105.4997058,
+      39.8057563
+     ],
+     [
+      -105.4997805,
+      39.8046083
+     ],
+     [
+      -105.5001167,
+      39.8043787
+     ],
+     [
+      -105.501499,
+      39.8043787
+     ],
+     [
+      -105.5021902,
+      39.8044935
+     ],
+     [
+      -105.503834,
+      39.8056989
+     ],
+     [
+      -105.5037967,
+      39.8067178
+     ],
+     [
+      -105.5042637,
+      39.8070765
+     ],
+     [
+      -105.5053658,
+      39.806646
+     ],
+     [
+      -105.5058888,
+      39.8067034
+     ],
+     [
+      -105.5065987,
+      39.8072057
+     ],
+     [
+      -105.5077008,
+      39.8074353
+     ],
+     [
+      -105.507925,
+      39.8081097
+     ],
+     [
+      -105.5090271,
+      39.8083537
+     ],
+     [
+      -105.5100545,
+      39.8082963
+     ],
+     [
+      -105.5103534,
+      39.8083967
+     ],
+     [
+      -105.5124455,
+      39.8079519
+     ],
+     [
+      -105.5139399,
+      39.8073061
+     ],
+     [
+      -105.5145937,
+      39.8073635
+     ],
+     [
+      -105.5145937,
+      39.8076075
+     ],
+     [
+      -105.5142014,
+      39.8078801
+     ],
+     [
+      -105.5145937,
+      39.8076075
+     ],
+     [
+      -105.5145937,
+      39.8073635
+     ],
+     [
+      -105.5143377,
+      39.807341
+     ],
+     [
+      -105.5138465,
+      39.8067752
+     ],
+     [
+      -105.5130806,
+      39.8067608
+     ],
+     [
+      -105.5110258,
+      39.8071626
+     ],
+     [
+      -105.5101479,
+      39.8071626
+     ],
+     [
+      -105.5094941,
+      39.806933
+     ],
+     [
+      -105.5096622,
+      39.8058137
+     ],
+     [
+      -105.50757,
+      39.8048953
+     ],
+     [
+      -105.5072151,
+      39.8045222
+     ],
+     [
+      -105.5070844,
+      39.8035607
+     ],
+     [
+      -105.5073832,
+      39.8028718
+     ],
+     [
+      -105.5078129,
+      39.80247
+     ],
+     [
+      -105.5082425,
+      39.8023121
+     ],
+     [
+      -105.5104468,
+      39.8027714
+     ],
+     [
+      -105.5120293,
+      39.8029607
+     ],
+     [
+      -105.512192,
+      39.8030576
+     ],
+     [
+      -105.5124318,
+      39.8036572
+     ],
+     [
+      -105.5137775,
+      39.803929
+     ],
+     [
+      -105.5155378,
+      39.8036479
+     ],
+     [
+      -105.5165908,
+      39.8032856
+     ],
+     [
+      -105.5178917,
+      39.8033637
+     ],
+     [
+      -105.5193147,
+      39.8029639
+     ],
+     [
+      -105.5209423,
+      39.8035083
+     ],
+     [
+      -105.5213822,
+      39.8035166
+     ],
+     [
+      -105.521629,
+      39.8033929
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Gilpin Railroad",
+    "line": "Gilpin Railroad: Black Hawk – Central City (Eureka Gulch)",
+    "id": "gilpin-railroad-black-hawk-eureka-gulch",
+    "color": "#8B5E1A",
+    "mode": "tourist_rail",
+    "avg_speed_kmh": 10,
+    "speed_source": "Estimate only, not sourced: a Shay-geared 2 ft ore tramway on grades to 6 per cent, 50 ft curves and switchbacks; about 10 km/h assumed. No timetable existed - the line never ran scheduled passenger trains.",
+    "geometry_source": "OpenHistoricalMap ways -198593717 (north of Black Hawk only), -198594025, -198594026 and -198594024 (OHM ids negated by opstrace; railway=rail, start_date=1899, no name, operator or gauge), with OSM way 332622756 (railway=abandoned, gauge=610) bridging the Eureka Gulch - Gunnell Hill gap; fetched 2026-12-14 via the maps.mail.ru Overpass mirror and overpass-api.openhistoricalmap.org with opstrace.fetch_gap, routed leg by leg with opstrace's Graph.dijkstra between hand-placed waypoints on those ways, douglas_peucker(8 m).",
+    "geometry_quality": "Traced 4.29 mi Black Hawk - Eureka Gulch against 4.06 mi documented (C&S station list 1 Jan 1905, MP 35.95 -> 40.01): +6 per cent. No straight-line leg. Identification of the OHM ways: they carry no name, operator or gauge, but they coincide with the OSM 2 ft (gauge=610, railway=abandoned) ways named for the tram - OSM 946894686 'Historic Gilpin Tramway' lies within 49 m (median 11 m) of the drawn line, OSM 558122463 (TIGER 'Old Tram Rd') and 17053626 'Old Tram Road' within 16 m - and the traced distances fit the C&S 1 Jan 1905 mileposts (Switchback No. 1 at 1.07 mi from Black Hawk vs 1.00; Chase Gulch switchback 2.78 vs 2.61; Eureka Gulch 4.29 vs 4.06; the Gettysburg end 6.37 vs 6.06). The research report said OHM had no 2 ft ways; it looked only at the untagged 1899-dated ways and took them all for the 3 ft Colorado Central. Shared/parallel track: the first 1.07 mi, Black Hawk - Switchback No. 1 up North Clear Creek, is drawn on the OHM way that also carries the Colorado Central's 3 ft grade from Forks Creek; through Black Hawk (to the Polar Star mill, MP 36.35) the tram genuinely ran on Colorado Central/C&S track with a 2 ft third rail, and above that the report says the Colorado Central's own switchback 'paralleled the tram's lowest mile', so the two lines may lie a few tens of metres apart there and only one is mapped. The same OHM ways between the hillside foot and Central City are also used by the UP and UPD&G Forks Creek - Central City features (1890-1898), which drew the Colorado Central's unmapped switchback on them; their years do not overlap these. Black Hawk end: NOT a located station - it is the point 1.00 mi back down North Clear Creek from the Switchback No. 1 junction (the 1905 milepost interval), which falls in Black Hawk where the UPD&G trace also ends (Nominatim returned Black Hawk as an administrative area, so it was not used). Eureka Gulch end: the head of the Eureka Gulch hairpin, not a located water tank. Switchbacks: Switchback No. 1 and the Chase Gulch switchback are drawn as true reversals. opstrace.trim_reversals was NOT applied: it deleted exactly those two apexes, which are the real switchbacks, not router artefacts (the Georgetown Loop precedent, research/notes/osm-georgetown-loop-colorado.md). Instead 8 vertices were thinned so the parallel switchback strands (about 50-100 m apart on the hillside above North Clear Creek) pass the out-and-back check; that rounds the line by up to 61 m, the worst at the Chase Gulch switchback apex. Era: OHM dates these ways from 1899 with 'start date unknown'; the alignment is the 1905 one, and whether the 1887-1888 line differed in detail is not known.",
+    "segments": [
+     {
+      "start": 1908,
+      "end": 1908,
+      "headway_min": null,
+      "note": "[ANCHOR] 1908, Gilpin Railroad Co. (the Colorado and Southern's subsidiary after the 27 Jun 1906 sale; the Gilpin Tramway charter expired 29 Jul 1906). Three specials boarded at the Polar Star mill, Black Hawk and ran over this section: 11 Jul 1908, 550-650 Democratic National Convention delegates up from Denver on a C&S special, then 'the different cars of the Gilpin Tramway company' to Pewabic Mountain (Gilpin Observer 9 Jul 1908 p8, 16 Jul 1908 p4 and p8; Register-Call 17 Jul 1908 as quoted on gilpintram.com); an Odd Fellows' trip announced for 19 Sep 1908 and a local party 'going over the tram' 22 Sep (Gilpin Observer 17 Sep p1, 24 Sep p1; the Odd Fellows' trip seen announced only); and the American Bankers' Association special of 3 Oct 1908 (Gilpin Observer 1 Oct and 8 Oct 1908 p1). Passengers rode ore/flat cars fitted with benches and bunting. 1908 is the only year confirmed in the C&S era; trips may have run in other years, but none is dated. The 16 Jul 1908 Observer says the road had always refused sightseers as unsafe, so do NOT widen this back into 1906-1907, and nothing dated is known 1909-1916 (line closed 17 Jan 1917). headway_min null: unscheduled specials, not a schedule.",
+      "sources": [
+       "Segment-level: (per the research report research/branches/gilpin_tramway.txt, 2026-12-14, which read them in OCR on loc.gov; not re-read while tracing) Gilpin Observer (Central City, LCCN sn90051548) 1908-07-09 p8, 1908-07-16 p4 and p8, 1908-09-17 p1, 1908-09-24 p1, 1908-10-01 p1, 1908-10-08 p1; Central City Register-Call 17 Jul 1908 as quoted on gilpintram.com. Only the 1908-10-08 page URL below was given by the report; the others are cited by date and page.",
+       "https://www.loc.gov/resource/sn90051548/1908-10-08/ed-1/?sp=1",
+       "http://gilpintram.com/1908_democratic_convention.html"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -105.4914755,
+      39.8007491
+     ],
+     [
+      -105.4942659,
+      39.8025052
+     ],
+     [
+      -105.4953701,
+      39.8034079
+     ],
+     [
+      -105.4974229,
+      39.8041909
+     ],
+     [
+      -105.4980458,
+      39.804626
+     ],
+     [
+      -105.4982864,
+      39.8051589
+     ],
+     [
+      -105.4973147,
+      39.8070909
+     ],
+     [
+      -105.4976696,
+      39.808899
+     ],
+     [
+      -105.4968664,
+      39.8111949
+     ],
+     [
+      -105.4970532,
+      39.8121132
+     ],
+     [
+      -105.4983982,
+      39.8129454
+     ],
+     [
+      -105.4983048,
+      39.8124145
+     ],
+     [
+      -105.4974081,
+      39.811611
+     ],
+     [
+      -105.4974268,
+      39.8113958
+     ],
+     [
+      -105.4978004,
+      39.8112953
+     ],
+     [
+      -105.4989025,
+      39.8103196
+     ],
+     [
+      -105.4988652,
+      39.8067178
+     ],
+     [
+      -105.4988465,
+      39.8064595
+     ],
+     [
+      -105.4997058,
+      39.8057563
+     ],
+     [
+      -105.4997805,
+      39.8046083
+     ],
+     [
+      -105.5001167,
+      39.8043787
+     ],
+     [
+      -105.501499,
+      39.8043787
+     ],
+     [
+      -105.5021902,
+      39.8044935
+     ],
+     [
+      -105.503834,
+      39.8056989
+     ],
+     [
+      -105.5037967,
+      39.8067178
+     ],
+     [
+      -105.5042637,
+      39.8070765
+     ],
+     [
+      -105.5053658,
+      39.806646
+     ],
+     [
+      -105.5058888,
+      39.8067034
+     ],
+     [
+      -105.5065987,
+      39.8072057
+     ],
+     [
+      -105.5077008,
+      39.8074353
+     ],
+     [
+      -105.507925,
+      39.8081097
+     ],
+     [
+      -105.5090271,
+      39.8083537
+     ],
+     [
+      -105.5100545,
+      39.8082963
+     ],
+     [
+      -105.5103534,
+      39.8083967
+     ],
+     [
+      -105.5124455,
+      39.8079519
+     ],
+     [
+      -105.5139399,
+      39.8073061
+     ],
+     [
+      -105.5145937,
+      39.8073635
+     ],
+     [
+      -105.5145937,
+      39.8076075
+     ],
+     [
+      -105.5142014,
+      39.8078801
+     ],
+     [
+      -105.5145937,
+      39.8076075
+     ],
+     [
+      -105.5145937,
+      39.8073635
+     ],
+     [
+      -105.5143377,
+      39.807341
+     ],
+     [
+      -105.5138465,
+      39.8067752
+     ],
+     [
+      -105.5130806,
+      39.8067608
+     ],
+     [
+      -105.5110258,
+      39.8071626
+     ],
+     [
+      -105.5101479,
+      39.8071626
+     ],
+     [
+      -105.5094941,
+      39.806933
+     ],
+     [
+      -105.5096622,
+      39.8058137
+     ],
+     [
+      -105.50757,
+      39.8048953
+     ],
+     [
+      -105.5072151,
+      39.8045222
+     ],
+     [
+      -105.5070844,
+      39.8035607
+     ],
+     [
+      -105.5073832,
+      39.8028718
+     ],
+     [
+      -105.5078129,
+      39.80247
+     ],
+     [
+      -105.5082425,
+      39.8023121
+     ],
+     [
+      -105.5104468,
+      39.8027714
+     ],
+     [
+      -105.5120293,
+      39.8029607
+     ],
+     [
+      -105.512192,
+      39.8030576
+     ],
+     [
+      -105.5124318,
+      39.8036572
+     ],
+     [
+      -105.5137775,
+      39.803929
+     ],
+     [
+      -105.5155378,
+      39.8036479
+     ],
+     [
+      -105.5165908,
+      39.8032856
+     ],
+     [
+      -105.5178917,
+      39.8033637
+     ],
+     [
+      -105.5193147,
+      39.8029639
+     ],
+     [
+      -105.5209423,
+      39.8035083
+     ],
+     [
+      -105.5213822,
+      39.8035166
+     ],
+     [
+      -105.521629,
+      39.8033929
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Gilpin Railroad",
+    "line": "Gilpin Railroad: Central City – Russell Gulch (Pewabic Mountain)",
+    "id": "gilpin-railroad-eureka-gulch-russell-gulch",
+    "color": "#8B5E1A",
+    "mode": "tourist_rail",
+    "avg_speed_kmh": 10,
+    "speed_source": "Estimate only, not sourced: a Shay-geared 2 ft ore tramway on grades to 6 per cent, 50 ft curves and switchbacks; about 10 km/h assumed. No timetable existed - the line never ran scheduled passenger trains.",
+    "geometry_source": "OpenHistoricalMap ways -198593717 (north of Black Hawk only), -198594025, -198594026 and -198594024 (OHM ids negated by opstrace; railway=rail, start_date=1899, no name, operator or gauge), with OSM way 332622756 (railway=abandoned, gauge=610) bridging the Eureka Gulch - Gunnell Hill gap; fetched 2026-12-14 via the maps.mail.ru Overpass mirror and overpass-api.openhistoricalmap.org with opstrace.fetch_gap, routed leg by leg with opstrace's Graph.dijkstra between hand-placed waypoints on those ways, douglas_peucker(8 m).",
+    "geometry_quality": "Traced 2.08 mi Eureka Gulch - Gettysburg on OHM/OSM ways, plus a STRAIGHT-LINE LEG of 1.07 mi Gettysburg - Frontenac (approximated), total 3.14 mi against 4.44 mi documented (C&S station list 1 Jan 1905, MP 40.01 -> 44.45): -29 per cent, short because of the chord. Traced part: Eureka Gulch hairpin, round Gunnell Hill to the south end of OHM way -198594024 (traced 2.08 mi vs 2.00 mi MP 40.01 -> 42.01 Gettysburg); that end is 341 m from the OSM/GNIS Gettysburg Mine node. Approximated leg: Gettysburg - Leavenworth - Wautoga - Old Town - Frontenac (MP 42.01 -> 44.35/44.45, 2.3-2.4 mi by the mileposts) is in neither OSM nor OHM (fetch_gap found only an unrelated 'Mountain Meadow Trail'), so it is drawn as one chord to the OSM 'Frontenac Mine' node 369173462 (hand-pinned; a named mine, not a located end of track - there is also a 'Frontenac Shaft Mine' 1.2 km further south). The chord passes about 0.9 km east of Russell Gulch hamlet and 0.8 km north-east of Pewabic Mountain's summit; where on this stretch the 1908 specials stopped for lunch is not located. Identification of the OHM ways: they carry no name, operator or gauge, but they coincide with the OSM 2 ft (gauge=610, railway=abandoned) ways named for the tram - OSM 946894686 'Historic Gilpin Tramway' lies within 49 m (median 11 m) of the drawn line, OSM 558122463 (TIGER 'Old Tram Rd') and 17053626 'Old Tram Road' within 16 m - and the traced distances fit the C&S 1 Jan 1905 mileposts (Switchback No. 1 at 1.07 mi from Black Hawk vs 1.00; Chase Gulch switchback 2.78 vs 2.61; Eureka Gulch 4.29 vs 4.06; the Gettysburg end 6.37 vs 6.06). The research report said OHM had no 2 ft ways; it looked only at the untagged 1899-dated ways and took them all for the 3 ft Colorado Central. Switchbacks and spurs on this stretch (Concrete switchback, the Nevadaville-side branches) are not drawn; Eureka Gulch - Gunnell Hill uses OSM 332622756 across a 330 m gap between OHM ways.",
+    "segments": [
+     {
+      "start": 1908,
+      "end": 1908,
+      "headway_min": null,
+      "note": "[ANCHOR] 1908, Gilpin Railroad Co. (C&S subsidiary). The 1908 specials ran on past Eureka Gulch to Pewabic Mountain / Russell Gulch for a barbecue lunch: 11 Jul 1908 Democratic National Convention delegates ('At Black Hawk the delegates will be taken over the tram road to Pewabic mountain', Gilpin Observer 9 Jul 1908 p8; 'ready for their trip to Russell Gulch', Register-Call 17 Jul 1908 via gilpintram.com) and 3 Oct 1908 bankers' special 'to Pewabic mountain, arriving there at 12:30' (Gilpin Observer 8 Oct 1908 p1). 1908 is the only confirmed year for this section in either era: the line reached the Frontenac mine by the end of July 1888 (varails.com), and an undated plank-seat excursion photograph is captioned 'probably Gettysburg siding', but no Gilpin Tramway Co. excursion is dated AND located above Eureka Gulch, so 1888 is not drawn here. Do not widen without evidence. Whether the specials ran onto a Russell Gulch mine spur to reach the lunch site is not stated. headway_min null: unscheduled specials, not a schedule.",
+      "sources": [
+       "Segment-level: (per the research report research/branches/gilpin_tramway.txt, 2026-12-14, which read them in OCR on loc.gov; not re-read while tracing) Gilpin Observer (Central City, LCCN sn90051548) 1908-07-09 p8, 1908-07-16 p4 and p8, 1908-09-17 p1, 1908-09-24 p1, 1908-10-01 p1, 1908-10-08 p1; Central City Register-Call 17 Jul 1908 as quoted on gilpintram.com. Only the 1908-10-08 page URL below was given by the report; the others are cited by date and page.",
+       "https://www.loc.gov/resource/sn90051548/1908-10-08/ed-1/?sp=1",
+       "http://gilpintram.com/1908_democratic_convention.html",
+       "https://www.varails.com/non-virginia-railroads/the-gilpin-tramway"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -105.521629,
+      39.8033929
+     ],
+     [
+      -105.5212427,
+      39.8026181
+     ],
+     [
+      -105.5215968,
+      39.8018433
+     ],
+     [
+      -105.5207921,
+      39.8019505
+     ],
+     [
+      -105.5197085,
+      39.8012499
+     ],
+     [
+      -105.5181729,
+      39.8007956
+     ],
+     [
+      -105.5180289,
+      39.8006232
+     ],
+     [
+      -105.5180268,
+      39.800038
+     ],
+     [
+      -105.518354,
+      39.7997784
+     ],
+     [
+      -105.5199105,
+      39.79942
+     ],
+     [
+      -105.5204845,
+      39.7997126
+     ],
+     [
+      -105.5211604,
+      39.7997332
+     ],
+     [
+      -105.5219589,
+      39.7994775
+     ],
+     [
+      -105.5217425,
+      39.7987652
+     ],
+     [
+      -105.5243889,
+      39.7977576
+     ],
+     [
+      -105.5247751,
+      39.7972465
+     ],
+     [
+      -105.5245391,
+      39.7970981
+     ],
+     [
+      -105.5235091,
+      39.79723
+     ],
+     [
+      -105.5222217,
+      39.7969662
+     ],
+     [
+      -105.5208913,
+      39.7963892
+     ],
+     [
+      -105.5195824,
+      39.7954825
+     ],
+     [
+      -105.5192605,
+      39.7950703
+     ],
+     [
+      -105.5183593,
+      39.7947241
+     ],
+     [
+      -105.5181232,
+      39.7943449
+     ],
+     [
+      -105.5179945,
+      39.7937184
+     ],
+     [
+      -105.5182305,
+      39.7925807
+     ],
+     [
+      -105.5184666,
+      39.7918883
+     ],
+     [
+      -105.519282,
+      39.7913112
+     ],
+     [
+      -105.5219856,
+      39.7895965
+     ],
+     [
+      -105.5234447,
+      39.7889204
+     ],
+     [
+      -105.5237451,
+      39.7885412
+     ],
+     [
+      -105.5233804,
+      39.7875684
+     ],
+     [
+      -105.5238739,
+      39.7867769
+     ],
+     [
+      -105.5255047,
+      39.7855568
+     ],
+     [
+      -105.5194417,
+      39.7708212
+     ]
+    ]
+   }
+  }
+ ]
+}
