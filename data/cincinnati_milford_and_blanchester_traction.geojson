@@ -1,0 +1,969 @@
+{
+ "type": "FeatureCollection",
+ "metadata": {
+  "note": "The Cincinnati, Milford & Blanchester Traction (popularly 'the Milford Line' or 'the Kroger Line'): a 5 ft 2-1/2 in gauge interurban from Erie Ave near Red Bank Rd in Madisonville (Cincinnati) through Fairfax, Mariemont, Plainville and Terrace Park to Milford (1904), then beside OH-28 to Mulberry, across country on the unfinished Cincinnati & Fayetteville narrow-gauge grade to Newtonsville and NE beside the roads to Blanchester (1906). Operated 1904-1918 as the Cincinnati, Milford & Loveland Traction Co. (B. H. Kroger's syndicate; it never reached Loveland), reorganized after the 1917 receivership as the Cincinnati, Milford & Blanchester Traction Co. in 1918 - the same company under the same Kroger control, so drawn under one company string and colour (no Rule 4 split). Abandoned east of Milford with the 1925-26 sale to Van Ness; the Cincinnati Street Railway ran the Madisonville - Milford track as a city route from 1926, cut back to Mariemont in 1936 and abandoned 6 Jan 1942. Research report: research/branches/cincinnati_milford_and_blanchester_traction.txt (researched 2026-12-15).",
+  "sources": [
+   "https://jjakucyk.com/transit/cmb.html",
+   "Hilton & Due, The Electric Interurban Railways in America (Stanford, 1960), CM&B entry (quoted on jjakucyk.com, not read directly)",
+   "https://fairfaxohiohistory.blogspot.com/2023/10",
+   "https://www.branchline.uk/jfpdf/ohiointerurbanrlys.pdf",
+   "https://www.american-rails.com/ohintehst.html",
+   "USGS 15-minute topographic map East Cincinnati, Ohio-Ky., 1:62,500, 1914 edition (USGS Historical Topographic Map Collection item 224938)",
+   "USGS 15-minute topographic map Batavia, Ohio, 1:62,500, 1916 edition (HTMC item 224879)",
+   "USGS 15-minute topographic map Morrow, Ohio, 1:62,500, 1916 edition, reprinted 1936 (HTMC item 227945)",
+   "USGS 15-minute topographic map Blanchester, Ohio, 1:62,500, 1907 edition (HTMC item 224133)"
+  ],
+  "operator_split": "Rule 4 split only at the real change of operator: the Cincinnati Street Railway's spring-1926 purchase of the Erie Ave - Milford section. The CSR features share identical geometry with the CM&B feature over that track. The 1918 change from Cincinnati, Milford & Loveland to Cincinnati, Milford & Blanchester is a reorganization and rename of the same company under the same Kroger control, not a change of who ran the trains - NOT split. The Oct 1925 sale to Lawrence Van Ness is treated as the end of CM&B service, not a split: no passenger operation by Van Ness is evidenced. The 1904-1914/15 Cincinnati Traction Co. trackage rights were CM&L cars on another company's track, not drawn.",
+  "company_name": "Company string is 'Cincinnati, Milford and Blanchester Traction' for 1904-1925, as dispatched, although the company carried the Cincinnati, Milford & Loveland name for 1904-1918 (about 14 of the ~21 drawn years, which by Rule 6's 'most drawn years' argues for the CM&L name in the label - report UNRESOLVED 7). The road is generally indexed under CM&B, and the CM&L name is given in every pre-1918 segment note.",
+  "colour_choice": "Two new colours, neither company having one in data/ (checked by grepping every company string in data/*.geojson on 2026-12-15: no 'Milford', 'Blanchester', 'Cincinnati Street Railway', 'Cincinnati Traction' or 'Kroger' company). #9C56BF for the CM&B and #17839E for the Cincinnati Street Railway, each checked programmatically against all 1,090 colours in data/**/*.geojson - unused by any other company, and chosen as far as possible from every existing colour.",
+  "interurban_audit": "All five features are mode interurban (Rule 7). CM&B: built to link Cincinnati with Milford, Newtonsville and Blanchester. CSR 1926-1942: 'streetcar' was considered - the CSR ran it as a through city streetcar route from Fountain Square (possibly route 72) with ex-interurban cars, and the report leaned that way - but Rule 7 tests what the line was FOR, and this track was built as, and under the CSR still served as, the link from Madisonville to the separate villages of Fairfax, Mariemont, Terrace Park and Milford over private right-of-way and open country (the Plainville - Terrace Park stretch was sparsely settled), not a route inside one built-up area. So interurban, dashed.",
+  "freight_only_audit": "Nothing freight-only drawn (Rule 1). No freight-only branches existed; the Van Ness power-business afterlife of the 1925 sale is not rail service; nothing drawn after the last passenger year of any section.",
+  "horsecar_audit": "Nothing to remove (Rule 5): built electric 1903-04; no horse or steam-dummy predecessor ran on the route; the Cincinnati & Fayetteville grade it reused never carried trains.",
+  "omitted": [
+   "Downtown through-running 1904 - 1914/15 over about 8 mi of Cincinnati Traction Co. street track from Madisonville to 5th & Sycamore (report block [4]): the streets used are not sourced (Madison Rd? Erie Ave / Edwards Rd?), and inventing a path through the city would break Rule 2. See not_yet_sourced.",
+   "The parallel Cincinnati & Columbus Traction ('Swing Line', Norwood - Madisonville - Terrace Park - Milford - Owensville - Hillsboro) is a separate company and a separate dispatch; it is visible on the 1914 East Cincinnati sheet beside this line and must not be confused with it."
+  ],
+  "not_yet_sourced": [
+   "Newtonsville - Blanchester end: 1922 (Hilton & Due via jjakucyk.com) vs October 1925 (Fairfax Historical Society blog); a 1923 Russell's Guide annotation on Costa (Fowler) leans later but was not relied on. Drawn to 1922; needs a Blanchester/Clinton County newspaper 'last car' item, a PUCO abandonment order or Electric Railway Journal 1922-26.",
+   "Opening year: 1903 (Hilton & Due) vs 1904 (Cincinnati Enquirer via the Fairfax blog, with day dates); 1904 drawn, 1903 read as the construction year.",
+   "Whether any passenger service ran between the October 1925 sale and the spring 1926 CSR takeover; CM&B end held at 1925, CSR start at 1926.",
+   "Whether a Milford - Mulberry/Newtonsville section opened before the June 1906 through service to Blanchester.",
+   "Downtown routing over Cincinnati Traction Co. track 1904 - 1914/15: streets unknown, and the end year conflicts (Fairfax blog 'by 1914'; Hilton & Due 'after 1915'). Not drawn.",
+   "Headways for every segment and both speeds: not sourced. A 7 Apr 1940 CSR Mariemont schedule (cited by the Fairfax blog) and the 1915 Central States Guide timetables (cited by Fowler) exist but were not read.",
+   "CSR route number (jjakucyk.com: 'streetcar route 72') not independently confirmed.",
+   "Exact alignment Plainville - Avoca - Terrace Park - Milford: drawn on today's roads (see geometry_quality); a sharper large-scale source (Sanborn maps, a 1920s aerial, or a CM&B track chart) would fix it.",
+   "Mileage: Hilton & Due's '17 miles Madisonville - Milford' and 'additional 12 miles to Blanchester' do not fit the measured 8.3 mi and 20.5 mi; 17 mi fits downtown - Milford. Not consulted: David McNeil, 'Cincinnati, Milford & Loveland Traction Company: The Kroger Line'; ICC/PUCO records."
+  ],
+  "geometry_method": "OpenStreetMap carries the line only where its roadbed survives as the Murray Path (Fairfax/Mariemont); no OSM way anywhere on the corridor has old_railway_operator / note:old_railway_operator / historic:operator for this road in any spelling (CM&B, CM&L, Cincinnati Milford & Blanchester/Loveland) - the only old_railway_operator tags are PRR, B&O, N&W, NYC and NS - and the only abandoned-railway ways east of Mariemont belong to other roads. OpenHistoricalMap has one 0.6 km way in Mariemont. East of Plainville the line was therefore hand-digitised from four USGS 1:62,500 15' sheets (1907-1916), georeferenced from their GeoTIFF projection tags, except where noted as approximated-on-road. Total drawn Madisonville - Blanchester: 28.79 mi."
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Cincinnati, Milford and Blanchester Traction",
+    "line": "Cincinnati, Milford and Blanchester Traction: Madisonville – Milford",
+    "id": "cmb-madisonville-milford",
+    "color": "#9C56BF",
+    "mode": "interurban",
+    "avg_speed_kmh": 30,
+    "speed_source": "estimate, not sourced: a lightly built single-track interurban with street running in Terrace Park, Milford and Mulberry and heavy grades west of Milford; no timetable read (report UNRESOLVED 8)",
+    "geometry_source": "OpenStreetMap (ODbL): Murray Path cycleway, Murray Road and the eastern Murray Path segment, Mariemont/Fairfax (ways 77514114, 507125871, 275079571, 1443039236, 1004690158, 33871385, 1418486597 and neighbours), checked against OpenHistoricalMap way 200869029 ('Cincinnati, Milford & Loveland Traction Railway', Mariemont) and against USGS 15-minute topographic map East Cincinnati, Ohio-Ky., 1:62,500, 1914 edition (USGS Historical Topographic Map Collection item 224938); Plainville - Milford routed over today's OSM roads (Wooster Pike, Elm Avenue, Terrace Place, Water Street, Main Street). Douglas-Peucker 8 m, trim_reversals.",
+    "geometry_quality": "Erie Ave (Madisonville) - Milford, 8.29 mi drawn: Erie Ave terminal (today's Erie Court) - Murray Rd, Fairfax - Murray Ave, Mariemont (1.92 mi) - down the hill to Plainville - Avoca - Terrace Park - Little Miami River bridge - Milford, Main St to the OH-28 / US-50 junction (6.37 mi). Documented: 17 mi 'Madisonville to Milford' (Hilton & Due via jjakucyk.com). The trace cannot support that: 8.29 mi is all there is between Erie Ave and Milford, and 17 mi matches downtown (5th & Sycamore) - Milford, i.e. Hilton & Due's own 8 mi of Cincinnati Traction Co. trackage rights plus this ~8.3 mi; the Fairfax blog's 28.5 mi 'Cincinnati - Blanchester' likewise fits Madisonville - Blanchester (28.79 mi on this trace). TRACED: Erie Ave - Mariemont 1.9 mi on OpenStreetMap's Murray Path (the CM&L roadbed, a bike path) and, through Mariemont, on Murray Ave/Murray Rd, whose median carried the track (OpenHistoricalMap way 200869029 agrees); the 0.28 mi descent from Mariemont toward Plainville on the eastern Murray Path. The 1914 East Cincinnati sheet prints the line here as a ticked railroad that overlays Murray Path within a few pixels. APPROXIMATED-ON-ROAD: Plainville - Avoca - Terrace Park - Milford, about 6.2 mi, drawn on TODAY's Wooster Pike (US-50), Elm Ave and Terrace Place in Terrace Park, the US-50 bridge / Water St and Main St in Milford. The sources say the line 'flirted with Wooster Pike', ran on the north/west side of Elm Ave and on Terrace Ave in Terrace Park, passed under the PRR between Avoca and Terrace Park and used the county Little Miami bridge; the 1914 sheet does not distinguish it from the road and the PRR through that stretch, and Wooster Pike was widened and straightened in 1936, so this leg draws a LATER (post-1936) road alignment than the line's own and is probably within 50-200 m, not exact. No straight-line legs. Positional accuracy of the traced parts about 10-30 m.",
+    "segments": [
+     {
+      "start": 1904,
+      "end": 1918,
+      "headway_min": 60,
+      "note": "Cincinnati, Milford & Loveland Traction Co. era. First car reached the Erie Ave barn 1 Mar 1904 and two cars ran Madisonville - Milford within days; official opening, from downtown, 26 Mar 1904 (Fairfax Historical Society blog quoting the Cincinnati Enquirer). Hilton & Due say 1903, which the Fairfax blog shows to be the construction year - 1904 drawn. From 1904 to 1914/15 the cars ran on through Madisonville to a downtown terminal at 5th & Sycamore over about 8 mi of Cincinnati Traction Co. track (trackage rights, double trolley poles); that city leg is NOT drawn because its streets are unsourced. Built double track Erie Ave - near Terrace Park, later singled. 1912 system ridership 811,000. Receivership 1917; reorganized 1918 as the Cincinnati, Milford & Blanchester - same company, same Kroger control. headway_min 60 is an ESTIMATE; no timetable was read (a 1915 Central States Guide is cited by Fowler but not consulted).",
+      "sources": [
+       "Segment-level: start 1904 from the Fairfax Historical Society blog (Cincinnati Enquirer, 1 and 26 Mar 1904); 1918 reorganization/rename from jjakucyk.com (Hilton & Due). headway_min NOT SOURCED (estimate).",
+       "https://fairfaxohiohistory.blogspot.com/2023/10",
+       "https://jjakucyk.com/transit/cmb.html"
+      ]
+     },
+     {
+      "start": 1918,
+      "end": 1925,
+      "headway_min": 60,
+      "note": "Cincinnati, Milford & Blanchester Traction Co. (the 1918 reorganization of the CM&L, same company). New lightweight one-man cars from the Cincinnati Car Co.; Wooster Pike powerhouse closed and power bought from Union Gas & Electric. Henry Ford took an option on the road in fall 1921 but never bought. Sold Oct 1925 to Lawrence Van Ness, who wanted only the power business; the end is drawn at 1925. Whether CM&B cars still ran on this section over the winter of 1925-26, before the Cincinnati Street Railway bought it in spring 1926, is not established (report UNRESOLVED 3); jjakucyk.com/Hilton & Due date the abandonment and sale-off to 1926. From 1926 the same track carried Cincinnati Street Railway cars - see the CSR features. headway_min 60 is an ESTIMATE.",
+      "sources": [
+       "Segment-level: end 1925 = the October 1925 sale to Van Ness (Fairfax Historical Society blog; jjakucyk.com); 1926 is the abandonment year in Hilton & Due - the bracket 1925-1926 is collapsed to the confirmed 1925. headway_min NOT SOURCED (estimate).",
+       "https://fairfaxohiohistory.blogspot.com/2023/10",
+       "https://jjakucyk.com/transit/cmb.html"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -84.405634,
+      39.150123
+     ],
+     [
+      -84.403986,
+      39.150272
+     ],
+     [
+      -84.403513,
+      39.150452
+     ],
+     [
+      -84.402638,
+      39.14991
+     ],
+     [
+      -84.400958,
+      39.149432
+     ],
+     [
+      -84.40088,
+      39.149548
+     ],
+     [
+      -84.381878,
+      39.148181
+     ],
+     [
+      -84.373375,
+      39.147748
+     ],
+     [
+      -84.372635,
+      39.147529
+     ],
+     [
+      -84.371937,
+      39.147586
+     ],
+     [
+      -84.370404,
+      39.147424
+     ],
+     [
+      -84.370493,
+      39.14692
+     ],
+     [
+      -84.370184,
+      39.146726
+     ],
+     [
+      -84.368175,
+      39.145734
+     ],
+     [
+      -84.366836,
+      39.144882
+     ],
+     [
+      -84.366201,
+      39.144815
+     ],
+     [
+      -84.366152,
+      39.144096
+     ],
+     [
+      -84.357316,
+      39.140915
+     ],
+     [
+      -84.352156,
+      39.138162
+     ],
+     [
+      -84.35032,
+      39.137576
+     ],
+     [
+      -84.348596,
+      39.137288
+     ],
+     [
+      -84.347052,
+      39.137312
+     ],
+     [
+      -84.345866,
+      39.137605
+     ],
+     [
+      -84.343839,
+      39.138549
+     ],
+     [
+      -84.34176,
+      39.140159
+     ],
+     [
+      -84.337376,
+      39.144435
+     ],
+     [
+      -84.335871,
+      39.146405
+     ],
+     [
+      -84.334659,
+      39.147378
+     ],
+     [
+      -84.33302,
+      39.148218
+     ],
+     [
+      -84.324708,
+      39.151318
+     ],
+     [
+      -84.323266,
+      39.152021
+     ],
+     [
+      -84.322491,
+      39.152614
+     ],
+     [
+      -84.321569,
+      39.153634
+     ],
+     [
+      -84.320094,
+      39.156411
+     ],
+     [
+      -84.318194,
+      39.155953
+     ],
+     [
+      -84.316995,
+      39.155442
+     ],
+     [
+      -84.315484,
+      39.155098
+     ],
+     [
+      -84.313074,
+      39.154029
+     ],
+     [
+      -84.31239,
+      39.15417
+     ],
+     [
+      -84.311345,
+      39.154779
+     ],
+     [
+      -84.310273,
+      39.155166
+     ],
+     [
+      -84.310077,
+      39.155476
+     ],
+     [
+      -84.309403,
+      39.161943
+     ],
+     [
+      -84.309243,
+      39.16198
+     ],
+     [
+      -84.30875,
+      39.162569
+     ],
+     [
+      -84.303633,
+      39.166515
+     ],
+     [
+      -84.303411,
+      39.166582
+     ],
+     [
+      -84.302466,
+      39.166481
+     ],
+     [
+      -84.302458,
+      39.166625
+     ],
+     [
+      -84.301166,
+      39.167641
+     ],
+     [
+      -84.301034,
+      39.167964
+     ],
+     [
+      -84.301277,
+      39.168316
+     ],
+     [
+      -84.300909,
+      39.168548
+     ],
+     [
+      -84.300335,
+      39.169158
+     ],
+     [
+      -84.299064,
+      39.171526
+     ],
+     [
+      -84.297592,
+      39.172071
+     ],
+     [
+      -84.29657,
+      39.17199
+     ],
+     [
+      -84.295063,
+      39.175356
+     ],
+     [
+      -84.294243,
+      39.176247
+     ],
+     [
+      -84.292969,
+      39.176564
+     ],
+     [
+      -84.292328,
+      39.176609
+     ],
+     [
+      -84.291056,
+      39.176291
+     ],
+     [
+      -84.287018,
+      39.17689
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Cincinnati, Milford and Blanchester Traction",
+    "line": "Cincinnati, Milford and Blanchester Traction: Milford – Newtonsville",
+    "id": "cmb-milford-newtonsville",
+    "color": "#9C56BF",
+    "mode": "interurban",
+    "avg_speed_kmh": 30,
+    "speed_source": "estimate, not sourced: a lightly built single-track interurban with street running in Terrace Park, Milford and Mulberry and heavy grades west of Milford; no timetable read (report UNRESOLVED 8)",
+    "geometry_source": "Hand-digitised from USGS historical topographic maps (public domain), each GeoTIFF georeferenced from its own polyconic / NAD27 parameters, a vertex read every 100-600 m off 25-50 px grid crops overlaid with today's OSM roads to tell rail from road: USGS 15-minute topographic map East Cincinnati, Ohio-Ky., 1:62,500, 1914 edition (USGS Historical Topographic Map Collection item 224938); USGS 15-minute topographic map Batavia, Ohio, 1:62,500, 1916 edition (HTMC item 224879). Street-running ends follow today's OSM streets. OpenStreetMap and OpenHistoricalMap hold nothing for this road east of Mariemont (probed 2026-12-15). Douglas-Peucker 8 m, trim_reversals.",
+    "geometry_quality": "Milford - Newtonsville, 11.1 mi drawn. Documented: no separate figure; Hilton & Due give Milford - Blanchester as 'an additional 12 miles', which this trace does not support - Milford - Blanchester measures 20.5 mi here, and the Fairfax blog's 28.5 mi Cincinnati - Blanchester (fits Madisonville - Blanchester, 28.79 mi) agrees with the longer figure. APPROXIMATED-ON-ROAD: 0.38 mi on today's Main St / OH-28 in Milford from the OH-28 / US-50 junction to where the 1914 sheet shows the track leaving the street (street running per jjakucyk.com, so the road is the right place, but on today's alignment). HAND-DIGITISED: 1.5 mi beside OH-28 toward Mulberry from the East Cincinnati 1914 sheet (printed as a ticked line labelled ELECTRIC beside the road), and 8.8 mi Mulberry - Mount Repose - Belfast - Modest - Newtonsville from the Batavia 1916 sheet, where the line is printed as a ticked 'ELECTRIC R.R.' across open country on the old Cincinnati & Fayetteville grade. A 0.09 mi joiner closes the sheet seam at 84 deg 15'. No straight-line legs. Positional accuracy that of reading a 1:62,500 sheet, about 50-150 m. Era: the sheets date from 1914-1916, the line's own era.",
+    "segments": [
+     {
+      "start": 1906,
+      "end": 1918,
+      "headway_min": 120,
+      "note": "Cincinnati, Milford & Loveland Traction Co. era. Regular service through to Blanchester from June 1906 (Fairfax Historical Society blog); whether a Milford - Mulberry/Newtonsville section opened earlier, in 1905, is not established (report UNRESOLVED 4) and is not drawn. The CM&L avoided the Cincinnati & Fayetteville grade out of Milford and ran beside OH-28 (with street running in Milford and Mulberry), then from Mulberry ran cross-country on the never-finished C&F narrow-gauge grade, on which no train had run before. Stops (Fowler): Milford Y, McClellan Road, Mulberry, Mount Repose, Goshen (Salem W.C., a rural stop in Goshen Twp. - the line did NOT serve Goshen village), Belfast, Manilla, Modest. headway_min 120 is an ESTIMATE; no timetable read.",
+      "sources": [
+       "Segment-level: start June 1906 from the Fairfax Historical Society blog (through service to Blanchester); jjakucyk.com (Hilton & Due) gives the 1906 completion. headway_min NOT SOURCED (estimate).",
+       "https://fairfaxohiohistory.blogspot.com/2023/10",
+       "https://jjakucyk.com/transit/cmb.html",
+       "https://www.branchline.uk/jfpdf/ohiointerurbanrlys.pdf"
+      ]
+     },
+     {
+      "start": 1918,
+      "end": 1925,
+      "headway_min": 120,
+      "note": "Cincinnati, Milford & Blanchester Traction Co. (renamed 1918, same company). After Oct 1922 this was the outer end of the line if the Hilton & Due 1922 Blanchester cut is right (see the Newtonsville - Blanchester feature). Ended with the October 1925 sale to Van Ness: the Fairfax blog says Blanchester service was discontinued on the sale; jjakucyk.com says the company was 'abandoned and sold off in 1926'; american-rails.com says abandoned 1926 for buses. The 1925-1926 bracket is collapsed to the confirmed 1925. Everything east of the OH-28 / US-50 junction at Milford was scrapped in 1926 and never used by the Cincinnati Street Railway. headway_min 120 is an ESTIMATE.",
+      "sources": [
+       "Segment-level: end 1925 from the Fairfax Historical Society blog (Oct 1925 sale and discontinuance); 1926 per jjakucyk.com and american-rails.com - conflict recorded, earlier year drawn. headway_min NOT SOURCED (estimate).",
+       "https://fairfaxohiohistory.blogspot.com/2023/10",
+       "https://jjakucyk.com/transit/cmb.html",
+       "https://www.american-rails.com/ohintehst.html"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -84.287018,
+      39.17689
+     ],
+     [
+      -84.280975,
+      39.17774
+     ],
+     [
+      -84.280133,
+      39.177998
+     ],
+     [
+      -84.276892,
+      39.181919
+     ],
+     [
+      -84.273829,
+      39.182774
+     ],
+     [
+      -84.266475,
+      39.185485
+     ],
+     [
+      -84.263411,
+      39.186912
+     ],
+     [
+      -84.260958,
+      39.188482
+     ],
+     [
+      -84.258813,
+      39.189433
+     ],
+     [
+      -84.251459,
+      39.191523
+     ],
+     [
+      -84.25005,
+      39.192183
+     ],
+     [
+      -84.246376,
+      39.192759
+     ],
+     [
+      -84.243619,
+      39.191951
+     ],
+     [
+      -84.241781,
+      39.191715
+     ],
+     [
+      -84.23443,
+      39.191245
+     ],
+     [
+      -84.219115,
+      39.189972
+     ],
+     [
+      -84.206865,
+      39.189695
+     ],
+     [
+      -84.121114,
+      39.185243
+     ],
+     [
+      -84.11499,
+      39.184528
+     ],
+     [
+      -84.108865,
+      39.183288
+     ],
+     [
+      -84.096617,
+      39.18257
+     ],
+     [
+      -84.086818,
+      39.182329
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Cincinnati, Milford and Blanchester Traction",
+    "line": "Cincinnati, Milford and Blanchester Traction: Newtonsville – Blanchester",
+    "id": "cmb-newtonsville-blanchester",
+    "color": "#9C56BF",
+    "mode": "interurban",
+    "avg_speed_kmh": 30,
+    "speed_source": "estimate, not sourced: a lightly built single-track interurban with street running in Terrace Park, Milford and Mulberry and heavy grades west of Milford; no timetable read (report UNRESOLVED 8)",
+    "geometry_source": "Hand-digitised from USGS historical topographic maps (public domain), each GeoTIFF georeferenced from its own polyconic / NAD27 parameters, a vertex read every 100-600 m off 25-50 px grid crops overlaid with today's OSM roads to tell rail from road: USGS 15-minute topographic map Batavia, Ohio, 1:62,500, 1916 edition (HTMC item 224879); USGS 15-minute topographic map Morrow, Ohio, 1:62,500, 1916 edition, reprinted 1936 (HTMC item 227945); USGS 15-minute topographic map Blanchester, Ohio, 1:62,500, 1907 edition (HTMC item 224133). Street-running ends follow today's OSM streets. OpenStreetMap and OpenHistoricalMap hold nothing for this road east of Mariemont (probed 2026-12-15). Douglas-Peucker 8 m, trim_reversals.",
+    "geometry_quality": "Newtonsville - Blanchester, 9.4 mi drawn: Newtonsville - Woodland Park - Stonelick Creek - SE of Edenton - Woodville / Taylor Pike - beside OH-133 - Bourbon St to S. Broadway, Blanchester. Documented: no separate figure (see the Milford - Newtonsville feature for the 12 mi vs measured discussion). HAND-DIGITISED from three USGS 15' sheets: Batavia 1916 (5.9 mi), Morrow 1916 (1.8 mi), Blanchester 1907 (1.2 mi, where it is printed 'MILFORD ELECTRIC R.R.' beside 'PIKE'); seams joined (0.01 and 0.04 mi). ON-ROAD (sourced street running): the last 0.53 mi on Bourbon St (OH-133) from near Lazenby St to S. Broadway, where jjakucyk.com says the track moved into the middle of Bourbon St; drawn on today's street. No straight-line legs. Positional accuracy about 50-150 m. Era: 1907-1916 sheets, the line's own era.",
+    "segments": [
+     {
+      "start": 1906,
+      "end": 1918,
+      "headway_min": 120,
+      "note": "Cincinnati, Milford & Loveland Traction Co. era. Regular service to Blanchester from June 1906 (Fairfax Historical Society blog). From Newtonsville the line turned NE beside Newtonsville-Pleasant Plain Rd / Roudebush Rd, through Woodland Park, Stonelick and past Edenton, then beside OH-133 (the 'Milford Pike') from Taylor Pike / Woodville into Blanchester, entering the middle of Bourbon St near Lazenby St; end of line Bourbon St & S. Broadway, station on Broadway (demolished). Stops (Fowler): Woodland Park, Edenton, Stonelick, Costa, Woodville. headway_min 120 is an ESTIMATE.",
+      "sources": [
+       "Segment-level: start June 1906 from the Fairfax Historical Society blog. headway_min NOT SOURCED (estimate).",
+       "https://fairfaxohiohistory.blogspot.com/2023/10",
+       "https://jjakucyk.com/transit/cmb.html",
+       "https://www.branchline.uk/jfpdf/ohiointerurbanrlys.pdf"
+      ]
+     },
+     {
+      "start": 1918,
+      "end": 1922,
+      "headway_min": 120,
+      "note": "Cincinnati, Milford & Blanchester Traction Co. (renamed 1918, same company). END 1922 IS THE CONFIRMED-ONLY YEAR, NOT A SETTLED ONE - SOURCES CONFLICT: Hilton & Due (via jjakucyk.com) say the Kroger family abandoned Newtonsville - Blanchester in 1922 for sparse and declining traffic; the Fairfax Historical Society blog says Blanchester service was discontinued on the October 1925 sale; Fowler's station list carries 1923 Russell's Guide annotations on Costa (on this section), which would put service past 1922 if that guide's table was current (guides often printed stale listings, so not relied on). Drawn to 1922; the bracket is 1922-1925. Do not extend without a primary source (a Clinton County newspaper 'last car' item, a PUCO abandonment order or the Electric Railway Journal). headway_min 120 is an ESTIMATE.",
+      "sources": [
+       "Segment-level: end 1922 from jjakucyk.com (Hilton & Due); conflicting 1925 end from the Fairfax Historical Society blog; 1923 Russell's Guide annotation in Fowler's list - the conflict is unresolved and the earlier year is drawn. headway_min NOT SOURCED (estimate).",
+       "https://jjakucyk.com/transit/cmb.html",
+       "https://fairfaxohiohistory.blogspot.com/2023/10",
+       "https://www.branchline.uk/jfpdf/ohiointerurbanrlys.pdf"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -84.086818,
+      39.182329
+     ],
+     [
+      -84.083754,
+      39.185093
+     ],
+     [
+      -84.07211,
+      39.194621
+     ],
+     [
+      -84.066591,
+      39.201768
+     ],
+     [
+      -84.059845,
+      39.209868
+     ],
+     [
+      -84.053712,
+      39.216537
+     ],
+     [
+      -84.050032,
+      39.219871
+     ],
+     [
+      -84.04819,
+      39.22273
+     ],
+     [
+      -84.045123,
+      39.225588
+     ],
+     [
+      -84.038376,
+      39.230826
+     ],
+     [
+      -84.032852,
+      39.237018
+     ],
+     [
+      -84.029167,
+      39.242496
+     ],
+     [
+      -84.025483,
+      39.246545
+     ],
+     [
+      -84.021129,
+      39.250155
+     ],
+     [
+      -84.01806,
+      39.253012
+     ],
+     [
+      -84.01499,
+      39.256346
+     ],
+     [
+      -84.01192,
+      39.258726
+     ],
+     [
+      -84.008238,
+      39.260629
+     ],
+     [
+      -84.005782,
+      39.262772
+     ],
+     [
+      -84.00394,
+      39.264676
+     ],
+     [
+      -84.002096,
+      39.267057
+     ],
+     [
+      -84.000559,
+      39.269439
+     ],
+     [
+      -83.999971,
+      39.270122
+     ],
+     [
+      -83.997833,
+      39.27489
+     ],
+     [
+      -83.99661,
+      39.277037
+     ],
+     [
+      -83.99466,
+      39.284188
+     ],
+     [
+      -83.994172,
+      39.285619
+     ],
+     [
+      -83.993685,
+      39.286285
+     ],
+     [
+      -83.993183,
+      39.287461
+     ],
+     [
+      -83.992506,
+      39.288213
+     ],
+     [
+      -83.987146,
+      39.291904
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Cincinnati Street Railway",
+    "line": "Cincinnati Street Railway: Madisonville – Mariemont",
+    "id": "csr-madisonville-mariemont",
+    "color": "#17839E",
+    "mode": "interurban",
+    "avg_speed_kmh": 20,
+    "speed_source": "estimate: jjakucyk.com says the CSR took 1 h 20 min from Fountain Square to the Milford terminal; over roughly 16 mi (the 8 mi city leg is Hilton & Due's figure for the CM&L's old trackage rights, not a measured CSR route) that is about 20 km/h. The Mariemont cut-back's speed is not sourced.",
+    "geometry_source": "OpenStreetMap (ODbL) Murray Path cycleway and Murray Road, Fairfax/Mariemont, checked against OpenHistoricalMap way 200869029 and USGS 15-minute topographic map East Cincinnati, Ohio-Ky., 1:62,500, 1914 edition (USGS Historical Topographic Map Collection item 224938). Douglas-Peucker 8 m, trim_reversals.",
+    "geometry_quality": "Erie Ave (Madisonville) - Mariemont (Lytle Woods loop, Murray Ave & Miami Rd), 1.92 mi drawn; identical geometry to the first 1.92 mi of the CM&B Madisonville - Milford feature. Documented: not sourced ('~3-4 mi' was the report's guess, which is long). TRACED in full: OpenStreetMap's Murray Path (the CM&L roadbed) through Fairfax and Murray Ave/Murray Rd through Mariemont, whose median carried the track; OpenHistoricalMap way 200869029 agrees, and the 1914 East Cincinnati sheet's ticked line overlays Murray Path. The Erie Ave end is at today's Erie Court beside the old barn site; the barn and the Erie Ave grade crossing were obliterated by the early-1940s Erie Ave overpass fill. No straight-line legs; no approximated legs.",
+    "segments": [
+     {
+      "start": 1926,
+      "end": 1936,
+      "headway_min": 30,
+      "note": "Cincinnati Street Railway, which bought the Milford - Erie Ave section of the defunct CM&B in spring 1926 and ran it as a through route from Fountain Square (no regauging needed: the CM&L was built to the Cincinnati 5 ft 2-1/2 in gauge). Reconditioned ex-CM&B lightweight cars, from the Hyde Park carbarn (Erie & Tarpis). This section was part of the Milford run until 1936 - the Mariemont - Milford continuation is a separate feature. Served south Madisonville, Fairfax and the new village of Mariemont. jjakucyk.com calls the Mariemont loop 'streetcar route 72' - the number is not independently confirmed and is not used in the label. Start 1926 is approximate (spring 1926 purchase). headway_min 30 is an ESTIMATE; no CSR schedule read.",
+      "sources": [
+       "Segment-level: CSR purchase spring 1926 and the 1936 cut-back from jjakucyk.com and the Fairfax Historical Society blog. headway_min NOT SOURCED (estimate).",
+       "https://jjakucyk.com/transit/cmb.html",
+       "https://fairfaxohiohistory.blogspot.com/2023/10"
+      ]
+     },
+     {
+      "start": 1936,
+      "end": 1942,
+      "headway_min": 30,
+      "note": "Cincinnati Street Railway Mariemont line, the 1936 cut-back of the Milford route to a new loop at Murray Ave & Miami Rd ('Lytle Woods'). Abandonment was granted Dec 1941; the final day of service was 6 Jan 1942 - the last car reached Lytle Woods at 12:08 a.m. - and the tracks were lifted from 7 Jan 1942 (Cincinnati Enquirer 1942, quoted by the Fairfax Historical Society blog). Cause: the new Erie Ave overpasses over the PRR Richmond Division and Red Bank Rd cut the track, and the Erie Ave line became a trolleybus route. 1942 is drawn because cars genuinely ran that year, though only for six days. A 7 Apr 1940 schedule exists (cited by the Fairfax blog) but was not read. headway_min 30 is an ESTIMATE.",
+      "sources": [
+       "Segment-level: end 6 Jan 1942 from the Fairfax Historical Society blog quoting the Cincinnati Enquirer; 1936 start of the cut-back from jjakucyk.com and the Fairfax blog. headway_min NOT SOURCED (estimate; the 1940 schedule was not read).",
+       "https://fairfaxohiohistory.blogspot.com/2023/10",
+       "https://jjakucyk.com/transit/cmb.html"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -84.405634,
+      39.150123
+     ],
+     [
+      -84.403986,
+      39.150272
+     ],
+     [
+      -84.403513,
+      39.150452
+     ],
+     [
+      -84.402638,
+      39.14991
+     ],
+     [
+      -84.400958,
+      39.149432
+     ],
+     [
+      -84.40088,
+      39.149548
+     ],
+     [
+      -84.381878,
+      39.148181
+     ],
+     [
+      -84.373375,
+      39.147748
+     ],
+     [
+      -84.372635,
+      39.147529
+     ],
+     [
+      -84.371937,
+      39.147586
+     ],
+     [
+      -84.370404,
+      39.147424
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Cincinnati Street Railway",
+    "line": "Cincinnati Street Railway: Mariemont – Milford",
+    "id": "csr-mariemont-milford",
+    "color": "#17839E",
+    "mode": "interurban",
+    "avg_speed_kmh": 20,
+    "speed_source": "estimate: jjakucyk.com says the CSR took 1 h 20 min from Fountain Square to the Milford terminal; over roughly 16 mi (the 8 mi city leg is Hilton & Due's figure for the CM&L's old trackage rights, not a measured CSR route) that is about 20 km/h. The Mariemont cut-back's speed is not sourced.",
+    "geometry_source": "OpenStreetMap (ODbL): Murray Path cycleway, Murray Road and the eastern Murray Path segment, Mariemont/Fairfax (ways 77514114, 507125871, 275079571, 1443039236, 1004690158, 33871385, 1418486597 and neighbours), checked against OpenHistoricalMap way 200869029 ('Cincinnati, Milford & Loveland Traction Railway', Mariemont) and against USGS 15-minute topographic map East Cincinnati, Ohio-Ky., 1:62,500, 1914 edition (USGS Historical Topographic Map Collection item 224938); Plainville - Milford routed over today's OSM roads (Wooster Pike, Elm Avenue, Terrace Place, Water Street, Main Street). Douglas-Peucker 8 m, trim_reversals.",
+    "geometry_quality": "Mariemont - Milford (OH-28 / US-50 junction terminal near Milford High School), 6.37 mi drawn; identical geometry to the CM&B Madisonville - Milford feature east of Mariemont. TRACED: 0.28 mi down the hill from Mariemont on the eastern Murray Path (OSM). APPROXIMATED-ON-ROAD: Plainville - Avoca - Terrace Park - Milford, about 6.2 mi on TODAY's Wooster Pike (US-50), Elm Ave and Terrace Place, the US-50 bridge / Water St and Main St - the 1936 Wooster Pike widening obliterated most of the roadside right-of-way, so this draws a LATER road alignment than the line's own; probably within 50-200 m. No straight-line legs.",
+    "segments": [
+     {
+      "start": 1926,
+      "end": 1936,
+      "headway_min": 60,
+      "note": "Cincinnati Street Railway Milford route, east of Mariemont: ex-CM&B track through Plainville, Avoca and Terrace Park over the Little Miami bridge to a terminal at OH-28 & US-50 near Milford High School (everything east of there was scrapped in 1926). 1 h 20 min from Fountain Square (jjakucyk.com). The run was slow and the Plainville - Terrace Park stretch sparsely settled and flood-prone; cut back to Mariemont in summer 1936 when the right-of-way east of Mariemont was removed for the Wooster Pike widening (Fairfax Historical Society blog; jjakucyk.com). Start 1926 is approximate (spring 1926 purchase). headway_min 60 is an ESTIMATE; no CSR schedule read.",
+      "sources": [
+       "Segment-level: spring 1926 CSR purchase and the summer 1936 cut-back from jjakucyk.com and the Fairfax Historical Society blog. headway_min NOT SOURCED (estimate).",
+       "https://jjakucyk.com/transit/cmb.html",
+       "https://fairfaxohiohistory.blogspot.com/2023/10"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -84.370404,
+      39.147424
+     ],
+     [
+      -84.370493,
+      39.14692
+     ],
+     [
+      -84.370184,
+      39.146726
+     ],
+     [
+      -84.368175,
+      39.145734
+     ],
+     [
+      -84.366836,
+      39.144882
+     ],
+     [
+      -84.366201,
+      39.144815
+     ],
+     [
+      -84.366152,
+      39.144096
+     ],
+     [
+      -84.357316,
+      39.140915
+     ],
+     [
+      -84.352156,
+      39.138162
+     ],
+     [
+      -84.35032,
+      39.137576
+     ],
+     [
+      -84.348596,
+      39.137288
+     ],
+     [
+      -84.347052,
+      39.137312
+     ],
+     [
+      -84.345866,
+      39.137605
+     ],
+     [
+      -84.343839,
+      39.138549
+     ],
+     [
+      -84.34176,
+      39.140159
+     ],
+     [
+      -84.337376,
+      39.144435
+     ],
+     [
+      -84.335871,
+      39.146405
+     ],
+     [
+      -84.334659,
+      39.147378
+     ],
+     [
+      -84.33302,
+      39.148218
+     ],
+     [
+      -84.324708,
+      39.151318
+     ],
+     [
+      -84.323266,
+      39.152021
+     ],
+     [
+      -84.322491,
+      39.152614
+     ],
+     [
+      -84.321569,
+      39.153634
+     ],
+     [
+      -84.320094,
+      39.156411
+     ],
+     [
+      -84.318194,
+      39.155953
+     ],
+     [
+      -84.316995,
+      39.155442
+     ],
+     [
+      -84.315484,
+      39.155098
+     ],
+     [
+      -84.313074,
+      39.154029
+     ],
+     [
+      -84.31239,
+      39.15417
+     ],
+     [
+      -84.311345,
+      39.154779
+     ],
+     [
+      -84.310273,
+      39.155166
+     ],
+     [
+      -84.310077,
+      39.155476
+     ],
+     [
+      -84.309403,
+      39.161943
+     ],
+     [
+      -84.309243,
+      39.16198
+     ],
+     [
+      -84.30875,
+      39.162569
+     ],
+     [
+      -84.303633,
+      39.166515
+     ],
+     [
+      -84.303411,
+      39.166582
+     ],
+     [
+      -84.302466,
+      39.166481
+     ],
+     [
+      -84.302458,
+      39.166625
+     ],
+     [
+      -84.301166,
+      39.167641
+     ],
+     [
+      -84.301034,
+      39.167964
+     ],
+     [
+      -84.301277,
+      39.168316
+     ],
+     [
+      -84.300909,
+      39.168548
+     ],
+     [
+      -84.300335,
+      39.169158
+     ],
+     [
+      -84.299064,
+      39.171526
+     ],
+     [
+      -84.297592,
+      39.172071
+     ],
+     [
+      -84.29657,
+      39.17199
+     ],
+     [
+      -84.295063,
+      39.175356
+     ],
+     [
+      -84.294243,
+      39.176247
+     ],
+     [
+      -84.292969,
+      39.176564
+     ],
+     [
+      -84.292328,
+      39.176609
+     ],
+     [
+      -84.291056,
+      39.176291
+     ],
+     [
+      -84.287018,
+      39.17689
+     ]
+    ]
+   }
+  }
+ ]
+}
