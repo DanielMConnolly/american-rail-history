@@ -1,0 +1,278 @@
+{
+ "type": "FeatureCollection",
+ "metadata": {
+  "note": "The Wilmington, Chadbourn and Conway Railroad, the Chadbourn family's lumber road (J. H. Chadbourn & Co. / Chadbourn Lumber Company of Wilmington and Chadbourn, NC): Chadbourn, NC - Conway, SC, 39 mi, opened in stages Dec 1886 (to Loris) - Dec 1887 (to Conway), plus the short 'Lumberton Division' branch Chadbourn - Hub (Boardman). Mixed 'passenger and freight' trains throughout. The Chadbourns ran their own trains to 1891; by January 1892 the Atlantic Coast Line did (the WC&C schedule became a supplement to the ACL's Charleston & Columbia Division timetable, signed by ACL officers), so per Rule 4 the WC&C colour covers 1886-1891 only. Corporate changes inside the ACL era (1895 foreclosure -> Wilmington & Conway RR; 1896 sale to the Wilmington, Columbia & Augusta; ACL 1897 or 1898 - sources disagree) did not change who ran the trains and are not splits. The ACL era of the main line (1892 on) is drawn by feature 'myrtle-beach-conway-chadbourn' in myrtle_beach_rail.geojson, on identical geometry; this layer holds the WC&C own-operation era and the Hub branch. EXCLUDED (Rule 1): the 1882 Chadbourn Mill and Railway Co. timber tram and any Chadbourn logging spurs - no passenger evidence.",
+  "research_report": "research/branches/chadbourn_lumber_company.txt",
+  "sources": [
+   "Horry Herald (Conway SC), historicnewspapers.sc.edu LCCN sn93067628, issues 1887-1900 as itemised in each segment's sources",
+   "https://historicnewspapers.sc.edu/lccn/sn93067628/1887-12-22/ed-2/seq-3/",
+   "Annual Report of the Board of Railroad Commissioners of North Carolina (1891), WC&C entry pp. 565-575",
+   "https://archive.org/stream/annualreportboa23commgoog/annualreportboa23commgoog_djvu.txt",
+   "https://www.branchline.uk/jfpdf/northcarolinarrs.pdf",
+   "https://en.wikipedia.org/wiki/Wilmington,_Chadbourn_and_Conway_Railroad",
+   "https://en.wikipedia.org/wiki/Myrtle_Beach_Branch",
+   "https://en.wikipedia.org/wiki/Southeastern_Railroad"
+  ],
+  "not_yet_sourced": [
+   "OPEN START: wcc-chadbourn-loris starts 1886 because the Dec 6 [1886] schedule is the earliest found (the digitized Horry Herald run begins about Jan 1887); trains may have run earlier. The schedule's year is OCR'd '188?' and read as 1886 from its 20 Jan 1887 printing.",
+   "OPEN END: acl-chadbourn-hub ends 1900 as the last CONFIRMED year (Horry Herald 5 Jul 1900), not a known end. After June 1900 it is part of the ACL Elrod - Chadbourn line, whose passenger end is in conflict (1949 abandonment of Fairmont - Chadbourn per Wikipedia vs a 1952 Official Guide table and a Jan 1950 Guide citation); ACL research block [10]. Recommended long-term: fold this stub into an ACL Elrod - Chadbourn feature once that is settled.",
+   "THE ACL TAKEOVER: operating change bracketed after Apr-Jun 1891 and by Jan 1892; the Horry Herald issues from mid-1891 to mid-1892 are not digitized. The legal instrument (lease? operating contract?) is not established; the NC Railroad Commission report for 1892 would name it and was not read. Corporate ACL date: 1897 (Wikipedia Myrtle Beach Branch, carolana.com) vs 1898 (Wikipedia WC&C) - both recorded, neither used as the split.",
+   "HUB BRANCH MILEAGE: ~11 mi (branchline.uk) vs ~14 mi implied by the 1891 NC report's 'Hub to Conway, 53 miles'; unreconciled. The 24 Mar 1891 Lumberton Division timetable may show 1891 passenger service under the Chadbourns; its OCR does not say, so 1891 is not drawn.",
+   "Headways and avg_speed_kmh on every feature are estimates."
+  ],
+  "boundary_years": "WC&C features end 1891 and the ACL era starts 1892 (abutting, not sharing a year), because the handover falls between the last Chadbourn-signed evidence (1891) and the first ACL-signed timetable (Jan 1892); a shared boundary year would assert one operator in a year the evidence gives to the other.",
+  "pulled": "20261214"
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Wilmington, Chadbourn and Conway Railroad",
+    "line": "Wilmington, Chadbourn and Conway: Chadbourn \u2013 Loris",
+    "id": "wcc-chadbourn-loris",
+    "color": "#9B6B43",
+    "mode": "intercity_rail",
+    "avg_speed_kmh": 25,
+    "speed_source": "estimated: about 39 mi Chadbourn - Conway in about 2.5 h on the 1892-1900 'passenger and freight' schedules the report quotes, applied back to the Chadbourn-run years; no Chadbourn-era running time was computed. Rule 3.",
+    "geometry_source": "Geometry reused verbatim (loaded programmatically) from feature 'myrtle-beach-conway-chadbourn' in myrtle_beach_rail.geojson, a 2026-08 OpenStreetMap/Overpass shortest-path trace of the surviving Chadbourn - Conway track (today's CSX/R. J. Corman line, OSM 'Conway Subdivision', old_railway_operator=ACL); re-checked 2026-12-14: every vertex of the OSM ACL-tagged Conway Subdivision ways between Conway and Chadbourn lies within 19 m of the drawn line. Split at Loris (Nominatim town centre, -78.8903, 34.0563, type administrative = the town, not the county) by projecting onto the line; the split point is 16 m from the geocode.",
+    "geometry_quality": "Chadbourn - Loris: traced 19.7 mi against a documented 19.7 mi (Horry Herald Dec 1886 schedule mileage, as given in the research report) - within 0.1%. No approximated (straight-line) legs; real-traced from OSM. ERA CAVEAT: drawn on the alignment as OSM maps it today (the surviving ex-ACL freight line); the 1886 alignment is assumed to be the same and was not checked, and whether the 1886 Chadbourn junction differs from today's was not investigated.",
+    "segments": [
+     {
+      "start": 1886,
+      "end": 1891,
+      "headway_min": 1440,
+      "note": "Wilmington, Chadbourn and Conway Railroad's own operation (J. H. Chadbourn Jr., Superintendent / General Manager), built by the Chadbourn family's lumber firm. [OPEN START] 1886 is the EARLIEST CONFIRMED year, not a known opening: a 'Mail Train' schedule 'in effect from date, Chadbourn, N.C., Dec. 6th' (year OCR'd '188?', printed 20 Jan 1887, so Dec 1886) ran to Loris; trains may have run on part of this stretch earlier, but no source shows it - do not move the start earlier without evidence. Mixed trains: schedules of Dec 1888, Apr 1890 and 1891 are headed 'PASSENGER AND FREIGHT DAILY EXCEPT SUNDAY'; in Feb-Mar 1888 two trains a day ran. The NC Railroad Commission report for the year to 30 June 1891 still lists all officers as Chadbourns. Ends 1891 because by January 1892 the trains were run by the Atlantic Coast Line (see the ACL feature 'myrtle-beach-conway-chadbourn' on the same track); the exact date and instrument of that change are not established (bracket: after Apr-Jun 1891, by Jan 1892). headway_min 1440 is an estimate (one mixed round trip a day except Sunday; two a day briefly in 1888).",
+      "sources": [
+       "Segment-level: research/branches/chadbourn_lumber_company.txt block [1], citing Horry Herald (Conway SC), historicnewspapers.sc.edu LCCN sn93067628: 1887-01-20 p4 and 1887-03-03 p4 (Dec 6 [1886] schedule Chadbourn - Loris); 1888-02-23 p3, 1888-03-15 p3 (two trains daily); 1889-10-03 p4 (Dec 20 1888 schedule, 'passenger and freight'); 1890-03-27 and 1891-04-16 p4 (Apr 1890 schedule, J. H. Chadbourn Jr. Supt.); and Annual Report of the Board of Railroad Commissioners of North Carolina (1891), WC&C entry pp. 565-575 (officers, year to 30 June 1891). Headway and speed are estimates.",
+       "https://archive.org/stream/annualreportboa23commgoog/annualreportboa23commgoog_djvu.txt"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -78.8279881,
+      34.3224574
+     ],
+     [
+      -78.8302244,
+      34.3224566
+     ],
+     [
+      -78.8288055,
+      34.3220102
+     ],
+     [
+      -78.8282022,
+      34.3209712
+     ],
+     [
+      -78.8285793,
+      34.3076608
+     ],
+     [
+      -78.8378272,
+      34.2951214
+     ],
+     [
+      -78.8384573,
+      34.2935715
+     ],
+     [
+      -78.8370235,
+      34.2729378
+     ],
+     [
+      -78.8395758,
+      34.2570496
+     ],
+     [
+      -78.839628,
+      34.231969
+     ],
+     [
+      -78.8490702,
+      34.1958312
+     ],
+     [
+      -78.850989,
+      34.193409
+     ],
+     [
+      -78.8672061,
+      34.1804138
+     ],
+     [
+      -78.871068,
+      34.174774
+     ],
+     [
+      -78.8761214,
+      34.1708963
+     ],
+     [
+      -78.8771807,
+      34.1690837
+     ],
+     [
+      -78.874924,
+      34.0786691
+     ],
+     [
+      -78.8753833,
+      34.0760006
+     ],
+     [
+      -78.8904503,
+      34.056358
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Wilmington, Chadbourn and Conway Railroad",
+    "line": "Wilmington, Chadbourn and Conway: Loris \u2013 Conway",
+    "id": "wcc-loris-conway",
+    "color": "#9B6B43",
+    "mode": "intercity_rail",
+    "avg_speed_kmh": 25,
+    "speed_source": "estimated: about 39 mi Chadbourn - Conway in about 2.5 h on the 1892-1900 'passenger and freight' schedules the report quotes, applied back to the Chadbourn-run years. Rule 3.",
+    "geometry_source": "Geometry reused verbatim (loaded programmatically) from feature 'myrtle-beach-conway-chadbourn' in myrtle_beach_rail.geojson, a 2026-08 OpenStreetMap/Overpass shortest-path trace of the surviving Chadbourn - Conway track (today's CSX/R. J. Corman line, OSM 'Conway Subdivision', old_railway_operator=ACL); re-checked 2026-12-14: every vertex of the OSM ACL-tagged Conway Subdivision ways between Conway and Chadbourn lies within 19 m of the drawn line. Split at Loris (Nominatim town centre, -78.8903, 34.0563, type administrative = the town, not the county) by projecting onto the line; the split point is 16 m from the geocode.",
+    "geometry_quality": "Loris - Conway: traced 19.0 mi against about 19.55 mi documented (39.25 mi Chadbourn - Conway, Horry Herald 22 Dec 1887, less 19.7 mi Chadbourn - Loris) or 19.3 mi (39.0 mi, Official Guide 1952 / branchline.uk mileposts) - 1-3% short. No approximated (straight-line) legs; real-traced from OSM. ERA CAVEAT: drawn on today's surviving alignment into Conway; the 1887 alignment and Conway terminal location are assumed the same and were not checked.",
+    "segments": [
+     {
+      "start": 1887,
+      "end": 1891,
+      "headway_min": 1440,
+      "note": "Wilmington, Chadbourn and Conway Railroad's own operation. Opened in stages in 1887: a June 1887 schedule adds Princeton, the 27 Aug 1887 schedule runs to Bayboro (Gurley), and the line opened through to Conway about 21 Dec 1887 ('The Wilmington, Chadbourn and Conway railroad was opened yesterday', Horry Herald 22 Dec 1887) - so 1887 is exact for the whole stretch as drawn, although Bayboro - Conway saw trains only in the last days of that year. Mixed 'passenger and freight' trains daily except Sunday (1888-1891 schedules). Ends 1891: by January 1892 the Atlantic Coast Line ran the trains (see the ACL feature on the same track); change bracketed after Apr-Jun 1891, by Jan 1892. headway_min 1440 is an estimate.",
+      "sources": [
+       "Segment-level: research/branches/chadbourn_lumber_company.txt block [1], citing Horry Herald (Conway SC), historicnewspapers.sc.edu LCCN sn93067628: 1887-07-28 / 1887-08-04 p4 (June 1887 schedule); 1887-09-22 p4 (Aug 27 1887 schedule to Bayboro); 1887-12-22 ed-2 p3 (opening to Conway, 39 1/4 mi); 1889-10-03 p4 (Dec 1888 schedule); 1890-03-27 and 1891-04-16 p4 (Apr 1890 schedule); and Annual Report of the Board of Railroad Commissioners of North Carolina (1891), WC&C entry pp. 565-575. Headway and speed are estimates.",
+       "https://historicnewspapers.sc.edu/lccn/sn93067628/1887-12-22/ed-2/seq-3/",
+       "https://archive.org/stream/annualreportboa23commgoog/annualreportboa23commgoog_djvu.txt"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -78.8904503,
+      34.056358
+     ],
+     [
+      -78.8924246,
+      34.0537841
+     ],
+     [
+      -78.8947068,
+      34.0513614
+     ],
+     [
+      -78.966087,
+      34.0087044
+     ],
+     [
+      -78.9678573,
+      34.0082108
+     ],
+     [
+      -78.9827328,
+      34.0070724
+     ],
+     [
+      -78.9846211,
+      34.0061652
+     ],
+     [
+      -78.9855706,
+      34.0051157
+     ],
+     [
+      -78.9987084,
+      33.9764043
+     ],
+     [
+      -79.0290285,
+      33.9288849
+     ],
+     [
+      -79.0453533,
+      33.9094482
+     ],
+     [
+      -79.0460935,
+      33.9043192
+     ],
+     [
+      -79.0494015,
+      33.8617269
+     ],
+     [
+      -79.0496039,
+      33.8478775
+     ],
+     [
+      -79.0481674,
+      33.8388808
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Atlantic Coast Line Railroad",
+    "line": "Atlantic Coast Line: Chadbourn \u2013 Hub",
+    "id": "acl-chadbourn-hub",
+    "color": "#5B8C5A",
+    "mode": "intercity_rail",
+    "avg_speed_kmh": 29,
+    "speed_source": "estimated from the July 1900 schedule the report quotes (Hub 3:00 pm - Chadbourn 3:36 pm, 36 min) over the ~11 mi branchline.uk mileage; the mileage itself is disputed (~11 vs ~14 mi), so treat as an estimate. Rule 3.",
+    "geometry_source": "OpenStreetMap via Overpass (maps.mail.ru mirror), traced 2026-12-14 with opstrace.py (Operator 'ACL'). The lifted branch survives in OSM as railway=abandoned ways tagged old_railway_operator=ACL (169448707 Chadbourn - Evergreen, 16485638 'Otis Donnell Nixon Road', 169448665, 16484640 'CCC Road'); the trace ran 10.5 mi on those ways and 0.0 mi on anything else, no straight legs. fetch_gap over the stretch returned 22 OSM ways (the same ACL grade and nearby ACL/SAL lines) and 0 OpenHistoricalMap ways. Waypoints: Chadbourn (Nominatim, town; 0.3 km from line), Evergreen = ex-Ilion (Nominatim, hamlet; 0.1 km), Boardman = ex-Hub (Nominatim, town; 1.2 km - the line stops at the nearest point of the grade to it). Simplified with douglas_peucker(8 m) + trim_reversals: the grade is dead straight from just north of Chadbourn to Boardman, so it reduces to a few vertices; that is the real alignment within 8 m, not an approximation.",
+    "geometry_quality": "Chadbourn - Hub (Boardman): traced 10.5 mi against ~11.0 mi documented (branchline.uk NC line 50 mileposts, Boardman 21.4 - Chadbourn 32.4) - 4% short; an alternative ~14 mi is implied by the 1891 NC Railroad Commission report's 'Hub to Conway, 53 miles' (25% over the trace), recorded as an unreconciled conflict. No approximated (straight-line) legs: the whole line is traced from OSM's abandoned ACL-tagged grade (the long straight run is the grade itself). The Hub end is the grade's nearest point to the Boardman town geocode (1.2 km away); Hub's station site was not located. ERA CAVEAT: drawn on the grade as it survives from the later ACL Elrod - Chadbourn line (Southeastern Railroad joined it at Hub in June 1900); the 1891-1900 branch is assumed to be the same grade and this was not checked.",
+    "segments": [
+     {
+      "start": 1892,
+      "end": 1900,
+      "headway_min": 1440,
+      "note": "The Wilmington, Chadbourn and Conway's 'Lumberton Division' branch, Chadbourn - Ilion (later Evergreen) - Hub (renamed Boardman 1899), run under Atlantic Coast Line management from January 1892. Start 1892: the Jan 1892 timetable (printed Jul-Dec 1892) runs trains 22/21 Chadbourn - Ilion - Hub with 'Nos. 22, 21 and 20 will stop at all stations for freight and passengers'. A 'Lumberton Division Time Table No. 1' of 24 Mar 1891 under the Chadbourns exists, but its OCR does not show that it carried passengers, so 1891 is probable and NOT drawn. [OPEN END] 1900 is the LAST CONFIRMED year, not a known end: the Horry Herald of 5 Jul 1900 still prints Hub - Chadbourn trains daily except Sunday. In June 1900 the Southeastern Railroad reached Hub and this branch became the south end of the ACL's Elrod - Chadbourn line, whose later passenger history is unsettled (Fairmont - Chadbourn abandoned 1949 per Wikipedia, against a 1952 Guide table and a Jan 1950 Guide citation). Do not extend without evidence. Mixed 'freight and passengers' trains; headway_min 1440 is an estimate (one round trip a day in 1892; the 15 Jun 1893 paper shows two Hub round trips).",
+      "sources": [
+       "Segment-level: research/branches/chadbourn_lumber_company.txt block [2], citing Horry Herald (Conway SC), historicnewspapers.sc.edu LCCN sn93067628: 1892-08-04 p4 and 1892-12-08 p4 (Jan 1892 timetable, 'freight and passengers'); 1893-06-15 p4 (two Hub round trips); 1897-02-11 p4; 1899-06-29 p4; 1900-07-05 p4 (last confirmed: Hub 3 00 pm - Chadbourn 3 36 pm). Also branchline.uk northcarolinarrs.pdf line 50 (mileposts; Hub a service terminus in the 1893 Official Guide). Headway and speed are estimates.",
+       "https://www.branchline.uk/jfpdf/northcarolinarrs.pdf"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -78.8281146,
+      34.3241549
+     ],
+     [
+      -78.8281072,
+      34.3259753
+     ],
+     [
+      -78.8285502,
+      34.3273739
+     ],
+     [
+      -78.829206,
+      34.3283531
+     ],
+     [
+      -78.9382301,
+      34.4455841
+     ]
+    ]
+   }
+  }
+ ]
+}

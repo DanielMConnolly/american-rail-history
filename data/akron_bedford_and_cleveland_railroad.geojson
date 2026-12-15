@@ -1,0 +1,1010 @@
+{
+ "type": "FeatureCollection",
+ "metadata": {
+  "note": "Akron, Bedford and Cleveland Railroad (the 'A.B.C.' or 'Alphabet Line', opened 1895) and its successor on the same Akron - Cleveland interurban, the Northern Ohio Traction Co. (1899) / Northern Ohio Traction & Light (Dec 1902) / Northern Ohio Power & Light (1926), abandoned 1 Apr 1932. Route: Akron - Cuyahoga Falls (shops, power house, dispatcher) - Silver Lake / Stow - Turtle Lake - Boston (Boston Ledges) - Northfield Center (to 1915) or Macedonia (from 1916) - Northfield - Bedford (Tinker's Creek, power house) - Broadway into Cleveland. One feature per drawable span x operator x alignment: AB&C 1895-1899 and NOT 1899-1915 on the original Olde Eight Road line through Northfield Center (report blocks [1], [2], [3]); NOT&L/NOP&L 1916-1932 on the OH 8 relocation via Macedonia (blocks [2], [4]). The 1899 boundary year is shared by the AB&C and NOT features, as in ulster_delaware_railroad.geojson and west_shore_railroad.geojson. The Akron and Cleveland city systems are not drawn: Cleveland street running beyond Broadway and Miles Avenue is omitted, and the Akron end is a labelled straight leg.",
+  "research_report": "research/branches/akron_bedford_and_cleveland_railroad.txt",
+  "sources": [
+   "https://libraryarchives.metro.net/DPGTL/ERJ/srj-street-railway-journal/1896-srj-volume-12-no-02-february.pdf (Street Railway Journal XII:2, Feb 1896, pp. 85-88: 30 mi company line, 34.5 mi centre to centre, opened about 10 Dec 1895, half-hourly, 1 h 50 min)",
+   "https://libraryarchives.metro.net/DPGTL/ERJ/srj-street-railway-journal/1902-srj-volume-19-no-02-january-11.pdf (SRJ 11 Jan 1902: Northern Ohio Traction Co. operating statistics 1900-1901)",
+   "https://fraser.stlouisfed.org/title/commercial-financial-chronicle-1339/june-28-1902-536312/fulltext (CFC Street Railway Supplement 28 Jun 1902: NOT incorporated 12 Jul 1899)",
+   "https://fraser.stlouisfed.org/title/commercial-financial-chronicle-1339/february-28-1903-536326/fulltext (CFC Street Railway Supplement 28 Feb 1903: NOT&L succeeded NOT Dec 1902)",
+   "https://www.akronlibrary.org/images/SpecCol/pursuits83.pdf (Past Pursuits, 'Akron's Interurbans': Akron - Cleveland abandoned 1 Apr 1932)",
+   "https://www.northernohiorailwaymuseum.org/?p=512",
+   "https://case.edu/ech/articles/i/interurbans",
+   "https://case.edu/ech/articles/e/everett-henry-a/",
+   "https://en.wikipedia.org/wiki/Akron,_Bedford_and_Cleveland_Railroad",
+   "https://en.wikipedia.org/wiki/Northern_Ohio_Traction_and_Light",
+   "https://transphoto.org/city/1533?lang=en",
+   "https://www.abandonedrails.com/akron-bedford-and-cleveland-railroad"
+  ],
+  "geometry_sources": [
+   "OpenStreetMap (ODbL) highway ways via the maps.mail.ru Overpass mirror, 2026-12-15: Hudson Drive, OH 8 (Akron Expressway / Northfield Road), Olde Eight Road, Northfield Road, Broadway Avenue - used as stand-ins for the lifted right of way.",
+   "OpenHistoricalMap way 201241412 'Akron, Bedford & Cleveland Traction Railway' (railway=tram, start_date=1895, source cuyahoga.oh.publicsearch.us).",
+   "USGS 1:62,500 historical quadrangles Kent, OH (1906) and Cleveland, OH (1903), and Akron, OH (1903), from prd-tnm.s3.amazonaws.com (HistoricalTopo GeoPDFs, neatline-registered): used to check every road stand-in against the printed AB&C line and to digitise 1.8 mi of links."
+  ],
+  "rule_4": "Two companies, two NEW colours, neither used by any feature in data/ (checked by script against every colour in data/; nearest existing about 18 and 26 RGB units away): Akron, Bedford and Cleveland Railroad #7DCC3D, Northern Ohio Traction and Light #E39B0B. Northern Ohio Traction Co. (1899), Northern Ohio Traction & Light Co. (Dec 1902) and Northern Ohio Power & Light Co. (1926) are one real company - a securities exchange and a rename, same property and management - so one colour and one company string. Do NOT match on 'Northern Ohio': akron_canton_and_youngstown_railroad.geojson's 'Northern Ohio Railway' (steam, Akron - Delphos) is a different company. Neighbouring Akron-area colours (AC&Y #2f6f73, Valley/B&O #00447C, W&LE #8c2d5a, LE&W #ee6c4d, PA&W #4b3f72, CD&StL #5c946e) are all distinct.",
+  "ownership_split": "One real split, AB&C -> Northern Ohio Traction Co., July 1899 (NOT incorporated 12 Jul 1899; the operating takeover day is not found). The year 1899 is drawn in both features. Not splits: NOT -> NOT&L Dec 1902 (securities exchange, same management) and NOT&L -> NOP&L 1926 (rename); segments break at 1902/1903 and 1925/1926 only so each note can name its title. The NOT era is two features (1899-1915 and 1916-1932) because the alignment changed in 1916, not the operator.",
+  "existing_layer_check": "None: no Akron, Bedford and Cleveland or Northern Ohio Traction feature in data/ (re-checked in this worktree for 'Bedford', 'Northern Ohio', 'Traction', 'Everett'). cleveland_rta.geojson's Cleveland Interurban / Shaker lines are a different company and corridor.",
+  "omitted": "Akron city routing and the Akron - Cuyahoga Falls alignment (straight leg instead; report UNRESOLVED 6). Cleveland street running from Broadway and Miles Avenue to Public Square / the Union Terminal (report UNRESOLVED 5). The NOT&L's other interurbans (Akron - Canton, Akron - Kent - Ravenna, Akron - Barberton - Wadsworth, Canton - Massillon - Uhrichsville, the Akron & Cuyahoga Falls Rapid Transit) are outside this report and need their own NOT&L report; NOT&L's Akron - Canton line had a few freight-only months after 15 Apr 1928 that must not be drawn when it is.",
+  "freight_only_note": "Nothing excluded. Express (American Express from 1895-96) and the Electric Package Agency's freight ran alongside the passenger cars, not instead of them. No freight-only years after 1 Apr 1932 are reported.",
+  "horsecar_note": "None to trim: electric from opening (SRJ Feb 1896). The Akron Street Railway's own animal-traction years belong to the Akron city system, which is not drawn.",
+  "source_conflicts": [
+   "Opening day: 9 Nov 1895 (Wikipedia mirror) vs last spike 18 Nov 1895 (Akron Beacon and Republican) vs 'about December 10, 1895' (SRJ). All 1895.",
+   "Mileage: 30 mi company line and 34.5 mi centre to centre (SRJ 1896); 35.5 mi (ECH); 40 mi (clevelandhistorical.org, unsourced).",
+   "Cleveland terminal: Public Square / 'Cleveland Union Depot' (Wikipedia) vs Union Terminal (abandonedrails.com, which opened only 20 Jul 1930); Wikipedia and abandonedrails also list Warrensville Heights and Shaker Heights, which Broadway from Bedford does not pass.",
+   "ECH's Everett entry prints the NOT&L reorganisation as '1892', an evident typo for Dec 1902 (CFC 1903).",
+   "Northfield relocation extent: the report places it between Fells Corner (Olde 8 x OH 82) and Chittenden's Corner (Olde 8 x OH 303), about 2-3 mi; Olde Eight Road and OH 8 actually diverge from OH 303 to Olde 8's north end at 41.333 N (7.6 mi of Olde 8), and the 1903 quad prints the old line along all of it."
+  ],
+  "not_yet_sourced": [
+   "Opening day in 1895 (9 Nov / 18 Nov / about 10 Dec) - year certain.",
+   "Last run: only Past Pursuits dates it ('abandoned April 1, 1932'); no newspaper 'last car' story was reachable (Chronicling America behind a Cloudflare challenge). Whether service was cut back earlier in 1932 is unconfirmed; the conservative alternative end is 1931.",
+   "The day in 1899 the trains passed from the AB&C to NOT (NOT incorporated 12 Jul 1899).",
+   "Exact date of the 1926 NOP&L rename; whether the interurban ran under the Ohio Edison name 1930-32; whether it went with the Akron city division to the Akron Transportation Co. in 1930 (transphoto.org: only the Akron division went).",
+   "Cleveland entry route and terminal, and where the 1895 Cleveland city limit lay on Broadway (drawn to Broadway and Miles Avenue from SRJ's 'Bedford, 6 mi from Cleveland').",
+   "Akron end: downtown terminal location, the city-street routing over the Akron Street Railway, and the AB&C's own 5.5 mi north of Akron to Cuyahoga Falls (drawn as a 4.8 mi straight leg). Whether the line passed through Hudson village or only near it (the 1906 quad shows it 2-3 mi west of Hudson village, through Stow and past Turtle Lake).",
+   "Headway and speed for 1899-1932: no NOT/NOT&L/NOP&L public timetable found; 30 min and 30 km/h are 1896 figures carried forward as estimates.",
+   "When the Northfield relocation opened (1912-1916) and exactly where it left and rejoined the original line."
+  ]
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Akron, Bedford and Cleveland Railroad",
+    "line": "Akron, Bedford and Cleveland: Akron – Cleveland",
+    "id": "akron-bedford-and-cleveland-akron-cleveland",
+    "color": "#7DCC3D",
+    "mode": "interurban",
+    "avg_speed_kmh": 30,
+    "speed_source": "Derived, not measured: 34.5 mi downtown Akron - downtown Cleveland in 1 h 50 min (Street Railway Journal, Feb 1896) = 18.8 mph, about 30 km/h. That is the 1896 schedule only. For 1899-1932 it is an ESTIMATE carried forward: no NOT/NOT&L/NOP&L public timetable was found, and the 1912-16 double track and 1920-21 steel cars were probably faster.",
+    "geometry_source": "Assembled with opstrace.py (Graph + trace between hand-placed waypoints, douglas_peucker 8 m, trim_reversals) over a pruned graph holding only: OSM highway ways used as stand-ins for the lifted right of way (Hudson Drive; OH 8 Akron Expressway / Northfield Road; Olde Eight Road; Northfield Road; Broadway Avenue - fetched 2026-12-15 from the maps.mail.ru Overpass mirror), OpenHistoricalMap way 201241412 'Akron, Bedford & Cleveland Traction Railway' (railway=tram, start_date=1895, source Cuyahoga County recorder), and short links digitised by hand from the georeferenced USGS 1:62,500 Kent (1906) and Cleveland (1903) quadrangles, on which the line is printed and labelled 'Akron Bedford and Cleveland Electric R.R.'. No old_railway_operator tag exists for this road in OSM (probed: none in the corridor for AB&C, NOT, NOT&L or Northern Ohio Traction); OSM rail tiles were not loaded because no track of this line survives. Where the road was used, the route was first checked against the 1903/1906 quads by overlaying the OSM roads on them: the printed line runs along each road used, within about 150 m.",
+    "geometry_quality": "Downtown-to-downtown is NOT drawn: the line starts at Main and Market, downtown Akron, and stops at Broadway and Miles Avenue, Newburgh (Cleveland) - the Cleveland Electric Railway street running from there to Public Square (about 5.5 mi, 5.2 mi chord) is deliberately undrawn (Rule: do not draw the Cleveland street system). The Cleveland end is placed by the Street Railway Journal (Feb 1896): the Bedford power house is '6 mi from Cleveland', and the drawn line runs 5.9 mi from Bedford centre to Broadway and Miles; the actual 1895 city limit was not located. Legs, south to north: (1) STRAIGHT LINE, approximated, 4.8 mi: Main and Market, Akron - south end of Hudson Drive, Cuyahoga Falls. The AB&C used the Akron Street Railway's tracks in Akron (SRJ 1896) and had about 5.5 mi of own line north of Akron, but neither the city-street routing nor the Akron - Cuyahoga Falls alignment was established (report UNRESOLVED 6); the 1906 Kent quad shows several electric lines there and none is labelled for the AB&C. (2) ROAD STAND-IN, Hudson Drive, 2.3 mi, Cuyahoga Falls - Stow: the 1906 quad prints the AB&C line along this road, and abandonedrails.com says Hudson Drive is on the right of way. (3) DIGITISED from the 1906 Kent quad, 0.2 mi: Hudson Drive's bend - OH 8. (4) ROAD STAND-IN, OH 8 (Akron Expressway, one carriageway), 3.2 mi, Stow - Boston Heights (lat 41.18 - 41.225): NORM says OH 8 Cuyahoga Falls - Northfield is built on the trackbed, and the 1906 quad's line lies within about 150 m of it past Turtle Lake. (5) DIGITISED from the 1906 Kent quad, 0.6 mi: OH 8 - Olde Eight Road at OH 303 (Chittenden's Corner). (6) ROAD STAND-IN, Olde Eight Road, 7.6 mi, OH 303 - Little York - Northfield Center - Olde 8's north end at Northfield Road (41.333 N): the ORIGINAL single-track alignment, which the 1903 Cleveland quad prints along this road through Little York and Northfield. (7) ROAD STAND-IN, Northfield Road (OH 8), 2.8 mi, to lat 41.373. (8) DIGITISED from the 1903 Cleveland quad, 1.0 mi: the approach to Bedford across Tinker's Creek. (9) OHM-TRACED, 4.2 mi: OHM way 201241412, Bedford - Broadway at 41.428 N (county-record trace of the AB&C right of way beside Broadway). (10) ROAD STAND-IN, Broadway Avenue, 2.2 mi, to Miles Avenue. Road stand-ins total 15.9 mi, digitised 1.8 mi, OHM 4.2 mi, straight 4.8 mi. Traced 28.9 mi in all (24.1 mi Cuyahoga Falls - Newburgh plus the 4.8 mi straight leg). Documented: 30 mi of company line (Akron - Cleveland city limits) and 34.5 mi business centre to business centre (SRJ Feb 1896); 35.5 mi (Encyclopedia of Cleveland History); 40 mi (clevelandhistorical.org, unsourced, probably counting city track). Drawn line plus about 5.5 mi of undrawn Broadway street running to Public Square gives about 34.4 mi, matching SRJ's 34.5 - but the 4.8 mi Akron leg is a chord, so the real Akron routing was somewhat longer. ERA: this is the pre-relocation alignment through Northfield Center on Olde Eight Road, drawn for 1895-1915 only. The relocated line on OH 8 via Macedonia (report block [4]) is drawn for 1916-1932 by the separate feature that shares every other leg. The rest of the line is drawn on today's roads and the 1903/06 quad positions; no other alignment change is known, but the 1912 Macedonia double-tracking may have shifted the line locally. ",
+    "segments": [
+     {
+      "start": 1895,
+      "end": 1899,
+      "headway_min": 30,
+      "note": "The 'A.B.C.' or 'Alphabet Line', Ohio's first long interurban, electric from opening day (trolley wire, power houses at Bedford and Cuyahoga Falls, motor cars; no animal traction to trim under Rule 5). Opened 1895: last spike 18 Nov 1895 (Akron Beacon and Republican, via Wikipedia), 'put in operation about December 10, 1895' (Street Railway Journal, Feb 1896); a Wikipedia mirror says 9 Nov 1895 - the day is in conflict, the year is not. Feb 1896 service: a car every half hour, 1 h 50 min Akron - Cleveland, 60c against the steam roads' $1.05; cars ran over Akron Street Railway tracks in Akron and Cleveland Electric Railway tracks inside Cleveland, where city crews took over. headway_min 30 is the Feb 1896 SRJ figure, an actual count for that year only. Ends 1899: consolidated with Akron Traction & Electric into the Northern Ohio Traction Co., incorporated 12 Jul 1899 (Commercial & Financial Chronicle, Street Railway Supplement, 28 Jun 1902). The day NOT took over the trains is not found; AB&C operation in early 1899 is likely but not separately proven, so 1899 is shared with the successor feature. Drawn on the original alignment through Northfield Center (Olde Eight Road).",
+      "sources": [
+       "Segment-level: start year from SRJ XII:2 (Feb 1896) pp. 85-88 ('put in operation about December 10, 1895') and the Akron Beacon and Republican, 18 Nov 1895 (last spike; cited by Wikipedia, not read directly); 30-min headway and 1 h 50 min running time from the same SRJ article; end year from CFC Street Railway Supplement 28 Jun 1902 (NOT incorporated 12 Jul 1899 as a consolidation including the AB&C). Per the research report research/branches/akron_bedford_and_cleveland_railroad.txt (2026-12-15); the sources were not re-read while tracing.",
+       "https://libraryarchives.metro.net/DPGTL/ERJ/srj-street-railway-journal/1896-srj-volume-12-no-02-february.pdf",
+       "https://fraser.stlouisfed.org/title/commercial-financial-chronicle-1339/june-28-1902-536312/fulltext",
+       "https://en.wikipedia.org/wiki/Akron,_Bedford_and_Cleveland_Railroad",
+       "https://case.edu/ech/articles/e/everett-henry-a/",
+       "https://case.edu/ech/articles/i/interurbans"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -81.5185,
+      41.0836
+     ],
+     [
+      -81.471247,
+      41.143993
+     ],
+     [
+      -81.471399,
+      41.145261
+     ],
+     [
+      -81.473526,
+      41.149152
+     ],
+     [
+      -81.476594,
+      41.158665
+     ],
+     [
+      -81.477094,
+      41.161363
+     ],
+     [
+      -81.477249,
+      41.163578
+     ],
+     [
+      -81.476484,
+      41.167252
+     ],
+     [
+      -81.476746,
+      41.168299
+     ],
+     [
+      -81.478084,
+      41.17167
+     ],
+     [
+      -81.477329,
+      41.175291
+     ],
+     [
+      -81.477263,
+      41.176534
+     ],
+     [
+      -81.4776,
+      41.1785
+     ],
+     [
+      -81.478229,
+      41.179927
+     ],
+     [
+      -81.477725,
+      41.18258
+     ],
+     [
+      -81.47765,
+      41.185597
+     ],
+     [
+      -81.477754,
+      41.189785
+     ],
+     [
+      -81.478143,
+      41.191947
+     ],
+     [
+      -81.478838,
+      41.193879
+     ],
+     [
+      -81.486932,
+      41.21124
+     ],
+     [
+      -81.48782,
+      41.213461
+     ],
+     [
+      -81.488486,
+      41.215707
+     ],
+     [
+      -81.489063,
+      41.218688
+     ],
+     [
+      -81.4893,
+      41.2252
+     ],
+     [
+      -81.4915,
+      41.229
+     ],
+     [
+      -81.500591,
+      41.242718
+     ],
+     [
+      -81.513408,
+      41.264036
+     ],
+     [
+      -81.513637,
+      41.264976
+     ],
+     [
+      -81.513417,
+      41.268152
+     ],
+     [
+      -81.5138,
+      41.277525
+     ],
+     [
+      -81.519999,
+      41.291758
+     ],
+     [
+      -81.520401,
+      41.292334
+     ],
+     [
+      -81.523348,
+      41.294817
+     ],
+     [
+      -81.533322,
+      41.30719
+     ],
+     [
+      -81.538983,
+      41.314625
+     ],
+     [
+      -81.538909,
+      41.322208
+     ],
+     [
+      -81.532729,
+      41.332756
+     ],
+     [
+      -81.531964,
+      41.333138
+     ],
+     [
+      -81.526672,
+      41.349969
+     ],
+     [
+      -81.5268,
+      41.3729
+     ],
+     [
+      -81.53,
+      41.378
+     ],
+     [
+      -81.533,
+      41.3836
+     ],
+     [
+      -81.536808,
+      41.392488
+     ],
+     [
+      -81.53789,
+      41.394692
+     ],
+     [
+      -81.538484,
+      41.395412
+     ],
+     [
+      -81.544199,
+      41.400223
+     ],
+     [
+      -81.547087,
+      41.401561
+     ],
+     [
+      -81.549252,
+      41.402865
+     ],
+     [
+      -81.565967,
+      41.415281
+     ],
+     [
+      -81.574272,
+      41.421174
+     ],
+     [
+      -81.57544,
+      41.421728
+     ],
+     [
+      -81.58016,
+      41.423129
+     ],
+     [
+      -81.581183,
+      41.423555
+     ],
+     [
+      -81.58654,
+      41.426864
+     ],
+     [
+      -81.588069,
+      41.427661
+     ],
+     [
+      -81.596981,
+      41.430622
+     ],
+     [
+      -81.600717,
+      41.431071
+     ],
+     [
+      -81.604346,
+      41.433103
+     ],
+     [
+      -81.606685,
+      41.433916
+     ],
+     [
+      -81.616968,
+      41.440541
+     ],
+     [
+      -81.618972,
+      41.441705
+     ],
+     [
+      -81.62134,
+      41.442817
+     ],
+     [
+      -81.621547,
+      41.443303
+     ],
+     [
+      -81.62149,
+      41.443672
+     ],
+     [
+      -81.621789,
+      41.444082
+     ],
+     [
+      -81.623108,
+      41.444522
+     ],
+     [
+      -81.6237,
+      41.445145
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Northern Ohio Traction and Light",
+    "line": "Northern Ohio Traction and Light: Akron – Cleveland (via Northfield Center)",
+    "id": "northern-ohio-traction-and-light-akron-cleveland-via-northfield-center",
+    "color": "#E39B0B",
+    "mode": "interurban",
+    "avg_speed_kmh": 30,
+    "speed_source": "Derived, not measured: 34.5 mi downtown Akron - downtown Cleveland in 1 h 50 min (Street Railway Journal, Feb 1896) = 18.8 mph, about 30 km/h. That is the 1896 schedule only. For 1899-1932 it is an ESTIMATE carried forward: no NOT/NOT&L/NOP&L public timetable was found, and the 1912-16 double track and 1920-21 steel cars were probably faster.",
+    "geometry_source": "Assembled with opstrace.py (Graph + trace between hand-placed waypoints, douglas_peucker 8 m, trim_reversals) over a pruned graph holding only: OSM highway ways used as stand-ins for the lifted right of way (Hudson Drive; OH 8 Akron Expressway / Northfield Road; Olde Eight Road; Northfield Road; Broadway Avenue - fetched 2026-12-15 from the maps.mail.ru Overpass mirror), OpenHistoricalMap way 201241412 'Akron, Bedford & Cleveland Traction Railway' (railway=tram, start_date=1895, source Cuyahoga County recorder), and short links digitised by hand from the georeferenced USGS 1:62,500 Kent (1906) and Cleveland (1903) quadrangles, on which the line is printed and labelled 'Akron Bedford and Cleveland Electric R.R.'. No old_railway_operator tag exists for this road in OSM (probed: none in the corridor for AB&C, NOT, NOT&L or Northern Ohio Traction); OSM rail tiles were not loaded because no track of this line survives. Where the road was used, the route was first checked against the 1903/1906 quads by overlaying the OSM roads on them: the printed line runs along each road used, within about 150 m.",
+    "geometry_quality": "Downtown-to-downtown is NOT drawn: the line starts at Main and Market, downtown Akron, and stops at Broadway and Miles Avenue, Newburgh (Cleveland) - the Cleveland Electric Railway street running from there to Public Square (about 5.5 mi, 5.2 mi chord) is deliberately undrawn (Rule: do not draw the Cleveland street system). The Cleveland end is placed by the Street Railway Journal (Feb 1896): the Bedford power house is '6 mi from Cleveland', and the drawn line runs 5.9 mi from Bedford centre to Broadway and Miles; the actual 1895 city limit was not located. Legs, south to north: (1) STRAIGHT LINE, approximated, 4.8 mi: Main and Market, Akron - south end of Hudson Drive, Cuyahoga Falls. The AB&C used the Akron Street Railway's tracks in Akron (SRJ 1896) and had about 5.5 mi of own line north of Akron, but neither the city-street routing nor the Akron - Cuyahoga Falls alignment was established (report UNRESOLVED 6); the 1906 Kent quad shows several electric lines there and none is labelled for the AB&C. (2) ROAD STAND-IN, Hudson Drive, 2.3 mi, Cuyahoga Falls - Stow: the 1906 quad prints the AB&C line along this road, and abandonedrails.com says Hudson Drive is on the right of way. (3) DIGITISED from the 1906 Kent quad, 0.2 mi: Hudson Drive's bend - OH 8. (4) ROAD STAND-IN, OH 8 (Akron Expressway, one carriageway), 3.2 mi, Stow - Boston Heights (lat 41.18 - 41.225): NORM says OH 8 Cuyahoga Falls - Northfield is built on the trackbed, and the 1906 quad's line lies within about 150 m of it past Turtle Lake. (5) DIGITISED from the 1906 Kent quad, 0.6 mi: OH 8 - Olde Eight Road at OH 303 (Chittenden's Corner). (6) ROAD STAND-IN, Olde Eight Road, 7.6 mi, OH 303 - Little York - Northfield Center - Olde 8's north end at Northfield Road (41.333 N): the ORIGINAL single-track alignment, which the 1903 Cleveland quad prints along this road through Little York and Northfield. (7) ROAD STAND-IN, Northfield Road (OH 8), 2.8 mi, to lat 41.373. (8) DIGITISED from the 1903 Cleveland quad, 1.0 mi: the approach to Bedford across Tinker's Creek. (9) OHM-TRACED, 4.2 mi: OHM way 201241412, Bedford - Broadway at 41.428 N (county-record trace of the AB&C right of way beside Broadway). (10) ROAD STAND-IN, Broadway Avenue, 2.2 mi, to Miles Avenue. Road stand-ins total 15.9 mi, digitised 1.8 mi, OHM 4.2 mi, straight 4.8 mi. Traced 28.9 mi in all (24.1 mi Cuyahoga Falls - Newburgh plus the 4.8 mi straight leg). Documented: 30 mi of company line (Akron - Cleveland city limits) and 34.5 mi business centre to business centre (SRJ Feb 1896); 35.5 mi (Encyclopedia of Cleveland History); 40 mi (clevelandhistorical.org, unsourced, probably counting city track). Drawn line plus about 5.5 mi of undrawn Broadway street running to Public Square gives about 34.4 mi, matching SRJ's 34.5 - but the 4.8 mi Akron leg is a chord, so the real Akron routing was somewhat longer. ERA: this is the pre-relocation alignment through Northfield Center on Olde Eight Road, drawn for 1895-1915 only. The relocated line on OH 8 via Macedonia (report block [4]) is drawn for 1916-1932 by the separate feature that shares every other leg. The rest of the line is drawn on today's roads and the 1903/06 quad positions; no other alignment change is known, but the 1912 Macedonia double-tracking may have shifted the line locally. ",
+    "segments": [
+     {
+      "start": 1899,
+      "end": 1902,
+      "headway_min": 30,
+      "note": "Northern Ohio Traction Co., incorporated 12 Jul 1899 as the consolidation of the Akron, Bedford & Cleveland and the Akron Traction & Electric (Akron city system), so the Akron city tracks were now the company's own; bought the Akron & Cuyahoga Falls Rapid Transit 1 Dec 1900 (possession 1 Feb 1901) (CFC 28 Jun 1902). In service: SRJ 11 Jan 1902 prints NOT operating statistics for months of 1900-1901. Runs to 1902 because NOT was succeeded by NOT&L in December 1902 (CFC 28 Feb 1903) - the same Everett-Moore property and management, so the same colour (Rule 4); the segment break only lets the note name the corporate title. headway_min 30 is an ESTIMATE carried forward from the Feb 1896 AB&C figure; no NOT timetable was found.",
+      "sources": [
+       "Segment-level: start year from CFC Street Railway Supplement 28 Jun 1902 (incorporation 12 Jul 1899); service in 1900-1901 from SRJ 11 Jan 1902 operating statistics; end year from CFC Street Railway Supplement 28 Feb 1903 (NOT&L succeeded NOT in Dec 1902). Headway not sourced for this era. Per the research report research/branches/akron_bedford_and_cleveland_railroad.txt (2026-12-15).",
+       "https://fraser.stlouisfed.org/title/commercial-financial-chronicle-1339/june-28-1902-536312/fulltext",
+       "https://libraryarchives.metro.net/DPGTL/ERJ/srj-street-railway-journal/1902-srj-volume-19-no-02-january-11.pdf",
+       "https://fraser.stlouisfed.org/title/commercial-financial-chronicle-1339/february-28-1903-536326/fulltext",
+       "https://case.edu/ech/articles/e/everett-henry-a/"
+      ]
+     },
+     {
+      "start": 1903,
+      "end": 1915,
+      "headway_min": 30,
+      "note": "Northern Ohio Traction & Light Co. from Dec 1902 (CFC 28 Feb 1903 lists 'Cleveland to Akron' among its routes; president H. A. Everett, 95 mi of track). Anchors: 1905 Macedonia depot built by NOT&L; 1909 photograph of an AB&C-lettered train (Wikipedia/Commons; operator NOT&L). Ends 1915 for GEOMETRY, not service: the original single track through Northfield Center (Olde Eight Road) was given up in 1916 (Wikipedia, citing the Historical Society of Olde Northfield and The Times, 14 Jun 1957 - not read directly), and the change-over month is unknown, so the old alignment is drawn to 1915 and the relocated line from 1916 (separate feature). The relocation may have opened as early as 1912, when double track through Macedonia was completed. headway_min 30 is an ESTIMATE carried forward from 1896; not sourced for this era.",
+      "sources": [
+       "Segment-level: start from CFC Street Railway Supplement 28 Feb 1903 (NOT&L succeeded NOT Dec 1902; Cleveland - Akron route listed); 1905 depot and 1909 photograph from Wikipedia; 1916 end of the Northfield Center alignment from Wikipedia ('Remaining traces', citing the Historical Society of Olde Northfield and The Times 14 Jun 1957, not read directly). Headway not sourced. Per the research report research/branches/akron_bedford_and_cleveland_railroad.txt (2026-12-15).",
+       "https://fraser.stlouisfed.org/title/commercial-financial-chronicle-1339/february-28-1903-536326/fulltext",
+       "https://en.wikipedia.org/wiki/Akron,_Bedford_and_Cleveland_Railroad",
+       "https://en.wikipedia.org/wiki/Northern_Ohio_Traction_and_Light"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -81.5185,
+      41.0836
+     ],
+     [
+      -81.471247,
+      41.143993
+     ],
+     [
+      -81.471399,
+      41.145261
+     ],
+     [
+      -81.473526,
+      41.149152
+     ],
+     [
+      -81.476594,
+      41.158665
+     ],
+     [
+      -81.477094,
+      41.161363
+     ],
+     [
+      -81.477249,
+      41.163578
+     ],
+     [
+      -81.476484,
+      41.167252
+     ],
+     [
+      -81.476746,
+      41.168299
+     ],
+     [
+      -81.478084,
+      41.17167
+     ],
+     [
+      -81.477329,
+      41.175291
+     ],
+     [
+      -81.477263,
+      41.176534
+     ],
+     [
+      -81.4776,
+      41.1785
+     ],
+     [
+      -81.478229,
+      41.179927
+     ],
+     [
+      -81.477725,
+      41.18258
+     ],
+     [
+      -81.47765,
+      41.185597
+     ],
+     [
+      -81.477754,
+      41.189785
+     ],
+     [
+      -81.478143,
+      41.191947
+     ],
+     [
+      -81.478838,
+      41.193879
+     ],
+     [
+      -81.486932,
+      41.21124
+     ],
+     [
+      -81.48782,
+      41.213461
+     ],
+     [
+      -81.488486,
+      41.215707
+     ],
+     [
+      -81.489063,
+      41.218688
+     ],
+     [
+      -81.4893,
+      41.2252
+     ],
+     [
+      -81.4915,
+      41.229
+     ],
+     [
+      -81.500591,
+      41.242718
+     ],
+     [
+      -81.513408,
+      41.264036
+     ],
+     [
+      -81.513637,
+      41.264976
+     ],
+     [
+      -81.513417,
+      41.268152
+     ],
+     [
+      -81.5138,
+      41.277525
+     ],
+     [
+      -81.519999,
+      41.291758
+     ],
+     [
+      -81.520401,
+      41.292334
+     ],
+     [
+      -81.523348,
+      41.294817
+     ],
+     [
+      -81.533322,
+      41.30719
+     ],
+     [
+      -81.538983,
+      41.314625
+     ],
+     [
+      -81.538909,
+      41.322208
+     ],
+     [
+      -81.532729,
+      41.332756
+     ],
+     [
+      -81.531964,
+      41.333138
+     ],
+     [
+      -81.526672,
+      41.349969
+     ],
+     [
+      -81.5268,
+      41.3729
+     ],
+     [
+      -81.53,
+      41.378
+     ],
+     [
+      -81.533,
+      41.3836
+     ],
+     [
+      -81.536808,
+      41.392488
+     ],
+     [
+      -81.53789,
+      41.394692
+     ],
+     [
+      -81.538484,
+      41.395412
+     ],
+     [
+      -81.544199,
+      41.400223
+     ],
+     [
+      -81.547087,
+      41.401561
+     ],
+     [
+      -81.549252,
+      41.402865
+     ],
+     [
+      -81.565967,
+      41.415281
+     ],
+     [
+      -81.574272,
+      41.421174
+     ],
+     [
+      -81.57544,
+      41.421728
+     ],
+     [
+      -81.58016,
+      41.423129
+     ],
+     [
+      -81.581183,
+      41.423555
+     ],
+     [
+      -81.58654,
+      41.426864
+     ],
+     [
+      -81.588069,
+      41.427661
+     ],
+     [
+      -81.596981,
+      41.430622
+     ],
+     [
+      -81.600717,
+      41.431071
+     ],
+     [
+      -81.604346,
+      41.433103
+     ],
+     [
+      -81.606685,
+      41.433916
+     ],
+     [
+      -81.616968,
+      41.440541
+     ],
+     [
+      -81.618972,
+      41.441705
+     ],
+     [
+      -81.62134,
+      41.442817
+     ],
+     [
+      -81.621547,
+      41.443303
+     ],
+     [
+      -81.62149,
+      41.443672
+     ],
+     [
+      -81.621789,
+      41.444082
+     ],
+     [
+      -81.623108,
+      41.444522
+     ],
+     [
+      -81.6237,
+      41.445145
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Northern Ohio Traction and Light",
+    "line": "Northern Ohio Traction and Light: Akron – Cleveland (via Macedonia)",
+    "id": "northern-ohio-traction-and-light-akron-cleveland-via-macedonia",
+    "color": "#E39B0B",
+    "mode": "interurban",
+    "avg_speed_kmh": 30,
+    "speed_source": "Derived, not measured: 34.5 mi downtown Akron - downtown Cleveland in 1 h 50 min (Street Railway Journal, Feb 1896) = 18.8 mph, about 30 km/h. That is the 1896 schedule only. For 1899-1932 it is an ESTIMATE carried forward: no NOT/NOT&L/NOP&L public timetable was found, and the 1912-16 double track and 1920-21 steel cars were probably faster.",
+    "geometry_source": "Assembled with opstrace.py (Graph + trace between hand-placed waypoints, douglas_peucker 8 m, trim_reversals) over a pruned graph holding only: OSM highway ways used as stand-ins for the lifted right of way (Hudson Drive; OH 8 Akron Expressway / Northfield Road; Olde Eight Road; Northfield Road; Broadway Avenue - fetched 2026-12-15 from the maps.mail.ru Overpass mirror), OpenHistoricalMap way 201241412 'Akron, Bedford & Cleveland Traction Railway' (railway=tram, start_date=1895, source Cuyahoga County recorder), and short links digitised by hand from the georeferenced USGS 1:62,500 Kent (1906) and Cleveland (1903) quadrangles, on which the line is printed and labelled 'Akron Bedford and Cleveland Electric R.R.'. No old_railway_operator tag exists for this road in OSM (probed: none in the corridor for AB&C, NOT, NOT&L or Northern Ohio Traction); OSM rail tiles were not loaded because no track of this line survives. Where the road was used, the route was first checked against the 1903/1906 quads by overlaying the OSM roads on them: the printed line runs along each road used, within about 150 m.",
+    "geometry_quality": "Downtown-to-downtown is NOT drawn: the line starts at Main and Market, downtown Akron, and stops at Broadway and Miles Avenue, Newburgh (Cleveland) - the Cleveland Electric Railway street running from there to Public Square (about 5.5 mi, 5.2 mi chord) is deliberately undrawn (Rule: do not draw the Cleveland street system). The Cleveland end is placed by the Street Railway Journal (Feb 1896): the Bedford power house is '6 mi from Cleveland', and the drawn line runs 5.9 mi from Bedford centre to Broadway and Miles; the actual 1895 city limit was not located. Legs, south to north: (1) STRAIGHT LINE, approximated, 4.8 mi: Main and Market, Akron - south end of Hudson Drive, Cuyahoga Falls (city-street routing and Akron - Cuyahoga Falls alignment unestablished; report UNRESOLVED 6). (2) ROAD STAND-IN, Hudson Drive, 2.3 mi. (3) DIGITISED from the 1906 Kent quad, 0.2 mi: Hudson Drive - OH 8. (4) ROAD STAND-IN, OH 8 (Akron Expressway, one carriageway, then Northfield Road), 9.0 mi, Stow - Boston Heights - Macedonia - Northfield: the relocated double-track line lay where OH 8's southbound lanes now are at the Macedonia depot (OH 8 x OH 82; Wikipedia), and NORM says OH 8 Cuyahoga Falls - Northfield is on the trackbed. (5) ROAD STAND-IN, Northfield Road, 4.9 mi, to lat 41.373. (6) DIGITISED from the 1903 Cleveland quad, 1.0 mi: the Bedford approach. (7) OHM-TRACED, 4.2 mi: OHM way 201241412, Bedford - Broadway. (8) ROAD STAND-IN, Broadway Avenue, 2.2 mi, to Miles Avenue. Road stand-ins total 18.4 mi, digitised 1.2 mi, OHM 4.2 mi, straight 4.8 mi. Traced 28.6 mi in all (23.8 mi Cuyahoga Falls - Newburgh plus the 4.8 mi straight leg). Documented: 30 mi of company line (Akron - Cleveland city limits) and 34.5 mi business centre to business centre (SRJ Feb 1896); 35.5 mi (Encyclopedia of Cleveland History); 40 mi (clevelandhistorical.org, unsourced, probably counting city track). Drawn line plus about 5.5 mi of undrawn Broadway street running to Public Square gives about 34.4 mi, matching SRJ's 34.5 - but the 4.8 mi Akron leg is a chord, so the real Akron routing was somewhat longer. ERA: the 1916-1932 alignment, bypassing Northfield Center on today's OH 8 via Macedonia. The old line left OH 8 at OH 303 and rejoined at Olde Eight Road's north end (41.333 N); that split is where the roads diverge today. The report puts the relocated stretch between Fells Corner (which it places at Olde 8 x OH 82) and Chittenden's Corner (Olde 8 x OH 303) and estimates it at 2-3 mi; the roads actually differ for 7.7-8.2 mi, from OH 303 to north of OH 82. Where exactly the 1916 line rejoined the old one is unresolved. The relocated line may have opened in 1912 (double track through Macedonia completed then), so 1912-1915 may also belong on this geometry. ",
+    "segments": [
+     {
+      "start": 1916,
+      "end": 1925,
+      "headway_min": 30,
+      "note": "Northern Ohio Traction & Light on the relocated, double-tracked line bypassing Northfield Center along today's OH 8 via the Macedonia depot (Wikipedia); the old Northfield Center track was dropped in 1916. Anchors: 1919 the NOT&L system's peak year (91 million passengers, city lines included; Past Pursuits); 1920-21 thirty steel cars from G. C. Kuhlman (ECH, Past Pursuits; cars 1515 and 1519 survive at the Northern Ohio Railway Museum). Runs to 1925 because the company was renamed Northern Ohio Power & Light in 1926 (exact date not found) - a rename, so the same colour. headway_min 30 is an ESTIMATE carried forward from 1896; no NOT&L timetable was found.",
+      "sources": [
+       "Segment-level: 1916 relocation from Wikipedia ('Remaining traces'); 1919 peak and 1920-21 Kuhlman cars from Past Pursuits (Akron-Summit County Public Library) and ECH; 1926 rename from Wikipedia (Northern Ohio Traction and Light) and transphoto.org. Headway not sourced. Per the research report research/branches/akron_bedford_and_cleveland_railroad.txt (2026-12-15).",
+       "https://en.wikipedia.org/wiki/Akron,_Bedford_and_Cleveland_Railroad",
+       "https://www.akronlibrary.org/images/SpecCol/pursuits83.pdf",
+       "https://case.edu/ech/articles/i/interurbans",
+       "https://en.wikipedia.org/wiki/Northern_Ohio_Traction_and_Light",
+       "https://transphoto.org/city/1533?lang=en"
+      ]
+     },
+     {
+      "start": 1926,
+      "end": 1932,
+      "headway_min": 30,
+      "note": "Northern Ohio Power & Light Co. (renamed 1926; transphoto.org '1926-1932 Northern Ohio Power & Light Co.'). 1928: Kuhlman cars rebuilt at Kenmore as parlor cars to win riders back (NORM). NOP&L was folded into Ohio Edison c.1930, but no source says the interurban ran under the Ohio Edison name, so it keeps this company and colour. Ends 1932: Akron - Cleveland 'abandoned April 1, 1932' (M. Elliott, 'Akron's Interurbans', Past Pursuits, Akron-Summit County Public Library), whose author keeps passenger and freight ends apart elsewhere; the Kuhlman coaches were 'used by N.O.T. & L. from 1921 until 1932' (same). Round-year agreement: NORM ('end of rail operations in 1932'), ECH ('folded in 1932'), abandonedrails.com, Wikipedia. No freight-only afterlife is reported; none would be drawn (Rule 1). 1 Apr 1932 is an abandonment date; no in-1932 passenger run is separately proven (report pax_end caveat; conservative alternative would end 1931). headway_min 30 is an ESTIMATE carried forward from 1896; not sourced for this era.",
+      "sources": [
+       "Segment-level: 1926 rename from transphoto.org and Wikipedia (Northern Ohio Traction and Light); 1928 parlor cars from the Northern Ohio Railway Museum; end 1 Apr 1932 from Past Pursuits (Akron-Summit County Public Library, 'Akron's Interurbans'), corroborated in round years by NORM, ECH, abandonedrails.com and Wikipedia. Headway not sourced. Per the research report research/branches/akron_bedford_and_cleveland_railroad.txt (2026-12-15).",
+       "https://transphoto.org/city/1533?lang=en",
+       "https://en.wikipedia.org/wiki/Northern_Ohio_Traction_and_Light",
+       "https://www.northernohiorailwaymuseum.org/?p=512",
+       "https://www.akronlibrary.org/images/SpecCol/pursuits83.pdf",
+       "https://case.edu/ech/articles/i/interurbans",
+       "https://www.abandonedrails.com/akron-bedford-and-cleveland-railroad"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -81.5185,
+      41.0836
+     ],
+     [
+      -81.471247,
+      41.143993
+     ],
+     [
+      -81.471399,
+      41.145261
+     ],
+     [
+      -81.473526,
+      41.149152
+     ],
+     [
+      -81.476594,
+      41.158665
+     ],
+     [
+      -81.477094,
+      41.161363
+     ],
+     [
+      -81.477249,
+      41.163578
+     ],
+     [
+      -81.476484,
+      41.167252
+     ],
+     [
+      -81.476746,
+      41.168299
+     ],
+     [
+      -81.478084,
+      41.17167
+     ],
+     [
+      -81.477329,
+      41.175291
+     ],
+     [
+      -81.477263,
+      41.176534
+     ],
+     [
+      -81.4776,
+      41.1785
+     ],
+     [
+      -81.478229,
+      41.179927
+     ],
+     [
+      -81.477725,
+      41.18258
+     ],
+     [
+      -81.47765,
+      41.185597
+     ],
+     [
+      -81.477754,
+      41.189785
+     ],
+     [
+      -81.478143,
+      41.191947
+     ],
+     [
+      -81.478838,
+      41.193879
+     ],
+     [
+      -81.486932,
+      41.21124
+     ],
+     [
+      -81.48782,
+      41.213461
+     ],
+     [
+      -81.488486,
+      41.215707
+     ],
+     [
+      -81.489063,
+      41.218688
+     ],
+     [
+      -81.489236,
+      41.221065
+     ],
+     [
+      -81.489346,
+      41.22835
+     ],
+     [
+      -81.489681,
+      41.230614
+     ],
+     [
+      -81.490666,
+      41.232908
+     ],
+     [
+      -81.493416,
+      41.236474
+     ],
+     [
+      -81.494349,
+      41.238169
+     ],
+     [
+      -81.502157,
+      41.26148
+     ],
+     [
+      -81.502445,
+      41.262949
+     ],
+     [
+      -81.502441,
+      41.265737
+     ],
+     [
+      -81.503455,
+      41.276364
+     ],
+     [
+      -81.504055,
+      41.279099
+     ],
+     [
+      -81.504821,
+      41.280885
+     ],
+     [
+      -81.508166,
+      41.287286
+     ],
+     [
+      -81.514773,
+      41.299059
+     ],
+     [
+      -81.530274,
+      41.327381
+     ],
+     [
+      -81.531182,
+      41.329453
+     ],
+     [
+      -81.531665,
+      41.330972
+     ],
+     [
+      -81.531816,
+      41.332305
+     ],
+     [
+      -81.531715,
+      41.333223
+     ],
+     [
+      -81.531913,
+      41.333436
+     ],
+     [
+      -81.531017,
+      41.335897
+     ],
+     [
+      -81.526672,
+      41.349969
+     ],
+     [
+      -81.5268,
+      41.3729
+     ],
+     [
+      -81.53,
+      41.378
+     ],
+     [
+      -81.533,
+      41.3836
+     ],
+     [
+      -81.536808,
+      41.392488
+     ],
+     [
+      -81.53789,
+      41.394692
+     ],
+     [
+      -81.538484,
+      41.395412
+     ],
+     [
+      -81.544199,
+      41.400223
+     ],
+     [
+      -81.547087,
+      41.401561
+     ],
+     [
+      -81.549252,
+      41.402865
+     ],
+     [
+      -81.565967,
+      41.415281
+     ],
+     [
+      -81.574272,
+      41.421174
+     ],
+     [
+      -81.57544,
+      41.421728
+     ],
+     [
+      -81.58016,
+      41.423129
+     ],
+     [
+      -81.581183,
+      41.423555
+     ],
+     [
+      -81.58654,
+      41.426864
+     ],
+     [
+      -81.588069,
+      41.427661
+     ],
+     [
+      -81.596981,
+      41.430622
+     ],
+     [
+      -81.600717,
+      41.431071
+     ],
+     [
+      -81.604346,
+      41.433103
+     ],
+     [
+      -81.606685,
+      41.433916
+     ],
+     [
+      -81.616968,
+      41.440541
+     ],
+     [
+      -81.618972,
+      41.441705
+     ],
+     [
+      -81.62134,
+      41.442817
+     ],
+     [
+      -81.621547,
+      41.443303
+     ],
+     [
+      -81.62149,
+      41.443672
+     ],
+     [
+      -81.621789,
+      41.444082
+     ],
+     [
+      -81.623108,
+      41.444522
+     ],
+     [
+      -81.6237,
+      41.445145
+     ]
+    ]
+   }
+  }
+ ]
+}
