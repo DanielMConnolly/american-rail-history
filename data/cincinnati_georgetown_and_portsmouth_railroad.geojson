@@ -1,0 +1,2411 @@
+{
+ "type": "FeatureCollection",
+ "metadata": {
+  "note": "The Cincinnati, Georgetown and Portsmouth (Columbia, Cincinnati - Georgetown, OH, 41 mi): a 3-ft gauge steam road opened in stages 1877-1886 by the Cincinnati and Portsmouth Railway (reorganized as the CG&P in 1881), rebuilt to standard gauge and electrified in 1902, with branches to Batavia (1903), Russellville (1905), Felicity (the affiliated Felicity and Bethel, 1906) and a broad-gauge city-car branch from California Junction to Coney Island (1902-1927); all service ended in 1935. Steam-era features are split by the four opening stages; the electric main line is split only by its 1924 change of Cincinnati terminal (Carrel Street -> Stanley Avenue). Research report: research/branches/cincinnati_georgetown_and_portsmouth_railroad.txt (researched 2026-12-15).",
+  "sources": [
+   "https://abandonedonline.net/location/cincinnati-georgetown-portsmouth-railroad/",
+   "https://jjakucyk.com/transit/cgp.html",
+   "Hilton & Due, The Electric Interurban Railways in America (Stanford, 1960), CG&P entry (quoted on jjakucyk.com, not read directly)",
+   "https://www.loc.gov/resource/sn83035189/1935-10-24/ed-1/?sp=1",
+   "https://www.loc.gov/resource/sn83035189/1935-09-26/ed-1/?sp=1",
+   "https://www.loc.gov/resource/sn83035189/1934-06-21/ed-1/?sp=2",
+   "https://www.loc.gov/resource/sn83035189/1934-05-10/ed-1/?sp=1",
+   "https://www.loc.gov/resource/sn83035189/1933-07-06/ed-1/?sp=2",
+   "David McNeil, Railroad With Three Gauges (cited through jjakucyk.com, not read directly)",
+   "USGS 15-minute topographic map East Cincinnati, Ohio-Ky., 1:62,500, 1914 edition (USGS Historical Topographic Map Collection item 224938)",
+   "USGS 15-minute topographic map Batavia, Ohio, 1:62,500, 1916 edition (HTMC item 224879)",
+   "USGS 15-minute topographic map Felicity, Ohio-Ky., 1:62,500, 1931 edition (HTMC item 225037)",
+   "USGS 15-minute topographic map Higginsport, Ohio-Ky., 1:62,500, 1931 edition (HTMC item 225325)"
+  ],
+  "operator_split": "No Rule 4 split, as the report recommends: the 1880/81 foreclosure (Cincinnati and Portsmouth Railway -> CG&P), the c.1900 ownership by Little Miami/PRR officials (\"no actual corporate takeover\"), the 1902 change of hands for electrification, Van Ness's 1923 purchase and the 1927/28 reorganization as the Cincinnati Georgetown Railroad Co. are all the same enterprise running the same trains. One company string and colour throughout.",
+  "felicity_and_bethel": "The Felicity branch's legal owner was the Felicity and Bethel Railroad Co., a separate affiliate (1906-1933). It is drawn as company \"Cincinnati, Georgetown and Portsmouth\" in the CG&P colour for legend and colour unity: it was operated as a CG&P branch, the 1931 USGS sheet labels it CG&P, and no source names any other operator of its cars. Flagged for review (report UNRESOLVED / ownership_split).",
+  "colour_choice": "#A34E7B, new: the CG&P had no colour in data/. Checked programmatically against every colour in data/**/*.geojson (1,088 distinct) on 2026-12-15 - unused by any other company.",
+  "freight_only_audit": "Nothing freight-only drawn (Rule 1). Excluded: the Carrel St - California waterworks stub after July 1927 (water-works supplies; city-owned freight with a gasoline switcher Sept 1935 - 1943); the Columbia - Bethel remnant Nov 1935 - 1936; the 1899-1902 steam waterworks branch (construction traffic, no confirmable passenger year); standard-gauge steam freight trains 1902-1915 (same track, nothing to trim); the graded but never-laid Russellville - Eagle Creek / West Union extension.",
+  "horsecar_audit": "Nothing to remove (Rule 5): steam from the first train in 1877, electric from 1902; no animal traction at any time.",
+  "interurban_audit": "Electric main line and all branches are mode interurban (Rule 7: built to link separate communities; Hilton & Due list the CG&P as an interurban). The Coney Island city-car branch is arguably streetcar (report UNRESOLVED 7). The 1877-1902 steam narrow-gauge features are intercity_rail.",
+  "omitted": [
+   "Downtown running Feb 1903 - 1918 of the broad-gauge city cars over Cincinnati Traction Co. tracks (Carrel - Kellogg - Donham Ave viaduct, from 1917 via Kellogg to Stanley): trackage rights on another company's streetcar line, not CG&P geometry.",
+   "The July 1925 Coney Island re-route to the Sutton Road main gate (prose description only).",
+   "Other companies the report noticed, for the queue: Ohio River and Columbus Railway, Sardinia - Georgetown - Ripley (1903-1917); Interurban Railway & Terminal Suburban Traction, Cincinnati - Bethel (1902-1922); Cincinnati & Eastern New Richmond Branch, Richmond Jct (on the CG&P) - New Richmond (1878 - c.1889)."
+  ],
+  "not_yet_sourced": [
+   "Steam-era PASSENGER starts: 1877 / 1878 / 1881 / 1886 are track-opening or first-train dates; no source in hand explicitly dates scheduled passenger trains from those years. An 1880s Official Guide or Poor's Manual would settle it; if confirmed-passenger starts are required the steam era collapses toward c.1900 (\"three scheduled trains\").",
+   "1877 railhead: Mt. Washington (abandonedonline.net) vs Mt. Carmel (jjakucyk.com). Drawn to Mt. Washington, the shorter claim. Note abandonedonline.net's own \"11 miles ... to Mt. Washington\" fits Mount Carmel Station (milepost 10.7 on this trace), not Mt. Washington (4.9) - evidence for jjakucyk.com's version.",
+   "[OPEN] Russellville extension drawn 1905-1934: 1934 (People's Defender, 21 Jun 1934) is the last CONFIRMED year, not a known end; gone by 26 Sep 1935. Whether 1934 operation still carried passengers is not established (a Georgetown News-Democrat or Clermont Sun of mid-1934 would settle it).",
+   "[OPEN] Batavia branch drawn 1903-1934: same evidence and same open question as Russellville.",
+   "Branch starts: Russellville 1904 (Hilton & Due, abandonedonline.net) vs 1905 (jjakucyk.com); Batavia 1902 (Hilton & Due) vs 1903 (jjakucyk.com, abandonedonline.net). Later year drawn.",
+   "Main line last car 1 Oct 1935 (employee notice, People's Defender 26 Sep 1935; abandonedonline.net) vs midnight 31 Oct 1935 (PUCO, Defender 24 Oct 1935). Same year.",
+   "Reorganization as the Cincinnati Georgetown Railroad Co.: 1927 (jjakucyk.com, abandonedonline.net) vs 1928 (Hilton & Due).",
+   "Mileages: Batavia branch has no documented figure (drawn 3.0 mi; report's rough 4-5 mi unverified); Coney Island branch has none (drawn 1.4 mi Jct - Lake Como, 3.8 mi from Carrel St; report's rough 3-4 mi). Russellville documented 8 mi vs 6.0 mi drawn and 6.3 mi crow-fly - conflict unresolved. Felicity documented 9 mi vs 8.0 drawn.",
+   "Whether any passenger car ran Carrel St - California (waterworks) after the July 1927 Coney abandonment.",
+   "Whether Cincinnati & Eastern trains used CG&P track Richmond Jct - Columbia 1878-1882 (would be a C&E service, not drawn).",
+   "Every headway_min and avg_speed_kmh in this layer is an estimate."
+  ],
+  "geometry_method": "No OSM/OHM geometry exists (OSM probed for old_railway_operator, note:old_railway_operator, operator and name tags in the spellings CG&P, \"CG & P\", Cincinnati Georgetown (and|&) Portsmouth; abandoned/razed/historic railway ways; OpenHistoricalMap railway ways and route relations over the corridor - nothing). The line was hand-digitised from four USGS 1:62,500 sheets (1914-1931) georeferenced from their GeoTIFF projection tags; see each feature's geometry_source and geometry_quality."
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Cincinnati, Georgetown and Portsmouth",
+    "line": "Cincinnati, Georgetown and Portsmouth: Columbia – Mt. Washington",
+    "id": "cgp-steam-columbia-mount-washington",
+    "color": "#A34E7B",
+    "mode": "intercity_rail",
+    "avg_speed_kmh": 20,
+    "speed_source": "estimate, not sourced: a 3-ft gauge steam road with grades up to Mt. Washington and three trains a day c.1900",
+    "geometry_source": "Hand-digitised from USGS historical topographic maps (public domain), where the CG&P is printed as a ticked railroad line labelled \"Cincinnati Georgetown and Portsmouth\": USGS 15-minute topographic map East Cincinnati, Ohio-Ky., 1:62,500, 1914 edition (USGS Historical Topographic Map Collection item 224938). Each GeoTIFF was georeferenced from its own polyconic / NAD27 parameters (neatline corners check to within a pixel) and a vertex read every 100-600 m; Douglas-Peucker 8 m. OpenStreetMap and OpenHistoricalMap hold no trace of this railroad (no old_railway_operator / note:old_railway_operator / name tag for CG&P in any spelling, no abandoned-railway or OHM way on the corridor, probed 2026-12-15), so no OSM geometry is used.",
+    "geometry_quality": "4.86 mi drawn, Carrel Street (Columbia, at the Little Miami RR) - across the Little Miami flats and river - along the California Woods hillside to the California Junction hairpin - Mt. Washington (split at the village, Sutton Avenue). Documented: abandonedonline.net gives \"11 miles ... east to Mt. Washington\" for the 1877 railhead, but on this trace Mt. Washington is at milepost 4.9 and Mount Carmel Station (1914 sheet) at 10.7 - the 11-mile figure fits jjakucyk.com's Mt. Carmel, not Mt. Washington; the shorter claim is drawn (see metadata.not_yet_sourced). All from the East Cincinnati 1914 sheet; no straight-line legs. The California Junction hairpin is real (the line runs down along Kellogg Avenue and doubles back uphill), so trim_reversals was NOT run. The 1914 river course and Lunken-area ground differ from today's (airport, runway 3R/21L, flood wall). Era: the sheets date from 1914-1931, i.e. the standard-gauge electric alignment after the 1902 rebuild. Any local realignment made in the 1902 gauge change is unknown, so the narrow-gauge steam features (1877-1902) draw that LATER alignment, not necessarily their own. Positional accuracy is that of hand-reading a 1:62,500 sheet, roughly 50-150 m; cross-checks against present-day street names that preserve the line: Traction Lane, Union Twp. (1 m from the drawn line), Old Depot Road near Olive Branch (24 m), Depot Circle on the north side of Georgetown (114 m); the line also crosses Moon Valley Lane, Apple Hill Road, Salem Road, Sutton Avenue, Clough Pike and Mount Carmel-Tobasco Road where jjakucyk.com says it did.",
+    "segments": [
+     {
+      "start": 1877,
+      "end": 1902,
+      "headway_min": 360,
+      "note": "Built and first run by the Cincinnati and Portsmouth Railway (inc. 1873); sold to creditors 11 Sep 1880 and reorganized 21 Mar 1881 as the Cincinnati, Georgetown and Portsmouth - the same enterprise, so no Rule 4 split. Track completed east to Mt. Washington by October 1877 (abandonedonline.net); jjakucyk.com says the first train ran to Mt. Carmel in 1877 - the shorter claim is drawn. 3-ft gauge steam, no animal traction at any time (Rule 5). CAVEAT: the start year is a track-opening / first-train date, not a dated start of passenger service. No source in hand explicitly says scheduled passenger trains began that year; for a common-carrier narrow gauge it is presumed, not sourced (research report UNRESOLVED 1). The earliest positive passenger statement found is the c.1900 \"three scheduled trains\" (jjakucyk.com, from McNeil). Ends 1 Dec 1902, when the final changeover to standard-gauge electric cars \"marked the end of steam passenger operations\" (jjakucyk.com from McNeil); standard-gauge steam freight ran on to 1915, which is not passenger service and is not drawn. headway_min 360 is an ESTIMATE from the c.1900 \"three scheduled trains\" a day, not a sourced frequency.",
+      "sources": [
+       "Segment-level: start Oct 1877 = track completed to Mt. Washington (abandonedonline.net, section dates footnoted to its refs 1-2). End 1 Dec 1902 from jjakucyk.com (McNeil chronology). That passenger trains ran from the opening year is presumed, NOT sourced; headway_min is NOT SOURCED (estimate).",
+       "https://abandonedonline.net/location/cincinnati-georgetown-portsmouth-railroad/",
+       "https://jjakucyk.com/transit/cgp.html",
+       "Hilton & Due, The Electric Interurban Railways in America (Stanford, 1960), CG&P entry (quoted on jjakucyk.com, not read directly)"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -84.432207,
+      39.107112
+     ],
+     [
+      -84.431961,
+      39.106397
+     ],
+     [
+      -84.430063,
+      39.103443
+     ],
+     [
+      -84.427736,
+      39.100536
+     ],
+     [
+      -84.425348,
+      39.097201
+     ],
+     [
+      -84.423021,
+      39.093532
+     ],
+     [
+      -84.421123,
+      39.091006
+     ],
+     [
+      -84.417573,
+      39.086956
+     ],
+     [
+      -84.417082,
+      39.085097
+     ],
+     [
+      -84.416898,
+      39.083667
+     ],
+     [
+      -84.417264,
+      39.082666
+     ],
+     [
+      -84.41922,
+      39.079853
+     ],
+     [
+      -84.42032,
+      39.078613
+     ],
+     [
+      -84.421236,
+      39.077326
+     ],
+     [
+      -84.421419,
+      39.076802
+     ],
+     [
+      -84.420502,
+      39.076802
+     ],
+     [
+      -84.418851,
+      39.077041
+     ],
+     [
+      -84.417812,
+      39.078185
+     ],
+     [
+      -84.417262,
+      39.079282
+     ],
+     [
+      -84.416346,
+      39.080283
+     ],
+     [
+      -84.415306,
+      39.080998
+     ],
+     [
+      -84.414206,
+      39.081285
+     ],
+     [
+      -84.413105,
+      39.080999
+     ],
+     [
+      -84.412615,
+      39.079951
+     ],
+     [
+      -84.411941,
+      39.077472
+     ],
+     [
+      -84.411207,
+      39.077473
+     ],
+     [
+      -84.407844,
+      39.077998
+     ],
+     [
+      -84.40442,
+      39.07838
+     ],
+     [
+      -84.402769,
+      39.078905
+     ],
+     [
+      -84.401057,
+      39.079859
+     ],
+     [
+      -84.399344,
+      39.080622
+     ],
+     [
+      -84.394942,
+      39.081957
+     ],
+     [
+      -84.393902,
+      39.082768
+     ],
+     [
+      -84.393413,
+      39.084341
+     ],
+     [
+      -84.392558,
+      39.085961
+     ],
+     [
+      -84.390845,
+      39.087153
+     ],
+     [
+      -84.388827,
+      39.087392
+     ],
+     [
+      -84.386747,
+      39.086725
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Cincinnati, Georgetown and Portsmouth",
+    "line": "Cincinnati, Georgetown and Portsmouth: Mt. Washington – Amelia",
+    "id": "cgp-steam-mount-washington-amelia",
+    "color": "#A34E7B",
+    "mode": "intercity_rail",
+    "avg_speed_kmh": 20,
+    "speed_source": "estimate, not sourced: a 3-ft gauge steam road with grades up to Mt. Washington and three trains a day c.1900",
+    "geometry_source": "Hand-digitised from USGS historical topographic maps (public domain), where the CG&P is printed as a ticked railroad line labelled \"Cincinnati Georgetown and Portsmouth\": USGS 15-minute topographic map East Cincinnati, Ohio-Ky., 1:62,500, 1914 edition (USGS Historical Topographic Map Collection item 224938); USGS 15-minute topographic map Batavia, Ohio, 1:62,500, 1916 edition (HTMC item 224879). Each GeoTIFF was georeferenced from its own polyconic / NAD27 parameters (neatline corners check to within a pixel) and a vertex read every 100-600 m; Douglas-Peucker 8 m. OpenStreetMap and OpenHistoricalMap hold no trace of this railroad (no old_railway_operator / note:old_railway_operator / name tag for CG&P in any spelling, no abandoned-railway or OHM way on the corridor, probed 2026-12-15), so no OSM geometry is used.",
+    "geometry_quality": "14.1 mi drawn, Mt. Washington - Ellenora - Fruit Hill - Forestville - Hamilton/Clermont county line (Clough Pike) - Mount Carmel Station - Willowville - Olive Branch / Lake Allyn - Braziers - Amelia. No documented figure for this section (main line 41 mi overall, Hilton & Due). Two sheets joined at the 84°15' meridian (seam 7 m); no straight-line legs. Era: the sheets date from 1914-1931, i.e. the standard-gauge electric alignment after the 1902 rebuild. Any local realignment made in the 1902 gauge change is unknown, so the narrow-gauge steam features (1877-1902) draw that LATER alignment, not necessarily their own. Positional accuracy is that of hand-reading a 1:62,500 sheet, roughly 50-150 m; cross-checks against present-day street names that preserve the line: Traction Lane, Union Twp. (1 m from the drawn line), Old Depot Road near Olive Branch (24 m), Depot Circle on the north side of Georgetown (114 m); the line also crosses Moon Valley Lane, Apple Hill Road, Salem Road, Sutton Avenue, Clough Pike and Mount Carmel-Tobasco Road where jjakucyk.com says it did.",
+    "segments": [
+     {
+      "start": 1878,
+      "end": 1902,
+      "headway_min": 360,
+      "note": "Extended to Amelia (Hamley) by June 1878 (abandonedonline.net \"by June 1878 it had reached Hamley\"; jjakucyk.com \"Amelia in 1878\"). Cincinnati and Portsmouth Railway to Mar 1881, then the reorganized CG&P (same enterprise). If the 1877 railhead was Mt. Carmel (jjakucyk.com), the Mt. Washington - Mt. Carmel part of this feature is understated by one year; not drawn earlier because that is unsettled. CAVEAT: the start year is a track-opening / first-train date, not a dated start of passenger service. No source in hand explicitly says scheduled passenger trains began that year; for a common-carrier narrow gauge it is presumed, not sourced (research report UNRESOLVED 1). The earliest positive passenger statement found is the c.1900 \"three scheduled trains\" (jjakucyk.com, from McNeil). Ends 1 Dec 1902, when the final changeover to standard-gauge electric cars \"marked the end of steam passenger operations\" (jjakucyk.com from McNeil); standard-gauge steam freight ran on to 1915, which is not passenger service and is not drawn. headway_min 360 is an ESTIMATE from the c.1900 \"three scheduled trains\" a day, not a sourced frequency.",
+      "sources": [
+       "Segment-level: start June 1878 = track reached Amelia/Hamley (abandonedonline.net; jjakucyk.com). End 1 Dec 1902 from jjakucyk.com (McNeil chronology). That passenger trains ran from the opening year is presumed, NOT sourced; headway_min is NOT SOURCED (estimate).",
+       "https://abandonedonline.net/location/cincinnati-georgetown-portsmouth-railroad/",
+       "https://jjakucyk.com/transit/cgp.html",
+       "Hilton & Due, The Electric Interurban Railways in America (Stanford, 1960), CG&P entry (quoted on jjakucyk.com, not read directly)"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -84.386747,
+      39.086725
+     ],
+     [
+      -84.383383,
+      39.084103
+     ],
+     [
+      -84.379347,
+      39.081911
+     ],
+     [
+      -84.375861,
+      39.081434
+     ],
+     [
+      -84.373231,
+      39.081244
+     ],
+     [
+      -84.371029,
+      39.078193
+     ],
+     [
+      -84.3684,
+      39.075142
+     ],
+     [
+      -84.366688,
+      39.072759
+     ],
+     [
+      -84.364915,
+      39.071043
+     ],
+     [
+      -84.362714,
+      39.06966
+     ],
+     [
+      -84.359657,
+      39.068993
+     ],
+     [
+      -84.356172,
+      39.068992
+     ],
+     [
+      -84.352686,
+      39.069516
+     ],
+     [
+      -84.348773,
+      39.069849
+     ],
+     [
+      -84.344859,
+      39.071039
+     ],
+     [
+      -84.344124,
+      39.072564
+     ],
+     [
+      -84.338497,
+      39.075566
+     ],
+     [
+      -84.330851,
+      39.078518
+     ],
+     [
+      -84.323204,
+      39.0819
+     ],
+     [
+      -84.318493,
+      39.084471
+     ],
+     [
+      -84.31372,
+      39.087329
+     ],
+     [
+      -84.309438,
+      39.088375
+     ],
+     [
+      -84.307052,
+      39.089375
+     ],
+     [
+      -84.305152,
+      39.093139
+     ],
+     [
+      -84.30356,
+      39.094378
+     ],
+     [
+      -84.300378,
+      39.095806
+     ],
+     [
+      -84.296156,
+      39.097233
+     ],
+     [
+      -84.291873,
+      39.098517
+     ],
+     [
+      -84.284408,
+      39.100132
+     ],
+     [
+      -84.281225,
+      39.100987
+     ],
+     [
+      -84.279635,
+      39.100986
+     ],
+     [
+      -84.276455,
+      39.100125
+     ],
+     [
+      -84.270586,
+      39.098071
+     ],
+     [
+      -84.260497,
+      39.095154
+     ],
+     [
+      -84.256217,
+      39.094196
+     ],
+     [
+      -84.249921,
+      39.091568
+     ],
+     [
+      -84.244058,
+      39.089471
+     ],
+     [
+      -84.237939,
+      39.087475
+     ],
+     [
+      -84.234572,
+      39.085428
+     ],
+     [
+      -84.233041,
+      39.084238
+     ],
+     [
+      -84.228016,
+      39.07757
+     ],
+     [
+      -84.227219,
+      39.075902
+     ],
+     [
+      -84.226226,
+      39.065988
+     ],
+     [
+      -84.224691,
+      39.061604
+     ],
+     [
+      -84.224444,
+      39.059698
+     ],
+     [
+      -84.224002,
+      39.049212
+     ],
+     [
+      -84.2227,
+      39.035866
+     ],
+     [
+      -84.222573,
+      39.032768
+     ],
+     [
+      -84.223303,
+      39.030623
+     ],
+     [
+      -84.224279,
+      39.028954
+     ],
+     [
+      -84.221954,
+      39.027192
+     ],
+     [
+      -84.218897,
+      39.025717
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Cincinnati, Georgetown and Portsmouth",
+    "line": "Cincinnati, Georgetown and Portsmouth: Amelia – Bethel",
+    "id": "cgp-steam-amelia-bethel",
+    "color": "#A34E7B",
+    "mode": "intercity_rail",
+    "avg_speed_kmh": 20,
+    "speed_source": "estimate, not sourced: a 3-ft gauge steam road with grades up to Mt. Washington and three trains a day c.1900",
+    "geometry_source": "Hand-digitised from USGS historical topographic maps (public domain), where the CG&P is printed as a ticked railroad line labelled \"Cincinnati Georgetown and Portsmouth\": USGS 15-minute topographic map Batavia, Ohio, 1:62,500, 1916 edition (HTMC item 224879); USGS 15-minute topographic map Felicity, Ohio-Ky., 1:62,500, 1931 edition (HTMC item 225037). Each GeoTIFF was georeferenced from its own polyconic / NAD27 parameters (neatline corners check to within a pixel) and a vertex read every 100-600 m; Douglas-Peucker 8 m. OpenStreetMap and OpenHistoricalMap hold no trace of this railroad (no old_railway_operator / note:old_railway_operator / name tag for CG&P in any spelling, no abandoned-railway or OHM way on the corridor, probed 2026-12-15), so no OSM geometry is used.",
+    "geometry_quality": "9.16 mi drawn, Amelia - Hamlet - Wiltsee - Hulington - South Bantam - Crane School - Bethel (split near the Main St crossing). Bantam station is presumably the South Bantam crossing; the line does not pass the hamlet of Bantam itself. No documented figure for this section. Batavia (1916) and Felicity (1931) sheets joined at the 39° parallel: the two prints disagree by 144 m there and the gap is bridged by an approximated 0.09-mi straight leg; no other straight-line legs. Era: the sheets date from 1914-1931, i.e. the standard-gauge electric alignment after the 1902 rebuild. Any local realignment made in the 1902 gauge change is unknown, so the narrow-gauge steam features (1877-1902) draw that LATER alignment, not necessarily their own. Positional accuracy is that of hand-reading a 1:62,500 sheet, roughly 50-150 m; cross-checks against present-day street names that preserve the line: Traction Lane, Union Twp. (1 m from the drawn line), Old Depot Road near Olive Branch (24 m), Depot Circle on the north side of Georgetown (114 m); the line also crosses Moon Valley Lane, Apple Hill Road, Salem Road, Sutton Avenue, Clough Pike and Mount Carmel-Tobasco Road where jjakucyk.com says it did.",
+    "segments": [
+     {
+      "start": 1881,
+      "end": 1902,
+      "headway_min": 360,
+      "note": "Reached Bethel 4 July 1881 (abandonedonline.net, exact date), by then under the reorganized CG&P (21 Mar 1881). CAVEAT: the start year is a track-opening / first-train date, not a dated start of passenger service. No source in hand explicitly says scheduled passenger trains began that year; for a common-carrier narrow gauge it is presumed, not sourced (research report UNRESOLVED 1). The earliest positive passenger statement found is the c.1900 \"three scheduled trains\" (jjakucyk.com, from McNeil). Ends 1 Dec 1902, when the final changeover to standard-gauge electric cars \"marked the end of steam passenger operations\" (jjakucyk.com from McNeil); standard-gauge steam freight ran on to 1915, which is not passenger service and is not drawn. headway_min 360 is an ESTIMATE from the c.1900 \"three scheduled trains\" a day, not a sourced frequency.",
+      "sources": [
+       "Segment-level: start 4 July 1881 = track reached Bethel (abandonedonline.net; jjakucyk.com \"reached Bethel in 1881\"). End 1 Dec 1902 from jjakucyk.com (McNeil chronology). That passenger trains ran from the opening year is presumed, NOT sourced; headway_min is NOT SOURCED (estimate).",
+       "https://abandonedonline.net/location/cincinnati-georgetown-portsmouth-railroad/",
+       "https://jjakucyk.com/transit/cgp.html",
+       "Hilton & Due, The Electric Interurban Railways in America (Stanford, 1960), CG&P entry (quoted on jjakucyk.com, not read directly)"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -84.218897,
+      39.025717
+     ],
+     [
+      -84.206669,
+      39.020626
+     ],
+     [
+      -84.205446,
+      39.019578
+     ],
+     [
+      -84.202389,
+      39.018245
+     ],
+     [
+      -84.200249,
+      39.016817
+     ],
+     [
+      -84.197191,
+      39.013482
+     ],
+     [
+      -84.193826,
+      39.009194
+     ],
+     [
+      -84.192297,
+      39.007527
+     ],
+     [
+      -84.18649,
+      39.003002
+     ],
+     [
+      -84.184962,
+      39.002049
+     ],
+     [
+      -84.182822,
+      39.000239
+     ],
+     [
+      -84.18229,
+      38.999016
+     ],
+     [
+      -84.17007,
+      38.994016
+     ],
+     [
+      -84.157851,
+      38.988205
+     ],
+     [
+      -84.14258,
+      38.980724
+     ],
+     [
+      -84.136961,
+      38.978818
+     ],
+     [
+      -84.130366,
+      38.975864
+     ],
+     [
+      -84.118153,
+      38.968618
+     ],
+     [
+      -84.114307,
+      38.966568
+     ],
+     [
+      -84.112048,
+      38.966234
+     ],
+     [
+      -84.106614,
+      38.965852
+     ],
+     [
+      -84.101424,
+      38.965089
+     ],
+     [
+      -84.093732,
+      38.963323
+     ],
+     [
+      -84.087628,
+      38.959651
+     ],
+     [
+      -84.084576,
+      38.959173
+     ],
+     [
+      -84.07725,
+      38.958456
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Cincinnati, Georgetown and Portsmouth",
+    "line": "Cincinnati, Georgetown and Portsmouth: Bethel – Georgetown",
+    "id": "cgp-steam-bethel-georgetown",
+    "color": "#A34E7B",
+    "mode": "intercity_rail",
+    "avg_speed_kmh": 20,
+    "speed_source": "estimate, not sourced: a 3-ft gauge steam road with grades up to Mt. Washington and three trains a day c.1900",
+    "geometry_source": "Hand-digitised from USGS historical topographic maps (public domain), where the CG&P is printed as a ticked railroad line labelled \"Cincinnati Georgetown and Portsmouth\": USGS 15-minute topographic map Felicity, Ohio-Ky., 1:62,500, 1931 edition (HTMC item 225037); USGS 15-minute topographic map Higginsport, Ohio-Ky., 1:62,500, 1931 edition (HTMC item 225325). Each GeoTIFF was georeferenced from its own polyconic / NAD27 parameters (neatline corners check to within a pixel) and a vertex read every 100-600 m; Douglas-Peucker 8 m. OpenStreetMap and OpenHistoricalMap hold no trace of this railroad (no old_railway_operator / note:old_railway_operator / name tag for CG&P in any spelling, no abandoned-railway or OHM way on the corridor, probed 2026-12-15), so no OSM geometry is used.",
+    "geometry_quality": "13.03 mi drawn, Bethel - Yankeetown - Hamersville - North Feesburg - the White Oak Creek trestle at Sunshine (the line swings north to cross the valley there) - Georgetown station north of the courthouse square. No documented figure for this section; the whole main line Carrel St - Georgetown is 41.16 mi drawn against 41 mi documented (Hilton & Due). Felicity and Higginsport sheets joined at 84°00' (seam 24 m); no straight-line legs. Era: the sheets date from 1914-1931, i.e. the standard-gauge electric alignment after the 1902 rebuild. Any local realignment made in the 1902 gauge change is unknown, so the narrow-gauge steam features (1877-1902) draw that LATER alignment, not necessarily their own. Positional accuracy is that of hand-reading a 1:62,500 sheet, roughly 50-150 m; cross-checks against present-day street names that preserve the line: Traction Lane, Union Twp. (1 m from the drawn line), Old Depot Road near Olive Branch (24 m), Depot Circle on the north side of Georgetown (114 m); the line also crosses Moon Valley Lane, Apple Hill Road, Salem Road, Sutton Avenue, Clough Pike and Mount Carmel-Tobasco Road where jjakucyk.com says it did.",
+    "segments": [
+     {
+      "start": 1886,
+      "end": 1902,
+      "headway_min": 360,
+      "note": "First train arrived in Georgetown 5 Feb 1886 over the newly completed White Oak Creek trestle (abandonedonline.net; Hilton & Due \"completed ... in 1886\"). Grading east of Georgetown toward West Union carried no trains in this era. CAVEAT: the start year is a track-opening / first-train date, not a dated start of passenger service. No source in hand explicitly says scheduled passenger trains began that year; for a common-carrier narrow gauge it is presumed, not sourced (research report UNRESOLVED 1). The earliest positive passenger statement found is the c.1900 \"three scheduled trains\" (jjakucyk.com, from McNeil). Ends 1 Dec 1902, when the final changeover to standard-gauge electric cars \"marked the end of steam passenger operations\" (jjakucyk.com from McNeil); standard-gauge steam freight ran on to 1915, which is not passenger service and is not drawn. headway_min 360 is an ESTIMATE from the c.1900 \"three scheduled trains\" a day, not a sourced frequency.",
+      "sources": [
+       "Segment-level: start 5 Feb 1886 = first train arrived in Georgetown (abandonedonline.net; Hilton & Due 1886). End 1 Dec 1902 from jjakucyk.com (McNeil chronology). That passenger trains ran from the opening year is presumed, NOT sourced; headway_min is NOT SOURCED (estimate).",
+       "https://abandonedonline.net/location/cincinnati-georgetown-portsmouth-railroad/",
+       "https://jjakucyk.com/transit/cgp.html",
+       "Hilton & Due, The Electric Interurban Railways in America (Stanford, 1960), CG&P entry (quoted on jjakucyk.com, not read directly)"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -84.07725,
+      38.958456
+     ],
+     [
+      -84.074809,
+      38.957597
+     ],
+     [
+      -84.072368,
+      38.956404
+     ],
+     [
+      -84.067485,
+      38.9544
+     ],
+     [
+      -84.065045,
+      38.953302
+     ],
+     [
+      -84.063214,
+      38.952252
+     ],
+     [
+      -84.054061,
+      38.948053
+     ],
+     [
+      -84.017461,
+      38.931675
+     ],
+     [
+      -84.000143,
+      38.923793
+     ],
+     [
+      -84.000118,
+      38.924012
+     ],
+     [
+      -83.999934,
+      38.92325
+     ],
+     [
+      -83.987358,
+      38.91983
+     ],
+     [
+      -83.977098,
+      38.913309
+     ],
+     [
+      -83.953962,
+      38.902555
+     ],
+     [
+      -83.943038,
+      38.89727
+     ],
+     [
+      -83.941756,
+      38.896127
+     ],
+     [
+      -83.940536,
+      38.896033
+     ],
+     [
+      -83.938219,
+      38.897559
+     ],
+     [
+      -83.935964,
+      38.899562
+     ],
+     [
+      -83.934685,
+      38.902566
+     ],
+     [
+      -83.932796,
+      38.905093
+     ],
+     [
+      -83.93054,
+      38.906572
+     ],
+     [
+      -83.926698,
+      38.907575
+     ],
+     [
+      -83.923464,
+      38.907338
+     ],
+     [
+      -83.918949,
+      38.9061
+     ],
+     [
+      -83.915105,
+      38.904338
+     ],
+     [
+      -83.911931,
+      38.902337
+     ],
+     [
+      -83.908025,
+      38.898573
+     ],
+     [
+      -83.904181,
+      38.895809
+     ],
+     [
+      -83.901618,
+      38.893045
+     ],
+     [
+      -83.900337,
+      38.890519
+     ],
+     [
+      -83.898444,
+      38.883989
+     ],
+     [
+      -83.897772,
+      38.880509
+     ],
+     [
+      -83.898441,
+      38.875456
+     ],
+     [
+      -83.89905,
+      38.873549
+     ],
+     [
+      -83.898928,
+      38.872119
+     ],
+     [
+      -83.898135,
+      38.871309
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Cincinnati, Georgetown and Portsmouth",
+    "line": "Cincinnati, Georgetown and Portsmouth: Main Line (Carrel St.)",
+    "id": "cgp-electric-carrel-street-georgetown",
+    "color": "#A34E7B",
+    "mode": "interurban",
+    "avg_speed_kmh": 28,
+    "speed_source": "estimate, not sourced: 41 mi of sharp curves, heavy grades and frequent stops (jjakucyk.com); no running time found",
+    "geometry_source": "Hand-digitised from USGS historical topographic maps (public domain), where the CG&P is printed as a ticked railroad line labelled \"Cincinnati Georgetown and Portsmouth\": USGS 15-minute topographic map East Cincinnati, Ohio-Ky., 1:62,500, 1914 edition (USGS Historical Topographic Map Collection item 224938); USGS 15-minute topographic map Batavia, Ohio, 1:62,500, 1916 edition (HTMC item 224879); USGS 15-minute topographic map Felicity, Ohio-Ky., 1:62,500, 1931 edition (HTMC item 225037); USGS 15-minute topographic map Higginsport, Ohio-Ky., 1:62,500, 1931 edition (HTMC item 225325). Each GeoTIFF was georeferenced from its own polyconic / NAD27 parameters (neatline corners check to within a pixel) and a vertex read every 100-600 m; Douglas-Peucker 8 m. OpenStreetMap and OpenHistoricalMap hold no trace of this railroad (no old_railway_operator / note:old_railway_operator / name tag for CG&P in any spelling, no abandoned-railway or OHM way on the corridor, probed 2026-12-15), so no OSM geometry is used.",
+    "geometry_quality": "41.16 mi drawn against 41 mi documented (Hilton & Due) - Carrel Street terminal at the Little Miami RR, used for passengers until 1924. Carrel St - Mt. Washington 4.86 mi, Mt. Washington - Amelia 14.10, Amelia - Bethel 9.16, Bethel - Georgetown 13.03. Mileposts on the trace: California Junction 2.4, Mt. Washington 4.9, Mount Carmel Station 10.7, Lake Allyn 15.3, Amelia 19.0, Bethel 28.1, Georgetown 41.2. Sheet seams: 7 m (East Cincinnati/Batavia), 144 m bridged by an approximated 0.09-mi straight leg (Batavia/Felicity, at the 39° parallel near Wiltsee), 24 m (Felicity/Higginsport). The California Junction hairpin is real, so trim_reversals was NOT run. Positional accuracy is that of hand-reading a 1:62,500 sheet, roughly 50-150 m; cross-checks against present-day street names that preserve the line: Traction Lane, Union Twp. (1 m from the drawn line), Old Depot Road near Olive Branch (24 m), Depot Circle on the north side of Georgetown (114 m); the line also crosses Moon Valley Lane, Apple Hill Road, Salem Road, Sutton Avenue, Clough Pike and Mount Carmel-Tobasco Road where jjakucyk.com says it did. Era: the 1914-1931 sheets show this electric-era alignment directly.",
+    "segments": [
+     {
+      "start": 1902,
+      "end": 1924,
+      "headway_min": 120,
+      "note": "Final changeover from narrow-gauge steam to standard-gauge electric cars on the main line 1 Dec 1902 (jjakucyk.com from McNeil; Hilton & Due \"1902\"). Single-ended interurban on private right-of-way, Rule 7 interurban (built to link separate communities; Hilton & Due list it). Operated an RPO and interchanged a through car with the Ohio River & Columbus at Georgetown (1903-1917, a separate company, not drawn). About 1 million passengers in 1912 (jjakucyk.com). Passenger terminal at Carrel Street until 1924, when it moved to the new Stanley Avenue loop - see the separate Stanley Avenue feature for 1924-1935. The standard-gauge cars never ran downtown. headway_min 120 is an ESTIMATE from jjakucyk.com's \"cars only about every 2 hours\" on the Mt. Washington section, not a timetable.",
+      "sources": [
+       "Segment-level: start 1 Dec 1902 from jjakucyk.com (McNeil) and Hilton & Due; the 1924 terminal move from jjakucyk.com. headway_min is an estimate from jjakucyk.com's 'about every 2 hours' (undated), NOT a timetable.",
+       "https://jjakucyk.com/transit/cgp.html",
+       "https://abandonedonline.net/location/cincinnati-georgetown-portsmouth-railroad/",
+       "Hilton & Due, The Electric Interurban Railways in America (Stanford, 1960), CG&P entry (quoted on jjakucyk.com, not read directly)"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -84.432207,
+      39.107112
+     ],
+     [
+      -84.431961,
+      39.106397
+     ],
+     [
+      -84.430063,
+      39.103443
+     ],
+     [
+      -84.427736,
+      39.100536
+     ],
+     [
+      -84.425348,
+      39.097201
+     ],
+     [
+      -84.423021,
+      39.093532
+     ],
+     [
+      -84.421123,
+      39.091006
+     ],
+     [
+      -84.417573,
+      39.086956
+     ],
+     [
+      -84.417082,
+      39.085097
+     ],
+     [
+      -84.416898,
+      39.083667
+     ],
+     [
+      -84.417264,
+      39.082666
+     ],
+     [
+      -84.41922,
+      39.079853
+     ],
+     [
+      -84.42032,
+      39.078613
+     ],
+     [
+      -84.421236,
+      39.077326
+     ],
+     [
+      -84.421419,
+      39.076802
+     ],
+     [
+      -84.420502,
+      39.076802
+     ],
+     [
+      -84.418851,
+      39.077041
+     ],
+     [
+      -84.417812,
+      39.078185
+     ],
+     [
+      -84.417262,
+      39.079282
+     ],
+     [
+      -84.416346,
+      39.080283
+     ],
+     [
+      -84.415306,
+      39.080998
+     ],
+     [
+      -84.414206,
+      39.081285
+     ],
+     [
+      -84.413105,
+      39.080999
+     ],
+     [
+      -84.412615,
+      39.079951
+     ],
+     [
+      -84.411941,
+      39.077472
+     ],
+     [
+      -84.411207,
+      39.077473
+     ],
+     [
+      -84.407844,
+      39.077998
+     ],
+     [
+      -84.40442,
+      39.07838
+     ],
+     [
+      -84.402769,
+      39.078905
+     ],
+     [
+      -84.401057,
+      39.079859
+     ],
+     [
+      -84.399344,
+      39.080622
+     ],
+     [
+      -84.394942,
+      39.081957
+     ],
+     [
+      -84.393902,
+      39.082768
+     ],
+     [
+      -84.393413,
+      39.084341
+     ],
+     [
+      -84.392558,
+      39.085961
+     ],
+     [
+      -84.390845,
+      39.087153
+     ],
+     [
+      -84.388827,
+      39.087392
+     ],
+     [
+      -84.386747,
+      39.086725
+     ],
+     [
+      -84.383383,
+      39.084103
+     ],
+     [
+      -84.379347,
+      39.081911
+     ],
+     [
+      -84.375861,
+      39.081434
+     ],
+     [
+      -84.373231,
+      39.081244
+     ],
+     [
+      -84.371029,
+      39.078193
+     ],
+     [
+      -84.3684,
+      39.075142
+     ],
+     [
+      -84.366688,
+      39.072759
+     ],
+     [
+      -84.364915,
+      39.071043
+     ],
+     [
+      -84.362714,
+      39.06966
+     ],
+     [
+      -84.359657,
+      39.068993
+     ],
+     [
+      -84.356172,
+      39.068992
+     ],
+     [
+      -84.352686,
+      39.069516
+     ],
+     [
+      -84.348773,
+      39.069849
+     ],
+     [
+      -84.344859,
+      39.071039
+     ],
+     [
+      -84.344124,
+      39.072564
+     ],
+     [
+      -84.338497,
+      39.075566
+     ],
+     [
+      -84.330851,
+      39.078518
+     ],
+     [
+      -84.323204,
+      39.0819
+     ],
+     [
+      -84.318493,
+      39.084471
+     ],
+     [
+      -84.31372,
+      39.087329
+     ],
+     [
+      -84.309438,
+      39.088375
+     ],
+     [
+      -84.307052,
+      39.089375
+     ],
+     [
+      -84.305152,
+      39.093139
+     ],
+     [
+      -84.30356,
+      39.094378
+     ],
+     [
+      -84.300378,
+      39.095806
+     ],
+     [
+      -84.296156,
+      39.097233
+     ],
+     [
+      -84.291873,
+      39.098517
+     ],
+     [
+      -84.284408,
+      39.100132
+     ],
+     [
+      -84.281225,
+      39.100987
+     ],
+     [
+      -84.279635,
+      39.100986
+     ],
+     [
+      -84.276455,
+      39.100125
+     ],
+     [
+      -84.270586,
+      39.098071
+     ],
+     [
+      -84.260497,
+      39.095154
+     ],
+     [
+      -84.256217,
+      39.094196
+     ],
+     [
+      -84.249921,
+      39.091568
+     ],
+     [
+      -84.244058,
+      39.089471
+     ],
+     [
+      -84.237939,
+      39.087475
+     ],
+     [
+      -84.234572,
+      39.085428
+     ],
+     [
+      -84.233041,
+      39.084238
+     ],
+     [
+      -84.228016,
+      39.07757
+     ],
+     [
+      -84.227219,
+      39.075902
+     ],
+     [
+      -84.226226,
+      39.065988
+     ],
+     [
+      -84.224691,
+      39.061604
+     ],
+     [
+      -84.224444,
+      39.059698
+     ],
+     [
+      -84.224002,
+      39.049212
+     ],
+     [
+      -84.2227,
+      39.035866
+     ],
+     [
+      -84.222573,
+      39.032768
+     ],
+     [
+      -84.223303,
+      39.030623
+     ],
+     [
+      -84.224279,
+      39.028954
+     ],
+     [
+      -84.221954,
+      39.027192
+     ],
+     [
+      -84.218897,
+      39.025717
+     ],
+     [
+      -84.206669,
+      39.020626
+     ],
+     [
+      -84.205446,
+      39.019578
+     ],
+     [
+      -84.202389,
+      39.018245
+     ],
+     [
+      -84.200249,
+      39.016817
+     ],
+     [
+      -84.197191,
+      39.013482
+     ],
+     [
+      -84.193826,
+      39.009194
+     ],
+     [
+      -84.192297,
+      39.007527
+     ],
+     [
+      -84.18649,
+      39.003002
+     ],
+     [
+      -84.184962,
+      39.002049
+     ],
+     [
+      -84.182822,
+      39.000239
+     ],
+     [
+      -84.18229,
+      38.999016
+     ],
+     [
+      -84.17007,
+      38.994016
+     ],
+     [
+      -84.157851,
+      38.988205
+     ],
+     [
+      -84.14258,
+      38.980724
+     ],
+     [
+      -84.136961,
+      38.978818
+     ],
+     [
+      -84.130366,
+      38.975864
+     ],
+     [
+      -84.118153,
+      38.968618
+     ],
+     [
+      -84.114307,
+      38.966568
+     ],
+     [
+      -84.112048,
+      38.966234
+     ],
+     [
+      -84.106614,
+      38.965852
+     ],
+     [
+      -84.101424,
+      38.965089
+     ],
+     [
+      -84.093732,
+      38.963323
+     ],
+     [
+      -84.087628,
+      38.959651
+     ],
+     [
+      -84.084576,
+      38.959173
+     ],
+     [
+      -84.07725,
+      38.958456
+     ],
+     [
+      -84.074809,
+      38.957597
+     ],
+     [
+      -84.072368,
+      38.956404
+     ],
+     [
+      -84.065045,
+      38.953302
+     ],
+     [
+      -84.063214,
+      38.952252
+     ],
+     [
+      -84.054061,
+      38.948053
+     ],
+     [
+      -84.017461,
+      38.931675
+     ],
+     [
+      -84.000143,
+      38.923793
+     ],
+     [
+      -84.000118,
+      38.924012
+     ],
+     [
+      -83.999934,
+      38.92325
+     ],
+     [
+      -83.987358,
+      38.91983
+     ],
+     [
+      -83.977098,
+      38.913309
+     ],
+     [
+      -83.953962,
+      38.902555
+     ],
+     [
+      -83.943038,
+      38.89727
+     ],
+     [
+      -83.941756,
+      38.896127
+     ],
+     [
+      -83.940536,
+      38.896033
+     ],
+     [
+      -83.938219,
+      38.897559
+     ],
+     [
+      -83.935964,
+      38.899562
+     ],
+     [
+      -83.934685,
+      38.902566
+     ],
+     [
+      -83.932796,
+      38.905093
+     ],
+     [
+      -83.93054,
+      38.906572
+     ],
+     [
+      -83.926698,
+      38.907575
+     ],
+     [
+      -83.923464,
+      38.907338
+     ],
+     [
+      -83.918949,
+      38.9061
+     ],
+     [
+      -83.915105,
+      38.904338
+     ],
+     [
+      -83.911931,
+      38.902337
+     ],
+     [
+      -83.908025,
+      38.898573
+     ],
+     [
+      -83.904181,
+      38.895809
+     ],
+     [
+      -83.901618,
+      38.893045
+     ],
+     [
+      -83.900337,
+      38.890519
+     ],
+     [
+      -83.898444,
+      38.883989
+     ],
+     [
+      -83.897772,
+      38.880509
+     ],
+     [
+      -83.898441,
+      38.875456
+     ],
+     [
+      -83.89905,
+      38.873549
+     ],
+     [
+      -83.898928,
+      38.872119
+     ],
+     [
+      -83.898135,
+      38.871309
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Cincinnati, Georgetown and Portsmouth",
+    "line": "Cincinnati, Georgetown and Portsmouth: Main Line (Stanley Ave.)",
+    "id": "cgp-electric-stanley-avenue-georgetown",
+    "color": "#A34E7B",
+    "mode": "interurban",
+    "avg_speed_kmh": 28,
+    "speed_source": "estimate, not sourced: 41 mi of sharp curves, heavy grades and frequent stops (jjakucyk.com); no running time found",
+    "geometry_source": "Hand-digitised from USGS historical topographic maps (public domain), where the CG&P is printed as a ticked railroad line labelled \"Cincinnati Georgetown and Portsmouth\": USGS 15-minute topographic map East Cincinnati, Ohio-Ky., 1:62,500, 1914 edition (USGS Historical Topographic Map Collection item 224938); USGS 15-minute topographic map Batavia, Ohio, 1:62,500, 1916 edition (HTMC item 224879); USGS 15-minute topographic map Felicity, Ohio-Ky., 1:62,500, 1931 edition (HTMC item 225037); USGS 15-minute topographic map Higginsport, Ohio-Ky., 1:62,500, 1931 edition (HTMC item 225325). Each GeoTIFF was georeferenced from its own polyconic / NAD27 parameters (neatline corners check to within a pixel) and a vertex read every 100-600 m; Douglas-Peucker 8 m. OpenStreetMap and OpenHistoricalMap hold no trace of this railroad (no old_railway_operator / note:old_railway_operator / name tag for CG&P in any spelling, no abandoned-railway or OHM way on the corridor, probed 2026-12-15), so no OSM geometry is used. Stanley Avenue - Carrel Street: OpenStreetMap (ODbL) Kellogg Avenue ways 99835378, 277654867, 277654869, 439640987, 1434966818, 529318865.",
+    "geometry_quality": "41.86 mi drawn. Same line as the Carrel Street feature except the 1924 terminal: from a point for the Stanley Avenue loop (west side of Stanley Ave at Kellogg, across from Stacon St, per jjakucyk.com - the loop itself is not mapped anywhere and is drawn as a point) the track ran along the side of Kellogg Avenue, drawn on TODAY'S Kellogg Avenue centreline (a LATER alignment: the street was widened and paved in 1927, moving the track, and has been widened since) south past Carrel Street, then joins the main line by an APPROXIMATED straight leg of 0.21 mi (jjakucyk.com: \"a new connector track a short ways south of Carrel Street\" - its exact position is unknown). Carrel St - Mt. Washington 4.86 mi, Mt. Washington - Amelia 14.10, Amelia - Bethel 9.16, Bethel - Georgetown 13.03. Mileposts on the trace: California Junction 2.4, Mt. Washington 4.9, Mount Carmel Station 10.7, Lake Allyn 15.3, Amelia 19.0, Bethel 28.1, Georgetown 41.2. Sheet seams: 7 m (East Cincinnati/Batavia), 144 m bridged by an approximated 0.09-mi straight leg (Batavia/Felicity, at the 39° parallel near Wiltsee), 24 m (Felicity/Higginsport). The California Junction hairpin is real, so trim_reversals was NOT run. Positional accuracy is that of hand-reading a 1:62,500 sheet, roughly 50-150 m; cross-checks against present-day street names that preserve the line: Traction Lane, Union Twp. (1 m from the drawn line), Old Depot Road near Olive Branch (24 m), Depot Circle on the north side of Georgetown (114 m); the line also crosses Moon Valley Lane, Apple Hill Road, Salem Road, Sutton Avenue, Clough Pike and Mount Carmel-Tobasco Road where jjakucyk.com says it did.",
+    "segments": [
+     {
+      "start": 1924,
+      "end": 1927,
+      "headway_min": 120,
+      "note": "In 1924 Lawrence Van Ness (owner from 1923; one-man cars, purchased power, Lake Allyn powerhouse closed) moved the passenger terminal from Carrel Street to a new loop and two-story station on Stanley Avenue at Kellogg Avenue, reached over the old IR&T Kellogg Avenue franchise; Carrel Street kept for storage and freight (jjakucyk.com). headway_min 120 is an ESTIMATE carried over from the 'about every 2 hours' description, not a timetable.",
+      "sources": [
+       "Segment-level: 1924 terminal move from jjakucyk.com (McNeil). headway_min NOT SOURCED (estimate).",
+       "https://jjakucyk.com/transit/cgp.html"
+      ]
+     },
+     {
+      "start": 1927,
+      "end": 1935,
+      "headway_min": 240,
+      "note": "The company failed in 1927 and was reorganized as the Cincinnati Georgetown Railroad Co. (1927 per jjakucyk.com and abandonedonline.net; 1928 per Hilton & Due) - a successor running the same line and trains, still called \"the C. G. and P. railway\" in 1935, so no Rule 4 split. By 1934 only four daily round trips Little Miami - Georgetown were listed (abandonedonline.net), hence the ESTIMATED headway_min 240. All service ended under PUCO authority at midnight Thursday 31 Oct 1935 (People's Defender, West Union, 24 Oct 1935 p.1); a 26 Sep 1935 Defender item and abandonedonline.net give 1 Oct 1935 - the year is 1935 either way. Rule 1: the Carrel St - waterworks stub sold to the City of Cincinnati ran freight only to 1943 and the Columbia - Bethel remnant was abandoned in 1936 with no passengers after Oct 1935; neither is drawn.",
+      "sources": [
+       "Segment-level: end from People's Defender (West Union OH) 24 Oct 1935 p.1 and 26 Sep 1935 p.1, via Chronicling America; receivership 10 May 1934 p.1; four round trips in 1934 from abandonedonline.net; 1927/1928 reorganization from jjakucyk.com, abandonedonline.net and Hilton & Due (conflict recorded). headway_min is an estimate.",
+       "https://www.loc.gov/resource/sn83035189/1935-10-24/ed-1/?sp=1",
+       "https://www.loc.gov/resource/sn83035189/1935-09-26/ed-1/?sp=1",
+       "https://www.loc.gov/resource/sn83035189/1934-05-10/ed-1/?sp=1",
+       "https://abandonedonline.net/location/cincinnati-georgetown-portsmouth-railroad/",
+       "https://jjakucyk.com/transit/cgp.html",
+       "Hilton & Due, The Electric Interurban Railways in America (Stanford, 1960), CG&P entry (quoted on jjakucyk.com, not read directly)"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -84.43925,
+      39.11395
+     ],
+     [
+      -84.43984,
+      39.11312
+     ],
+     [
+      -84.434,
+      39.10396
+     ],
+     [
+      -84.430063,
+      39.103443
+     ],
+     [
+      -84.427736,
+      39.100536
+     ],
+     [
+      -84.425348,
+      39.097201
+     ],
+     [
+      -84.423021,
+      39.093532
+     ],
+     [
+      -84.421123,
+      39.091006
+     ],
+     [
+      -84.417573,
+      39.086956
+     ],
+     [
+      -84.417082,
+      39.085097
+     ],
+     [
+      -84.416898,
+      39.083667
+     ],
+     [
+      -84.417264,
+      39.082666
+     ],
+     [
+      -84.41922,
+      39.079853
+     ],
+     [
+      -84.42032,
+      39.078613
+     ],
+     [
+      -84.421236,
+      39.077326
+     ],
+     [
+      -84.421419,
+      39.076802
+     ],
+     [
+      -84.420502,
+      39.076802
+     ],
+     [
+      -84.418851,
+      39.077041
+     ],
+     [
+      -84.417812,
+      39.078185
+     ],
+     [
+      -84.417262,
+      39.079282
+     ],
+     [
+      -84.416346,
+      39.080283
+     ],
+     [
+      -84.415306,
+      39.080998
+     ],
+     [
+      -84.414206,
+      39.081285
+     ],
+     [
+      -84.413105,
+      39.080999
+     ],
+     [
+      -84.412615,
+      39.079951
+     ],
+     [
+      -84.411941,
+      39.077472
+     ],
+     [
+      -84.411207,
+      39.077473
+     ],
+     [
+      -84.407844,
+      39.077998
+     ],
+     [
+      -84.40442,
+      39.07838
+     ],
+     [
+      -84.402769,
+      39.078905
+     ],
+     [
+      -84.401057,
+      39.079859
+     ],
+     [
+      -84.399344,
+      39.080622
+     ],
+     [
+      -84.394942,
+      39.081957
+     ],
+     [
+      -84.393902,
+      39.082768
+     ],
+     [
+      -84.393413,
+      39.084341
+     ],
+     [
+      -84.392558,
+      39.085961
+     ],
+     [
+      -84.390845,
+      39.087153
+     ],
+     [
+      -84.388827,
+      39.087392
+     ],
+     [
+      -84.386747,
+      39.086725
+     ],
+     [
+      -84.383383,
+      39.084103
+     ],
+     [
+      -84.379347,
+      39.081911
+     ],
+     [
+      -84.375861,
+      39.081434
+     ],
+     [
+      -84.373231,
+      39.081244
+     ],
+     [
+      -84.371029,
+      39.078193
+     ],
+     [
+      -84.3684,
+      39.075142
+     ],
+     [
+      -84.366688,
+      39.072759
+     ],
+     [
+      -84.364915,
+      39.071043
+     ],
+     [
+      -84.362714,
+      39.06966
+     ],
+     [
+      -84.359657,
+      39.068993
+     ],
+     [
+      -84.356172,
+      39.068992
+     ],
+     [
+      -84.352686,
+      39.069516
+     ],
+     [
+      -84.348773,
+      39.069849
+     ],
+     [
+      -84.344859,
+      39.071039
+     ],
+     [
+      -84.344124,
+      39.072564
+     ],
+     [
+      -84.338497,
+      39.075566
+     ],
+     [
+      -84.330851,
+      39.078518
+     ],
+     [
+      -84.323204,
+      39.0819
+     ],
+     [
+      -84.318493,
+      39.084471
+     ],
+     [
+      -84.31372,
+      39.087329
+     ],
+     [
+      -84.309438,
+      39.088375
+     ],
+     [
+      -84.307052,
+      39.089375
+     ],
+     [
+      -84.305152,
+      39.093139
+     ],
+     [
+      -84.30356,
+      39.094378
+     ],
+     [
+      -84.300378,
+      39.095806
+     ],
+     [
+      -84.296156,
+      39.097233
+     ],
+     [
+      -84.291873,
+      39.098517
+     ],
+     [
+      -84.284408,
+      39.100132
+     ],
+     [
+      -84.281225,
+      39.100987
+     ],
+     [
+      -84.279635,
+      39.100986
+     ],
+     [
+      -84.276455,
+      39.100125
+     ],
+     [
+      -84.270586,
+      39.098071
+     ],
+     [
+      -84.260497,
+      39.095154
+     ],
+     [
+      -84.256217,
+      39.094196
+     ],
+     [
+      -84.249921,
+      39.091568
+     ],
+     [
+      -84.244058,
+      39.089471
+     ],
+     [
+      -84.237939,
+      39.087475
+     ],
+     [
+      -84.234572,
+      39.085428
+     ],
+     [
+      -84.233041,
+      39.084238
+     ],
+     [
+      -84.228016,
+      39.07757
+     ],
+     [
+      -84.227219,
+      39.075902
+     ],
+     [
+      -84.226226,
+      39.065988
+     ],
+     [
+      -84.224691,
+      39.061604
+     ],
+     [
+      -84.224444,
+      39.059698
+     ],
+     [
+      -84.224002,
+      39.049212
+     ],
+     [
+      -84.2227,
+      39.035866
+     ],
+     [
+      -84.222573,
+      39.032768
+     ],
+     [
+      -84.223303,
+      39.030623
+     ],
+     [
+      -84.224279,
+      39.028954
+     ],
+     [
+      -84.221954,
+      39.027192
+     ],
+     [
+      -84.218897,
+      39.025717
+     ],
+     [
+      -84.206669,
+      39.020626
+     ],
+     [
+      -84.205446,
+      39.019578
+     ],
+     [
+      -84.202389,
+      39.018245
+     ],
+     [
+      -84.200249,
+      39.016817
+     ],
+     [
+      -84.197191,
+      39.013482
+     ],
+     [
+      -84.193826,
+      39.009194
+     ],
+     [
+      -84.192297,
+      39.007527
+     ],
+     [
+      -84.18649,
+      39.003002
+     ],
+     [
+      -84.184962,
+      39.002049
+     ],
+     [
+      -84.182822,
+      39.000239
+     ],
+     [
+      -84.18229,
+      38.999016
+     ],
+     [
+      -84.17007,
+      38.994016
+     ],
+     [
+      -84.157851,
+      38.988205
+     ],
+     [
+      -84.14258,
+      38.980724
+     ],
+     [
+      -84.136961,
+      38.978818
+     ],
+     [
+      -84.130366,
+      38.975864
+     ],
+     [
+      -84.118153,
+      38.968618
+     ],
+     [
+      -84.114307,
+      38.966568
+     ],
+     [
+      -84.112048,
+      38.966234
+     ],
+     [
+      -84.106614,
+      38.965852
+     ],
+     [
+      -84.101424,
+      38.965089
+     ],
+     [
+      -84.093732,
+      38.963323
+     ],
+     [
+      -84.087628,
+      38.959651
+     ],
+     [
+      -84.084576,
+      38.959173
+     ],
+     [
+      -84.07725,
+      38.958456
+     ],
+     [
+      -84.074809,
+      38.957597
+     ],
+     [
+      -84.072368,
+      38.956404
+     ],
+     [
+      -84.065045,
+      38.953302
+     ],
+     [
+      -84.063214,
+      38.952252
+     ],
+     [
+      -84.054061,
+      38.948053
+     ],
+     [
+      -84.017461,
+      38.931675
+     ],
+     [
+      -84.000143,
+      38.923793
+     ],
+     [
+      -84.000118,
+      38.924012
+     ],
+     [
+      -83.999934,
+      38.92325
+     ],
+     [
+      -83.987358,
+      38.91983
+     ],
+     [
+      -83.977098,
+      38.913309
+     ],
+     [
+      -83.953962,
+      38.902555
+     ],
+     [
+      -83.943038,
+      38.89727
+     ],
+     [
+      -83.941756,
+      38.896127
+     ],
+     [
+      -83.940536,
+      38.896033
+     ],
+     [
+      -83.938219,
+      38.897559
+     ],
+     [
+      -83.935964,
+      38.899562
+     ],
+     [
+      -83.934685,
+      38.902566
+     ],
+     [
+      -83.932796,
+      38.905093
+     ],
+     [
+      -83.93054,
+      38.906572
+     ],
+     [
+      -83.926698,
+      38.907575
+     ],
+     [
+      -83.923464,
+      38.907338
+     ],
+     [
+      -83.918949,
+      38.9061
+     ],
+     [
+      -83.915105,
+      38.904338
+     ],
+     [
+      -83.911931,
+      38.902337
+     ],
+     [
+      -83.908025,
+      38.898573
+     ],
+     [
+      -83.904181,
+      38.895809
+     ],
+     [
+      -83.901618,
+      38.893045
+     ],
+     [
+      -83.900337,
+      38.890519
+     ],
+     [
+      -83.898444,
+      38.883989
+     ],
+     [
+      -83.897772,
+      38.880509
+     ],
+     [
+      -83.898441,
+      38.875456
+     ],
+     [
+      -83.89905,
+      38.873549
+     ],
+     [
+      -83.898928,
+      38.872119
+     ],
+     [
+      -83.898135,
+      38.871309
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Cincinnati, Georgetown and Portsmouth",
+    "line": "Cincinnati, Georgetown and Portsmouth: Russellville Extension",
+    "id": "cgp-russellville-extension",
+    "color": "#A34E7B",
+    "mode": "interurban",
+    "avg_speed_kmh": 28,
+    "speed_source": "estimate, not sourced: 41 mi of sharp curves, heavy grades and frequent stops (jjakucyk.com); no running time found",
+    "geometry_source": "Hand-digitised from USGS historical topographic maps (public domain), where the CG&P is printed as a ticked railroad line labelled \"Cincinnati Georgetown and Portsmouth\": USGS 15-minute topographic map Higginsport, Ohio-Ky., 1:62,500, 1931 edition (HTMC item 225325). Each GeoTIFF was georeferenced from its own polyconic / NAD27 parameters (neatline corners check to within a pixel) and a vertex read every 100-600 m; Douglas-Peucker 8 m. OpenStreetMap and OpenHistoricalMap hold no trace of this railroad (no old_railway_operator / note:old_railway_operator / name tag for CG&P in any spelling, no abandoned-railway or OHM way on the corridor, probed 2026-12-15), so no OSM geometry is used.",
+    "geometry_quality": "6.04 mi drawn, Georgetown station - east along the north side of town - Straight Creek - Russellville (ending just north of Walnut St, matching the abandonedonline.net commenter's tracing hint). DOCUMENTED 8 mi (Hilton & Due; abandonedonline.net \"eight miles east of Georgetown\") - the drawn line is 25% SHORT of that, but Georgetown and Russellville are only 6.3 mi apart as the crow flies and the 1931 sheet shows the track ending at Russellville, so the 8-mile figure cannot be the Georgetown - Russellville rail distance (perhaps it counts the grading toward Eagle Creek, never laid). Recorded as a source conflict; no straight-line legs. Positional accuracy is that of hand-reading a 1:62,500 sheet, roughly 50-150 m; cross-checks against present-day street names that preserve the line: Traction Lane, Union Twp. (1 m from the drawn line), Old Depot Road near Olive Branch (24 m), Depot Circle on the north side of Georgetown (114 m); the line also crosses Moon Valley Lane, Apple Hill Road, Salem Road, Sutton Avenue, Clough Pike and Mount Carmel-Tobasco Road where jjakucyk.com says it did.",
+    "segments": [
+     {
+      "start": 1905,
+      "end": 1934,
+      "headway_min": 120,
+      "note": "[OPEN] Opened 1904 (Hilton & Due; abandonedonline.net) or 1905 (jjakucyk.com) - the later year is drawn. The only built piece of the Portsmouth extension; grading continued about 3 mi beyond Russellville toward Eagle Creek / West Union but never carried track or trains. END: 1934 is the last CONFIRMED year, NOT a known end. The People's Defender of 21 June 1934 (p.2, \"C. G. Railroad May Continue - Two Branch Lines May Stop\") shows the Georgetown - Russellville section still in place and, by its headline, still running, with PUCO leave to drop it but \"no time was fixed\"; by 26 Sep 1935 only Little Miami river - Georgetown remained. Secondary sources' 1933 (Hilton & Due, abandonedonline.net) is contradicted; jjakucyk.com says 1934. The 1934 item does not say whether passenger cars still ran rather than freight only. No source dates when service actually stopped - do not extend without evidence. headway_min 120 is an ESTIMATE (no branch timetable found).",
+      "sources": [
+       "Segment-level: end bracketed by People's Defender (West Union OH) 21 Jun 1934 p.2 and 26 Sep 1935 p.1 via Chronicling America. Start year from Hilton & Due / abandonedonline.net (1904) vs jjakucyk.com (1905), later taken. Passenger traffic in 1934 NOT confirmed; headway_min NOT SOURCED (estimate).",
+       "https://www.loc.gov/resource/sn83035189/1934-06-21/ed-1/?sp=2",
+       "https://www.loc.gov/resource/sn83035189/1935-09-26/ed-1/?sp=1",
+       "https://abandonedonline.net/location/cincinnati-georgetown-portsmouth-railroad/",
+       "https://jjakucyk.com/transit/cgp.html",
+       "Hilton & Due, The Electric Interurban Railways in America (Stanford, 1960), CG&P entry (quoted on jjakucyk.com, not read directly)"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -83.898135,
+      38.871309
+     ],
+     [
+      -83.884842,
+      38.870358
+     ],
+     [
+      -83.876854,
+      38.869548
+     ],
+     [
+      -83.864659,
+      38.868165
+     ],
+     [
+      -83.85594,
+      38.866829
+     ],
+     [
+      -83.85155,
+      38.86783
+     ],
+     [
+      -83.835024,
+      38.872592
+     ],
+     [
+      -83.829779,
+      38.873257
+     ],
+     [
+      -83.81673,
+      38.872584
+     ],
+     [
+      -83.790574,
+      38.870518
+     ],
+     [
+      -83.787769,
+      38.870087
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Cincinnati, Georgetown and Portsmouth",
+    "line": "Cincinnati, Georgetown and Portsmouth: Felicity Branch",
+    "id": "cgp-felicity-branch",
+    "color": "#A34E7B",
+    "mode": "interurban",
+    "avg_speed_kmh": 28,
+    "speed_source": "estimate, not sourced: 41 mi of sharp curves, heavy grades and frequent stops (jjakucyk.com); no running time found",
+    "geometry_source": "Hand-digitised from USGS historical topographic maps (public domain), where the CG&P is printed as a ticked railroad line labelled \"Cincinnati Georgetown and Portsmouth\": USGS 15-minute topographic map Felicity, Ohio-Ky., 1:62,500, 1931 edition (HTMC item 225037). Each GeoTIFF was georeferenced from its own polyconic / NAD27 parameters (neatline corners check to within a pixel) and a vertex read every 100-600 m; Douglas-Peucker 8 m. OpenStreetMap and OpenHistoricalMap hold no trace of this railroad (no old_railway_operator / note:old_railway_operator / name tag for CG&P in any spelling, no abandoned-railway or OHM way on the corridor, probed 2026-12-15), so no OSM geometry is used.",
+    "geometry_quality": "8.03 mi drawn, from the main line at the east end of Bethel south past Poplar School, Wiggonsville and Mt. Olive to Felicity, where the 1931 sheet labels the track \"Cincinnati Georgetown and Portsmouth\". DOCUMENTED 9 mi (Hilton & Due; abandonedonline.net \"about nine miles\") - 11% short, plausibly the junction-to-station versus Bethel-depot measuring point; no straight-line legs. Positional accuracy is that of hand-reading a 1:62,500 sheet, roughly 50-150 m; cross-checks against present-day street names that preserve the line: Traction Lane, Union Twp. (1 m from the drawn line), Old Depot Road near Olive Branch (24 m), Depot Circle on the north side of Georgetown (114 m); the line also crosses Moon Valley Lane, Apple Hill Road, Salem Road, Sutton Avenue, Clough Pike and Mount Carmel-Tobasco Road where jjakucyk.com says it did.",
+    "segments": [
+     {
+      "start": 1906,
+      "end": 1933,
+      "headway_min": 180,
+      "note": "LEGAL COMPANY: the Felicity and Bethel Railroad Co., a separate corporation affiliated with the CG&P (1906-1933), worked as a CG&P branch with electric passenger cars (a steam locomotive handled its freight - Hilton & Due). Drawn under the CG&P company string and colour because no source says anyone but CG&P people ran the cars and the 1931 USGS sheet labels the track CG&P; whether the F&B crewed its own car is not established (the 1933 newspaper treats F&B and the Cincinnati, Georgetown R. R. as distinct companies) - see metadata.felicity_and_bethel. Opened 1906 (all three secondary sources). All rail service discontinued 12:01 a.m. Saturday 1 July 1933 under PUCO authority given at a 26 June hearing, \"due to lack of patronage, both passenger and freight\" (People's Defender, 6 July 1933 p.2) - positive evidence that passengers were carried to the end. So lightly used at the last that the motorman reportedly fell asleep at the controls (jjakucyk.com). headway_min 180 is an ESTIMATE (a one-car shuttle; no timetable found).",
+      "sources": [
+       "Segment-level: end from People's Defender (West Union OH) 6 Jul 1933 p.2 via Chronicling America; start year 1906 from Hilton & Due, jjakucyk.com and abandonedonline.net. headway_min NOT SOURCED (estimate).",
+       "https://www.loc.gov/resource/sn83035189/1933-07-06/ed-1/?sp=2",
+       "Hilton & Due, The Electric Interurban Railways in America (Stanford, 1960), CG&P entry (quoted on jjakucyk.com, not read directly)",
+       "https://jjakucyk.com/transit/cgp.html",
+       "https://abandonedonline.net/location/cincinnati-georgetown-portsmouth-railroad/"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -84.072368,
+      38.956404
+     ],
+     [
+      -84.072124,
+      38.955212
+     ],
+     [
+      -84.072067,
+      38.950922
+     ],
+     [
+      -84.072806,
+      38.941913
+     ],
+     [
+      -84.07544,
+      38.92833
+     ],
+     [
+      -84.076298,
+      38.922181
+     ],
+     [
+      -84.077215,
+      38.920847
+     ],
+     [
+      -84.082404,
+      38.916749
+     ],
+     [
+      -84.086374,
+      38.908504
+     ],
+     [
+      -84.087658,
+      38.902785
+     ],
+     [
+      -84.088271,
+      38.897541
+     ],
+     [
+      -84.090712,
+      38.894634
+     ],
+     [
+      -84.091635,
+      38.878952
+     ],
+     [
+      -84.092005,
+      38.869419
+     ],
+     [
+      -84.093538,
+      38.850352
+     ],
+     [
+      -84.093784,
+      38.843536
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Cincinnati, Georgetown and Portsmouth",
+    "line": "Cincinnati, Georgetown and Portsmouth: Batavia Branch",
+    "id": "cgp-batavia-branch",
+    "color": "#A34E7B",
+    "mode": "interurban",
+    "avg_speed_kmh": 28,
+    "speed_source": "estimate, not sourced: 41 mi of sharp curves, heavy grades and frequent stops (jjakucyk.com); no running time found",
+    "geometry_source": "Hand-digitised from USGS historical topographic maps (public domain), where the CG&P is printed as a ticked railroad line labelled \"Cincinnati Georgetown and Portsmouth\": USGS 15-minute topographic map Batavia, Ohio, 1:62,500, 1916 edition (HTMC item 224879). Each GeoTIFF was georeferenced from its own polyconic / NAD27 parameters (neatline corners check to within a pixel) and a vertex read every 100-600 m; Douglas-Peucker 8 m. OpenStreetMap and OpenHistoricalMap hold no trace of this railroad (no old_railway_operator / note:old_railway_operator / name tag for CG&P in any spelling, no abandoned-railway or OHM way on the corridor, probed 2026-12-15), so no OSM geometry is used.",
+    "geometry_quality": "3.03 mi drawn from the main line between Willowville and Lake Allyn station (the 1916 sheet shows the branch leaving just north of Lake Allyn, curving east through Olive Branch) along the ridge labelled \"C. G. and P.\" and down to Batavia. No documented mileage (report: \"roughly 4-5 mi by map - UNVERIFIED\"); the drawn 3.0 mi is the measurement. The last ~0.9 mi into Batavia is drawn on the Norfolk & Western (ex-Cincinnati & Eastern) line the CG&P meets on the 1916 sheet; whether the CG&P had its own parallel track there, and exactly where its Batavia terminal stood, is not shown - APPROXIMATED. No straight-line legs. Positional accuracy is that of hand-reading a 1:62,500 sheet, roughly 50-150 m; cross-checks against present-day street names that preserve the line: Traction Lane, Union Twp. (1 m from the drawn line), Old Depot Road near Olive Branch (24 m), Depot Circle on the north side of Georgetown (114 m); the line also crosses Moon Valley Lane, Apple Hill Road, Salem Road, Sutton Avenue, Clough Pike and Mount Carmel-Tobasco Road where jjakucyk.com says it did.",
+    "segments": [
+     {
+      "start": 1903,
+      "end": 1934,
+      "headway_min": 120,
+      "note": "[OPEN] Opened 1902 (Hilton & Due: \"at the same time\" as electrification) or 1903 (jjakucyk.com, abandonedonline.net) - the later year is drawn. Batavia (county seat) also had the N&W, so this was a short feeder; Batavia was \"rather ambivalent\" toward the road (jjakucyk.com). END: 1934 is the last CONFIRMED year, NOT a known end. People's Defender 21 June 1934 p.2: PUCO granted the receiver's request to drop \"Two Branch Lines\" (the Batavia branch and Georgetown - Russellville), \"no time was fixed\", track to be salvaged - so the branch was still in place, and by the headline still running, in mid-1934; by 26 Sep 1935 only Little Miami river - Georgetown remained. jjakucyk.com says abandoned 1934, Hilton & Due 1935. Whether the 1934 operation still carried passengers is not stated. No source dates when service actually stopped - do not extend without evidence. headway_min 120 is an ESTIMATE.",
+      "sources": [
+       "Segment-level: end bracketed by People's Defender (West Union OH) 21 Jun 1934 p.2 and 26 Sep 1935 p.1 via Chronicling America. Start year: Hilton & Due (1902) vs jjakucyk.com / abandonedonline.net (1903), later taken. Passenger traffic in 1934 NOT confirmed; headway_min NOT SOURCED (estimate).",
+       "https://www.loc.gov/resource/sn83035189/1934-06-21/ed-1/?sp=2",
+       "https://www.loc.gov/resource/sn83035189/1935-09-26/ed-1/?sp=1",
+       "https://jjakucyk.com/transit/cgp.html",
+       "https://abandonedonline.net/location/cincinnati-georgetown-portsmouth-railroad/",
+       "Hilton & Due, The Electric Interurban Railways in America (Stanford, 1960), CG&P entry (quoted on jjakucyk.com, not read directly)"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -84.229364,
+      39.079237
+     ],
+     [
+      -84.228142,
+      39.080191
+     ],
+     [
+      -84.226921,
+      39.081384
+     ],
+     [
+      -84.225087,
+      39.082196
+     ],
+     [
+      -84.223253,
+      39.082579
+     ],
+     [
+      -84.218973,
+      39.083059
+     ],
+     [
+      -84.215304,
+      39.083681
+     ],
+     [
+      -84.211575,
+      39.084971
+     ],
+     [
+      -84.203261,
+      39.088361
+     ],
+     [
+      -84.198431,
+      39.09008
+     ],
+     [
+      -84.195373,
+      39.090606
+     ],
+     [
+      -84.194089,
+      39.090512
+     ],
+     [
+      -84.184482,
+      39.085512
+     ],
+     [
+      -84.182279,
+      39.083988
+     ],
+     [
+      -84.180994,
+      39.083274
+     ],
+     [
+      -84.18032,
+      39.082273
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Cincinnati, Georgetown and Portsmouth",
+    "line": "Cincinnati, Georgetown and Portsmouth: Coney Island Branch",
+    "id": "cgp-coney-island-branch",
+    "color": "#A34E7B",
+    "mode": "interurban",
+    "avg_speed_kmh": 20,
+    "speed_source": "estimate, not sourced: short broad-gauge city-car branch with a trestle and street-side running",
+    "geometry_source": "Hand-digitised from USGS historical topographic maps (public domain), where the CG&P is printed as a ticked railroad line labelled \"Cincinnati Georgetown and Portsmouth\": USGS 15-minute topographic map East Cincinnati, Ohio-Ky., 1:62,500, 1914 edition (USGS Historical Topographic Map Collection item 224938). Each GeoTIFF was georeferenced from its own polyconic / NAD27 parameters (neatline corners check to within a pixel) and a vertex read every 100-600 m; Douglas-Peucker 8 m. OpenStreetMap and OpenHistoricalMap hold no trace of this railroad (no old_railway_operator / note:old_railway_operator / name tag for CG&P in any spelling, no abandoned-railway or OHM way on the corridor, probed 2026-12-15), so no OSM geometry is used.",
+    "geometry_quality": "1.38 mi drawn from California Junction (the hairpin on the main line above Kellogg Avenue) down across the Lick Run trestle, past the west side of the waterworks and down the California side of the plant to the western tip of Lake Como, the 1902 terminal. The 1914 sheet is hard to read through the waterworks and California, so this stretch is APPROXIMATED to within ~150 m from the sheet and jjakucyk.com's description (Lineman St, Lake Como). No documented mileage (report: \"roughly 3-4 mi Jct - Coney - UNVERIFIED\"); 1.4 mi Jct - Lake Como plus the 2.4 mi of main line from Carrel St gives 3.8 mi Carrel St - Coney, which is probably what that rough figure measured. NOT drawn: the July 1925 re-route from the end of Lineman St across Kellogg Avenue to Coney's main entrance at Sutton Road (its route is only described in prose; I-275 has erased it), so 1925-1927 is shown on the 1902 alignment - an EARLIER alignment than those two years. Carrel St - California Junction is main-line track (the main-line features). No straight-line legs.",
+    "segments": [
+     {
+      "start": 1902,
+      "end": 1927,
+      "headway_min": 60,
+      "note": "First electric car to Coney Island 26 July 1902 (jjakucyk.com from McNeil; abandonedonline.net \"July 1902\"). 5 ft 2-1/2 in (street-railway) gauge city cars; from mid-Feb 1903 to 1918 they ran through to downtown Cincinnati over Cincinnati Traction Co. street tracks (Carrel St - Kellogg - Donham Ave viaduct - East End line) - trackage rights on another company's streetcar line, not drawn as CG&P geometry. Abandoned east of the waterworks in July 1927 (jjakucyk.com; abandonedonline.net); Coney traffic was amusement-park and race-track passengers, so passenger service to abandonment is well supported, though the year is an abandonment date. Mode interurban as part of the CG&P system; arguably streetcar under Rule 7 (report UNRESOLVED 7). Rule 1: California Jct - waterworks stayed as a freight stub (city water-works supplies, sold to the City 1935, last run 1943) and is not drawn after 1927; the 1899-1902 steam waterworks branch was built for construction traffic with no confirmable passenger year, and is not drawn. headway_min 60 is an ESTIMATE (seasonal park service; no timetable found).",
+      "sources": [
+       "Segment-level: start 26 July 1902 from jjakucyk.com (McNeil). End 1927 is an abandonment date (jjakucyk.com, abandonedonline.net), not a dated last passenger car. headway_min NOT SOURCED (estimate).",
+       "https://jjakucyk.com/transit/cgp.html",
+       "https://abandonedonline.net/location/cincinnati-georgetown-portsmouth-railroad/"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -84.421419,
+      39.076802
+     ],
+     [
+      -84.42258,
+      39.075752
+     ],
+     [
+      -84.423375,
+      39.074465
+     ],
+     [
+      -84.42374,
+      39.071843
+     ],
+     [
+      -84.423676,
+      39.06803
+     ],
+     [
+      -84.423429,
+      39.064217
+     ],
+     [
+      -84.422876,
+      39.061357
+     ],
+     [
+      -84.421958,
+      39.059689
+     ],
+     [
+      -84.42104,
+      39.057545
+     ]
+    ]
+   }
+  }
+ ]
+}
