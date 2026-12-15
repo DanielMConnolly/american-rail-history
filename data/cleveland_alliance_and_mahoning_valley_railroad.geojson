@@ -1,0 +1,694 @@
+{
+ "type": "FeatureCollection",
+ "metadata": {
+  "note": "Cleveland, Alliance & Mahoning Valley Railway (chartered c.1906, cars from c.1913), an electric interurban in Portage, Stark and Trumbull counties, Ohio. It never reached Cleveland or the Mahoning County seat; Clevelanders changed to Northern Ohio Traction & Light at Ravenna. Two features, one per drawable span in the research report: [1] Ravenna - Alliance 1913-1923 [OPEN] and [2] Ravenna - Warren 1915-1919 [OPEN]. Both CA&MV-operated for their whole drawn span, so no ownership split is needed.",
+  "research_report": "research/branches/cleveland_alliance_and_mahoning_valley_railroad.txt",
+  "sources": [
+   "https://www.american-rails.com/ohintehst.html",
+   "https://case.edu/ech/articles/i/interurbans",
+   "https://railwaystationlists.co.uk/pdfs/pdfusaiu/ohiointerurbanrlys.pdf",
+   "https://www.branchline.uk/jfpdf/ohiointerurbanrlys.pdf",
+   "https://transphoto.org/city/1468/",
+   "https://www.chicagorailfan.com/aatogzin.html",
+   "https://chroniclingamerica.loc.gov/lccn/sn84028473/ (Mahoning Dispatch, Canfield O., 3 Oct 1913)",
+   "Chronicling America: Democratic Banner 11 & 14 Apr 1916; South Bend News-Times 22 May 1917; Greenville Journal 23 May 1918; Wheeling Intelligencer 14 Jun 1918; Fulton County Tribune 16 May 1919; Evening Star (Washington) 6 Feb 1924 p.23"
+  ],
+  "geometry_sources": [
+   "OpenHistoricalMap way 201271338 (CA&MV, Newton Falls - Warren)",
+   "OSM ways 168058166, 168058174, 1574336598, 1574336599 (abandoned ex-B&O bed)",
+   "OHM ways 201104543, 200576225, 201896653 (old B&O line, Ravenna - Campbellsport)",
+   "OSM/OHM PRR Cleveland Line and CSX New Castle Subdivision as stand-ins (see geometry_quality)"
+  ],
+  "rule_4": "New company to the dataset; colour #CC55FF chosen programmatically as unused by any feature in data/ (nearest existing colour about 15 CIELAB dE away). Both features share it.",
+  "ownership_split": "c.1924 (date unconfirmed) CA&MV -> Northern Ohio Traction & Light per transphoto.org and chicagorailfan. Not drawn: if the post-CA&MV era is ever sourced, it must be a separate NOT&L feature in NOT&L's colour (Rule 4).",
+  "existing_layer_check": "None: no CA&MV, NOT&L or Stark Electric feature existed in data/; no existing layer was modified.",
+  "omitted": [
+   "Block [1b] Ravenna - Alliance after the CA&MV (probable NOT&L era, 1925 [ANCHOR] corridor only): NOT drawn - the operator after 1924 is unproven, and a feature needs a company and colour (report recommendation). Recorded in not_yet_sourced.",
+   "Block [3] projected Ravenna - Cleveland line: never built.",
+   "Street running in Ravenna, Alliance and Warren: terminals not located; see geometry_quality."
+  ],
+  "freight_only_note": "None identified; a 1922 freight-tariff memorandum shows interchange only, not a freight-only line. Nothing trimmed.",
+  "horsecar_note": "None: electric from opening (c.1912-15). Nothing trimmed.",
+  "source_conflicts": [
+   "Opening: Mahoning Dispatch Oct 1913 ('a little over a year ago' => autumn 1912) vs american-rails.com 'early January, 1913'. Drawn 1913.",
+   "End: american-rails.com 1920 vs Evening Star Feb 1924 (company still operating, asking to abandon) and Fowler 'b' (1925 guide stops) vs chicagorailfan 1931 (unsourced). CA&MV feature drawn to 1923 [OPEN]; 1920 rejected.",
+   "Location of the ex-B&O bed: american-rails.com '13 mile section of the B&O's original main line between Ravenna and Alliance' vs Fowler 'Newton Falls-Ravenna Jn on former Baltimore & Ohio track bed'. OSM's abandoned B&O ways support Fowler; drawn accordingly."
+  ],
+  "not_yet_sourced": [
+   "[1b] Ravenna - Alliance after c.1924: who operated it (NOT&L per transphoto/chicagorailfan, unconfirmed), when the takeover happened, and when service ended (1925 confirmed for the corridor by Fowler 'b'; 1931 per chicagorailfan only). Not drawn until the operator is sourced; if drawn, NOT&L feature, 1925-1925 [ANCHOR], never to 1931 without evidence.",
+   "[OPEN] end of Ravenna - Alliance: 1923 is the last confirmed CA&MV year, not a known end (Evening Star 6 Feb 1924). 1924 likely but not shown.",
+   "[OPEN] end of Ravenna - Warren: 1919 is the last confirmed year (1919 company timetable via Fowler); probably ran to c.1923-24, not shown.",
+   "Warren-leg opening date (between Oct 1913 and 1915); Warren-leg headway (estimated hourly); avg_speed_kmh for both (estimated).",
+   "Whether Warren - Leavittsburg was CA&MV track or Pennsylvania-Ohio Electric trackage, and whether Newton Falls - Warren ran beside or on the B&O Newton Falls branch.",
+   "The CA&MV's own alignment Ravenna - Alliance (drawn on the PRR) and Campbellsport - Wayland (drawn on the CSX/B&O main)."
+  ]
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Cleveland, Alliance and Mahoning Valley Railway",
+    "line": "Cleveland, Alliance and Mahoning Valley: Ravenna – Alliance",
+    "id": "cleveland-alliance-and-mahoning-valley-ravenna-alliance",
+    "color": "#CC55FF",
+    "mode": "interurban",
+    "avg_speed_kmh": 30,
+    "speed_source": "ESTIMATE, not sourced: no running time for the CA&MV was found. 30 km/h (about 19 mph) is a typical figure for a small single-track Ohio interurban with street running at each end, the same order as the 1896 Akron - Cleveland schedule (30 km/h) used in akron_bedford_and_cleveland_railroad.geojson. Treat as a placeholder.",
+    "geometry_source": "Assembled 2026-12-15 with opstrace.py (Graph + trace between waypoints, douglas_peucker 8 m, trim_reversals) over OSM rail (maps.mail.ru Overpass; degree tiles x=-81 fetched in quarters per research note osm-overpass-cleveland-tile-quarters, and the strip lon -81.4 to -81.0 fetched directly), OSM abandoned/historic ways and rail-trails (fetch_gap), and OpenHistoricalMap railway ways. Probed old_railway_operator for 'Cleveland, Alliance', 'CA&MV', 'Northern Ohio Traction' and NOT&L: no OSM way carries any of them. The only way anywhere named for this company is OpenHistoricalMap way 201271338 'Cleveland, Alliance & Mahoning Valley Electric Railway' (railway=tram, start_date=1913, electrified=contact_line), Newton Falls - Warren. Nominatim geocodes checked by type; Rootstown returned Rootstown Township (administrative) and was hand-pinned to the Rootstown CDP (41.0997, -81.2422).",
+    "geometry_quality": "Traced 18.0 mi against 18.5 mi documented (Ravenna mp 27.0 - Alliance mp 45.5, Fowler table 215): 97%. NO trace of the CA&MV's own grade survives in OSM or OpenHistoricalMap south of Ravenna, so this feature is drawn ON ANOTHER COMPANY'S RAILWAY: 17.2 mi on the Pennsylvania Railroad's Cleveland & Pittsburgh main line (today NS Cleveland Line; routed over OHM's untagged 1900-1980 copy of it, which lies 13-31 m from the OSM track), 0.2 mi across the B&O crossing in Ravenna, and the last 0.5 mi into Alliance on the ex-NYC (Lake Erie, Alliance & Wheeling) grade now the Iron Horse Trail. The interurban is believed to have run beside the PRR - its guide mileposts match the PRR's within 0.5 mi (Atwater at 10.3 mi from Ravenna vs 10.4 mi on this trace) - but its own alignment, side of the steam road and street running in Ravenna and Alliance are NOT traced; read the line as the corridor, not the grade. Off-line waypoints: Rootstown CDP 2.1 km west of the drawn line (the CA&MV Rootstown stop is unlocated), Limaville 0.4 km, Atwater 0.0 km. The line starts 0.6 km south of Ravenna's centre and ends 0.8 km from Alliance's centre (the CA&MV's terminals in both towns are not located). No straight-line leg. Report [AR]'s claim that the line used '13 mile[s] of the B&O's original main line between Ravenna and Alliance' conflicts with Fowler, who puts the ex-B&O bed on the Newton Falls - Ravenna Jn leg; no ex-B&O grade between Ravenna and Alliance was found in OSM or OHM, so it is not drawn.",
+    "segments": [
+     {
+      "start": 1913,
+      "end": 1923,
+      "headway_min": 60,
+      "note": "Cleveland, Alliance & Mahoning Valley electric interurban, Ravenna - Rootstown - Atwater - Limaville - Vine Street - Alliance (stops per Fowler table 215: Rootstown, Edinburg, Industry, Atwater, Limaville, Diehls, Bolton, Vine Street). Electric from opening; no animal traction (Rule 5) and no freight-only afterlife (Rule 1) found. Opened late 1912 or January 1913 - the Mahoning Dispatch (Oct 1913) says 'a little over [a] year ago', american-rails.com says early January 1913; drawn from 1913, the later end of that bracket. Hourly cars Alliance - Ravenna in 1913 (Mahoning Dispatch): headway_min 60 is that single 1913 datum carried through the span, an ESTIMATE for 1914-1923. Service was suspended for days by carmen's strikes in April 1916 and May 1917; head-on collision near Limaville May 1918. Connected with the Stark Electric at Alliance and with Northern Ohio Traction & Light at Ravenna (through passengers for Cleveland changed there). END IS [OPEN]: 1923 is the last CONFIRMED year of CA&MV operation - the company was still running the line when it asked to abandon it shortly before Feb 1924 (Evening Star, 6 Feb 1924). It is NOT a known end: the corridor demonstrably carried passengers later (stops Edinburg and Limaville in the 1925 Central States Guide, Fowler 'b'), possibly under Northern Ohio Traction & Light, and a hobbyist list gives 1931 for final discontinuance. american-rails.com's 'abandonment ... in just 1920' is contradicted by both and is not used. Do not extend without evidence of who ran the cars.",
+      "sources": [
+       "Segment-level: opening and hourly Alliance - Ravenna cars from the Mahoning Dispatch, 3 Oct 1913 (Atwater item, Chronicling America sn84028473); 'early January, 1913' from american-rails.com and 'After Jan. 1913 ... newly opened' from the Encyclopedia of Cleveland History; operation 1916-1919 from dated newspaper items (Alliance strikes Apr 1916 and May 1917; Limaville collision May 1918; fare application Jun 1918; wage award May 1919); end year 1923 from the Evening Star (Washington) 6 Feb 1924 p.23 abandonment-request item; Fowler table 215 stops lettered a (1915 guide). All as digested in research/branches/cleveland_alliance_and_mahoning_valley_railroad.txt; the newspaper items were read from loc.gov OCR by the researcher, not re-read here.",
+       "https://www.american-rails.com/ohintehst.html",
+       "https://case.edu/ech/articles/i/interurbans",
+       "https://railwaystationlists.co.uk/pdfs/pdfusaiu/ohiointerurbanrlys.pdf",
+       "https://www.branchline.uk/jfpdf/ohiointerurbanrlys.pdf",
+       "https://chroniclingamerica.loc.gov/"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -81.247275,
+      41.153506
+     ],
+     [
+      -81.24705,
+      41.151874
+     ],
+     [
+      -81.246685,
+      41.151156
+     ],
+     [
+      -81.244432,
+      41.148457
+     ],
+     [
+      -81.243381,
+      41.146494
+     ],
+     [
+      -81.240302,
+      41.134382
+     ],
+     [
+      -81.239197,
+      41.132402
+     ],
+     [
+      -81.239347,
+      41.130665
+     ],
+     [
+      -81.238853,
+      41.129695
+     ],
+     [
+      -81.238113,
+      41.128685
+     ],
+     [
+      -81.223431,
+      41.112035
+     ],
+     [
+      -81.218703,
+      41.106381
+     ],
+     [
+      -81.217726,
+      41.105507
+     ],
+     [
+      -81.213974,
+      41.102776
+     ],
+     [
+      -81.213252,
+      41.102115
+     ],
+     [
+      -81.205015,
+      41.090965
+     ],
+     [
+      -81.202934,
+      41.088507
+     ],
+     [
+      -81.188273,
+      41.069287
+     ],
+     [
+      -81.187476,
+      41.068024
+     ],
+     [
+      -81.16601,
+      41.027896
+     ],
+     [
+      -81.165148,
+      41.02505
+     ],
+     [
+      -81.164514,
+      41.023651
+     ],
+     [
+      -81.160426,
+      41.018331
+     ],
+     [
+      -81.158806,
+      41.015676
+     ],
+     [
+      -81.148935,
+      40.997612
+     ],
+     [
+      -81.146805,
+      40.993427
+     ],
+     [
+      -81.145699,
+      40.990886
+     ],
+     [
+      -81.144496,
+      40.987155
+     ],
+     [
+      -81.144171,
+      40.98551
+     ],
+     [
+      -81.143878,
+      40.981483
+     ],
+     [
+      -81.143683,
+      40.980305
+     ],
+     [
+      -81.143227,
+      40.979065
+     ],
+     [
+      -81.135275,
+      40.96702
+     ],
+     [
+      -81.126022,
+      40.953511
+     ],
+     [
+      -81.106768,
+      40.930381
+     ],
+     [
+      -81.106561,
+      40.930436
+     ],
+     [
+      -81.105656,
+      40.929503
+     ],
+     [
+      -81.104139,
+      40.928365
+     ],
+     [
+      -81.104362,
+      40.928298
+     ],
+     [
+      -81.104305,
+      40.925904
+     ],
+     [
+      -81.102417,
+      40.924582
+     ],
+     [
+      -81.102547,
+      40.924178
+     ],
+     [
+      -81.102559,
+      40.92178
+     ],
+     [
+      -81.102722,
+      40.92178
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Cleveland, Alliance and Mahoning Valley Railway",
+    "line": "Cleveland, Alliance and Mahoning Valley: Ravenna – Warren",
+    "id": "cleveland-alliance-and-mahoning-valley-ravenna-warren",
+    "color": "#CC55FF",
+    "mode": "interurban",
+    "avg_speed_kmh": 30,
+    "speed_source": "ESTIMATE, not sourced: no running time for the CA&MV was found. 30 km/h (about 19 mph) is a typical figure for a small single-track Ohio interurban with street running at each end, the same order as the 1896 Akron - Cleveland schedule (30 km/h) used in akron_bedford_and_cleveland_railroad.geojson. Treat as a placeholder.",
+    "geometry_source": "Assembled 2026-12-15 with opstrace.py (Graph + trace between waypoints, douglas_peucker 8 m, trim_reversals) over OSM rail (maps.mail.ru Overpass; degree tiles x=-81 fetched in quarters per research note osm-overpass-cleveland-tile-quarters, and the strip lon -81.4 to -81.0 fetched directly), OSM abandoned/historic ways and rail-trails (fetch_gap), and OpenHistoricalMap railway ways. Probed old_railway_operator for 'Cleveland, Alliance', 'CA&MV', 'Northern Ohio Traction' and NOT&L: no OSM way carries any of them. The only way anywhere named for this company is OpenHistoricalMap way 201271338 'Cleveland, Alliance & Mahoning Valley Electric Railway' (railway=tram, start_date=1913, electrified=contact_line), Newton Falls - Warren. Nominatim geocodes checked by type; Rootstown returned Rootstown Township (administrative) and was hand-pinned to the Rootstown CDP (41.0997, -81.2422).",
+    "geometry_quality": "Traced 25.5 mi against 27.0 mi documented (Warren mp 0.0 - Ravenna mp 27.0, Fowler table 215): 94%. Legs, west to east: (1) ANOTHER COMPANY'S TRACK, 0.6 mi: the PRR Cleveland Line (and its B&O crossing) in Ravenna, shared start with the Ravenna - Alliance feature; the CA&MV's Ravenna terminal and street running are not located. (2) FORMER B&O LINE, 3.2 mi, Ravenna - Ravenna Jn - Campbellsport: OHM untagged rail ways 201104543/200576225/201896653 (1900-1980) coinciding with OSM abandoned ways 1574336598/1574336599 tagged old_railway_operator=B&O; this is the B&O's old line south of today's CSX, which Fowler says the CA&MV reused ('Newton Falls-Ravenna Jn on former Baltimore & Ohio track bed'). Campbellsport 0.5 km off. (3) STRAIGHT LINE, approximated, 0.85 mi: east end of the OHM old-B&O line (-81.186, 41.142) - B&O main west of Charlestown. (4) ANOTHER COMPANY'S TRACK, 5.2 mi: the B&O main line (today CSX New Castle Subdivision) past Charlestown to near Wayland, used as a stand-in because the old bed between Campbellsport and Wayland is lost; this is the B&O's LATER (relocated) alignment, not the interurban's grade; Charlestown village is 1.15 km off it. (5) STRAIGHT LINE, approximated, 0.67 mi: B&O main - west end of the surviving old bed at Wayland. (6) FORMER B&O BED, 5.0 mi, Wayland - Paris - McClintocksburg - Newton Falls west: OSM abandoned ways 168058166 (old_railway_operator=B&O) and 168058174; passes Wayland (0.0 km), Paris (0.9 km) and McClintocksburg (0.3 km) - the CA&MV's own stops - which is the evidence it is the bed the CA&MV used. (7) ROAD CONNECTOR, 0.2 mi: OHM way 200901817 (Ravenna Street, Newton Falls) joins the bed to the OHM CA&MV way. (8) Through Newton Falls, 1.8 mi on OHM way 201271338 (CA&MV) and OHM Pittsburgh & Western / OSM abandoned B&O ways that coincide with it. (9) Newton Falls - Warren, 7.9 mi, on OHM way 201271338 'Cleveland, Alliance & Mahoning Valley Electric Railway' - BUT that OHM way is drawn 10-20 m from, i.e. ON, the B&O's Newton Falls - Warren branch (ex-Pittsburgh & Western; today the disused CSX Newton Falls Subdivision). Whether the CA&MV had its own grade beside the branch, ran over B&O track, or OHM simply copied the steam alignment is NOT established; treat this leg as drawn on the B&O alignment. It does NOT pass through Leavittsburg (1.2 km off) and does not use the Pennsylvania-Ohio Electric's Leavittsburg line, so the report's open question (CA&MV track or POE trackage Warren - Leavittsburg) is untouched by this drawing. The line stops where the OHM way stops, on the west side of Warren 1.3 km from the city centre; the CA&MV's Warren terminal is not located. Total approximated straight-line legs: 1.5 mi (legs 3 and 5). Total on other companies' operating alignments (PRR, B&O/CSX: legs 1, 4 and 9): about 13.7 mi.",
+    "segments": [
+     {
+      "start": 1915,
+      "end": 1919,
+      "headway_min": 60,
+      "note": "Cleveland, Alliance & Mahoning Valley extension Ravenna - Ravenna Jn - Campbellsport - Charlestown - Wayland - Paris - McClintocksburg - Newton Falls - Leavittsburg - Liberty Steel - Warren (Fowler table 215, 27.0 mi), the leg behind the 'Mahoning Valley' name; it reached Warren but never Youngstown. Newton Falls - Ravenna Jn was built on a former Baltimore & Ohio track bed (Fowler). Opened between Oct 1913 (Mahoning Dispatch: Warren service 'will soon' be added) and 1915 (Encyclopedia of Cleveland History, 'by 1915'); drawn from 1915, the later end. headway_min 60 is an ESTIMATE, NOT SOURCED for this leg: it assumes the 'similar service to Warren' the 1913 Dispatch promised matched the hourly Alliance cars; no Warren-leg frequency was found. END IS [OPEN]: 1919 is the last CONFIRMED year (the Liberty Steel stop appears in a 1919 company timetable per Fowler). It is NOT a known end - the leg very probably ran on to c.1923-24 with the rest of the road, and a hobbyist list gives 1931, but nothing dated names this leg after 1919. Do not extend without evidence.",
+      "sources": [
+       "Segment-level: start 1915 from the Encyclopedia of Cleveland History ('by 1915 also reached Newton Falls and Warren') and chicagorailfan ('constructed 1915'), with the Mahoning Dispatch, 3 Oct 1913 showing Warren service not yet running; end 1919 from Fowler table 215's 'Liberty Steel (1919t)' stop, a 1919 company public timetable. Headway is NOT sourced (see note). As digested in research/branches/cleveland_alliance_and_mahoning_valley_railroad.txt.",
+       "https://case.edu/ech/articles/i/interurbans",
+       "https://www.chicagorailfan.com/aatogzin.html",
+       "https://railwaystationlists.co.uk/pdfs/pdfusaiu/ohiointerurbanrlys.pdf",
+       "https://www.branchline.uk/jfpdf/ohiointerurbanrlys.pdf",
+       "https://chroniclingamerica.loc.gov/"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -81.247275,
+      41.153506
+     ],
+     [
+      -81.24705,
+      41.151874
+     ],
+     [
+      -81.246685,
+      41.151156
+     ],
+     [
+      -81.244432,
+      41.148457
+     ],
+     [
+      -81.243778,
+      41.147358
+     ],
+     [
+      -81.243302,
+      41.146176
+     ],
+     [
+      -81.242994,
+      41.145831
+     ],
+     [
+      -81.242662,
+      41.145694
+     ],
+     [
+      -81.241369,
+      41.145596
+     ],
+     [
+      -81.218147,
+      41.145452
+     ],
+     [
+      -81.216999,
+      41.145298
+     ],
+     [
+      -81.21599,
+      41.145015
+     ],
+     [
+      -81.214413,
+      41.144288
+     ],
+     [
+      -81.211774,
+      41.142608
+     ],
+     [
+      -81.210872,
+      41.142317
+     ],
+     [
+      -81.208051,
+      41.142155
+     ],
+     [
+      -81.206677,
+      41.141824
+     ],
+     [
+      -81.205723,
+      41.141032
+     ],
+     [
+      -81.204693,
+      41.139368
+     ],
+     [
+      -81.204188,
+      41.139053
+     ],
+     [
+      -81.203448,
+      41.138867
+     ],
+     [
+      -81.202676,
+      41.138843
+     ],
+     [
+      -81.193352,
+      41.141331
+     ],
+     [
+      -81.185853,
+      41.142139
+     ],
+     [
+      -81.173765,
+      41.150486
+     ],
+     [
+      -81.148842,
+      41.152552
+     ],
+     [
+      -81.114651,
+      41.156517
+     ],
+     [
+      -81.109698,
+      41.157278
+     ],
+     [
+      -81.105712,
+      41.158249
+     ],
+     [
+      -81.101689,
+      41.159584
+     ],
+     [
+      -81.077527,
+      41.169228
+     ],
+     [
+      -81.074713,
+      41.159748
+     ],
+     [
+      -81.072664,
+      41.160299
+     ],
+     [
+      -81.07068,
+      41.160679
+     ],
+     [
+      -81.068875,
+      41.160862
+     ],
+     [
+      -81.065345,
+      41.160924
+     ],
+     [
+      -81.06302,
+      41.160605
+     ],
+     [
+      -81.057766,
+      41.159197
+     ],
+     [
+      -81.054872,
+      41.158573
+     ],
+     [
+      -81.048789,
+      41.157667
+     ],
+     [
+      -81.046756,
+      41.156344
+     ],
+     [
+      -81.045845,
+      41.156038
+     ],
+     [
+      -81.045032,
+      41.155977
+     ],
+     [
+      -81.044089,
+      41.156087
+     ],
+     [
+      -81.043145,
+      41.156369
+     ],
+     [
+      -81.042365,
+      41.156773
+     ],
+     [
+      -81.029175,
+      41.166323
+     ],
+     [
+      -81.02519,
+      41.168919
+     ],
+     [
+      -81.020539,
+      41.171184
+     ],
+     [
+      -81.019319,
+      41.171575
+     ],
+     [
+      -81.017058,
+      41.171967
+     ],
+     [
+      -81.015985,
+      41.172286
+     ],
+     [
+      -81.01522,
+      41.172677
+     ],
+     [
+      -81.014684,
+      41.173314
+     ],
+     [
+      -81.010581,
+      41.180142
+     ],
+     [
+      -81.01019,
+      41.180632
+     ],
+     [
+      -81.009589,
+      41.181072
+     ],
+     [
+      -81.008206,
+      41.181636
+     ],
+     [
+      -81.008157,
+      41.181452
+     ],
+     [
+      -81.002823,
+      41.1798
+     ],
+     [
+      -81.001717,
+      41.180032
+     ],
+     [
+      -80.996732,
+      41.181894
+     ],
+     [
+      -80.995646,
+      41.180959
+     ],
+     [
+      -80.993474,
+      41.181906
+     ],
+     [
+      -80.993925,
+      41.182475
+     ],
+     [
+      -80.992347,
+      41.182824
+     ],
+     [
+      -80.991559,
+      41.183139
+     ],
+     [
+      -80.988859,
+      41.185043
+     ],
+     [
+      -80.987802,
+      41.185629
+     ],
+     [
+      -80.980292,
+      41.187635
+     ],
+     [
+      -80.979788,
+      41.187877
+     ],
+     [
+      -80.976838,
+      41.190852
+     ],
+     [
+      -80.976374,
+      41.191538
+     ],
+     [
+      -80.974829,
+      41.192235
+     ],
+     [
+      -80.971755,
+      41.194071
+     ],
+     [
+      -80.970755,
+      41.194261
+     ],
+     [
+      -80.965712,
+      41.194756
+     ],
+     [
+      -80.965003,
+      41.195324
+     ],
+     [
+      -80.960549,
+      41.197828
+     ],
+     [
+      -80.957886,
+      41.199516
+     ],
+     [
+      -80.954937,
+      41.200967
+     ],
+     [
+      -80.945434,
+      41.203402
+     ],
+     [
+      -80.943112,
+      41.204206
+     ],
+     [
+      -80.940997,
+      41.205483
+     ],
+     [
+      -80.926377,
+      41.218497
+     ],
+     [
+      -80.925771,
+      41.218909
+     ],
+     [
+      -80.923452,
+      41.220063
+     ],
+     [
+      -80.910701,
+      41.225771
+     ],
+     [
+      -80.894374,
+      41.23616
+     ],
+     [
+      -80.8932,
+      41.2367
+     ],
+     [
+      -80.891049,
+      41.237431
+     ],
+     [
+      -80.889703,
+      41.237754
+     ],
+     [
+      -80.885729,
+      41.237935
+     ],
+     [
+      -80.853518,
+      41.235165
+     ],
+     [
+      -80.83563,
+      41.233453
+     ],
+     [
+      -80.835196,
+      41.233481
+     ],
+     [
+      -80.834767,
+      41.233664
+     ],
+     [
+      -80.834561,
+      41.234026
+     ],
+     [
+      -80.834496,
+      41.234103
+     ],
+     [
+      -80.834259,
+      41.234163
+     ]
+    ]
+   }
+  }
+ ]
+}
