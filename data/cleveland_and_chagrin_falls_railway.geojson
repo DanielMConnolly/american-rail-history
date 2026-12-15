@@ -1,0 +1,1278 @@
+{
+ "type": "FeatureCollection",
+ "metadata": {
+  "note": "Cleveland and Chagrin Falls 'southern line' (Kinsman Road, the yellow cars) and its Chagrin Falls & Eastern extension to Middlefield, Hiram and Garrettsville, Ohio. Electric interurban throughout; no horse or steam operation (Rule 5: nothing to trim). One feature per drawable span x operator era, split at 1 Mar 1902 (C&CF Electric RR -> Eastern Ohio Traction), 1 Mar 1910 (EOT -> Cleveland, Youngstown & Eastern) and 1915 (CY&E renamed Cleveland & Chagrin Falls Railway); the change year goes to the new operator. Where several report blocks share a span in an era they share one feature (e.g. EOT Chagrin Falls - Hiram = blocks [3]+[4]+[6], 1902-1909). The Chagrin Falls & Eastern never ran its own cars, so it has no feature of its own. The separate Cleveland & Eastern (Mayfield Road / Chardon / Burton) line is a different layer and shares no track.",
+  "research_report": "research/branches/cleveland_and_chagrin_falls_railway.txt",
+  "colour_decisions": "Rule 4, three colours. #D9CC57 = Cleveland and Chagrin Falls Electric Railroad (1897-1901). #5771D9 = Eastern Ohio Traction (1902-1909) - EOT also ran the Cleveland & Eastern's Mayfield Road / Chardon / Burton line 1902-1910, so the future cleveland_and_eastern_railway layer MUST reuse #5771D9 for its EOT-era feature (pull it programmatically from this file). #B836D9 = Cleveland, Youngstown and Eastern AND Cleveland and Chagrin Falls Railway: the same corporation renamed in 1915, kept as separate features so the label names the operator of the day (Rule 6) but one colour (Rule 4 normalisation, a judgment call). Each hex was checked against every colour in data/ on 2026-12-15 and is used by no other company.",
+  "drawable_spans": "[1] main line 1897-1925; [2] Cleveland street running 1901-1904 [OPEN] both ends; [3] Chagrin Falls - South Newbury 1899-1914; [4] South Newbury - Steele's 1900-1914; [5] Steele's - Middlefield 1900-1901 [OPEN] end; [6] Steele's - Hiram 1902-1914; [7] Hiram - Garrettsville 1903-1914. All drawn exactly as the report's drawable: fields.",
+  "not_yet_sourced": [
+   "Headways and running times: no public timetable recovered; every headway_min and avg_speed_kmh in this file is an estimate.",
+   "[OPEN] Cleveland street running ([2]): through-running to Public Square confirmed only in 1901 and 1904; whether it began in 1897 and whether the C&CF Railway still ran to the Square in 1915-1925 are unknown.",
+   "[OPEN] Steele's - Middlefield ([5]): last confirmed regular-service year 1901; no source dates the end of regular cars (by 1902-1904). Fair specials 1902-1908 undated and not drawn.",
+   "Eastern extension opening years conflict: Hiram 1901 (Geauga history, Portage Heritage) vs 1902 (Hilton & Due); Garrettsville 1901 vs 1903 (Hilton & Due). The later, confirmed years are drawn. A 'first car' newspaper report would settle it.",
+   "Main line mileage: 14 mi (Poor's 1901) vs 12.00 mi (ERJ 1918); the drawn 12.3 mi from the 1904 city limits fits the later figure. The 1897 city-limits point on Kinsman was not located.",
+   "Route east of South Russell (Harveys, Buttons, South Newbury, Snow Lake, Steele's, Troy) and of the Middlefield branch is not established; drawn as labelled straight lines and road stand-ins. Steele's Junction's position is a hand-placed guess. The c.1902-05 USGS 15-minute Chagrin Falls and Garrettsville quadrangles show the line and should be used to re-trace it.",
+   "Operator-change dates: 1901 vs 1902 for the C&CF -> EOT split (common stockholders from 25 May 1901), and 1907 vs 1910 for the Garrettsville division (June 1907 foreclosure sale). Drawn at 1902 and 1910 per the report.",
+   "Not reached by the research: Barriball, 'Cleveland and Chagrin Falls Electric Railway Company 1897-1925' (Chagrin Falls Historical Society, 2009); PUCO 1924-25 abandonment orders; Electrical Engineer Sept 1898 (Fairchild)."
+  ],
+  "sources": [
+   "https://archive.org/details/streetrailwayrev07amer (Street Railway Review vol 7, 1897: line opened 1 May 1897; 14.2 miles)",
+   "https://archive.org/details/streetrailwayrev09amer (Street Railway Review vol 9, 1899: extension opened to South Newbury, Oct 1899 issue)",
+   "https://archive.org/details/poorsmanualofrai34newyuoft (Poor's Manual 1901: C&CF 'road opened May 1, 1897', 14 mi; CF&E Chagrin Falls - Middlefield 19.5 mi; Steel's Junction - Garrettsville under construction Apr 1901)",
+   "https://archive.org/details/electricinterurb00hilt (Hilton & Due, The Electric Interurban Railways in America, 1960: EOT entry - Hiram 1902, Garrettsville 1903, Middlefield branch abandoned 1908, extension abandoned 27 Dec 1914, rename 1915, abandonment 31 Mar/1 Apr 1925)",
+   "https://archive.org/details/officialprogramm00clev (Official Programme, 35th GAR Encampment, Cleveland, Sept 1901: 'Chagrin Falls Line, yellow cars ... Leaves city over Ontario, Woodland and Kinsman', destination Chagrin Falls and Middlefield)",
+   "https://archive.org/details/streetdirectorye00whit (Street Directory and Electric Railway Guide of Cleveland, 1904, pp. 199-206: stop list Public Square - Ontario - Woodland - Kinsman - City Limits, and EOT fare table to Garrettsville)",
+   "https://archive.org/details/directoryofcommu00clev (Directory of Community Activities, Cleveland, 1921: 'Stop 30, Cleveland & Chagrin Falls Line')",
+   "https://archive.org/details/clevelandguidebo00clev (Cleveland Guide Book, 1922: 'Cleveland and Chagrin Falls Railway to Chagrin Falls')",
+   "https://archive.org/details/neweletricrailwa03unse (The New Electric Railway Journal: C&E and C&CF 'ran [their] last on March 31, 1925')",
+   "https://archive.org/details/streetrailwayjo191902newy (Street Railway Journal vol 19, 1902: Eastern Ohio Traction consolidation effective 1 March 1902)",
+   "https://archive.org/details/sim_commercial-and-financial-chronicle_1910-02-26_90_2331 (Commercial & Financial Chronicle 26 Feb 1910: EOT Cleveland & Chagrin division sold 5 Feb 1910 to the Cleveland & Chagrin Falls Ry, incorporated 18 Feb 1910)",
+   "https://archive.org/details/sim_commercial-and-financial-chronicle_1911-09-30_93_2414 (CFC 30 Sep 1911: CY&E 'operates 37 miles of line between Cleveland, Chagrin Falls and Garrettsville')",
+   "https://archive.org/details/transit-journal-1932_1915-01-02_45_1 (Electric Railway Journal 2 Jan 1915: court order to discontinue the Cuyahoga County line - Garrettsville line after 28 Dec 1914; Chagrin Falls - Cleveland unaffected)",
+   "https://archive.org/details/pioneergeneralhi0000vari (Pioneer and General History of Geauga County, 1953, snippet: Chagrin Falls - Middlefield completed summer 1900)",
+   "https://archive.org/details/sim_united-states-official-register-of-the-united-states_1901-07-01_2 (Official Register of the US 1901, snippet: mail contract on the Chagrin Falls and Eastern Electric R.R. from 21 May 1900)",
+   "https://archive.org/details/portageheritageh00holm (Portage Heritage, 1957, pp. 165-166: reached Hiram 1901, Garrettsville 1901 - the earlier, unconfirmed dates)",
+   "https://archive.org/details/ohiotrolleys0000unse (Ohio Trolleys, 1960, snippet: out of Chagrin Falls on Washington Street, north side of the road)",
+   "https://www.hmdb.org/m.asp?m=137137 (Ohio Historical Marker 17-28, South Russell Village Park: interurban crossed the Muggleton farm on Washington St)",
+   "https://archive.org/details/sim_electrical-world_1901-06-15_37_24 (Electrical World 15 Jun 1901: C&CF and CF&E stock passed to Cleveland & Eastern stockholders 25 May 1901, to be conducted as one system)",
+   "https://archive.org/details/economicstudies01ameruoft (Economic Studies vol 1, Dec 1896: franchise to connect with the Cleveland City Railway's Kinsman Street line)"
+  ]
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Cleveland and Chagrin Falls Electric Railroad",
+    "line": "Cleveland and Chagrin Falls Electric: Cleveland – Chagrin Falls",
+    "id": "ccfe-cleveland-chagrin-falls",
+    "color": "#D9CC57",
+    "mode": "interurban",
+    "avg_speed_kmh": 30,
+    "speed_source": "ESTIMATE, not measured: no timetable or running time was found. The 1897 cars were built 'to run at a speed of from 35 to 40 miles an hour' (Street Railway Review 1897) - a top speed; 30 km/h (about 19 mph) is an assumed average with stops.",
+    "geometry_source": "Staged street-name routing (research/notes/street-running-trace-pipeline.md) over OSM highway ways fetched 2026-12-15 from the maps.mail.ru Overpass mirror, with hand-pinned straight legs where no road is sourced. No OSM or OpenHistoricalMap railway way exists for this line (report check 2026-12-15; opstrace fetch_gap retried for this trace but the mirror timed out, so the trace relies on the report's negative check).",
+    "geometry_quality": "Traced length 12.3 mi, Cleveland city limits (Kinsman Rd at Luke Easter Park, the 1904 'City Limits') - Chagrin Falls (Main St and E Washington St), against 14 mi documented (Poor's 1901; 14.2 mi Street Railway Review 1897) and 12.00 mi in ERJ 1918. The 2-mile shortfall against 1897-1901 is unresolved: the 1897 city limit on Kinsman was probably further west than the 1904 one used here, or the line left the road in places (the Horseshoe Glens; the report notes the power house was reported on Miles Rd). ROAD STAND-IN, no straight-line leg: Kinsman Rd -> Chagrin Blvd (US 422 / OH 87 / CR 35) -> W Orange St -> N Main St, all as named in the report ('Kinsman Road', Hilton & Due; 1904 guide). Deliberately NOT drawn on the RTA Blue/Green lines (Van Sweringen, 1913/1920/1930, a different company and right of way). Whether the track kept to Kinsman/Chagrin Blvd all the way into Chagrin Falls is not established (report UNRESOLVED); a c.1902-05 USGS 15' Chagrin Falls sheet would settle it and was not consulted. Drawn on the MODERN road grid: the centre line of today's road, not the 1897-1925 track, which ran beside it.",
+    "segments": [
+     {
+      "start": 1897,
+      "end": 1901,
+      "headway_min": 60,
+      "note": "Cleveland city limits - Warrensville - Chagrin Falls on Kinsman Road, opened 1 May 1897 (Street Railway Review 1897; Poor's 1901 'road opened May 1, 1897'; Hilton & Due) - electric from the first day, the 'yellow cars' (1901 GAR guide). The Encyclopedia of Cleveland History's 1896 is construction, not service. From 1899 the company also ran the Chagrin Falls & Eastern extension under a traffic contract (Poor's 1901). The 25 May 1901 transfer of its stock to the Cleveland & Eastern's stockholders (Electrical World 15 Jun 1901) is not treated as an operator change: the Sept 1901 guide still names this company. Era boundary: the Eastern Ohio Traction consolidation took effect 1 Mar 1902 (Street Railway Journal 1902), so 1902 belongs to EOT. Freight (stone, package freight) was carried too but was always incidental to the passenger service (report RULE NOTES). headway_min is an ESTIMATE - no public timetable for this road was recovered (report UNRESOLVED: headways); do not cite it as sourced.",
+      "sources": [
+       "Segment-level: dates from the sources named in this segment's note (research report block [1])",
+       "https://archive.org/details/streetrailwayrev07amer (Street Railway Review vol 7, 1897: line opened 1 May 1897; 14.2 miles)",
+       "https://archive.org/details/poorsmanualofrai34newyuoft (Poor's Manual 1901: C&CF 'road opened May 1, 1897', 14 mi; CF&E Chagrin Falls - Middlefield 19.5 mi; Steel's Junction - Garrettsville under construction Apr 1901)",
+       "https://archive.org/details/electricinterurb00hilt (Hilton & Due, The Electric Interurban Railways in America, 1960: EOT entry - Hiram 1902, Garrettsville 1903, Middlefield branch abandoned 1908, extension abandoned 27 Dec 1914, rename 1915, abandonment 31 Mar/1 Apr 1925)",
+       "https://archive.org/details/officialprogramm00clev (Official Programme, 35th GAR Encampment, Cleveland, Sept 1901: 'Chagrin Falls Line, yellow cars ... Leaves city over Ontario, Woodland and Kinsman', destination Chagrin Falls and Middlefield)",
+       "https://archive.org/details/sim_electrical-world_1901-06-15_37_24 (Electrical World 15 Jun 1901: C&CF and CF&E stock passed to Cleveland & Eastern stockholders 25 May 1901, to be conducted as one system)",
+       "https://archive.org/details/streetrailwayjo191902newy (Street Railway Journal vol 19, 1902: Eastern Ohio Traction consolidation effective 1 March 1902)"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -81.609209,
+      41.469388
+     ],
+     [
+      -81.590711,
+      41.465487
+     ],
+     [
+      -81.584647,
+      41.464358
+     ],
+     [
+      -81.543656,
+      41.464561
+     ],
+     [
+      -81.493732,
+      41.46443
+     ],
+     [
+      -81.492451,
+      41.464246
+     ],
+     [
+      -81.488853,
+      41.4626
+     ],
+     [
+      -81.487878,
+      41.462365
+     ],
+     [
+      -81.463865,
+      41.462356
+     ],
+     [
+      -81.463554,
+      41.461967
+     ],
+     [
+      -81.462615,
+      41.461777
+     ],
+     [
+      -81.460705,
+      41.460833
+     ],
+     [
+      -81.459759,
+      41.460572
+     ],
+     [
+      -81.45704,
+      41.46012
+     ],
+     [
+      -81.454464,
+      41.459174
+     ],
+     [
+      -81.417679,
+      41.443793
+     ],
+     [
+      -81.416698,
+      41.443277
+     ],
+     [
+      -81.414534,
+      41.441583
+     ],
+     [
+      -81.414024,
+      41.441318
+     ],
+     [
+      -81.40636,
+      41.439057
+     ],
+     [
+      -81.403743,
+      41.43877
+     ],
+     [
+      -81.402296,
+      41.437687
+     ],
+     [
+      -81.402082,
+      41.437395
+     ],
+     [
+      -81.401672,
+      41.434731
+     ],
+     [
+      -81.401059,
+      41.433061
+     ],
+     [
+      -81.400755,
+      41.432681
+     ],
+     [
+      -81.399684,
+      41.432108
+     ],
+     [
+      -81.398109,
+      41.431842
+     ],
+     [
+      -81.396704,
+      41.431268
+     ],
+     [
+      -81.395239,
+      41.431477
+     ],
+     [
+      -81.392646,
+      41.432373
+     ],
+     [
+      -81.391074,
+      41.429835
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Eastern Ohio Traction",
+    "line": "Eastern Ohio Traction: Cleveland – Chagrin Falls",
+    "id": "eot-cleveland-chagrin-falls",
+    "color": "#5771D9",
+    "mode": "interurban",
+    "avg_speed_kmh": 30,
+    "speed_source": "ESTIMATE, not measured: no timetable or running time was found. The 1897 cars were built 'to run at a speed of from 35 to 40 miles an hour' (Street Railway Review 1897) - a top speed; 30 km/h (about 19 mph) is an assumed average with stops.",
+    "geometry_source": "Staged street-name routing (research/notes/street-running-trace-pipeline.md) over OSM highway ways fetched 2026-12-15 from the maps.mail.ru Overpass mirror, with hand-pinned straight legs where no road is sourced. No OSM or OpenHistoricalMap railway way exists for this line (report check 2026-12-15; opstrace fetch_gap retried for this trace but the mirror timed out, so the trace relies on the report's negative check).",
+    "geometry_quality": "Traced length 12.3 mi, Cleveland city limits (Kinsman Rd at Luke Easter Park, the 1904 'City Limits') - Chagrin Falls (Main St and E Washington St), against 14 mi documented (Poor's 1901; 14.2 mi Street Railway Review 1897) and 12.00 mi in ERJ 1918. The 2-mile shortfall against 1897-1901 is unresolved: the 1897 city limit on Kinsman was probably further west than the 1904 one used here, or the line left the road in places (the Horseshoe Glens; the report notes the power house was reported on Miles Rd). ROAD STAND-IN, no straight-line leg: Kinsman Rd -> Chagrin Blvd (US 422 / OH 87 / CR 35) -> W Orange St -> N Main St, all as named in the report ('Kinsman Road', Hilton & Due; 1904 guide). Deliberately NOT drawn on the RTA Blue/Green lines (Van Sweringen, 1913/1920/1930, a different company and right of way). Whether the track kept to Kinsman/Chagrin Blvd all the way into Chagrin Falls is not established (report UNRESOLVED); a c.1902-05 USGS 15' Chagrin Falls sheet would settle it and was not consulted. Drawn on the MODERN road grid: the centre line of today's road, not the 1897-1925 track, which ran beside it.",
+    "segments": [
+     {
+      "start": 1902,
+      "end": 1909,
+      "headway_min": 60,
+      "note": "Eastern Ohio Traction, the Jan 1902 consolidation of the Cleveland & Eastern, the C&CF Electric RR and the Chagrin Falls & Eastern, effective 1 Mar 1902 (Street Railway Journal 1902; CFC 26 Feb 1910). Ran as its 'Chagrin Falls & Garrettsville division'; the 1904 Cleveland guide prints the line stop by stop with EOT's fare table. In receivership (R. D. Beatty) from about 1906 - a receiver is not an operator change. Era boundary: EOT's Cleveland & Chagrin division was sold 5 Feb 1910 and the CY&E took over 1 Mar 1910 (CFC 26 Feb 1910; Hilton & Due), so 1910 belongs to the CY&E. headway_min is an ESTIMATE - no public timetable for this road was recovered (report UNRESOLVED: headways); do not cite it as sourced.",
+      "sources": [
+       "Segment-level: dates from the sources named in this segment's note (research report block [1])",
+       "https://archive.org/details/streetrailwayjo191902newy (Street Railway Journal vol 19, 1902: Eastern Ohio Traction consolidation effective 1 March 1902)",
+       "https://archive.org/details/sim_commercial-and-financial-chronicle_1910-02-26_90_2331 (Commercial & Financial Chronicle 26 Feb 1910: EOT Cleveland & Chagrin division sold 5 Feb 1910 to the Cleveland & Chagrin Falls Ry, incorporated 18 Feb 1910)",
+       "https://archive.org/details/streetdirectorye00whit (Street Directory and Electric Railway Guide of Cleveland, 1904, pp. 199-206: stop list Public Square - Ontario - Woodland - Kinsman - City Limits, and EOT fare table to Garrettsville)",
+       "https://archive.org/details/electricinterurb00hilt (Hilton & Due, The Electric Interurban Railways in America, 1960: EOT entry - Hiram 1902, Garrettsville 1903, Middlefield branch abandoned 1908, extension abandoned 27 Dec 1914, rename 1915, abandonment 31 Mar/1 Apr 1925)"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -81.609209,
+      41.469388
+     ],
+     [
+      -81.590711,
+      41.465487
+     ],
+     [
+      -81.584647,
+      41.464358
+     ],
+     [
+      -81.543656,
+      41.464561
+     ],
+     [
+      -81.493732,
+      41.46443
+     ],
+     [
+      -81.492451,
+      41.464246
+     ],
+     [
+      -81.488853,
+      41.4626
+     ],
+     [
+      -81.487878,
+      41.462365
+     ],
+     [
+      -81.463865,
+      41.462356
+     ],
+     [
+      -81.463554,
+      41.461967
+     ],
+     [
+      -81.462615,
+      41.461777
+     ],
+     [
+      -81.460705,
+      41.460833
+     ],
+     [
+      -81.459759,
+      41.460572
+     ],
+     [
+      -81.45704,
+      41.46012
+     ],
+     [
+      -81.454464,
+      41.459174
+     ],
+     [
+      -81.417679,
+      41.443793
+     ],
+     [
+      -81.416698,
+      41.443277
+     ],
+     [
+      -81.414534,
+      41.441583
+     ],
+     [
+      -81.414024,
+      41.441318
+     ],
+     [
+      -81.40636,
+      41.439057
+     ],
+     [
+      -81.403743,
+      41.43877
+     ],
+     [
+      -81.402296,
+      41.437687
+     ],
+     [
+      -81.402082,
+      41.437395
+     ],
+     [
+      -81.401672,
+      41.434731
+     ],
+     [
+      -81.401059,
+      41.433061
+     ],
+     [
+      -81.400755,
+      41.432681
+     ],
+     [
+      -81.399684,
+      41.432108
+     ],
+     [
+      -81.398109,
+      41.431842
+     ],
+     [
+      -81.396704,
+      41.431268
+     ],
+     [
+      -81.395239,
+      41.431477
+     ],
+     [
+      -81.392646,
+      41.432373
+     ],
+     [
+      -81.391074,
+      41.429835
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Cleveland, Youngstown and Eastern",
+    "line": "Cleveland, Youngstown and Eastern: Cleveland – Chagrin Falls",
+    "id": "cye-cleveland-chagrin-falls",
+    "color": "#B836D9",
+    "mode": "interurban",
+    "avg_speed_kmh": 30,
+    "speed_source": "ESTIMATE, not measured: no timetable or running time was found. The 1897 cars were built 'to run at a speed of from 35 to 40 miles an hour' (Street Railway Review 1897) - a top speed; 30 km/h (about 19 mph) is an assumed average with stops.",
+    "geometry_source": "Staged street-name routing (research/notes/street-running-trace-pipeline.md) over OSM highway ways fetched 2026-12-15 from the maps.mail.ru Overpass mirror, with hand-pinned straight legs where no road is sourced. No OSM or OpenHistoricalMap railway way exists for this line (report check 2026-12-15; opstrace fetch_gap retried for this trace but the mirror timed out, so the trace relies on the report's negative check).",
+    "geometry_quality": "Traced length 12.3 mi, Cleveland city limits (Kinsman Rd at Luke Easter Park, the 1904 'City Limits') - Chagrin Falls (Main St and E Washington St), against 14 mi documented (Poor's 1901; 14.2 mi Street Railway Review 1897) and 12.00 mi in ERJ 1918. The 2-mile shortfall against 1897-1901 is unresolved: the 1897 city limit on Kinsman was probably further west than the 1904 one used here, or the line left the road in places (the Horseshoe Glens; the report notes the power house was reported on Miles Rd). ROAD STAND-IN, no straight-line leg: Kinsman Rd -> Chagrin Blvd (US 422 / OH 87 / CR 35) -> W Orange St -> N Main St, all as named in the report ('Kinsman Road', Hilton & Due; 1904 guide). Deliberately NOT drawn on the RTA Blue/Green lines (Van Sweringen, 1913/1920/1930, a different company and right of way). Whether the track kept to Kinsman/Chagrin Blvd all the way into Chagrin Falls is not established (report UNRESOLVED); a c.1902-05 USGS 15' Chagrin Falls sheet would settle it and was not consulted. Drawn on the MODERN road grid: the centre line of today's road, not the 1897-1925 track, which ran beside it.",
+    "segments": [
+     {
+      "start": 1910,
+      "end": 1914,
+      "headway_min": 60,
+      "note": "Cleveland, Youngstown & Eastern, through its subsidiary the Cleveland & Chagrin Falls Ry (incorporated 18 Feb 1910, acquired 1 Mar 1910; CFC 26 Feb 1910). CY&E 'operates 37 miles of line between Cleveland, Chagrin Falls and Garrettsville' (CFC 30 Sep 1911). Management shared with the Cleveland & Eastern Traction (Hilton & Due). The Dec 1914 court order closing the line east of Chagrin Falls left this section 'in no way affected' (ERJ 2 Jan 1915). Era boundary: after the extension closed, the CY&E's remaining line was renamed the Cleveland and Chagrin Falls Railway in 1915 (Hilton & Due; ERJ 1916 index) - the same corporation under a new name, hence the same colour. headway_min is an ESTIMATE - no public timetable for this road was recovered (report UNRESOLVED: headways); do not cite it as sourced.",
+      "sources": [
+       "Segment-level: dates from the sources named in this segment's note (research report block [1])",
+       "https://archive.org/details/sim_commercial-and-financial-chronicle_1910-02-26_90_2331 (Commercial & Financial Chronicle 26 Feb 1910: EOT Cleveland & Chagrin division sold 5 Feb 1910 to the Cleveland & Chagrin Falls Ry, incorporated 18 Feb 1910)",
+       "https://archive.org/details/sim_commercial-and-financial-chronicle_1911-09-30_93_2414 (CFC 30 Sep 1911: CY&E 'operates 37 miles of line between Cleveland, Chagrin Falls and Garrettsville')",
+       "https://archive.org/details/electricinterurb00hilt (Hilton & Due, The Electric Interurban Railways in America, 1960: EOT entry - Hiram 1902, Garrettsville 1903, Middlefield branch abandoned 1908, extension abandoned 27 Dec 1914, rename 1915, abandonment 31 Mar/1 Apr 1925)",
+       "https://archive.org/details/transit-journal-1932_1915-01-02_45_1 (Electric Railway Journal 2 Jan 1915: court order to discontinue the Cuyahoga County line - Garrettsville line after 28 Dec 1914; Chagrin Falls - Cleveland unaffected)"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -81.609209,
+      41.469388
+     ],
+     [
+      -81.590711,
+      41.465487
+     ],
+     [
+      -81.584647,
+      41.464358
+     ],
+     [
+      -81.543656,
+      41.464561
+     ],
+     [
+      -81.493732,
+      41.46443
+     ],
+     [
+      -81.492451,
+      41.464246
+     ],
+     [
+      -81.488853,
+      41.4626
+     ],
+     [
+      -81.487878,
+      41.462365
+     ],
+     [
+      -81.463865,
+      41.462356
+     ],
+     [
+      -81.463554,
+      41.461967
+     ],
+     [
+      -81.462615,
+      41.461777
+     ],
+     [
+      -81.460705,
+      41.460833
+     ],
+     [
+      -81.459759,
+      41.460572
+     ],
+     [
+      -81.45704,
+      41.46012
+     ],
+     [
+      -81.454464,
+      41.459174
+     ],
+     [
+      -81.417679,
+      41.443793
+     ],
+     [
+      -81.416698,
+      41.443277
+     ],
+     [
+      -81.414534,
+      41.441583
+     ],
+     [
+      -81.414024,
+      41.441318
+     ],
+     [
+      -81.40636,
+      41.439057
+     ],
+     [
+      -81.403743,
+      41.43877
+     ],
+     [
+      -81.402296,
+      41.437687
+     ],
+     [
+      -81.402082,
+      41.437395
+     ],
+     [
+      -81.401672,
+      41.434731
+     ],
+     [
+      -81.401059,
+      41.433061
+     ],
+     [
+      -81.400755,
+      41.432681
+     ],
+     [
+      -81.399684,
+      41.432108
+     ],
+     [
+      -81.398109,
+      41.431842
+     ],
+     [
+      -81.396704,
+      41.431268
+     ],
+     [
+      -81.395239,
+      41.431477
+     ],
+     [
+      -81.392646,
+      41.432373
+     ],
+     [
+      -81.391074,
+      41.429835
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Cleveland and Chagrin Falls Railway",
+    "line": "Cleveland and Chagrin Falls: Cleveland – Chagrin Falls",
+    "id": "ccfr-cleveland-chagrin-falls",
+    "color": "#B836D9",
+    "mode": "interurban",
+    "avg_speed_kmh": 30,
+    "speed_source": "ESTIMATE, not measured: no timetable or running time was found. The 1897 cars were built 'to run at a speed of from 35 to 40 miles an hour' (Street Railway Review 1897) - a top speed; 30 km/h (about 19 mph) is an assumed average with stops.",
+    "geometry_source": "Staged street-name routing (research/notes/street-running-trace-pipeline.md) over OSM highway ways fetched 2026-12-15 from the maps.mail.ru Overpass mirror, with hand-pinned straight legs where no road is sourced. No OSM or OpenHistoricalMap railway way exists for this line (report check 2026-12-15; opstrace fetch_gap retried for this trace but the mirror timed out, so the trace relies on the report's negative check).",
+    "geometry_quality": "Traced length 12.3 mi, Cleveland city limits (Kinsman Rd at Luke Easter Park, the 1904 'City Limits') - Chagrin Falls (Main St and E Washington St), against 14 mi documented (Poor's 1901; 14.2 mi Street Railway Review 1897) and 12.00 mi in ERJ 1918. The 2-mile shortfall against 1897-1901 is unresolved: the 1897 city limit on Kinsman was probably further west than the 1904 one used here, or the line left the road in places (the Horseshoe Glens; the report notes the power house was reported on Miles Rd). ROAD STAND-IN, no straight-line leg: Kinsman Rd -> Chagrin Blvd (US 422 / OH 87 / CR 35) -> W Orange St -> N Main St, all as named in the report ('Kinsman Road', Hilton & Due; 1904 guide). Deliberately NOT drawn on the RTA Blue/Green lines (Van Sweringen, 1913/1920/1930, a different company and right of way). Whether the track kept to Kinsman/Chagrin Blvd all the way into Chagrin Falls is not established (report UNRESOLVED); a c.1902-05 USGS 15' Chagrin Falls sheet would settle it and was not consulted. Drawn on the MODERN road grid: the centre line of today's road, not the 1897-1925 track, which ran beside it.",
+    "segments": [
+     {
+      "start": 1915,
+      "end": 1925,
+      "headway_min": 60,
+      "note": "Cleveland and Chagrin Falls Railway - the CY&E's surviving Cleveland - Chagrin Falls line renamed in 1915 (Hilton & Due; ERJ 1916 index: 'now operated as the Cleveland & Chagrin Falls Railway'). Still a passenger interurban in the 1921 Cleveland directory ('Stop 30, Cleveland & Chagrin Falls Line') and the 1922 Cleveland Guide Book. Receivership 1918 (not an operator change). Last cars 31 Mar 1925, abandoned 1 Apr 1925 (Hilton & Due; NERJ) - an exact end. headway_min is an ESTIMATE - no public timetable for this road was recovered (report UNRESOLVED: headways); do not cite it as sourced.",
+      "sources": [
+       "Segment-level: dates from the sources named in this segment's note (research report block [1])",
+       "https://archive.org/details/electricinterurb00hilt (Hilton & Due, The Electric Interurban Railways in America, 1960: EOT entry - Hiram 1902, Garrettsville 1903, Middlefield branch abandoned 1908, extension abandoned 27 Dec 1914, rename 1915, abandonment 31 Mar/1 Apr 1925)",
+       "https://archive.org/details/directoryofcommu00clev (Directory of Community Activities, Cleveland, 1921: 'Stop 30, Cleveland & Chagrin Falls Line')",
+       "https://archive.org/details/clevelandguidebo00clev (Cleveland Guide Book, 1922: 'Cleveland and Chagrin Falls Railway to Chagrin Falls')",
+       "https://archive.org/details/neweletricrailwa03unse (The New Electric Railway Journal: C&E and C&CF 'ran [their] last on March 31, 1925')"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -81.609209,
+      41.469388
+     ],
+     [
+      -81.590711,
+      41.465487
+     ],
+     [
+      -81.584647,
+      41.464358
+     ],
+     [
+      -81.543656,
+      41.464561
+     ],
+     [
+      -81.493732,
+      41.46443
+     ],
+     [
+      -81.492451,
+      41.464246
+     ],
+     [
+      -81.488853,
+      41.4626
+     ],
+     [
+      -81.487878,
+      41.462365
+     ],
+     [
+      -81.463865,
+      41.462356
+     ],
+     [
+      -81.463554,
+      41.461967
+     ],
+     [
+      -81.462615,
+      41.461777
+     ],
+     [
+      -81.460705,
+      41.460833
+     ],
+     [
+      -81.459759,
+      41.460572
+     ],
+     [
+      -81.45704,
+      41.46012
+     ],
+     [
+      -81.454464,
+      41.459174
+     ],
+     [
+      -81.417679,
+      41.443793
+     ],
+     [
+      -81.416698,
+      41.443277
+     ],
+     [
+      -81.414534,
+      41.441583
+     ],
+     [
+      -81.414024,
+      41.441318
+     ],
+     [
+      -81.40636,
+      41.439057
+     ],
+     [
+      -81.403743,
+      41.43877
+     ],
+     [
+      -81.402296,
+      41.437687
+     ],
+     [
+      -81.402082,
+      41.437395
+     ],
+     [
+      -81.401672,
+      41.434731
+     ],
+     [
+      -81.401059,
+      41.433061
+     ],
+     [
+      -81.400755,
+      41.432681
+     ],
+     [
+      -81.399684,
+      41.432108
+     ],
+     [
+      -81.398109,
+      41.431842
+     ],
+     [
+      -81.396704,
+      41.431268
+     ],
+     [
+      -81.395239,
+      41.431477
+     ],
+     [
+      -81.392646,
+      41.432373
+     ],
+     [
+      -81.391074,
+      41.429835
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Cleveland and Chagrin Falls Electric Railroad",
+    "line": "Cleveland and Chagrin Falls Electric: Public Square – City Limits",
+    "id": "ccfe-cleveland-street-running",
+    "color": "#D9CC57",
+    "mode": "interurban",
+    "avg_speed_kmh": 13,
+    "speed_source": "ESTIMATE, not measured: street running over the Cleveland city tracks; 13 km/h is an assumed city-car average. No timetable was found.",
+    "geometry_source": "Staged street-name routing (research/notes/street-running-trace-pipeline.md) over OSM highway ways fetched 2026-12-15 from the maps.mail.ru Overpass mirror, with hand-pinned straight legs where no road is sourced. No OSM or OpenHistoricalMap railway way exists for this line (report check 2026-12-15; opstrace fetch_gap retried for this trace but the mirror timed out, so the trace relies on the report's negative check).",
+    "geometry_quality": "Traced length 5.0 mi against about 4 mi documented (derived only: 18 mi Public Square - Chagrin Falls in the 1904 guide less the 14 mi of own line; not measured). Legs: Public Square (straight across the Square from its centre to Ontario St, about 0.1 mi, approximated) - Ontario St - Woodland Ave - Kinsman Rd to the 1904 City Limits beside Woodland Hills Park (today Luke Easter Park; the end point is the Kinsman Rd node nearest the park, placed, not sourced to a cross street). ROAD STAND-IN, about 0.35 mi: Orange Ave and E 22nd St between Ontario St and Woodland Ave, because the old Ontario - Woodland junction is gone under the Gateway/Orange Ave rebuild. The Woodland -> Kinsman turn is drawn where today's Kinsman Rd leaves Woodland (about E 40th St); the 1904 guide puts it at Kinsman St just past Willson Ave (E 55th), about 0.4 mi further east - not corrected. Drawn on the MODERN road grid: the centre line of today's road, not the 1897-1925 track, which ran beside it.",
+    "segments": [
+     {
+      "start": 1901,
+      "end": 1901,
+      "headway_min": 60,
+      "note": "THROUGH-RUNNING OVER THE CITY TRACKS IS CONFIRMED ONLY FOR 1901 (GAR guide: 'Leaves city over Ontario, Woodland and Kinsman') AND 1904 (Street Directory and Electric Railway Guide, stop list and destination sign 'CHAGRIN FALLS-HIRAM-GARRETTSVILLE'). Both ends of 1901-1904 are [OPEN]: the last and first CONFIRMED years, not known dates. The 1896 franchise was to connect with the Cleveland City Railway's Kinsman Street line (Economic Studies 1896), but whether cars ran through to Public Square from 1897, or after 1904 (a 1907 death 'by car of Chagrin Falls line' on Woodland Ave is consistent but not proof), is not established. Do not extend either end without a source. Track belonged to the Cleveland City Ry (to 1903) and Cleveland Electric Ry (from 1903); the feature carries the interurban operator, whose cars these were. Era boundary: the Eastern Ohio Traction consolidation took effect 1 Mar 1902 (Street Railway Journal 1902), so 1902 belongs to EOT. headway_min is an ESTIMATE - no public timetable for this road was recovered (report UNRESOLVED: headways); do not cite it as sourced.",
+      "sources": [
+       "Segment-level: 1901 through-running named in the 1901 GAR guide (research report block [2])",
+       "https://archive.org/details/officialprogramm00clev (Official Programme, 35th GAR Encampment, Cleveland, Sept 1901: 'Chagrin Falls Line, yellow cars ... Leaves city over Ontario, Woodland and Kinsman', destination Chagrin Falls and Middlefield)",
+       "https://archive.org/details/economicstudies01ameruoft (Economic Studies vol 1, Dec 1896: franchise to connect with the Cleveland City Railway's Kinsman Street line)"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -81.69367,
+      41.49965
+     ],
+     [
+      -81.691232,
+      41.496997
+     ],
+     [
+      -81.681912,
+      41.493015
+     ],
+     [
+      -81.679435,
+      41.492674
+     ],
+     [
+      -81.675802,
+      41.491917
+     ],
+     [
+      -81.675438,
+      41.492927
+     ],
+     [
+      -81.651607,
+      41.487974
+     ],
+     [
+      -81.651348,
+      41.48761
+     ],
+     [
+      -81.647928,
+      41.48463
+     ],
+     [
+      -81.643471,
+      41.482229
+     ],
+     [
+      -81.631062,
+      41.476098
+     ],
+     [
+      -81.625174,
+      41.47303
+     ],
+     [
+      -81.621496,
+      41.47196
+     ],
+     [
+      -81.609209,
+      41.469388
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Eastern Ohio Traction",
+    "line": "Eastern Ohio Traction: Public Square – City Limits",
+    "id": "eot-cleveland-street-running",
+    "color": "#5771D9",
+    "mode": "interurban",
+    "avg_speed_kmh": 13,
+    "speed_source": "ESTIMATE, not measured: street running over the Cleveland city tracks; 13 km/h is an assumed city-car average. No timetable was found.",
+    "geometry_source": "Staged street-name routing (research/notes/street-running-trace-pipeline.md) over OSM highway ways fetched 2026-12-15 from the maps.mail.ru Overpass mirror, with hand-pinned straight legs where no road is sourced. No OSM or OpenHistoricalMap railway way exists for this line (report check 2026-12-15; opstrace fetch_gap retried for this trace but the mirror timed out, so the trace relies on the report's negative check).",
+    "geometry_quality": "Traced length 5.0 mi against about 4 mi documented (derived only: 18 mi Public Square - Chagrin Falls in the 1904 guide less the 14 mi of own line; not measured). Legs: Public Square (straight across the Square from its centre to Ontario St, about 0.1 mi, approximated) - Ontario St - Woodland Ave - Kinsman Rd to the 1904 City Limits beside Woodland Hills Park (today Luke Easter Park; the end point is the Kinsman Rd node nearest the park, placed, not sourced to a cross street). ROAD STAND-IN, about 0.35 mi: Orange Ave and E 22nd St between Ontario St and Woodland Ave, because the old Ontario - Woodland junction is gone under the Gateway/Orange Ave rebuild. The Woodland -> Kinsman turn is drawn where today's Kinsman Rd leaves Woodland (about E 40th St); the 1904 guide puts it at Kinsman St just past Willson Ave (E 55th), about 0.4 mi further east - not corrected. Drawn on the MODERN road grid: the centre line of today's road, not the 1897-1925 track, which ran beside it.",
+    "segments": [
+     {
+      "start": 1902,
+      "end": 1904,
+      "headway_min": 60,
+      "note": "THROUGH-RUNNING OVER THE CITY TRACKS IS CONFIRMED ONLY FOR 1901 (GAR guide: 'Leaves city over Ontario, Woodland and Kinsman') AND 1904 (Street Directory and Electric Railway Guide, stop list and destination sign 'CHAGRIN FALLS-HIRAM-GARRETTSVILLE'). Both ends of 1901-1904 are [OPEN]: the last and first CONFIRMED years, not known dates. The 1896 franchise was to connect with the Cleveland City Railway's Kinsman Street line (Economic Studies 1896), but whether cars ran through to Public Square from 1897, or after 1904 (a 1907 death 'by car of Chagrin Falls line' on Woodland Ave is consistent but not proof), is not established. Do not extend either end without a source. Track belonged to the Cleveland City Ry (to 1903) and Cleveland Electric Ry (from 1903); the feature carries the interurban operator, whose cars these were. headway_min is an ESTIMATE - no public timetable for this road was recovered (report UNRESOLVED: headways); do not cite it as sourced.",
+      "sources": [
+       "Segment-level: 1904 through-running named in the 1904 Street Directory and Electric Railway Guide (research report block [2]); 1902-1903 fill the gap between the two confirmed years",
+       "https://archive.org/details/streetdirectorye00whit (Street Directory and Electric Railway Guide of Cleveland, 1904, pp. 199-206: stop list Public Square - Ontario - Woodland - Kinsman - City Limits, and EOT fare table to Garrettsville)",
+       "https://archive.org/details/officialprogramm00clev (Official Programme, 35th GAR Encampment, Cleveland, Sept 1901: 'Chagrin Falls Line, yellow cars ... Leaves city over Ontario, Woodland and Kinsman', destination Chagrin Falls and Middlefield)",
+       "https://archive.org/details/streetrailwayjo191902newy (Street Railway Journal vol 19, 1902: Eastern Ohio Traction consolidation effective 1 March 1902)"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -81.69367,
+      41.49965
+     ],
+     [
+      -81.691232,
+      41.496997
+     ],
+     [
+      -81.681912,
+      41.493015
+     ],
+     [
+      -81.679435,
+      41.492674
+     ],
+     [
+      -81.675802,
+      41.491917
+     ],
+     [
+      -81.675438,
+      41.492927
+     ],
+     [
+      -81.651607,
+      41.487974
+     ],
+     [
+      -81.651348,
+      41.48761
+     ],
+     [
+      -81.647928,
+      41.48463
+     ],
+     [
+      -81.643471,
+      41.482229
+     ],
+     [
+      -81.631062,
+      41.476098
+     ],
+     [
+      -81.625174,
+      41.47303
+     ],
+     [
+      -81.621496,
+      41.47196
+     ],
+     [
+      -81.609209,
+      41.469388
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Cleveland and Chagrin Falls Electric Railroad",
+    "line": "Cleveland and Chagrin Falls Electric: Chagrin Falls – South Newbury",
+    "id": "ccfe-chagrin-falls-south-newbury",
+    "color": "#D9CC57",
+    "mode": "interurban",
+    "avg_speed_kmh": 20,
+    "speed_source": "ESTIMATE, not measured: Hilton & Due say power on the Garrettsville line was so weak that cars were held to 10-15 mph; 20 km/h (about 12 mph) is an assumed average. No timetable was found.",
+    "geometry_source": "Staged street-name routing (research/notes/street-running-trace-pipeline.md) over OSM highway ways fetched 2026-12-15 from the maps.mail.ru Overpass mirror, with hand-pinned straight legs where no road is sourced. No OSM or OpenHistoricalMap railway way exists for this line (report check 2026-12-15; opstrace fetch_gap retried for this trace but the mirror timed out, so the trace relies on the report's negative check).",
+    "geometry_quality": "Drawn length 9.8 mi against 8 mi documented (1904 fare table, Chagrin Falls 18 - South Newbury 26). This extension is mostly APPROXIMATED: no OSM or OHM trace exists, and the report found no description of the route east of South Russell. Legs: (1) ROAD STAND-IN 1.8 mi: E Washington St / Washington St, Chagrin Falls - Savage Rd, South Russell (Ohio Trolleys 1960: out of Chagrin Falls on Washington St, north side of the road; Ohio marker 17-28: across the Muggleton farm, now South Russell Village Park, west of Savage Rd); (2) STRAIGHT LINE, approximated, 8.0 mi: Savage Rd - South Newbury (OSM hamlet node). The route via Harveys and Buttons is not established; today's Bell Rd/Bell St and US 422 were both considered and NOT used, because no source puts the line on either. Mileage check per piece against the 1904 fare table: Chagrin Falls - South Newbury 9.8 mi drawn vs 8; South Newbury - Steele's 4.1 vs 4; Steele's - Hiram 6.1 vs 8 (Troy 31, Hiram 38 - the shortfall suggests Troy was further north than Welshfield, or the line wandered); Hiram - Garrettsville 3.7 vs 3. Road stand-ins are the MODERN road centre line.",
+    "segments": [
+     {
+      "start": 1899,
+      "end": 1901,
+      "headway_min": 120,
+      "note": "Chagrin Falls - South Russell - Harveys - Buttons - South Newbury, built by the subsidiary Chagrin Falls & Eastern Electric Ry and worked by the C&CF under a traffic contract (Poor's 1901). Opened 1899: Street Railway Review (Oct 1899) reports the extension's opening making 'a through electric line from Cleveland to South Newbury'; the exact day is not known. Era boundary: the Eastern Ohio Traction consolidation took effect 1 Mar 1902 (Street Railway Journal 1902), so 1902 belongs to EOT. headway_min is an ESTIMATE - no public timetable for this road was recovered (report UNRESOLVED: headways); do not cite it as sourced.",
+      "sources": [
+       "Segment-level: dates from the sources named in this segment's note (research report blocks [3])",
+       "https://archive.org/details/streetrailwayrev09amer (Street Railway Review vol 9, 1899: extension opened to South Newbury, Oct 1899 issue)",
+       "https://archive.org/details/poorsmanualofrai34newyuoft (Poor's Manual 1901: C&CF 'road opened May 1, 1897', 14 mi; CF&E Chagrin Falls - Middlefield 19.5 mi; Steel's Junction - Garrettsville under construction Apr 1901)",
+       "https://archive.org/details/ohiotrolleys0000unse (Ohio Trolleys, 1960, snippet: out of Chagrin Falls on Washington Street, north side of the road)",
+       "https://www.hmdb.org/m.asp?m=137137 (Ohio Historical Marker 17-28, South Russell Village Park: interurban crossed the Muggleton farm on Washington St)"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -81.391074,
+      41.429835
+     ],
+     [
+      -81.382447,
+      41.430236
+     ],
+     [
+      -81.381508,
+      41.430133
+     ],
+     [
+      -81.359354,
+      41.420722
+     ],
+     [
+      -81.20788,
+      41.43922
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Cleveland and Chagrin Falls Electric Railroad",
+    "line": "Cleveland and Chagrin Falls Electric: South Newbury – Middlefield",
+    "id": "ccfe-south-newbury-middlefield",
+    "color": "#D9CC57",
+    "mode": "interurban",
+    "avg_speed_kmh": 20,
+    "speed_source": "ESTIMATE, not measured: Hilton & Due say power on the Garrettsville line was so weak that cars were held to 10-15 mph; 20 km/h (about 12 mph) is an assumed average. No timetable was found.",
+    "geometry_source": "Staged street-name routing (research/notes/street-running-trace-pipeline.md) over OSM highway ways fetched 2026-12-15 from the maps.mail.ru Overpass mirror, with hand-pinned straight legs where no road is sourced. No OSM or OpenHistoricalMap railway way exists for this line (report check 2026-12-15; opstrace fetch_gap retried for this trace but the mirror timed out, so the trace relies on the report's negative check).",
+    "geometry_quality": "Drawn length 10.2 mi against 11 mi documented (4 mi South Newbury - Steele's, 1904 fare table; 7 mi Steele's - Middlefield, Hilton & Due). This extension is mostly APPROXIMATED: no OSM or OHM trace exists, and the report found no description of the route east of South Russell. Legs: (1) STRAIGHT LINE, approximated, 1.9 mi: South Newbury - Snow Lake (the lake itself, OSM water polygon centre; the stop's exact spot is unknown); (2) STRAIGHT LINE, approximated, 2.2 mi: Snow Lake - Steele's Junction. STEELE'S IS A HAND-PINNED GUESS at (-81.1541, 41.3987): two-thirds of the way from Snow Lake to Welshfield, from the 1904 fare table (Snow Lake 28 mi, Steele rd 30, Troy 31). No OSM/Nominatim feature carries the name; (3) STRAIGHT LINE, approximated, 6.1 mi: Steele's (pinned guess) - Middlefield village centre, against 7 mi documented (Hilton & Due). The branch's route is not recorded anywhere (report: 'via: not established'). Mileage check per piece against the 1904 fare table: Chagrin Falls - South Newbury 9.8 mi drawn vs 8; South Newbury - Steele's 4.1 vs 4; Steele's - Hiram 6.1 vs 8 (Troy 31, Hiram 38 - the shortfall suggests Troy was further north than Welshfield, or the line wandered); Hiram - Garrettsville 3.7 vs 3. Road stand-ins are the MODERN road centre line.",
+    "segments": [
+     {
+      "start": 1900,
+      "end": 1901,
+      "headway_min": 120,
+      "note": "South Newbury - Snow Lake - Steele's Junction - Middlefield, the CF&E's first through line 'from Chagrin Falls to Middlefield', completed summer 1900 (Pioneer and General History of Geauga County, 1953) with a mail contract from 21 May 1900 (Official Register 1901); Poor's (May 1901) lists the CF&E as Chagrin Falls - Middlefield, 19.5 mi, in operation. 1899 is possible but unproven. END 1901 IS [OPEN] for the Steele's - Middlefield branch: 1901 is the last CONFIRMED year of regular service (the Sept 1901 GAR guide's destination 'Chagrin Falls and Middlefield'); no source dates when regular cars stopped - by 1904 the line's stop list runs to Garrettsville with no Middlefield. From 1902 the branch carried freight and undated county-fair specials until its abandonment in 1908 (Hilton & Due); those years are deliberately NOT drawn. Do not extend without evidence. The South Newbury - Steele's part continues in the Garrettsville-line features from 1902. headway_min is an ESTIMATE - no public timetable for this road was recovered (report UNRESOLVED: headways); do not cite it as sourced.",
+      "sources": [
+       "Segment-level: dates from the sources named in this segment's note (research report blocks [4] and [5])",
+       "https://archive.org/details/pioneergeneralhi0000vari (Pioneer and General History of Geauga County, 1953, snippet: Chagrin Falls - Middlefield completed summer 1900)",
+       "https://archive.org/details/sim_united-states-official-register-of-the-united-states_1901-07-01_2 (Official Register of the US 1901, snippet: mail contract on the Chagrin Falls and Eastern Electric R.R. from 21 May 1900)",
+       "https://archive.org/details/poorsmanualofrai34newyuoft (Poor's Manual 1901: C&CF 'road opened May 1, 1897', 14 mi; CF&E Chagrin Falls - Middlefield 19.5 mi; Steel's Junction - Garrettsville under construction Apr 1901)",
+       "https://archive.org/details/officialprogramm00clev (Official Programme, 35th GAR Encampment, Cleveland, Sept 1901: 'Chagrin Falls Line, yellow cars ... Leaves city over Ontario, Woodland and Kinsman', destination Chagrin Falls and Middlefield)",
+       "https://archive.org/details/electricinterurb00hilt (Hilton & Due, The Electric Interurban Railways in America, 1960: EOT entry - Hiram 1902, Garrettsville 1903, Middlefield branch abandoned 1908, extension abandoned 27 Dec 1914, rename 1915, abandonment 31 Mar/1 Apr 1925)",
+       "https://archive.org/details/streetdirectorye00whit (Street Directory and Electric Railway Guide of Cleveland, 1904, pp. 199-206: stop list Public Square - Ontario - Woodland - Kinsman - City Limits, and EOT fare table to Garrettsville)"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -81.20788,
+      41.43922
+     ],
+     [
+      -81.175302,
+      41.426074
+     ],
+     [
+      -81.15406,
+      41.39868
+     ],
+     [
+      -81.073516,
+      41.463817
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Eastern Ohio Traction",
+    "line": "Eastern Ohio Traction: Chagrin Falls – Hiram",
+    "id": "eot-chagrin-falls-hiram",
+    "color": "#5771D9",
+    "mode": "interurban",
+    "avg_speed_kmh": 20,
+    "speed_source": "ESTIMATE, not measured: Hilton & Due say power on the Garrettsville line was so weak that cars were held to 10-15 mph; 20 km/h (about 12 mph) is an assumed average. No timetable was found.",
+    "geometry_source": "Staged street-name routing (research/notes/street-running-trace-pipeline.md) over OSM highway ways fetched 2026-12-15 from the maps.mail.ru Overpass mirror, with hand-pinned straight legs where no road is sourced. No OSM or OpenHistoricalMap railway way exists for this line (report check 2026-12-15; opstrace fetch_gap retried for this trace but the mirror timed out, so the trace relies on the report's negative check).",
+    "geometry_quality": "Drawn length 20.0 mi against 20 mi documented (1904 fare table, Chagrin Falls 18 - Hiram 38). This extension is mostly APPROXIMATED: no OSM or OHM trace exists, and the report found no description of the route east of South Russell. Legs: (1) ROAD STAND-IN 1.8 mi: E Washington St / Washington St, Chagrin Falls - Savage Rd, South Russell (Ohio Trolleys 1960: out of Chagrin Falls on Washington St, north side of the road; Ohio marker 17-28: across the Muggleton farm, now South Russell Village Park, west of Savage Rd); (2) STRAIGHT LINE, approximated, 8.0 mi: Savage Rd - South Newbury (OSM hamlet node). The route via Harveys and Buttons is not established; today's Bell Rd/Bell St and US 422 were both considered and NOT used, because no source puts the line on either; (3) STRAIGHT LINE, approximated, 1.9 mi: South Newbury - Snow Lake (the lake itself, OSM water polygon centre; the stop's exact spot is unknown); (4) STRAIGHT LINE, approximated, 2.2 mi: Snow Lake - Steele's Junction. STEELE'S IS A HAND-PINNED GUESS at (-81.1541, 41.3987): two-thirds of the way from Snow Lake to Welshfield, from the 1904 fare table (Snow Lake 28 mi, Steele rd 30, Troy 31). No OSM/Nominatim feature carries the name; (5) STRAIGHT LINE, approximated, 1.1 mi: Steele's (pinned guess) - Welshfield, taken as the 'Troy' stop (Troy Township's village; the stop's exact site is unknown); (6) ROAD STAND-IN 5.0 mi: OH 700 (Claridon Troy Rd / Welshfield Limaville Rd), Welshfield - Hiram. No source names this road; it is used only because it runs straight between the two places. Mileage check per piece against the 1904 fare table: Chagrin Falls - South Newbury 9.8 mi drawn vs 8; South Newbury - Steele's 4.1 vs 4; Steele's - Hiram 6.1 vs 8 (Troy 31, Hiram 38 - the shortfall suggests Troy was further north than Welshfield, or the line wandered); Hiram - Garrettsville 3.7 vs 3. Road stand-ins are the MODERN road centre line.",
+    "segments": [
+     {
+      "start": 1902,
+      "end": 1909,
+      "headway_min": 120,
+      "note": "Chagrin Falls - South Newbury - Snow Lake - Steele's - Troy - Hiram under Eastern Ohio Traction from 1 Mar 1902 (Street Railway Journal 1902). Steele's - Hiram start 1902 is the CONFIRMED year (Hilton & Due: 'completed to Hiram in 1902'); the Geauga county history and Portage Heritage say 1901, unconfirmed, and EOT's freight tariff of 1 Jan 1902 already lists Steels, Troy and Hiram. The 1906 Ohio Railroad Commission report notes seventy-pound rail 'from Steels to Hiram and Garrettsville'. Hiram - Garrettsville is drawn separately because it is confirmed only from 1903. Era boundary: EOT's Cleveland & Chagrin division was sold 5 Feb 1910 and the CY&E took over 1 Mar 1910 (CFC 26 Feb 1910; Hilton & Due), so 1910 belongs to the CY&E. headway_min is an ESTIMATE - no public timetable for this road was recovered (report UNRESOLVED: headways); do not cite it as sourced.",
+      "sources": [
+       "Segment-level: dates from the sources named in this segment's note (research report blocks [3], [4] and [6])",
+       "https://archive.org/details/streetrailwayjo191902newy (Street Railway Journal vol 19, 1902: Eastern Ohio Traction consolidation effective 1 March 1902)",
+       "https://archive.org/details/electricinterurb00hilt (Hilton & Due, The Electric Interurban Railways in America, 1960: EOT entry - Hiram 1902, Garrettsville 1903, Middlefield branch abandoned 1908, extension abandoned 27 Dec 1914, rename 1915, abandonment 31 Mar/1 Apr 1925)",
+       "https://archive.org/details/portageheritageh00holm (Portage Heritage, 1957, pp. 165-166: reached Hiram 1901, Garrettsville 1901 - the earlier, unconfirmed dates)",
+       "https://archive.org/details/pioneergeneralhi0000vari (Pioneer and General History of Geauga County, 1953, snippet: Chagrin Falls - Middlefield completed summer 1900)",
+       "https://archive.org/details/streetdirectorye00whit (Street Directory and Electric Railway Guide of Cleveland, 1904, pp. 199-206: stop list Public Square - Ontario - Woodland - Kinsman - City Limits, and EOT fare table to Garrettsville)",
+       "https://archive.org/details/streetrailwayrev09amer (Street Railway Review vol 9, 1899: extension opened to South Newbury, Oct 1899 issue)"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -81.391074,
+      41.429835
+     ],
+     [
+      -81.382447,
+      41.430236
+     ],
+     [
+      -81.381508,
+      41.430133
+     ],
+     [
+      -81.359354,
+      41.420722
+     ],
+     [
+      -81.20788,
+      41.43922
+     ],
+     [
+      -81.175302,
+      41.426074
+     ],
+     [
+      -81.15406,
+      41.39868
+     ],
+     [
+      -81.143077,
+      41.385425
+     ],
+     [
+      -81.143139,
+      41.345399
+     ],
+     [
+      -81.143551,
+      41.312672
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Eastern Ohio Traction",
+    "line": "Eastern Ohio Traction: Hiram – Garrettsville",
+    "id": "eot-hiram-garrettsville",
+    "color": "#5771D9",
+    "mode": "interurban",
+    "avg_speed_kmh": 20,
+    "speed_source": "ESTIMATE, not measured: Hilton & Due say power on the Garrettsville line was so weak that cars were held to 10-15 mph; 20 km/h (about 12 mph) is an assumed average. No timetable was found.",
+    "geometry_source": "Staged street-name routing (research/notes/street-running-trace-pipeline.md) over OSM highway ways fetched 2026-12-15 from the maps.mail.ru Overpass mirror, with hand-pinned straight legs where no road is sourced. No OSM or OpenHistoricalMap railway way exists for this line (report check 2026-12-15; opstrace fetch_gap retried for this trace but the mirror timed out, so the trace relies on the report's negative check).",
+    "geometry_quality": "Drawn length 3.7 mi against 3 mi documented (1904 fare table, Hiram 38 - Garrettsville 41). This extension is mostly APPROXIMATED: no OSM or OHM trace exists, and the report found no description of the route east of South Russell. Legs: (1) ROAD STAND-IN 3.7 mi: OH 82 (Twinsburg Warren Rd / Windham St), Hiram - Garrettsville, against 3 mi documented (1904 fare table). No source names this road. Mileage check per piece against the 1904 fare table: Chagrin Falls - South Newbury 9.8 mi drawn vs 8; South Newbury - Steele's 4.1 vs 4; Steele's - Hiram 6.1 vs 8 (Troy 31, Hiram 38 - the shortfall suggests Troy was further north than Welshfield, or the line wandered); Hiram - Garrettsville 3.7 vs 3. Road stand-ins are the MODERN road centre line.",
+    "segments": [
+     {
+      "start": 1903,
+      "end": 1909,
+      "headway_min": 120,
+      "note": "Hiram - Garrettsville, the terminal. 1903 is the CONFIRMED start (Hilton & Due: 'to Garrettsville (39 miles) in 1903'); the Geauga history and Portage Heritage say 1901 and EOT's Jan 1902 freight tariff lists Garrettsville, but a freight tariff is not passenger proof. Passenger service certain by 1904 (guide and destination sign). The planned extension to Leavittsburg was never built. Era boundary: EOT's Cleveland & Chagrin division was sold 5 Feb 1910 and the CY&E took over 1 Mar 1910 (CFC 26 Feb 1910; Hilton & Due), so 1910 belongs to the CY&E. headway_min is an ESTIMATE - no public timetable for this road was recovered (report UNRESOLVED: headways); do not cite it as sourced.",
+      "sources": [
+       "Segment-level: dates from the sources named in this segment's note (research report blocks [7])",
+       "https://archive.org/details/electricinterurb00hilt (Hilton & Due, The Electric Interurban Railways in America, 1960: EOT entry - Hiram 1902, Garrettsville 1903, Middlefield branch abandoned 1908, extension abandoned 27 Dec 1914, rename 1915, abandonment 31 Mar/1 Apr 1925)",
+       "https://archive.org/details/pioneergeneralhi0000vari (Pioneer and General History of Geauga County, 1953, snippet: Chagrin Falls - Middlefield completed summer 1900)",
+       "https://archive.org/details/portageheritageh00holm (Portage Heritage, 1957, pp. 165-166: reached Hiram 1901, Garrettsville 1901 - the earlier, unconfirmed dates)",
+       "https://archive.org/details/streetrailwayjo191902newy (Street Railway Journal vol 19, 1902: Eastern Ohio Traction consolidation effective 1 March 1902)",
+       "https://archive.org/details/streetdirectorye00whit (Street Directory and Electric Railway Guide of Cleveland, 1904, pp. 199-206: stop list Public Square - Ontario - Woodland - Kinsman - City Limits, and EOT fare table to Garrettsville)"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -81.143551,
+      41.312672
+     ],
+     [
+      -81.143972,
+      41.302952
+     ],
+     [
+      -81.14394,
+      41.29969
+     ],
+     [
+      -81.14375,
+      41.299015
+     ],
+     [
+      -81.143133,
+      41.297895
+     ],
+     [
+      -81.142335,
+      41.297048
+     ],
+     [
+      -81.141633,
+      41.296555
+     ],
+     [
+      -81.140116,
+      41.295856
+     ],
+     [
+      -81.13857,
+      41.29553
+     ],
+     [
+      -81.132459,
+      41.295442
+     ],
+     [
+      -81.130413,
+      41.295237
+     ],
+     [
+      -81.108605,
+      41.290905
+     ],
+     [
+      -81.107242,
+      41.290326
+     ],
+     [
+      -81.09676,
+      41.284133
+     ],
+     [
+      -81.096668,
+      41.284217
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Cleveland, Youngstown and Eastern",
+    "line": "Cleveland, Youngstown and Eastern: Chagrin Falls – Garrettsville",
+    "id": "cye-chagrin-falls-garrettsville",
+    "color": "#B836D9",
+    "mode": "interurban",
+    "avg_speed_kmh": 20,
+    "speed_source": "ESTIMATE, not measured: Hilton & Due say power on the Garrettsville line was so weak that cars were held to 10-15 mph; 20 km/h (about 12 mph) is an assumed average. No timetable was found.",
+    "geometry_source": "Staged street-name routing (research/notes/street-running-trace-pipeline.md) over OSM highway ways fetched 2026-12-15 from the maps.mail.ru Overpass mirror, with hand-pinned straight legs where no road is sourced. No OSM or OpenHistoricalMap railway way exists for this line (report check 2026-12-15; opstrace fetch_gap retried for this trace but the mirror timed out, so the trace relies on the report's negative check).",
+    "geometry_quality": "Drawn length 23.7 mi against 23 mi documented (1904 fare table, Chagrin Falls 18 - Garrettsville 41). This extension is mostly APPROXIMATED: no OSM or OHM trace exists, and the report found no description of the route east of South Russell. Legs: (1) ROAD STAND-IN 1.8 mi: E Washington St / Washington St, Chagrin Falls - Savage Rd, South Russell (Ohio Trolleys 1960: out of Chagrin Falls on Washington St, north side of the road; Ohio marker 17-28: across the Muggleton farm, now South Russell Village Park, west of Savage Rd); (2) STRAIGHT LINE, approximated, 8.0 mi: Savage Rd - South Newbury (OSM hamlet node). The route via Harveys and Buttons is not established; today's Bell Rd/Bell St and US 422 were both considered and NOT used, because no source puts the line on either; (3) STRAIGHT LINE, approximated, 1.9 mi: South Newbury - Snow Lake (the lake itself, OSM water polygon centre; the stop's exact spot is unknown); (4) STRAIGHT LINE, approximated, 2.2 mi: Snow Lake - Steele's Junction. STEELE'S IS A HAND-PINNED GUESS at (-81.1541, 41.3987): two-thirds of the way from Snow Lake to Welshfield, from the 1904 fare table (Snow Lake 28 mi, Steele rd 30, Troy 31). No OSM/Nominatim feature carries the name; (5) STRAIGHT LINE, approximated, 1.1 mi: Steele's (pinned guess) - Welshfield, taken as the 'Troy' stop (Troy Township's village; the stop's exact site is unknown); (6) ROAD STAND-IN 5.0 mi: OH 700 (Claridon Troy Rd / Welshfield Limaville Rd), Welshfield - Hiram. No source names this road; it is used only because it runs straight between the two places; (7) ROAD STAND-IN 3.7 mi: OH 82 (Twinsburg Warren Rd / Windham St), Hiram - Garrettsville, against 3 mi documented (1904 fare table). No source names this road. Mileage check per piece against the 1904 fare table: Chagrin Falls - South Newbury 9.8 mi drawn vs 8; South Newbury - Steele's 4.1 vs 4; Steele's - Hiram 6.1 vs 8 (Troy 31, Hiram 38 - the shortfall suggests Troy was further north than Welshfield, or the line wandered); Hiram - Garrettsville 3.7 vs 3. Road stand-ins are the MODERN road centre line.",
+    "segments": [
+     {
+      "start": 1910,
+      "end": 1914,
+      "headway_min": 120,
+      "note": "Chagrin Falls - Steele's - Troy - Hiram - Garrettsville under the Cleveland, Youngstown & Eastern from 1 Mar 1910 (CFC 26 Feb 1910; CFC 30 Sep 1911: 37 miles Cleveland - Chagrin Falls - Garrettsville). Ended by court order: the receiver was to 'discontinue the operation' of the line between the Cuyahoga County line and Garrettsville after 28 Dec 1914 (ERJ 2 Jan 1915); Hilton & Due date the abandonment 27 Dec 1914 - an exact end. Portage Heritage's 'by 1916' is the track removal. The 1907 foreclosure sale of the Chagrin Falls & Garrettsville division is not treated as an operator change (receiver Beatty still operating in Feb 1910). headway_min is an ESTIMATE - no public timetable for this road was recovered (report UNRESOLVED: headways); do not cite it as sourced.",
+      "sources": [
+       "Segment-level: dates from the sources named in this segment's note (research report blocks [3], [4], [6] and [7])",
+       "https://archive.org/details/sim_commercial-and-financial-chronicle_1910-02-26_90_2331 (Commercial & Financial Chronicle 26 Feb 1910: EOT Cleveland & Chagrin division sold 5 Feb 1910 to the Cleveland & Chagrin Falls Ry, incorporated 18 Feb 1910)",
+       "https://archive.org/details/sim_commercial-and-financial-chronicle_1911-09-30_93_2414 (CFC 30 Sep 1911: CY&E 'operates 37 miles of line between Cleveland, Chagrin Falls and Garrettsville')",
+       "https://archive.org/details/transit-journal-1932_1915-01-02_45_1 (Electric Railway Journal 2 Jan 1915: court order to discontinue the Cuyahoga County line - Garrettsville line after 28 Dec 1914; Chagrin Falls - Cleveland unaffected)",
+       "https://archive.org/details/electricinterurb00hilt (Hilton & Due, The Electric Interurban Railways in America, 1960: EOT entry - Hiram 1902, Garrettsville 1903, Middlefield branch abandoned 1908, extension abandoned 27 Dec 1914, rename 1915, abandonment 31 Mar/1 Apr 1925)",
+       "https://archive.org/details/portageheritageh00holm (Portage Heritage, 1957, pp. 165-166: reached Hiram 1901, Garrettsville 1901 - the earlier, unconfirmed dates)"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -81.391074,
+      41.429835
+     ],
+     [
+      -81.382447,
+      41.430236
+     ],
+     [
+      -81.381508,
+      41.430133
+     ],
+     [
+      -81.359354,
+      41.420722
+     ],
+     [
+      -81.20788,
+      41.43922
+     ],
+     [
+      -81.175302,
+      41.426074
+     ],
+     [
+      -81.15406,
+      41.39868
+     ],
+     [
+      -81.143077,
+      41.385425
+     ],
+     [
+      -81.143139,
+      41.345399
+     ],
+     [
+      -81.143551,
+      41.312672
+     ],
+     [
+      -81.143972,
+      41.302952
+     ],
+     [
+      -81.14394,
+      41.29969
+     ],
+     [
+      -81.14375,
+      41.299015
+     ],
+     [
+      -81.143133,
+      41.297895
+     ],
+     [
+      -81.142335,
+      41.297048
+     ],
+     [
+      -81.141633,
+      41.296555
+     ],
+     [
+      -81.140116,
+      41.295856
+     ],
+     [
+      -81.13857,
+      41.29553
+     ],
+     [
+      -81.132459,
+      41.295442
+     ],
+     [
+      -81.130413,
+      41.295237
+     ],
+     [
+      -81.108605,
+      41.290905
+     ],
+     [
+      -81.107242,
+      41.290326
+     ],
+     [
+      -81.09676,
+      41.284133
+     ],
+     [
+      -81.096668,
+      41.284217
+     ]
+    ]
+   }
+  }
+ ]
+}
