@@ -25,7 +25,7 @@
    "[18] PRR Rahway - Perth Amboy 1875-1968: already drawn (in NJ Transit colour) by nj_transit_rail.geojson njt-11/njt-12 from 1875; the PRR feature here stops at 1874 to avoid double-drawing."
   ],
   "not_yet_sourced": [
-   "RULE 4 SPLITS NEEDED IN OTHER LAYERS (not made here; those files were not touched): pennsylvania_railroad.geojson prr-mainline-new-york-washington draws PRR company/colour on NJRR track (Newark - Elizabeth - Rahway - New Brunswick, and Harrison - Newark) for its 1838-1873 segment although the New Jersey Railroad ran those trains until Nov 30 1871; its note describes the C&A Amboy route the geometry never touches; and it draws the post-1910 New York Penn Station / North River tunnel / 1935-37 Newark Penn alignment for the Jersey City era (1838-1910, the 1873-1910 segment's own note says 'Trains still terminated at Jersey City'). nj_transit_rail.geojson njt-10 (Northeast Corridor) draws New Brunswick - Newark - New York in NJ Transit colour for 1839-1871 (NJRR) and 1871-1968 (PRR), also ending at New York Penn Station for pre-1910 segments and crossing the Passaic on the post-1870 Dock Bridge route for 1839-1869 (Centre Street then). When split, the NJRR-era pieces should take this layer's New Jersey Railroad colour and end at Exchange Place. njt-11/njt-12 colour the PRR/NY&LB era of Rahway - Perth Amboy (1875-1968) as NJ Transit.",
+   "RULE 4 SPLITS NEEDED IN OTHER LAYERS (not made here; those files were not touched): pennsylvania_railroad.geojson prr-mainline-new-york-washington draws PRR company/colour on NJRR track (Newark - Elizabeth - Rahway - New Brunswick, and Harrison - Newark) for its 1838-1873 segment although the New Jersey Railroad ran those trains until Nov 30 1871; its note describes the C&A Amboy route the geometry never touches; and it draws the post-1910 New York Penn Station / North River tunnel / 1935-37 Newark Penn alignment for the Jersey City era (1838-1910, the 1873-1910 segment's own note says 'Trains still terminated at Jersey City'). nj_transit_rail.geojson njt-10 (Northeast Corridor) draws New Brunswick - Newark - New York in NJ Transit colour for 1839-1871 (NJRR) and 1871-1968 (PRR), also ending at New York Penn Station for pre-1910 segments and crossing the Passaic on the post-1870 Dock Bridge route for 1839-1869 (Centre Street then). When split, the NJRR-era pieces should take this layer's New Jersey Railroad colour and end at Exchange Place. (The former njt-11/njt-12 problem - NJ Transit colour on Rahway - Perth Amboy for 1875-1968 - no longer applies: both start in 1983 on main; this layer now draws PRR 1871-1967, Penn Central 1968-1975 and Conrail 1976-1982 on the branch.)",
    "The 1867 'United Companies' question: did trains run under the United Companies' name from 1867 (joint board, a single President General & Engineer from Apr 1867, United Companies' uniforms 1869, locomotive purchases and new trains 1870-71) or under the three separate companies (which stayed separate corporations until May 18 1872, and Baer still reports NJRR-named openings in 1870)? Treated as NOT a split, as in camden_and_amboy_rail_road.geojson; should be decided ONCE for both files. If decided the other way, the NJRR and C&A features would both end in 1867 and a single United Companies feature/colour would cover 1867-1871 on both systems. Settling source: an 1868-1870 public timetable or Appleton's/Travelers' Guide.",
    "Newark realignment (Dock Bridge cutoff): Fowler line 51A '1834>1862' vs Wikipedia '1869' vs Baer 'Feb 22 1870' (dated Newark Daily Advertiser) - Baer used.",
    "New Brunswick opening: Baer Oct 31 1837 (NJRR AR 1852/53: Oct 28) vs an uncited Wikipedia sentence ('northbound in 1838 and southbound in 1839') - 1837 used.",
@@ -38,7 +38,8 @@
    "Intermediate NJRR-era stations are not established beyond Fowler's 1851 'Campbells' (Metuchen), 1858 'Elizabeth City' and the 1834 timetable stops.",
    "headway_min and avg_speed_kmh on every feature are estimates; the only frequency evidence is Baer's 1859 annual-meeting train counts and the 1836 trip counts.",
    "Gauge: 4 ft 10 in, converted by the PRR 1872-73 (Baer 1872) - no effect on drawn years."
-  ]
+  ],
+  "perth_amboy_branch_fix": "2026-12-18: pennsylvania-railroad-perth-amboy-branch used to stop in 1874 on the claim that nj_transit_rail.geojson njt-11/njt-12 drew the track from 1875. That was stale (they start 1983, and the NY&LB layer draws only Perth Amboy southward), leaving Rahway - Woodbridge - Perth Amboy undrawn 1875-1982. Now drawn: PRR 1871-1967, penn-central-perth-amboy-branch 1968-1975, conrail-perth-amboy-branch 1976-1982, all on identical geometry."
  },
  "features": [
   {
@@ -1139,17 +1140,285 @@
     "avg_speed_kmh": 25,
     "speed_source": "estimate, not sourced: no running time was checked for any year; a figure typical of a late-19th / early-20th-century suburban or branch passenger train",
     "geometry_source": "OpenHistoricalMap (ODbL), Overpass (overpass-api.openhistoricalmap.org): ways 202448705, 202448712 (start_date 1864-10-11, sourced in OHM to Coverdale & Colpitts vol. II, digital.hagley.org/PARR_61213_coverdale_vol2). Assembled end to end from the dated ways; Douglas-Peucker 6 m + trim_reversals (opstrace.py).",
-    "geometry_quality": "Same geometry as njrr-perth-amboy-woodbridge. Perth Amboy Jct (Rahway, later UNION) - Avenel - Woodbridge - Perth Amboy: 6.4 mi traced against 6.33 mi documented (Wikipedia; Fowler NJ line 52, Perth Amboy Jn 21.4 - Perth Amboy 27.8 = 6.4). Real-traced on OpenHistoricalMap ways 202448705 and 202448712 (start_date 1864-10-11, Coverdale & Colpitts); no approximated legs. The OHM ways lie on today's North Jersey Coast Line (median 1 m, 90th percentile about 100 m from OSM rail), i.e. the double-tracked (1886-87) and electrified (1935) line; the branch begins about 60 m off the main-line trace at the junction. Ends at Perth Amboy, NOT South Amboy: the Raritan crossing came with the New York & Long Branch in 1875 and is not drawn.",
+    "geometry_quality": "Same geometry as njrr-perth-amboy-woodbridge. Perth Amboy Jct (Rahway, later UNION) - Avenel - Woodbridge - Perth Amboy: 6.4 mi traced against 6.33 mi documented (Wikipedia; Fowler NJ line 52, Perth Amboy Jn 21.4 - Perth Amboy 27.8 = 6.4). Real-traced on OpenHistoricalMap ways 202448705 and 202448712 (start_date 1864-10-11, Coverdale & Colpitts); no approximated legs. The OHM ways lie on today's North Jersey Coast Line (median 1 m, 90th percentile about 100 m from OSM rail), i.e. the double-tracked (1886-87) and electrified (1935) line; the branch begins about 60 m off the main-line trace at the junction. Ends at Perth Amboy, NOT South Amboy: the Raritan crossing and everything south of it is the New York & Long Branch, drawn in new_york_and_long_branch_railroad.geojson. The geometry is the 1864 alignment as it lies today; the 1886-87 double-tracking and 1935-36 electrification did not move it measurably at this scale.",
     "segments": [
      {
       "start": 1871,
-      "end": 1874,
+      "end": 1881,
       "headway_min": 120,
-      "note": "Perth Amboy & Woodbridge branch, PRR-operated from Dec 1 1871. Drawn ONLY to 1874 because from 1875 this track is already drawn by nj_transit_rail.geojson njt-11/njt-12 (North Jersey Coast Line, from the New York & Long Branch's opening July 1 1875). 1874 is therefore a drawing boundary, not an end of service: PRR trains continued to use the line (later the PRR/CNJ joint NY&LB service) through 1968 and NJ Transit runs it today. See metadata.not_yet_sourced for the Rule 4 problem with njt-11/njt-12 colouring 1875-1968 as NJ Transit. headway_min is an estimate; no timetable was counted.",
+      "note": "Perth Amboy & Woodbridge branch, PRR-operated from Dec 1 1871 (Rahway - Woodbridge - Perth Amboy local trains). The New York & Long Branch opened south of the Raritan on July 1 1875, but until 1882 it was worked by the Central Railroad of New Jersey via Elizabethport, so in these years the PRR's own trains on this branch still ended at Perth Amboy. Continued PRR passenger service on the branch through 1875-1881 is inferred from the 1882 arrangement (PRR through trains 'via Rahway and the Perth Amboy and Woodbridge') rather than read from a timetable. headway_min is an estimate; no timetable was counted.",
       "sources": [
-       "Segment-level: Dec 1 1871 PRR operation from Baer's PRR Chronology 1871; continuity of service from the Wikipedia Perth Amboy & Woodbridge article",
+       "NOT SOURCED AT SEGMENT LEVEL: the Dec 1 1871 start is from Baer's PRR Chronology 1871, but no source was checked for PRR passenger trains on the branch in 1875-1881 specifically, and headway is an estimate",
        "http://www.prrths.com/newprr_files/Hagley/PRR1871.pdf",
        "https://en.wikipedia.org/wiki/Perth_Amboy_and_Woodbridge_Railroad"
+      ]
+     },
+     {
+      "start": 1882,
+      "end": 1967,
+      "headway_min": 45,
+      "note": "From April 1 1882 PRR through trains New York - Long Branch ran over this branch via Rahway, Woodbridge and Perth Amboy onto the jointly owned New York & Long Branch (new_york_and_long_branch_railroad.geojson nylb-1, which draws only Perth Amboy southward). Feb 1952 Official Guide (Dec 2 1951 schedules): PRR Table 34 New York - Trenton via Jamesburg lists Rahway 20.8, Woodbridge 24.5, Perth Amboy 28.0 mi, and PRR Table 38 New York - Bay Head Junction trains (about 20 each way weekdays per nylb-1) also run this way. PRR catenary Rahway - South Amboy about 1936. Ends 1967: the PRR became Penn Central on Feb 1 1968. headway_min is an estimate anchored only on the 1951 Table 38 count; no other year was counted.",
+      "sources": [
+       "Segment-level: 1882 start of PRR through trains from Monmouth Inquirer 1882-04-20 p.3 as recorded in nylb-1; service in Dec 1951 from Official Guide Feb 1952 PRR Table 34 (Rahway, Woodbridge, Perth Amboy, cached OCR research/sources/official_guide_1952.txt) and Table 38; Feb 1 1968 Penn Central merger. Years between 1882 and 1951 and after 1951 were not checked individually; headway is an estimate.",
+       "https://www.loc.gov/resource/sn83032307/1882-04-20/ed-1/?sp=3",
+       "https://en.wikipedia.org/wiki/Perth_Amboy_and_Woodbridge_Railroad",
+       "https://en.wikipedia.org/wiki/New_York_and_Long_Branch_Railroad"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -74.284191,
+      40.599603
+     ],
+     [
+      -74.285065,
+      40.59863
+     ],
+     [
+      -74.285393,
+      40.597979
+     ],
+     [
+      -74.285507,
+      40.597142
+     ],
+     [
+      -74.285248,
+      40.596131
+     ],
+     [
+      -74.284592,
+      40.595157
+     ],
+     [
+      -74.278285,
+      40.588347
+     ],
+     [
+      -74.277939,
+      40.587866
+     ],
+     [
+      -74.277396,
+      40.58675
+     ],
+     [
+      -74.277034,
+      40.58536
+     ],
+     [
+      -74.277064,
+      40.582975
+     ],
+     [
+      -74.278323,
+      40.567225
+     ],
+     [
+      -74.277708,
+      40.556229
+     ],
+     [
+      -74.277486,
+      40.554953
+     ],
+     [
+      -74.276701,
+      40.552517
+     ],
+     [
+      -74.276071,
+      40.551054
+     ],
+     [
+      -74.275408,
+      40.549923
+     ],
+     [
+      -74.272397,
+      40.545502
+     ],
+     [
+      -74.271421,
+      40.543585
+     ],
+     [
+      -74.264411,
+      40.52235
+     ],
+     [
+      -74.264359,
+      40.521198
+     ],
+     [
+      -74.264496,
+      40.520539
+     ],
+     [
+      -74.26629,
+      40.514185
+     ],
+     [
+      -74.267904,
+      40.510625
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Penn Central Transportation Company",
+    "line": "Penn Central: Perth Amboy Branch (Rahway – Perth Amboy)",
+    "id": "penn-central-perth-amboy-branch",
+    "color": "#1A1A1A",
+    "mode": "commuter_rail",
+    "avg_speed_kmh": 25,
+    "speed_source": "estimate, not sourced: carried over from the PRR feature; no Penn Central running time was checked",
+    "geometry_source": "OpenHistoricalMap (ODbL), Overpass (overpass-api.openhistoricalmap.org): ways 202448705, 202448712 (start_date 1864-10-11, sourced in OHM to Coverdale & Colpitts vol. II, digital.hagley.org/PARR_61213_coverdale_vol2). Assembled end to end from the dated ways; Douglas-Peucker 6 m + trim_reversals (opstrace.py).",
+    "geometry_quality": "Same geometry as pennsylvania-railroad-perth-amboy-branch. Perth Amboy Jct (Rahway, later UNION) - Avenel - Woodbridge - Perth Amboy: 6.4 mi traced against 6.33 mi documented (Wikipedia; Fowler NJ line 52, Perth Amboy Jn 21.4 - Perth Amboy 27.8 = 6.4). Real-traced on OpenHistoricalMap ways 202448705 and 202448712 (start_date 1864-10-11, Coverdale & Colpitts); no approximated legs. The OHM ways lie on today's North Jersey Coast Line (median 1 m, 90th percentile about 100 m from OSM rail), i.e. the double-tracked (1886-87) and electrified (1935) line; the branch begins about 60 m off the main-line trace at the junction. Ends at Perth Amboy, NOT South Amboy: the Raritan crossing and everything south of it is the New York & Long Branch, drawn in new_york_and_long_branch_railroad.geojson. The geometry is the 1864 alignment as it lies today; the 1886-87 double-tracking and 1935-36 electrification did not move it measurably at this scale.",
+    "segments": [
+     {
+      "start": 1968,
+      "end": 1975,
+      "headway_min": 45,
+      "note": "Penn Central ran the former PRR New York - Long Branch trains over this branch from the Feb 1 1968 merger (the PRR's half of the New York & Long Branch passed to Penn Central the same day, per nylb-1) until Conrail took over on Apr 1 1976. headway_min is an estimate carried over from 1951, not a Penn Central timetable count.",
+      "sources": [
+       "NOT SOURCED AT SEGMENT LEVEL: the 1968 and 1976 operator changes are the dates used across this dataset (Penn Central merger Feb 1 1968; Conrail Apr 1 1976 per american-rails.com in nylb-1), but no Penn Central timetable was read for this branch and headway is an estimate",
+       "https://www.american-rails.com/nylb.html",
+       "https://en.wikipedia.org/wiki/New_York_and_Long_Branch_Railroad"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -74.284191,
+      40.599603
+     ],
+     [
+      -74.285065,
+      40.59863
+     ],
+     [
+      -74.285393,
+      40.597979
+     ],
+     [
+      -74.285507,
+      40.597142
+     ],
+     [
+      -74.285248,
+      40.596131
+     ],
+     [
+      -74.284592,
+      40.595157
+     ],
+     [
+      -74.278285,
+      40.588347
+     ],
+     [
+      -74.277939,
+      40.587866
+     ],
+     [
+      -74.277396,
+      40.58675
+     ],
+     [
+      -74.277034,
+      40.58536
+     ],
+     [
+      -74.277064,
+      40.582975
+     ],
+     [
+      -74.278323,
+      40.567225
+     ],
+     [
+      -74.277708,
+      40.556229
+     ],
+     [
+      -74.277486,
+      40.554953
+     ],
+     [
+      -74.276701,
+      40.552517
+     ],
+     [
+      -74.276071,
+      40.551054
+     ],
+     [
+      -74.275408,
+      40.549923
+     ],
+     [
+      -74.272397,
+      40.545502
+     ],
+     [
+      -74.271421,
+      40.543585
+     ],
+     [
+      -74.264411,
+      40.52235
+     ],
+     [
+      -74.264359,
+      40.521198
+     ],
+     [
+      -74.264496,
+      40.520539
+     ],
+     [
+      -74.26629,
+      40.514185
+     ],
+     [
+      -74.267904,
+      40.510625
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Conrail",
+    "line": "Conrail: North Jersey Coast Line (Rahway – Perth Amboy)",
+    "id": "conrail-perth-amboy-branch",
+    "color": "#3E6FD0",
+    "mode": "commuter_rail",
+    "avg_speed_kmh": 25,
+    "speed_source": "estimate, not sourced: carried over from the PRR feature; no Conrail running time was checked",
+    "geometry_source": "OpenHistoricalMap (ODbL), Overpass (overpass-api.openhistoricalmap.org): ways 202448705, 202448712 (start_date 1864-10-11, sourced in OHM to Coverdale & Colpitts vol. II, digital.hagley.org/PARR_61213_coverdale_vol2). Assembled end to end from the dated ways; Douglas-Peucker 6 m + trim_reversals (opstrace.py).",
+    "geometry_quality": "Same geometry as pennsylvania-railroad-perth-amboy-branch. Perth Amboy Jct (Rahway, later UNION) - Avenel - Woodbridge - Perth Amboy: 6.4 mi traced against 6.33 mi documented (Wikipedia; Fowler NJ line 52, Perth Amboy Jn 21.4 - Perth Amboy 27.8 = 6.4). Real-traced on OpenHistoricalMap ways 202448705 and 202448712 (start_date 1864-10-11, Coverdale & Colpitts); no approximated legs. The OHM ways lie on today's North Jersey Coast Line (median 1 m, 90th percentile about 100 m from OSM rail), i.e. the double-tracked (1886-87) and electrified (1935) line; the branch begins about 60 m off the main-line trace at the junction. Ends at Perth Amboy, NOT South Amboy: the Raritan crossing and everything south of it is the New York & Long Branch, drawn in new_york_and_long_branch_railroad.geojson. The geometry is the 1864 alignment as it lies today; the 1886-87 double-tracking and 1935-36 electrification did not move it measurably at this scale.",
+    "segments": [
+     {
+      "start": 1976,
+      "end": 1982,
+      "headway_min": 45,
+      "note": "Conrail ran the North Jersey Coast commuter trains under NJDOT contract from Apr 1 1976 until NJ Transit Rail Operations took over on Jan 1 1983; north of Perth Amboy they used this branch to Rahway and the Northeast Corridor (nylb-cr-1 note). From 1983 the line is drawn by nj_transit_rail.geojson njt-11/njt-12. headway_min is an estimate, not a timetable count.",
+      "sources": [
+       "Segment-level: american-rails.com (Conrail from Apr 1 1976; NJ Transit from Jan 1 1983), as recorded in new_york_and_long_branch_railroad.geojson nylb-cr-1, whose note says Conrail's trains ran north of Perth Amboy over this branch. Headway is an estimate.",
+       "https://www.american-rails.com/nylb.html",
+       "https://en.wikipedia.org/wiki/New_York_and_Long_Branch_Railroad"
       ]
      }
     ]
