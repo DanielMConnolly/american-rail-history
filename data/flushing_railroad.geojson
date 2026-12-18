@@ -1,0 +1,865 @@
+{
+ "type": "FeatureCollection",
+ "metadata": {
+  "note": "The companies that built and ran what is now the LIRR Port Washington Branch, and the Central Railroad of Long Island, before the LIRR lease of May 3 1876: the Flushing Railroad (1854–1858), the New York and Flushing (1859–1867), the Flushing and North Side (1869–1874) and the Flushing, North Shore and Central (1874–1876). The LIRR's own 1867–1869 ownership of the NY&F is drawn in lirr.geojson (lirr-33). Split out of lirr.geojson on 2026-12-18 (Rule 4).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/History_of_the_Long_Island_Rail_Road",
+   "https://en.wikipedia.org/wiki/Montauk_Branch",
+   "https://en.wikipedia.org/wiki/Port_Washington_Branch",
+   "https://en.wikipedia.org/wiki/Far_Rockaway_Branch",
+   "https://en.wikipedia.org/wiki/Hempstead_Branch"
+  ],
+  "not_yet_sourced": [
+   "Not drawn: the Flushing and North Side's 1868 Woodside – Flushing line (abandoned 1871 for the ex-NY&F route), its Whitestone branch (1869), the Central Railroad between Flushing and Floral Park and east of Garden City to Bethpage and Babylon, and the LIRR's rival Newtown and Flushing (1873).",
+   "1858–1859: the Flushing Railroad was sold under foreclosure in 1858 and reorganized in 1859; whether trains ran through the reorganization is not established.",
+   "Headways are estimates; no timetable was consulted."
+  ]
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Flushing Railroad",
+    "line": "Flushing Railroad: Hunters Point – Flushing",
+    "id": "frr-1",
+    "color": "#4f6d8f",
+    "mode": "commuter_rail",
+    "segments": [
+     {
+      "start": 1854,
+      "end": 1858,
+      "headway_min": 60,
+      "note": "Opened Jun 26 1854, the first railroad on Long Island not built by the LIRR. In receivership 1857, sold under foreclosure 1858. headway_min is an estimate, not taken from a historical timetable.",
+      "sources": [
+       "Segment-level: Jun 26 1854 opening and 1858 foreclosure checked against the LIRR history. Checked against:",
+       "https://en.wikipedia.org/wiki/History_of_the_Long_Island_Rail_Road",
+       "https://en.wikipedia.org/wiki/Port_Washington_Branch"
+      ]
+     }
+    ],
+    "avg_speed_kmh": 30,
+    "speed_source": "estimate, not computed from a timetable",
+    "geometry_quality": "Hunters Point – Haberman Traced from OpenStreetMap rail ways (Overpass, pulled 2026-12-18) on the later Lower Montauk track. APPROXIMATED: Haberman – Winfield (along Maurice and Garfield Avenues, abandoned 1869), about 1.5 mi, drawn as two straight legs. Winfield – Flushing Traced from OpenStreetMap rail ways (Overpass, pulled 2026-12-18). Traced length 8.2 mi."
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -73.958477,
+      40.741341
+     ],
+     [
+      -73.955872,
+      40.740851
+     ],
+     [
+      -73.953369,
+      40.740699
+     ],
+     [
+      -73.951623,
+      40.740366
+     ],
+     [
+      -73.95019,
+      40.739748
+     ],
+     [
+      -73.945342,
+      40.738297
+     ],
+     [
+      -73.9421,
+      40.737111
+     ],
+     [
+      -73.941001,
+      40.736448
+     ],
+     [
+      -73.940033,
+      40.735571
+     ],
+     [
+      -73.936834,
+      40.73108
+     ],
+     [
+      -73.935698,
+      40.730216
+     ],
+     [
+      -73.934634,
+      40.729755
+     ],
+     [
+      -73.92653,
+      40.727983
+     ],
+     [
+      -73.922257,
+      40.726296
+     ],
+     [
+      -73.918386,
+      40.725797
+     ],
+     [
+      -73.917671,
+      40.725507
+     ],
+     [
+      -73.91,
+      40.737
+     ],
+     [
+      -73.899875,
+      40.74312
+     ],
+     [
+      -73.895718,
+      40.739353
+     ],
+     [
+      -73.893492,
+      40.738127
+     ],
+     [
+      -73.891436,
+      40.737896
+     ],
+     [
+      -73.85204,
+      40.749569
+     ],
+     [
+      -73.837406,
+      40.754733
+     ],
+     [
+      -73.833639,
+      40.75681
+     ],
+     [
+      -73.82995,
+      40.758543
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "New York and Flushing Railroad",
+    "line": "New York and Flushing: Hunters Point – Flushing",
+    "id": "nyf-1",
+    "color": "#5b4a7a",
+    "mode": "commuter_rail",
+    "segments": [
+     {
+      "start": 1859,
+      "end": 1867,
+      "headway_min": 60,
+      "note": "The Flushing Railroad reorganized as the New York and Flushing in 1859; sold to the LIRR in spring 1867. headway_min is an estimate, not taken from a historical timetable.",
+      "sources": [
+       "Segment-level: 1859 reorganization and 1867 sale checked against the LIRR history. Checked against:",
+       "https://en.wikipedia.org/wiki/History_of_the_Long_Island_Rail_Road",
+       "https://en.wikipedia.org/wiki/Port_Washington_Branch"
+      ]
+     }
+    ],
+    "avg_speed_kmh": 30,
+    "speed_source": "estimate, not computed from a timetable",
+    "geometry_quality": "Hunters Point – Haberman Traced from OpenStreetMap rail ways (Overpass, pulled 2026-12-18) on the later Lower Montauk track. APPROXIMATED: Haberman – Winfield (along Maurice and Garfield Avenues, abandoned 1869), about 1.5 mi, drawn as two straight legs. Winfield – Flushing Traced from OpenStreetMap rail ways (Overpass, pulled 2026-12-18). Traced length 8.2 mi."
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -73.958477,
+      40.741341
+     ],
+     [
+      -73.955872,
+      40.740851
+     ],
+     [
+      -73.953369,
+      40.740699
+     ],
+     [
+      -73.951623,
+      40.740366
+     ],
+     [
+      -73.95019,
+      40.739748
+     ],
+     [
+      -73.945342,
+      40.738297
+     ],
+     [
+      -73.9421,
+      40.737111
+     ],
+     [
+      -73.941001,
+      40.736448
+     ],
+     [
+      -73.940033,
+      40.735571
+     ],
+     [
+      -73.936834,
+      40.73108
+     ],
+     [
+      -73.935698,
+      40.730216
+     ],
+     [
+      -73.934634,
+      40.729755
+     ],
+     [
+      -73.92653,
+      40.727983
+     ],
+     [
+      -73.922257,
+      40.726296
+     ],
+     [
+      -73.918386,
+      40.725797
+     ],
+     [
+      -73.917671,
+      40.725507
+     ],
+     [
+      -73.91,
+      40.737
+     ],
+     [
+      -73.899875,
+      40.74312
+     ],
+     [
+      -73.895718,
+      40.739353
+     ],
+     [
+      -73.893492,
+      40.738127
+     ],
+     [
+      -73.891436,
+      40.737896
+     ],
+     [
+      -73.85204,
+      40.749569
+     ],
+     [
+      -73.837406,
+      40.754733
+     ],
+     [
+      -73.833639,
+      40.75681
+     ],
+     [
+      -73.82995,
+      40.758543
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "New York and Flushing Railroad",
+    "line": "New York and Flushing: Flushing – Great Neck",
+    "id": "nyf-2",
+    "color": "#5b4a7a",
+    "mode": "commuter_rail",
+    "segments": [
+     {
+      "start": 1866,
+      "end": 1867,
+      "headway_min": 90,
+      "note": "Built in 1866 by the NY&F subsidiary North Shore Railroad and run as part of the NY&F; sold to the LIRR with it in spring 1867. headway_min is an estimate, not taken from a historical timetable.",
+      "sources": [
+       "Segment-level: 1866 extension checked against the Port Washington Branch history. Checked against:",
+       "https://en.wikipedia.org/wiki/Port_Washington_Branch",
+       "https://en.wikipedia.org/wiki/History_of_the_Long_Island_Rail_Road"
+      ]
+     }
+    ],
+    "avg_speed_kmh": 30,
+    "speed_source": "estimate, not computed from a timetable",
+    "geometry_quality": "Traced from OpenStreetMap rail ways (Overpass, pulled 2026-12-18), Flushing – Great Neck. Traced length 6.2 mi."
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -73.82995,
+      40.758543
+     ],
+     [
+      -73.827952,
+      40.759381
+     ],
+     [
+      -73.818206,
+      40.762047
+     ],
+     [
+      -73.815393,
+      40.762602
+     ],
+     [
+      -73.812102,
+      40.762588
+     ],
+     [
+      -73.794393,
+      40.761115
+     ],
+     [
+      -73.778476,
+      40.762416
+     ],
+     [
+      -73.756332,
+      40.764589
+     ],
+     [
+      -73.754723,
+      40.764906
+     ],
+     [
+      -73.752428,
+      40.76592
+     ],
+     [
+      -73.750993,
+      40.766799
+     ],
+     [
+      -73.734667,
+      40.779776
+     ],
+     [
+      -73.73353,
+      40.78099
+     ],
+     [
+      -73.730796,
+      40.784666
+     ],
+     [
+      -73.729757,
+      40.785658
+     ],
+     [
+      -73.728194,
+      40.786527
+     ],
+     [
+      -73.726023,
+      40.787228
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Flushing and North Side Railroad",
+    "line": "Flushing and North Side: Long Island City – Great Neck",
+    "id": "fns-1",
+    "color": "#8c3b62",
+    "mode": "commuter_rail",
+    "segments": [
+     {
+      "start": 1869,
+      "end": 1874,
+      "headway_min": 60,
+      "note": "The Flushing and North Side opened its own line from Long Island City in 1868 and in 1869 bought the old New York and Flushing east of Winfield, to Flushing and Great Neck. Merged into the Flushing, North Shore and Central Aug 1 1874. headway_min is an estimate, not taken from a historical timetable.",
+      "sources": [
+       "Segment-level: 1869 purchase and Aug 1 1874 merger checked against the LIRR history. Checked against:",
+       "https://en.wikipedia.org/wiki/History_of_the_Long_Island_Rail_Road",
+       "https://en.wikipedia.org/wiki/Port_Washington_Branch"
+      ]
+     }
+    ],
+    "avg_speed_kmh": 30,
+    "speed_source": "estimate, not computed from a timetable",
+    "geometry_quality": "Long Island City – Woodside is drawn on the LIRR Main Line: the Flushing and North Side ran its own parallel track here (closed after 1876), not separately traced. Woodside – Flushing – Great Neck Traced from OpenStreetMap rail ways (Overpass, pulled 2026-12-18). Traced length 13.7 mi."
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -73.958477,
+      40.741341
+     ],
+     [
+      -73.955749,
+      40.740835
+     ],
+     [
+      -73.951519,
+      40.740623
+     ],
+     [
+      -73.938991,
+      40.745343
+     ],
+     [
+      -73.933895,
+      40.747012
+     ],
+     [
+      -73.914736,
+      40.750583
+     ],
+     [
+      -73.911874,
+      40.750948
+     ],
+     [
+      -73.910321,
+      40.750692
+     ],
+     [
+      -73.908047,
+      40.749825
+     ],
+     [
+      -73.905387,
+      40.748112
+     ],
+     [
+      -73.895718,
+      40.739353
+     ],
+     [
+      -73.893492,
+      40.738127
+     ],
+     [
+      -73.891436,
+      40.737896
+     ],
+     [
+      -73.85204,
+      40.749569
+     ],
+     [
+      -73.837406,
+      40.754733
+     ],
+     [
+      -73.833639,
+      40.75681
+     ],
+     [
+      -73.827952,
+      40.759381
+     ],
+     [
+      -73.818206,
+      40.762047
+     ],
+     [
+      -73.815393,
+      40.762602
+     ],
+     [
+      -73.812102,
+      40.762588
+     ],
+     [
+      -73.794393,
+      40.761115
+     ],
+     [
+      -73.778476,
+      40.762416
+     ],
+     [
+      -73.756332,
+      40.764589
+     ],
+     [
+      -73.754723,
+      40.764906
+     ],
+     [
+      -73.752428,
+      40.76592
+     ],
+     [
+      -73.750993,
+      40.766799
+     ],
+     [
+      -73.734667,
+      40.779776
+     ],
+     [
+      -73.73353,
+      40.78099
+     ],
+     [
+      -73.730796,
+      40.784666
+     ],
+     [
+      -73.729757,
+      40.785658
+     ],
+     [
+      -73.728194,
+      40.786527
+     ],
+     [
+      -73.726023,
+      40.787228
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Flushing and North Side Railroad",
+    "line": "Flushing and North Side: Floral Park – Hempstead (Central Railroad)",
+    "id": "fns-2",
+    "color": "#8c3b62",
+    "mode": "commuter_rail",
+    "segments": [
+     {
+      "start": 1873,
+      "end": 1874,
+      "headway_min": 90,
+      "note": "A. T. Stewart's Central Railroad of Long Island opened Flushing – Hempstead Crossing – Hempstead Jan 8 1873, operated from opening by the Flushing and North Side. headway_min is an estimate, not taken from a historical timetable.",
+      "sources": [
+       "Segment-level: Jan 8 1873 opening checked against the Hempstead Branch history and the LIRR history. Checked against:",
+       "https://en.wikipedia.org/wiki/Hempstead_Branch",
+       "https://en.wikipedia.org/wiki/History_of_the_Long_Island_Rail_Road"
+      ]
+     }
+    ],
+    "avg_speed_kmh": 30,
+    "speed_source": "estimate, not computed from a timetable",
+    "geometry_quality": "Traced from OpenStreetMap rail ways (Overpass, pulled 2026-12-18), Floral Park – Garden City – Hempstead. The Central's line west of Floral Park, from Flushing via Creedmoor, is lifted and not drawn, so this piece meets the rest of the map only at the LIRR Main Line crossing at Floral Park. Traced length 4.7 mi."
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -73.706421,
+      40.724582
+     ],
+     [
+      -73.703945,
+      40.725146
+     ],
+     [
+      -73.7029,
+      40.725221
+     ],
+     [
+      -73.698084,
+      40.724272
+     ],
+     [
+      -73.684284,
+      40.72306
+     ],
+     [
+      -73.642708,
+      40.722914
+     ],
+     [
+      -73.640023,
+      40.723181
+     ],
+     [
+      -73.633253,
+      40.724522
+     ],
+     [
+      -73.631832,
+      40.724145
+     ],
+     [
+      -73.630063,
+      40.72183
+     ],
+     [
+      -73.627786,
+      40.719921
+     ],
+     [
+      -73.626959,
+      40.718913
+     ],
+     [
+      -73.625038,
+      40.713932
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Flushing, North Shore and Central Railroad",
+    "line": "Flushing, North Shore and Central: Long Island City – Great Neck",
+    "id": "fnsc-1",
+    "color": "#a3455a",
+    "mode": "commuter_rail",
+    "segments": [
+     {
+      "start": 1874,
+      "end": 1876,
+      "headway_min": 60,
+      "note": "Formed Aug 1 1874 from the Flushing and North Side, the Central Railroad and smaller lines; leased to the LIRR May 3 1876. headway_min is an estimate, not taken from a historical timetable.",
+      "sources": [
+       "Segment-level: Aug 1 1874 merger and May 3 1876 lease checked against the LIRR history. Checked against:",
+       "https://en.wikipedia.org/wiki/History_of_the_Long_Island_Rail_Road",
+       "https://en.wikipedia.org/wiki/Port_Washington_Branch"
+      ]
+     }
+    ],
+    "avg_speed_kmh": 30,
+    "speed_source": "estimate, not computed from a timetable",
+    "geometry_quality": "Long Island City – Woodside is drawn on the LIRR Main Line: the Flushing and North Side ran its own parallel track here (closed after 1876), not separately traced. Woodside – Flushing – Great Neck Traced from OpenStreetMap rail ways (Overpass, pulled 2026-12-18). Traced length 13.7 mi."
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -73.958477,
+      40.741341
+     ],
+     [
+      -73.955749,
+      40.740835
+     ],
+     [
+      -73.951519,
+      40.740623
+     ],
+     [
+      -73.938991,
+      40.745343
+     ],
+     [
+      -73.933895,
+      40.747012
+     ],
+     [
+      -73.914736,
+      40.750583
+     ],
+     [
+      -73.911874,
+      40.750948
+     ],
+     [
+      -73.910321,
+      40.750692
+     ],
+     [
+      -73.908047,
+      40.749825
+     ],
+     [
+      -73.905387,
+      40.748112
+     ],
+     [
+      -73.895718,
+      40.739353
+     ],
+     [
+      -73.893492,
+      40.738127
+     ],
+     [
+      -73.891436,
+      40.737896
+     ],
+     [
+      -73.85204,
+      40.749569
+     ],
+     [
+      -73.837406,
+      40.754733
+     ],
+     [
+      -73.833639,
+      40.75681
+     ],
+     [
+      -73.827952,
+      40.759381
+     ],
+     [
+      -73.818206,
+      40.762047
+     ],
+     [
+      -73.815393,
+      40.762602
+     ],
+     [
+      -73.812102,
+      40.762588
+     ],
+     [
+      -73.794393,
+      40.761115
+     ],
+     [
+      -73.778476,
+      40.762416
+     ],
+     [
+      -73.756332,
+      40.764589
+     ],
+     [
+      -73.754723,
+      40.764906
+     ],
+     [
+      -73.752428,
+      40.76592
+     ],
+     [
+      -73.750993,
+      40.766799
+     ],
+     [
+      -73.734667,
+      40.779776
+     ],
+     [
+      -73.73353,
+      40.78099
+     ],
+     [
+      -73.730796,
+      40.784666
+     ],
+     [
+      -73.729757,
+      40.785658
+     ],
+     [
+      -73.728194,
+      40.786527
+     ],
+     [
+      -73.726023,
+      40.787228
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Flushing, North Shore and Central Railroad",
+    "line": "Flushing, North Shore and Central: Floral Park – Hempstead (Central Railroad)",
+    "id": "fnsc-2",
+    "color": "#a3455a",
+    "mode": "commuter_rail",
+    "segments": [
+     {
+      "start": 1874,
+      "end": 1876,
+      "headway_min": 90,
+      "note": "Central Railroad line, part of the Flushing, North Shore and Central from Aug 1 1874 until the LIRR lease of May 3 1876. headway_min is an estimate, not taken from a historical timetable.",
+      "sources": [
+       "Segment-level: 1874 merger and 1876 lease checked against the LIRR history and the Hempstead Branch history. Checked against:",
+       "https://en.wikipedia.org/wiki/History_of_the_Long_Island_Rail_Road",
+       "https://en.wikipedia.org/wiki/Hempstead_Branch"
+      ]
+     }
+    ],
+    "avg_speed_kmh": 30,
+    "speed_source": "estimate, not computed from a timetable",
+    "geometry_quality": "Traced from OpenStreetMap rail ways (Overpass, pulled 2026-12-18), Floral Park – Garden City – Hempstead. The Central's line west of Floral Park, from Flushing via Creedmoor, is lifted and not drawn, so this piece meets the rest of the map only at the LIRR Main Line crossing at Floral Park. Traced length 4.7 mi."
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -73.706421,
+      40.724582
+     ],
+     [
+      -73.703945,
+      40.725146
+     ],
+     [
+      -73.7029,
+      40.725221
+     ],
+     [
+      -73.698084,
+      40.724272
+     ],
+     [
+      -73.684284,
+      40.72306
+     ],
+     [
+      -73.642708,
+      40.722914
+     ],
+     [
+      -73.640023,
+      40.723181
+     ],
+     [
+      -73.633253,
+      40.724522
+     ],
+     [
+      -73.631832,
+      40.724145
+     ],
+     [
+      -73.630063,
+      40.72183
+     ],
+     [
+      -73.627786,
+      40.719921
+     ],
+     [
+      -73.626959,
+      40.718913
+     ],
+     [
+      -73.625038,
+      40.713932
+     ]
+    ]
+   }
+  }
+ ]
+}
