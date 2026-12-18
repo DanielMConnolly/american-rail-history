@@ -3,12 +3,12 @@
  "metadata": {
   "note": "The Fitchburg Route from Boston to Greenfield, Massachusetts, the eastern 105 miles of the Boston and Maine's Boston - Troy main and of the Minute Man (1926-1958). Boston - Fitchburg was built by the Fitchburg Railroad (1845); Fitchburg - Millers Falls - Greenfield by the Vermont and Massachusetts (1847-1850), leased to the Fitchburg in 1874; the Boston and Maine leased the Fitchburg from 1900. Drawn by who ran the trains, one feature per span x operator (Rule 4), ending at the 1965 MBTA subsidy east of Fitchburg (the MBTA years are in mbta_commuter_rail.geojson) and at the 23 Apr 1960 end of passenger service west of Fitchburg (Rule 1). West of Greenfield the route continues in troy_and_greenfield_railroad.geojson, boston_hoosac_tunnel_and_western_railway.geojson and troy_boston_hoosick_bennington.geojson.",
   "colour_note": "Fitchburg Railroad #7A3B69, Vermont and Massachusetts Railroad #5E8C31, Boston and Maine Railroad #1D3557 pulled programmatically from their existing features in data/; no new colour.",
-  "mbta_split_note": "Until this layer, the Fitchburg Line's 1845-1965 years were drawn inside mbta_commuter_rail.geojson as one feature in MBTA colour, Boston - Wachusett, from a 28-point GTFS shape. Those years moved here; the MBTA feature was cut into five spans so it no longer draws Ayer - Fitchburg in 1965-1979 or Fitchburg - Wachusett before 2016, and adds Wachusett - Gardner for the 1980-1986 Gardner service.",
+  "mbta_split_note": "Until this layer, the Fitchburg Line's 1845-1964 years were drawn in mbta_commuter_rail.geojson. Dataset PR #386 split that file by operator, drawing Fitchburg Railroad 1843-1900 and Boston and Maine 1900-1977 there on a cut GTFS shape; this layer's OSM trace supersedes its 1845-1900 and 1900-1964 Boston - Fitchburg features, which were removed. Boston - Waltham 1843-1845 (Fitchburg Railroad), B&M's 1965-1977 MBTA-subsidised service and the MBTA years stay in mbta_commuter_rail.geojson, re-cut from this trace, with Fitchburg - Gardner 1980-1986 added there.",
   "omitted": [
-   "Boston - Waltham 1843-1844 and Waltham - Concord 1844 (the Fitchburg's opening stages): folded into the 1845 start rather than drawn as separate partial years.",
    "Baldwinville - Millers Falls in 1848: opened that year, but whether the Fitchburg or the V&M ran the trains is not established.",
    "Millers Falls - Brattleboro (V&M 1850, leased to the Rutland 1870): a different route; it is drawn as Central Vermont in new_london_northern_railroad.geojson from 1880.",
-   "Everything west of Fitchburg after 23 Apr 1960: freight only (Rule 1)."
+   "Everything west of Fitchburg after 23 Apr 1960: freight only (Rule 1).",
+   "Boston - Waltham 1843-1845: drawn as fitchburg-fitchburg-1843 in mbta_commuter_rail.geojson, not here. Waltham - Concord 1844 is not drawn; folded into the 1845 start."
   ],
   "freight_only_audit": "Built to Rule 1: west of Fitchburg the features end at 23 Apr 1960, the last passenger day; freight to the present is mentioned in notes only.",
   "horsecar_audit": "Built to Rule 5: steam from opening; nothing animal-powered.",
