@@ -1,0 +1,3137 @@
+{
+ "type": "FeatureCollection",
+ "metadata": {
+  "note": "Penn-Ohio system interurbans (Mahoning & Shenango Railway & Light Co., renamed Pennsylvania-Ohio Electric Co. 1920) around Youngstown OH, Warren OH, Sharon PA and New Castle PA. Seven interurban lines from the research report, each split at 1906 (Rule 4) into a predecessor feature and an M&S/Penn-Ohio feature sharing identical geometry, except Sharon - West Middlesex (M&S from opening). Mode interurban throughout (Rule 7): every line linked separate communities; Niles - Mineral Ridge (3.3 mi) is short, but like Dunkirk - Fredonia it joined two towns.",
+  "research_report": "research/branches/mahoning_and_shenango_railway_and_light.txt",
+  "source_tags": "[BLK] in geometry_quality = J. Fowler, 'Ohio Interurban Railways', branchline.uk (ohiointerurbanrlys.pdf), tables 268-271 'Pennsylvania-Ohio Electric Co.', mainly from the 1908 public timetable.",
+  "sources": [
+   "http://www.jtbell.net/transit/Youngstown/",
+   "https://www.chicagorailfan.com/aatogzin.html",
+   "https://www.chicagorailfan.com/aatpa1.html",
+   "https://nileshistoricalsociety.org/Stories2/NilesBus.htm",
+   "https://www.branchline.uk/jfpdf/ohiointerurbanrlys.pdf",
+   "https://transphoto.org/city/1618/",
+   "https://transphoto.org/city/2204/",
+   "scripophily.net - Mahoning & Shenango Railway & Light Co. 1918 certificate history",
+   "Mahoning Valley Historical Society blog, 22 Aug 2007, 'From horse car to bus' (city lines; not used for any drawn date)"
+  ],
+  "geometry_sources": [
+   "USGS 1:62,500 Warren OH 1908 (OH_Warren_226709_1908_62500_geo.tif)",
+   "USGS 1:62,500 Youngstown OH 1908 (OH_Youngstown_226461_1908_62500_geo.tif)",
+   "USGS 1:62,500 Neshannock PA 1907 (PA_Neshannock_169869_1907_62500_geo.tif)",
+   "USGS 1:62,500 New Castle PA 1904 (PA_New Castle_171751_1904_62500_geo.tif)",
+   "OpenHistoricalMap way 201265093 'Youngstown & Sharon Street Railway' (geometry only)",
+   "OSM streets via maps.mail.ru Overpass (road proxies)"
+  ],
+  "rule_4": "Four company colours, all new to the dataset and chosen programmatically as unused by any feature in data/ (each at least about 14 CIELAB dE from every existing colour): Mahoning and Shenango / Penn-Ohio #FF114A on every 1906-onward feature (ONE company string for the whole M&S -> Penn-Ohio corporation, because the 1920 change was a rename; segments split at 1920 for the name only); Mahoning Valley Railway #243AFF; Pennsylvania and Mahoning Valley Railway #8B84FF; Youngstown-Sharon Railway and Light #FE0E9F. DECISION on the Mahoning Valley Ry / P&MV pair: they are related but legally distinct companies (the P&MV was formed c.1902-03 to operate the Mahoning Valley street railways and interurban, with the New Castle lines, as one system), so each gets its own colour, kept in the same blue-violet family to show the relationship. The Mahoning Valley lines ([2],[3a],[3b],[6]) are drawn pre-1906 as one feature each under the Mahoning Valley Railway, the longest-serving name, although the P&MV operated them c.1902-1906 (dates approximate; chain recorded in each note); the two New Castle lines ([1],[5]) carry the P&MV, whose attribution is itself unproven (not_yet_sourced).",
+  "rule_6": "Post-1906 labels use the name the corporation carried for most of each feature's drawn years: 'Mahoning and Shenango' (1906-1919, 14 years) everywhere except Youngstown - Sharon, which ran 20 of its 34 M&S-era years as 'Penn-Ohio' (1920-1939). The company string and colour are identical on all of them.",
+  "ownership_split": "Split year 1906 (transphoto.org 2204, scripophily.net, chicagorailfan) - jtbell.net and the Niles Historical Society give 1905; the pre-1906 features therefore end 1905 and the M&S features start 1906. If 1905 is right, the 1905 year is shown under the predecessor's colour. 1920 rename: not a split (same corporation).",
+  "omitted": [
+   "Report blocks [8]-[12], the city streetcar networks of Youngstown (1891-1940), Sharon/Shenango Valley, Warren, and New Castle: NOT drawn - no per-route dates or route list is in hand (only Youngstown's Williamson Ave, abandoned 1923), and electrification years for Sharon, Warren and New Castle are unproven (Rule 5). Also not drawn: the Youngstown Municipal Railway (c.1920-1940) split those city lines would need.",
+   "Report block [10], the Youngstown Park & Falls Street Railway (Idora Park line, 1893-1906 or -1917): NOT drawn - its traction from 1893 and its end are unsourced (report recommendation).",
+   "Niles and Girard local cars, Struthers/Campbell locals, Sharpsville and the mill lines (Liberty Steel, Trumbull Steel, Ohio Steel): not researched.",
+   "The M&S Electric Package Express ran over the passenger lines - not a separate line."
+  ],
+  "freight_only_audit": "None identified: no freight-only M&S line (research report RULE NOTES). Nothing trimmed.",
+  "horsecar_audit": "No line here is drawn over an animal-power era. Youngstown horsecars (1874/75-1891) belong to the city network, which is not drawn. Niles - Mineral Ridge is described as electric from its December 1892 trial run.",
+  "existing_layer_check": "Checked 2026-12-19 in the dataset worktree: no feature for Mahoning & Shenango, Penn-Ohio/Pennsylvania-Ohio, Mahoning Valley Ry, P&MV or Youngstown-Sharon existed; grep hits were steam roads (youngstown_railroads.geojson etc.) and cleveland_alliance_and_mahoning_valley_railroad.geojson (CA&MV, a different company). No existing layer was modified.",
+  "source_conflicts": [
+   "M&S consolidation 1906 (transphoto, scripophily, chicagorailfan) vs 1905 (jtbell.net, Niles Historical Society). Split drawn at 1906.",
+   "Youngstown - New Castle: opened 1 Feb 1902 (jtbell.net) vs 'constructed 1900' (chicagorailfan OH/PA); ended 15 Oct 1932 (jtbell.net) vs 1933 (chicagorailfan). Drawn 1902-1932.",
+   "Warren - Leavittsburg end: 31 Dec 1931 (jtbell.net) vs 1924 (chicagorailfan). Drawn to 1924, the earlier year.",
+   "Niles - Mineral Ridge start: Dec 1892 (jtbell.net, Niles Historical Society) vs 'constructed 1899' (chicagorailfan). Drawn from 1892; end 1927 (three sources) vs a 1941 newspaper's 'abandoned 20 years ago' (c.1921, not used).",
+   "Youngstown-Sharon Ry & Light into M&S: 1906 (scripophily) vs Sharon city lines under Y-S Ry&L to 1914 (chicagorailfan PA). Split drawn at 1906.",
+   "Later Penn-Ohio corporate shells (Penn-Ohio Public Service 1926-1941 per transphoto; Pennsylvania-Ohio Public Service / Power & Light 1929-1930 per chicagorailfan): sources disagree; holding-company level, not drawn as splits."
+  ],
+  "not_yet_sourced": [
+   "Builders / pre-1906 operators of Youngstown - New Castle ([1]) and Hubbard Junction - New Castle ([5]): both drawn under the Pennsylvania & Mahoning Valley Railway on the strength of chicagorailfan's 'P&MV 1903-1906' for New Castle and a search-snippet quotation of the 1908 Lawrence County history - not sourced for either line. Hubbard - New Castle may have been built by the Sharon & New Castle Street Railway. Best next source: the 1908 Lawrence County history (usgwarchives.net/pa/lawrence/1908/ch4.htm, unreachable 2026-12-18) and Hilton & Due.",
+   "1893 builder of Niles - Warren and 1892 builder of Niles - Mineral Ridge: not named; both drawn under the Mahoning Valley Railway from opening, which may overstate that company's span (the Mahoning Valley Electric Railway itself dates from 1894/95).",
+   "Warren - Leavittsburg after 1924: jtbell.net says to 31 Dec 1931. If confirmed, extend the M&S feature to 1931.",
+   "Niles - Mineral Ridge 1892-1898 (rests on jtbell.net + Niles Historical Society against chicagorailfan's 1899).",
+   "Every exact day comes from one secondary chronology (jtbell.net, citing CERA Bulletin 108 and Korach 2006); no primary newspaper / ICC / Electric Railway Journal confirmation was obtained.",
+   "Every headway_min and avg_speed_kmh in this layer is an estimate; the 1908 timetable reproduced by jtbell.net could supply frequencies.",
+   "Geometry: the exact streets used in Youngstown, Warren, Sharon and New Castle; the Lowellville - Edinburg alignment (south bank via Hillsville, read off a crowded quarry district on the 1908 sheet); and the junction layout at Hubbard."
+  ]
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Pennsylvania and Mahoning Valley Railway",
+    "line": "Pennsylvania and Mahoning Valley: Youngstown – New Castle",
+    "id": "pmv-youngstown-new-castle",
+    "color": "#8B84FF",
+    "mode": "interurban",
+    "avg_speed_kmh": 25,
+    "speed_source": "ESTIMATE, not sourced: 25 km/h is a typical figure for an Ohio/Pennsylvania interurban with street running at each end; no running time was taken from the 1908 timetable. Treat as a placeholder.",
+    "geometry_source": "Assembled 2026-12-19 from (a) USGS 1:62,500 15-minute topographic sheets Warren OH 1908, Youngstown OH 1908, Neshannock PA 1907 and New Castle PA 1904 (TNM historical topo GeoTIFFs, georeferenced from their +proj=poly tags, NAD27 shifted to WGS84), which print these lines as 'ELECTRIC R.R.'; (b) OSM streets (maps.mail.ru Overpass) for street-running and roadside stretches; (c) OpenHistoricalMap way 201265093 'Youngstown & Sharon Street Railway' (geometry only - its dates are not used). Probed with opstrace.py: no OSM way in lon -80.92..-80.30, lat 40.97..41.27 carries an old_railway_operator for Penn-Ohio, Pennsylvania-Ohio, Mahoning, Shenango, M&S, Youngstown-Sharon or any traction company (only 'Youngstown and Southern Railway' and 'Youngstown and Northern Railroad', other companies); fetch_gap found only unrelated trails; OHM has no M&S/Penn-Ohio-named way (its 'Youngstown & Niles Electric Railway' way is a different company and was not used). Nominatim geocodes checked by type: 'Warren, Ohio' returned Warren County (hand-pinned to Courthouse Square, -80.8184, 41.2376) and Leavittsburg's census-place point lay 1 km north of the village (hand-pinned to -80.8786, 41.2395). Topo georeferencing is good to roughly 50-200 m, so points read off the sheets carry that positional error.",
+    "geometry_quality": "Traced 20.09 mi. Documented: Youngstown Public Square - Lowellville 7.5 mi ([BLK] table 269: 9.6 -> 17.1 from Niles) against 8.5 mi traced here (114%, the road proxy follows the modern Wilson Ave / Center St bridge / Poland Ave streets); Lowellville - New Castle is not printed in [BLK], and the report's whole-line 'c. 22-23 mi' is an unsourced estimate (traced 91%). LEGS: Youngstown Public Square - Struthers (Federal St, Wilson Ave, Center St bridge, Poland Ave): 5.33 mi ROAD PROXY routed over modern OSM streets (Poland Avenue, Wilson Avenue, State Street, East Federal Street); Struthers - Lowellville (south bank): 3.19 mi traced by least-cost path over the black railway ink of the 1908 USGS sheet; Lowellville - Hillsville - Edinburg (south bank): 5.82 mi approximated - straight segments between points hand-read off the 1908 USGS sheet at 0.3-1.5 km spacing along the printed line, not ink-traced; Edinburg - West New Castle: 4.76 mi traced by least-cost path over the black railway ink of the 1908 USGS sheet; West New Castle - New Castle (West Washington St): 1.57 mi ROAD PROXY - approximated by a polyline through modern OSM street vertices. Points read off the 1908 sheets carry roughly 50-200 m positional error from the sheet georeferencing; road-proxy legs use the MODERN OSM street alignment, i.e. a later alignment than the line's own era (street names and widths changed; in Youngstown and Warren the exact streets used before 1932 are inferred from the [BLK] stop names, not traced). Interurban mode drawn per Rule 7; no leg is routed on a steam railroad's track.",
+    "segments": [
+     {
+      "start": 1902,
+      "end": 1905,
+      "headway_min": 60,
+      "note": "Opened 1 Feb 1902 per jtbell.net (citing CERA Bulletin 108 and Korach 2006); chicagorailfan (OH and PA pages) says 'constructed 1900' - read as construction, not opening; the later 1902 is drawn. OPERATOR NOT ESTABLISHED: the builder is not named in any source read. This feature is attributed to the Pennsylvania & Mahoning Valley Railway because chicagorailfan's PA page has the P&MV running New Castle 1903-1906 and the 1908 Lawrence County history (search snippet only) says the P&MV was formed to operate the street railways and 'the interurban company' as one system - NOT SOURCED for this line specifically (see metadata not_yet_sourced). 1902 is drawn under the P&MV although its own start is given as 1902/03. Operator change at 1906: the predecessor companies were consolidated into the Mahoning & Shenango Railway & Light Co. in 1906 per transphoto.org, scripophily.net and chicagorailfan.com; jtbell.net and the Niles Historical Society give 1905 (conflict recorded in metadata; the majority year 1906 is used for the Rule 4 split). headway_min is an ESTIMATE (no frequency was taken from the 1908 timetable reproduced by jtbell.net); treat it as a placeholder.",
+      "sources": [
+       "Segment-level: the dates in this segment's note are taken from the sources listed here, as quoted in the research report research/branches/mahoning_and_shenango_railway_and_light.txt (read 2026-12-18); none is a primary newspaper/ICC source. headway_min is an estimate, not sourced.",
+       "http://www.jtbell.net/transit/Youngstown/",
+       "https://www.chicagorailfan.com/aatogzin.html",
+       "https://www.chicagorailfan.com/aatpa1.html",
+       "https://www.branchline.uk/jfpdf/ohiointerurbanrlys.pdf",
+       "https://transphoto.org/city/1618/"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -80.649649,
+      41.099563
+     ],
+     [
+      -80.649178,
+      41.09999
+     ],
+     [
+      -80.640411,
+      41.096174
+     ],
+     [
+      -80.638492,
+      41.096074
+     ],
+     [
+      -80.636763,
+      41.094347
+     ],
+     [
+      -80.634956,
+      41.093092
+     ],
+     [
+      -80.631492,
+      41.091206
+     ],
+     [
+      -80.628444,
+      41.089837
+     ],
+     [
+      -80.625319,
+      41.088198
+     ],
+     [
+      -80.623359,
+      41.086789
+     ],
+     [
+      -80.618704,
+      41.084415
+     ],
+     [
+      -80.619243,
+      41.083806
+     ],
+     [
+      -80.618187,
+      41.083269
+     ],
+     [
+      -80.619671,
+      41.081574
+     ],
+     [
+      -80.623962,
+      41.077579
+     ],
+     [
+      -80.624509,
+      41.076924
+     ],
+     [
+      -80.620216,
+      41.075064
+     ],
+     [
+      -80.615703,
+      41.071559
+     ],
+     [
+      -80.61332,
+      41.07059
+     ],
+     [
+      -80.607969,
+      41.067765
+     ],
+     [
+      -80.605969,
+      41.066603
+     ],
+     [
+      -80.60345,
+      41.064883
+     ],
+     [
+      -80.589713,
+      41.056667
+     ],
+     [
+      -80.588686,
+      41.055207
+     ],
+     [
+      -80.588435,
+      41.055246
+     ],
+     [
+      -80.588338,
+      41.055025
+     ],
+     [
+      -80.588143,
+      41.055025
+     ],
+     [
+      -80.587103,
+      41.055425
+     ],
+     [
+      -80.586192,
+      41.054575
+     ],
+     [
+      -80.579757,
+      41.050625
+     ],
+     [
+      -80.573193,
+      41.048475
+     ],
+     [
+      -80.572283,
+      41.048075
+     ],
+     [
+      -80.570982,
+      41.048025
+     ],
+     [
+      -80.570267,
+      41.047775
+     ],
+     [
+      -80.569357,
+      41.047275
+     ],
+     [
+      -80.569423,
+      41.046975
+     ],
+     [
+      -80.569227,
+      41.046825
+     ],
+     [
+      -80.567538,
+      41.046075
+     ],
+     [
+      -80.566497,
+      41.045925
+     ],
+     [
+      -80.565523,
+      41.045625
+     ],
+     [
+      -80.564873,
+      41.045625
+     ],
+     [
+      -80.562663,
+      41.044975
+     ],
+     [
+      -80.561882,
+      41.044325
+     ],
+     [
+      -80.561297,
+      41.044175
+     ],
+     [
+      -80.561297,
+      41.043175
+     ],
+     [
+      -80.560843,
+      41.042825
+     ],
+     [
+      -80.560648,
+      41.042825
+     ],
+     [
+      -80.559867,
+      41.042375
+     ],
+     [
+      -80.557528,
+      41.040675
+     ],
+     [
+      -80.557137,
+      41.040625
+     ],
+     [
+      -80.557203,
+      41.040425
+     ],
+     [
+      -80.557007,
+      41.040275
+     ],
+     [
+      -80.554018,
+      41.038925
+     ],
+     [
+      -80.551743,
+      41.037725
+     ],
+     [
+      -80.551353,
+      41.037725
+     ],
+     [
+      -80.550702,
+      41.037225
+     ],
+     [
+      -80.549662,
+      41.036825
+     ],
+     [
+      -80.547387,
+      41.034925
+     ],
+     [
+      -80.547387,
+      41.034775
+     ],
+     [
+      -80.546543,
+      41.033925
+     ],
+     [
+      -80.546217,
+      41.033375
+     ],
+     [
+      -80.544787,
+      41.032375
+     ],
+     [
+      -80.543813,
+      41.031975
+     ],
+     [
+      -80.543228,
+      41.031975
+     ],
+     [
+      -80.53,
+      41.0287
+     ],
+     [
+      -80.517,
+      41.027
+     ],
+     [
+      -80.512,
+      41.0225
+     ],
+     [
+      -80.5,
+      41.0185
+     ],
+     [
+      -80.494,
+      41.017
+     ],
+     [
+      -80.48,
+      41.0165
+     ],
+     [
+      -80.465,
+      41.0162
+     ],
+     [
+      -80.45,
+      41.0145
+     ],
+     [
+      -80.437,
+      41.0135
+     ],
+     [
+      -80.437213,
+      41.013875
+     ],
+     [
+      -80.436368,
+      41.013925
+     ],
+     [
+      -80.436368,
+      41.014025
+     ],
+     [
+      -80.435978,
+      41.014075
+     ],
+     [
+      -80.434417,
+      41.014075
+     ],
+     [
+      -80.433508,
+      41.014825
+     ],
+     [
+      -80.433508,
+      41.014975
+     ],
+     [
+      -80.433118,
+      41.014975
+     ],
+     [
+      -80.432663,
+      41.014775
+     ],
+     [
+      -80.432272,
+      41.014825
+     ],
+     [
+      -80.429412,
+      41.013575
+     ],
+     [
+      -80.428372,
+      41.012725
+     ],
+     [
+      -80.428178,
+      41.012425
+     ],
+     [
+      -80.428242,
+      41.012075
+     ],
+     [
+      -80.427853,
+      41.011675
+     ],
+     [
+      -80.427853,
+      41.011475
+     ],
+     [
+      -80.427527,
+      41.011225
+     ],
+     [
+      -80.426163,
+      41.011225
+     ],
+     [
+      -80.425382,
+      41.011675
+     ],
+     [
+      -80.424603,
+      41.011225
+     ],
+     [
+      -80.424212,
+      41.010875
+     ],
+     [
+      -80.423952,
+      41.010325
+     ],
+     [
+      -80.422263,
+      41.008525
+     ],
+     [
+      -80.422197,
+      41.008125
+     ],
+     [
+      -80.419858,
+      41.005875
+     ],
+     [
+      -80.418948,
+      41.005175
+     ],
+     [
+      -80.419078,
+      41.005025
+     ],
+     [
+      -80.418622,
+      41.004625
+     ],
+     [
+      -80.418492,
+      41.004275
+     ],
+     [
+      -80.417973,
+      41.003925
+     ],
+     [
+      -80.417777,
+      41.003525
+     ],
+     [
+      -80.415307,
+      41.001275
+     ],
+     [
+      -80.414983,
+      41.001025
+     ],
+     [
+      -80.414333,
+      41.000825
+     ],
+     [
+      -80.413358,
+      41.000175
+     ],
+     [
+      -80.412577,
+      40.999425
+     ],
+     [
+      -80.412058,
+      40.999475
+     ],
+     [
+      -80.411473,
+      40.999075
+     ],
+     [
+      -80.410432,
+      40.998825
+     ],
+     [
+      -80.410107,
+      40.998575
+     ],
+     [
+      -80.409523,
+      40.998425
+     ],
+     [
+      -80.409132,
+      40.998125
+     ],
+     [
+      -80.408873,
+      40.998125
+     ],
+     [
+      -80.408158,
+      40.997675
+     ],
+     [
+      -80.407702,
+      40.997575
+     ],
+     [
+      -80.407117,
+      40.997225
+     ],
+     [
+      -80.406793,
+      40.997225
+     ],
+     [
+      -80.406273,
+      40.996825
+     ],
+     [
+      -80.405883,
+      40.996725
+     ],
+     [
+      -80.405493,
+      40.996425
+     ],
+     [
+      -80.405493,
+      40.996225
+     ],
+     [
+      -80.404713,
+      40.995875
+     ],
+     [
+      -80.403087,
+      40.994475
+     ],
+     [
+      -80.402893,
+      40.994275
+     ],
+     [
+      -80.402893,
+      40.994025
+     ],
+     [
+      -80.402178,
+      40.993425
+     ],
+     [
+      -80.402178,
+      40.993175
+     ],
+     [
+      -80.401593,
+      40.992675
+     ],
+     [
+      -80.401463,
+      40.992725
+     ],
+     [
+      -80.401268,
+      40.992575
+     ],
+     [
+      -80.400553,
+      40.992875
+     ],
+     [
+      -80.400553,
+      40.993175
+     ],
+     [
+      -80.400227,
+      40.993325
+     ],
+     [
+      -80.400227,
+      40.993525
+     ],
+     [
+      -80.399187,
+      40.994425
+     ],
+     [
+      -80.398863,
+      40.994875
+     ],
+     [
+      -80.398408,
+      40.994925
+     ],
+     [
+      -80.398018,
+      40.995275
+     ],
+     [
+      -80.397693,
+      40.995325
+     ],
+     [
+      -80.395678,
+      40.995275
+     ],
+     [
+      -80.395287,
+      40.995075
+     ],
+     [
+      -80.390088,
+      40.994675
+     ],
+     [
+      -80.390023,
+      40.994625
+     ],
+     [
+      -80.387163,
+      40.994475
+     ],
+     [
+      -80.386643,
+      40.994775
+     ],
+     [
+      -80.386252,
+      40.994625
+     ],
+     [
+      -80.385603,
+      40.994675
+     ],
+     [
+      -80.384628,
+      40.995125
+     ],
+     [
+      -80.383978,
+      40.995875
+     ],
+     [
+      -80.382743,
+      40.996775
+     ],
+     [
+      -80.382482,
+      40.997425
+     ],
+     [
+      -80.380598,
+      40.999575
+     ],
+     [
+      -80.380143,
+      40.999525
+     ],
+     [
+      -80.378453,
+      40.999175
+     ],
+     [
+      -80.378192,
+      40.999375
+     ],
+     [
+      -80.375983,
+      40.999325
+     ],
+     [
+      -80.3686,
+      40.997
+     ],
+     [
+      -80.3639,
+      40.9983
+     ],
+     [
+      -80.361,
+      40.9994
+     ],
+     [
+      -80.3546,
+      40.9998
+     ],
+     [
+      -80.3472,
+      41.0
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Mahoning and Shenango Railway and Light (Penn-Ohio Electric from 1920)",
+    "line": "Mahoning and Shenango: Youngstown – New Castle",
+    "id": "ms-youngstown-new-castle",
+    "color": "#FF114A",
+    "mode": "interurban",
+    "avg_speed_kmh": 25,
+    "speed_source": "ESTIMATE, not sourced: 25 km/h is a typical figure for an Ohio/Pennsylvania interurban with street running at each end; no running time was taken from the 1908 timetable. Treat as a placeholder.",
+    "geometry_source": "Assembled 2026-12-19 from (a) USGS 1:62,500 15-minute topographic sheets Warren OH 1908, Youngstown OH 1908, Neshannock PA 1907 and New Castle PA 1904 (TNM historical topo GeoTIFFs, georeferenced from their +proj=poly tags, NAD27 shifted to WGS84), which print these lines as 'ELECTRIC R.R.'; (b) OSM streets (maps.mail.ru Overpass) for street-running and roadside stretches; (c) OpenHistoricalMap way 201265093 'Youngstown & Sharon Street Railway' (geometry only - its dates are not used). Probed with opstrace.py: no OSM way in lon -80.92..-80.30, lat 40.97..41.27 carries an old_railway_operator for Penn-Ohio, Pennsylvania-Ohio, Mahoning, Shenango, M&S, Youngstown-Sharon or any traction company (only 'Youngstown and Southern Railway' and 'Youngstown and Northern Railroad', other companies); fetch_gap found only unrelated trails; OHM has no M&S/Penn-Ohio-named way (its 'Youngstown & Niles Electric Railway' way is a different company and was not used). Nominatim geocodes checked by type: 'Warren, Ohio' returned Warren County (hand-pinned to Courthouse Square, -80.8184, 41.2376) and Leavittsburg's census-place point lay 1 km north of the village (hand-pinned to -80.8786, 41.2395). Topo georeferencing is good to roughly 50-200 m, so points read off the sheets carry that positional error.",
+    "geometry_quality": "Traced 20.09 mi. Documented: Youngstown Public Square - Lowellville 7.5 mi ([BLK] table 269: 9.6 -> 17.1 from Niles) against 8.5 mi traced here (114%, the road proxy follows the modern Wilson Ave / Center St bridge / Poland Ave streets); Lowellville - New Castle is not printed in [BLK], and the report's whole-line 'c. 22-23 mi' is an unsourced estimate (traced 91%). LEGS: Youngstown Public Square - Struthers (Federal St, Wilson Ave, Center St bridge, Poland Ave): 5.33 mi ROAD PROXY routed over modern OSM streets (Poland Avenue, Wilson Avenue, State Street, East Federal Street); Struthers - Lowellville (south bank): 3.19 mi traced by least-cost path over the black railway ink of the 1908 USGS sheet; Lowellville - Hillsville - Edinburg (south bank): 5.82 mi approximated - straight segments between points hand-read off the 1908 USGS sheet at 0.3-1.5 km spacing along the printed line, not ink-traced; Edinburg - West New Castle: 4.76 mi traced by least-cost path over the black railway ink of the 1908 USGS sheet; West New Castle - New Castle (West Washington St): 1.57 mi ROAD PROXY - approximated by a polyline through modern OSM street vertices. Points read off the 1908 sheets carry roughly 50-200 m positional error from the sheet georeferencing; road-proxy legs use the MODERN OSM street alignment, i.e. a later alignment than the line's own era (street names and widths changed; in Youngstown and Warren the exact streets used before 1932 are inferred from the [BLK] stop names, not traced). Interurban mode drawn per Rule 7; no leg is routed on a steam railroad's track.",
+    "segments": [
+     {
+      "start": 1906,
+      "end": 1919,
+      "headway_min": 60,
+      "note": "Mahoning & Shenango 'Main Line' (1908 timetable reproduced by jtbell.net from CERA 108: Limited service Warren - Youngstown - Lowellville - New Castle, plus Main Line Local and Owl cars as far as Lowellville). Operator change at 1906: the predecessor companies were consolidated into the Mahoning & Shenango Railway & Light Co. in 1906 per transphoto.org, scripophily.net and chicagorailfan.com; jtbell.net and the Niles Historical Society give 1905 (conflict recorded in metadata; the majority year 1906 is used for the Rule 4 split). headway_min is an ESTIMATE (no frequency was taken from the 1908 timetable reproduced by jtbell.net); treat it as a placeholder.",
+      "sources": [
+       "Segment-level: the dates in this segment's note are taken from the sources listed here, as quoted in the research report research/branches/mahoning_and_shenango_railway_and_light.txt (read 2026-12-18); none is a primary newspaper/ICC source. headway_min is an estimate, not sourced.",
+       "http://www.jtbell.net/transit/Youngstown/",
+       "https://www.chicagorailfan.com/aatogzin.html",
+       "https://www.chicagorailfan.com/aatpa1.html",
+       "https://www.branchline.uk/jfpdf/ohiointerurbanrlys.pdf",
+       "https://transphoto.org/city/2204/",
+       "scripophily.net - Mahoning & Shenango Railway & Light Co. 1918 certificate history"
+      ]
+     },
+     {
+      "start": 1920,
+      "end": 1932,
+      "headway_min": 60,
+      "note": "Run under the Penn-Ohio name. 1920: the Mahoning & Shenango Railway & Light Co. was RENAMED the Pennsylvania-Ohio Electric Co. ('Penn-Ohio') per jtbell.net, scripophily.net, the Niles Historical Society and transphoto.org (2204) - the same corporation, so the same company string and colour; the segment split at 1920 marks the name only. Penn-Ohio Edison's 1923 stock purchase and the 1920 'East End'/'West End Traction' subsidiaries are holding-company / corporate-shell changes that did not change who ran the cars (research report ownership_split). Rail service replaced by Penn-Ohio Coach Lines buses 15 Oct 1932 per jtbell.net ('converted to buses during 1931-32'); chicagorailfan (OH and PA) says discontinued 1933 - conflict; the earlier, confirmed year 1932 is drawn. headway_min is an ESTIMATE (no frequency was taken from the 1908 timetable reproduced by jtbell.net); treat it as a placeholder.",
+      "sources": [
+       "Segment-level: the dates in this segment's note are taken from the sources listed here, as quoted in the research report research/branches/mahoning_and_shenango_railway_and_light.txt (read 2026-12-18); none is a primary newspaper/ICC source. headway_min is an estimate, not sourced.",
+       "http://www.jtbell.net/transit/Youngstown/",
+       "https://www.chicagorailfan.com/aatogzin.html",
+       "https://www.chicagorailfan.com/aatpa1.html",
+       "https://www.branchline.uk/jfpdf/ohiointerurbanrlys.pdf",
+       "scripophily.net - Mahoning & Shenango Railway & Light Co. 1918 certificate history"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -80.649649,
+      41.099563
+     ],
+     [
+      -80.649178,
+      41.09999
+     ],
+     [
+      -80.640411,
+      41.096174
+     ],
+     [
+      -80.638492,
+      41.096074
+     ],
+     [
+      -80.636763,
+      41.094347
+     ],
+     [
+      -80.634956,
+      41.093092
+     ],
+     [
+      -80.631492,
+      41.091206
+     ],
+     [
+      -80.628444,
+      41.089837
+     ],
+     [
+      -80.625319,
+      41.088198
+     ],
+     [
+      -80.623359,
+      41.086789
+     ],
+     [
+      -80.618704,
+      41.084415
+     ],
+     [
+      -80.619243,
+      41.083806
+     ],
+     [
+      -80.618187,
+      41.083269
+     ],
+     [
+      -80.619671,
+      41.081574
+     ],
+     [
+      -80.623962,
+      41.077579
+     ],
+     [
+      -80.624509,
+      41.076924
+     ],
+     [
+      -80.620216,
+      41.075064
+     ],
+     [
+      -80.615703,
+      41.071559
+     ],
+     [
+      -80.61332,
+      41.07059
+     ],
+     [
+      -80.607969,
+      41.067765
+     ],
+     [
+      -80.605969,
+      41.066603
+     ],
+     [
+      -80.60345,
+      41.064883
+     ],
+     [
+      -80.589713,
+      41.056667
+     ],
+     [
+      -80.588686,
+      41.055207
+     ],
+     [
+      -80.588435,
+      41.055246
+     ],
+     [
+      -80.588338,
+      41.055025
+     ],
+     [
+      -80.588143,
+      41.055025
+     ],
+     [
+      -80.587103,
+      41.055425
+     ],
+     [
+      -80.586192,
+      41.054575
+     ],
+     [
+      -80.579757,
+      41.050625
+     ],
+     [
+      -80.573193,
+      41.048475
+     ],
+     [
+      -80.572283,
+      41.048075
+     ],
+     [
+      -80.570982,
+      41.048025
+     ],
+     [
+      -80.570267,
+      41.047775
+     ],
+     [
+      -80.569357,
+      41.047275
+     ],
+     [
+      -80.569423,
+      41.046975
+     ],
+     [
+      -80.569227,
+      41.046825
+     ],
+     [
+      -80.567538,
+      41.046075
+     ],
+     [
+      -80.566497,
+      41.045925
+     ],
+     [
+      -80.565523,
+      41.045625
+     ],
+     [
+      -80.564873,
+      41.045625
+     ],
+     [
+      -80.562663,
+      41.044975
+     ],
+     [
+      -80.561882,
+      41.044325
+     ],
+     [
+      -80.561297,
+      41.044175
+     ],
+     [
+      -80.561297,
+      41.043175
+     ],
+     [
+      -80.560843,
+      41.042825
+     ],
+     [
+      -80.560648,
+      41.042825
+     ],
+     [
+      -80.559867,
+      41.042375
+     ],
+     [
+      -80.557528,
+      41.040675
+     ],
+     [
+      -80.557137,
+      41.040625
+     ],
+     [
+      -80.557203,
+      41.040425
+     ],
+     [
+      -80.557007,
+      41.040275
+     ],
+     [
+      -80.554018,
+      41.038925
+     ],
+     [
+      -80.551743,
+      41.037725
+     ],
+     [
+      -80.551353,
+      41.037725
+     ],
+     [
+      -80.550702,
+      41.037225
+     ],
+     [
+      -80.549662,
+      41.036825
+     ],
+     [
+      -80.547387,
+      41.034925
+     ],
+     [
+      -80.547387,
+      41.034775
+     ],
+     [
+      -80.546543,
+      41.033925
+     ],
+     [
+      -80.546217,
+      41.033375
+     ],
+     [
+      -80.544787,
+      41.032375
+     ],
+     [
+      -80.543813,
+      41.031975
+     ],
+     [
+      -80.543228,
+      41.031975
+     ],
+     [
+      -80.53,
+      41.0287
+     ],
+     [
+      -80.517,
+      41.027
+     ],
+     [
+      -80.512,
+      41.0225
+     ],
+     [
+      -80.5,
+      41.0185
+     ],
+     [
+      -80.494,
+      41.017
+     ],
+     [
+      -80.48,
+      41.0165
+     ],
+     [
+      -80.465,
+      41.0162
+     ],
+     [
+      -80.45,
+      41.0145
+     ],
+     [
+      -80.437,
+      41.0135
+     ],
+     [
+      -80.437213,
+      41.013875
+     ],
+     [
+      -80.436368,
+      41.013925
+     ],
+     [
+      -80.436368,
+      41.014025
+     ],
+     [
+      -80.435978,
+      41.014075
+     ],
+     [
+      -80.434417,
+      41.014075
+     ],
+     [
+      -80.433508,
+      41.014825
+     ],
+     [
+      -80.433508,
+      41.014975
+     ],
+     [
+      -80.433118,
+      41.014975
+     ],
+     [
+      -80.432663,
+      41.014775
+     ],
+     [
+      -80.432272,
+      41.014825
+     ],
+     [
+      -80.429412,
+      41.013575
+     ],
+     [
+      -80.428372,
+      41.012725
+     ],
+     [
+      -80.428178,
+      41.012425
+     ],
+     [
+      -80.428242,
+      41.012075
+     ],
+     [
+      -80.427853,
+      41.011675
+     ],
+     [
+      -80.427853,
+      41.011475
+     ],
+     [
+      -80.427527,
+      41.011225
+     ],
+     [
+      -80.426163,
+      41.011225
+     ],
+     [
+      -80.425382,
+      41.011675
+     ],
+     [
+      -80.424603,
+      41.011225
+     ],
+     [
+      -80.424212,
+      41.010875
+     ],
+     [
+      -80.423952,
+      41.010325
+     ],
+     [
+      -80.422263,
+      41.008525
+     ],
+     [
+      -80.422197,
+      41.008125
+     ],
+     [
+      -80.419858,
+      41.005875
+     ],
+     [
+      -80.418948,
+      41.005175
+     ],
+     [
+      -80.419078,
+      41.005025
+     ],
+     [
+      -80.418622,
+      41.004625
+     ],
+     [
+      -80.418492,
+      41.004275
+     ],
+     [
+      -80.417973,
+      41.003925
+     ],
+     [
+      -80.417777,
+      41.003525
+     ],
+     [
+      -80.415307,
+      41.001275
+     ],
+     [
+      -80.414983,
+      41.001025
+     ],
+     [
+      -80.414333,
+      41.000825
+     ],
+     [
+      -80.413358,
+      41.000175
+     ],
+     [
+      -80.412577,
+      40.999425
+     ],
+     [
+      -80.412058,
+      40.999475
+     ],
+     [
+      -80.411473,
+      40.999075
+     ],
+     [
+      -80.410432,
+      40.998825
+     ],
+     [
+      -80.410107,
+      40.998575
+     ],
+     [
+      -80.409523,
+      40.998425
+     ],
+     [
+      -80.409132,
+      40.998125
+     ],
+     [
+      -80.408873,
+      40.998125
+     ],
+     [
+      -80.408158,
+      40.997675
+     ],
+     [
+      -80.407702,
+      40.997575
+     ],
+     [
+      -80.407117,
+      40.997225
+     ],
+     [
+      -80.406793,
+      40.997225
+     ],
+     [
+      -80.406273,
+      40.996825
+     ],
+     [
+      -80.405883,
+      40.996725
+     ],
+     [
+      -80.405493,
+      40.996425
+     ],
+     [
+      -80.405493,
+      40.996225
+     ],
+     [
+      -80.404713,
+      40.995875
+     ],
+     [
+      -80.403087,
+      40.994475
+     ],
+     [
+      -80.402893,
+      40.994275
+     ],
+     [
+      -80.402893,
+      40.994025
+     ],
+     [
+      -80.402178,
+      40.993425
+     ],
+     [
+      -80.402178,
+      40.993175
+     ],
+     [
+      -80.401593,
+      40.992675
+     ],
+     [
+      -80.401463,
+      40.992725
+     ],
+     [
+      -80.401268,
+      40.992575
+     ],
+     [
+      -80.400553,
+      40.992875
+     ],
+     [
+      -80.400553,
+      40.993175
+     ],
+     [
+      -80.400227,
+      40.993325
+     ],
+     [
+      -80.400227,
+      40.993525
+     ],
+     [
+      -80.399187,
+      40.994425
+     ],
+     [
+      -80.398863,
+      40.994875
+     ],
+     [
+      -80.398408,
+      40.994925
+     ],
+     [
+      -80.398018,
+      40.995275
+     ],
+     [
+      -80.397693,
+      40.995325
+     ],
+     [
+      -80.395678,
+      40.995275
+     ],
+     [
+      -80.395287,
+      40.995075
+     ],
+     [
+      -80.390088,
+      40.994675
+     ],
+     [
+      -80.390023,
+      40.994625
+     ],
+     [
+      -80.387163,
+      40.994475
+     ],
+     [
+      -80.386643,
+      40.994775
+     ],
+     [
+      -80.386252,
+      40.994625
+     ],
+     [
+      -80.385603,
+      40.994675
+     ],
+     [
+      -80.384628,
+      40.995125
+     ],
+     [
+      -80.383978,
+      40.995875
+     ],
+     [
+      -80.382743,
+      40.996775
+     ],
+     [
+      -80.382482,
+      40.997425
+     ],
+     [
+      -80.380598,
+      40.999575
+     ],
+     [
+      -80.380143,
+      40.999525
+     ],
+     [
+      -80.378453,
+      40.999175
+     ],
+     [
+      -80.378192,
+      40.999375
+     ],
+     [
+      -80.375983,
+      40.999325
+     ],
+     [
+      -80.3686,
+      40.997
+     ],
+     [
+      -80.3639,
+      40.9983
+     ],
+     [
+      -80.361,
+      40.9994
+     ],
+     [
+      -80.3546,
+      40.9998
+     ],
+     [
+      -80.3472,
+      41.0
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Mahoning Valley Railway",
+    "line": "Mahoning Valley: Youngstown – Niles (via Girard)",
+    "id": "mv-youngstown-niles",
+    "color": "#243AFF",
+    "mode": "interurban",
+    "avg_speed_kmh": 25,
+    "speed_source": "ESTIMATE, not sourced: 25 km/h is a typical figure for an Ohio/Pennsylvania interurban with street running at each end; no running time was taken from the 1908 timetable. Treat as a placeholder.",
+    "geometry_source": "Assembled 2026-12-19 from (a) USGS 1:62,500 15-minute topographic sheets Warren OH 1908, Youngstown OH 1908, Neshannock PA 1907 and New Castle PA 1904 (TNM historical topo GeoTIFFs, georeferenced from their +proj=poly tags, NAD27 shifted to WGS84), which print these lines as 'ELECTRIC R.R.'; (b) OSM streets (maps.mail.ru Overpass) for street-running and roadside stretches; (c) OpenHistoricalMap way 201265093 'Youngstown & Sharon Street Railway' (geometry only - its dates are not used). Probed with opstrace.py: no OSM way in lon -80.92..-80.30, lat 40.97..41.27 carries an old_railway_operator for Penn-Ohio, Pennsylvania-Ohio, Mahoning, Shenango, M&S, Youngstown-Sharon or any traction company (only 'Youngstown and Southern Railway' and 'Youngstown and Northern Railroad', other companies); fetch_gap found only unrelated trails; OHM has no M&S/Penn-Ohio-named way (its 'Youngstown & Niles Electric Railway' way is a different company and was not used). Nominatim geocodes checked by type: 'Warren, Ohio' returned Warren County (hand-pinned to Courthouse Square, -80.8184, 41.2376) and Leavittsburg's census-place point lay 1 km north of the village (hand-pinned to -80.8786, 41.2395). Topo georeferencing is good to roughly 50-200 m, so points read off the sheets carry that positional error.",
+    "geometry_quality": "Traced 9.51 mi against 9.6 mi documented (Niles Mill & Main - Youngstown Public Square, [BLK] table 269): 99%. LEGS: Youngstown Public Square - Federal St west: 1.15 mi ROAD PROXY routed over modern OSM streets (Martin Luther King Junior Boulevard, West Federal Street, Martin Luther King Jr. Boulevard, (unnamed)); Youngstown (Brier Hill) - Girard: 4.02 mi approximated - straight segments between points hand-read off the 1908 USGS sheet at 0.3-1.5 km spacing along the printed line, not ink-traced; Girard - Tibbetts Corners (private right of way): 1.79 mi approximated - straight segments between points hand-read off the 1908 USGS sheet at 0.3-1.5 km spacing along the printed line, not ink-traced; Tibbetts Corners - Niles (Robbins Ave): 2.66 mi ROAD PROXY routed over modern OSM streets (Robbins Avenue, Pine Alley Southeast, Gardenland Avenue, East Church Street). Points read off the 1908 sheets carry roughly 50-200 m positional error from the sheet georeferencing; road-proxy legs use the MODERN OSM street alignment, i.e. a later alignment than the line's own era (street names and widths changed; in Youngstown and Warren the exact streets used before 1932 are inferred from the [BLK] stop names, not traced). Interurban mode drawn per Rule 7; no leg is routed on a steam railroad's track.",
+    "segments": [
+     {
+      "start": 1895,
+      "end": 1905,
+      "headway_min": 30,
+      "note": "Youngstown - Girard opened 5 Oct 1895 and Girard - Niles 4 Nov 1895 per jtbell.net; the Niles Historical Society has the Robbins Avenue franchise granted to the Mahoning Valley Electric Railway on 11 Jan 1895; chicagorailfan 'Youngstown-Warren constructed 1895'. Company chain (chicagorailfan OH; dates approximate): Mahoning Valley Electric Railway 1895-1896 -> Mahoning Valley Railway 1896-c.1902 -> Pennsylvania & Mahoning Valley Railway c.1902-1906 (operating company formed to run the Mahoning Valley system as one); drawn as one pre-1906 feature under the longest-serving name. Stops 'Girard, Liberty Street', 'Moser Round House' and 'West Lake Crossing' appear in an 1898 company timetable ([BLK] table 269). Operator change at 1906: the predecessor companies were consolidated into the Mahoning & Shenango Railway & Light Co. in 1906 per transphoto.org, scripophily.net and chicagorailfan.com; jtbell.net and the Niles Historical Society give 1905 (conflict recorded in metadata; the majority year 1906 is used for the Rule 4 split). headway_min is an ESTIMATE (no frequency was taken from the 1908 timetable reproduced by jtbell.net); treat it as a placeholder.",
+      "sources": [
+       "Segment-level: the dates in this segment's note are taken from the sources listed here, as quoted in the research report research/branches/mahoning_and_shenango_railway_and_light.txt (read 2026-12-18); none is a primary newspaper/ICC source. headway_min is an estimate, not sourced.",
+       "http://www.jtbell.net/transit/Youngstown/",
+       "https://nileshistoricalsociety.org/Stories2/NilesBus.htm",
+       "https://www.chicagorailfan.com/aatogzin.html",
+       "https://www.branchline.uk/jfpdf/ohiointerurbanrlys.pdf",
+       "https://transphoto.org/city/1618/"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -80.649649,
+      41.099563
+     ],
+     [
+      -80.649471,
+      41.100115
+     ],
+     [
+      -80.649682,
+      41.10024
+     ],
+     [
+      -80.655232,
+      41.102647
+     ],
+     [
+      -80.656388,
+      41.103364
+     ],
+     [
+      -80.663036,
+      41.10913
+     ],
+     [
+      -80.66273,
+      41.109333
+     ],
+     [
+      -80.662772,
+      41.109528
+     ],
+     [
+      -80.663907,
+      41.110473
+     ],
+     [
+      -80.663684,
+      41.110608
+     ],
+     [
+      -80.67,
+      41.1185
+     ],
+     [
+      -80.675,
+      41.124
+     ],
+     [
+      -80.68,
+      41.13
+     ],
+     [
+      -80.6845,
+      41.1375
+     ],
+     [
+      -80.689,
+      41.1445
+     ],
+     [
+      -80.6975,
+      41.153
+     ],
+     [
+      -80.7003,
+      41.1575
+     ],
+     [
+      -80.7005,
+      41.161
+     ],
+     [
+      -80.704,
+      41.163
+     ],
+     [
+      -80.706,
+      41.1654
+     ],
+     [
+      -80.708,
+      41.1715
+     ],
+     [
+      -80.711,
+      41.1773
+     ],
+     [
+      -80.715,
+      41.1812
+     ],
+     [
+      -80.717217,
+      41.182075
+     ],
+     [
+      -80.717581,
+      41.182065
+     ],
+     [
+      -80.764269,
+      41.182806
+     ],
+     [
+      -80.764313,
+      41.181603
+     ],
+     [
+      -80.76516,
+      41.181615
+     ],
+     [
+      -80.765177,
+      41.1811
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Mahoning and Shenango Railway and Light (Penn-Ohio Electric from 1920)",
+    "line": "Mahoning and Shenango: Youngstown – Niles (via Girard)",
+    "id": "ms-youngstown-niles",
+    "color": "#FF114A",
+    "mode": "interurban",
+    "avg_speed_kmh": 25,
+    "speed_source": "ESTIMATE, not sourced: 25 km/h is a typical figure for an Ohio/Pennsylvania interurban with street running at each end; no running time was taken from the 1908 timetable. Treat as a placeholder.",
+    "geometry_source": "Assembled 2026-12-19 from (a) USGS 1:62,500 15-minute topographic sheets Warren OH 1908, Youngstown OH 1908, Neshannock PA 1907 and New Castle PA 1904 (TNM historical topo GeoTIFFs, georeferenced from their +proj=poly tags, NAD27 shifted to WGS84), which print these lines as 'ELECTRIC R.R.'; (b) OSM streets (maps.mail.ru Overpass) for street-running and roadside stretches; (c) OpenHistoricalMap way 201265093 'Youngstown & Sharon Street Railway' (geometry only - its dates are not used). Probed with opstrace.py: no OSM way in lon -80.92..-80.30, lat 40.97..41.27 carries an old_railway_operator for Penn-Ohio, Pennsylvania-Ohio, Mahoning, Shenango, M&S, Youngstown-Sharon or any traction company (only 'Youngstown and Southern Railway' and 'Youngstown and Northern Railroad', other companies); fetch_gap found only unrelated trails; OHM has no M&S/Penn-Ohio-named way (its 'Youngstown & Niles Electric Railway' way is a different company and was not used). Nominatim geocodes checked by type: 'Warren, Ohio' returned Warren County (hand-pinned to Courthouse Square, -80.8184, 41.2376) and Leavittsburg's census-place point lay 1 km north of the village (hand-pinned to -80.8786, 41.2395). Topo georeferencing is good to roughly 50-200 m, so points read off the sheets carry that positional error.",
+    "geometry_quality": "Traced 9.51 mi against 9.6 mi documented (Niles Mill & Main - Youngstown Public Square, [BLK] table 269): 99%. LEGS: Youngstown Public Square - Federal St west: 1.15 mi ROAD PROXY routed over modern OSM streets (Martin Luther King Junior Boulevard, West Federal Street, Martin Luther King Jr. Boulevard, (unnamed)); Youngstown (Brier Hill) - Girard: 4.02 mi approximated - straight segments between points hand-read off the 1908 USGS sheet at 0.3-1.5 km spacing along the printed line, not ink-traced; Girard - Tibbetts Corners (private right of way): 1.79 mi approximated - straight segments between points hand-read off the 1908 USGS sheet at 0.3-1.5 km spacing along the printed line, not ink-traced; Tibbetts Corners - Niles (Robbins Ave): 2.66 mi ROAD PROXY routed over modern OSM streets (Robbins Avenue, Pine Alley Southeast, Gardenland Avenue, East Church Street). Points read off the 1908 sheets carry roughly 50-200 m positional error from the sheet georeferencing; road-proxy legs use the MODERN OSM street alignment, i.e. a later alignment than the line's own era (street names and widths changed; in Youngstown and Warren the exact streets used before 1932 are inferred from the [BLK] stop names, not traced). Interurban mode drawn per Rule 7; no leg is routed on a steam railroad's track.",
+    "segments": [
+     {
+      "start": 1906,
+      "end": 1919,
+      "headway_min": 30,
+      "note": "Carried the Warren - Youngstown - New Castle Limiteds and the Niles - Girard - Youngstown - Lowellville Main Line Local (1908 timetable, jtbell.net/CERA 108). Operator change at 1906: the predecessor companies were consolidated into the Mahoning & Shenango Railway & Light Co. in 1906 per transphoto.org, scripophily.net and chicagorailfan.com; jtbell.net and the Niles Historical Society give 1905 (conflict recorded in metadata; the majority year 1906 is used for the Rule 4 split). headway_min is an ESTIMATE (no frequency was taken from the 1908 timetable reproduced by jtbell.net); treat it as a placeholder.",
+      "sources": [
+       "Segment-level: the dates in this segment's note are taken from the sources listed here, as quoted in the research report research/branches/mahoning_and_shenango_railway_and_light.txt (read 2026-12-18); none is a primary newspaper/ICC source. headway_min is an estimate, not sourced.",
+       "http://www.jtbell.net/transit/Youngstown/",
+       "https://nileshistoricalsociety.org/Stories2/NilesBus.htm",
+       "https://www.chicagorailfan.com/aatogzin.html",
+       "https://www.branchline.uk/jfpdf/ohiointerurbanrlys.pdf",
+       "scripophily.net - Mahoning & Shenango Railway & Light Co. 1918 certificate history"
+      ]
+     },
+     {
+      "start": 1920,
+      "end": 1931,
+      "headway_min": 30,
+      "note": "Run under the Penn-Ohio name (chicagorailfan lists the interurban operator 1920-1932 as the 'West End Traction Co.', a Penn-Ohio subsidiary - not treated as an operator change). 1920: the Mahoning & Shenango Railway & Light Co. was RENAMED the Pennsylvania-Ohio Electric Co. ('Penn-Ohio') per jtbell.net, scripophily.net, the Niles Historical Society and transphoto.org (2204) - the same corporation, so the same company string and colour; the segment split at 1920 marks the name only. Penn-Ohio Edison's 1923 stock purchase and the 1920 'East End'/'West End Traction' subsidiaries are holding-company / corporate-shell changes that did not change who ran the cars (research report ownership_split). Last day 31 Dec 1931 per jtbell.net; the Niles Historical Society has 'service on the Warren-Youngstown run through Niles was shut down January 1, 1932' (consistent); chicagorailfan says 1932. headway_min is an ESTIMATE (no frequency was taken from the 1908 timetable reproduced by jtbell.net); treat it as a placeholder.",
+      "sources": [
+       "Segment-level: the dates in this segment's note are taken from the sources listed here, as quoted in the research report research/branches/mahoning_and_shenango_railway_and_light.txt (read 2026-12-18); none is a primary newspaper/ICC source. headway_min is an estimate, not sourced.",
+       "http://www.jtbell.net/transit/Youngstown/",
+       "https://nileshistoricalsociety.org/Stories2/NilesBus.htm",
+       "https://www.chicagorailfan.com/aatogzin.html",
+       "https://www.branchline.uk/jfpdf/ohiointerurbanrlys.pdf",
+       "scripophily.net - Mahoning & Shenango Railway & Light Co. 1918 certificate history"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -80.649649,
+      41.099563
+     ],
+     [
+      -80.649471,
+      41.100115
+     ],
+     [
+      -80.649682,
+      41.10024
+     ],
+     [
+      -80.655232,
+      41.102647
+     ],
+     [
+      -80.656388,
+      41.103364
+     ],
+     [
+      -80.663036,
+      41.10913
+     ],
+     [
+      -80.66273,
+      41.109333
+     ],
+     [
+      -80.662772,
+      41.109528
+     ],
+     [
+      -80.663907,
+      41.110473
+     ],
+     [
+      -80.663684,
+      41.110608
+     ],
+     [
+      -80.67,
+      41.1185
+     ],
+     [
+      -80.675,
+      41.124
+     ],
+     [
+      -80.68,
+      41.13
+     ],
+     [
+      -80.6845,
+      41.1375
+     ],
+     [
+      -80.689,
+      41.1445
+     ],
+     [
+      -80.6975,
+      41.153
+     ],
+     [
+      -80.7003,
+      41.1575
+     ],
+     [
+      -80.7005,
+      41.161
+     ],
+     [
+      -80.704,
+      41.163
+     ],
+     [
+      -80.706,
+      41.1654
+     ],
+     [
+      -80.708,
+      41.1715
+     ],
+     [
+      -80.711,
+      41.1773
+     ],
+     [
+      -80.715,
+      41.1812
+     ],
+     [
+      -80.717217,
+      41.182075
+     ],
+     [
+      -80.717581,
+      41.182065
+     ],
+     [
+      -80.764269,
+      41.182806
+     ],
+     [
+      -80.764313,
+      41.181603
+     ],
+     [
+      -80.76516,
+      41.181615
+     ],
+     [
+      -80.765177,
+      41.1811
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Mahoning Valley Railway",
+    "line": "Mahoning Valley: Niles – Warren",
+    "id": "mv-niles-warren",
+    "color": "#243AFF",
+    "mode": "interurban",
+    "avg_speed_kmh": 25,
+    "speed_source": "ESTIMATE, not sourced: 25 km/h is a typical figure for an Ohio/Pennsylvania interurban with street running at each end; no running time was taken from the 1908 timetable. Treat as a placeholder.",
+    "geometry_source": "Assembled 2026-12-19 from (a) USGS 1:62,500 15-minute topographic sheets Warren OH 1908, Youngstown OH 1908, Neshannock PA 1907 and New Castle PA 1904 (TNM historical topo GeoTIFFs, georeferenced from their +proj=poly tags, NAD27 shifted to WGS84), which print these lines as 'ELECTRIC R.R.'; (b) OSM streets (maps.mail.ru Overpass) for street-running and roadside stretches; (c) OpenHistoricalMap way 201265093 'Youngstown & Sharon Street Railway' (geometry only - its dates are not used). Probed with opstrace.py: no OSM way in lon -80.92..-80.30, lat 40.97..41.27 carries an old_railway_operator for Penn-Ohio, Pennsylvania-Ohio, Mahoning, Shenango, M&S, Youngstown-Sharon or any traction company (only 'Youngstown and Southern Railway' and 'Youngstown and Northern Railroad', other companies); fetch_gap found only unrelated trails; OHM has no M&S/Penn-Ohio-named way (its 'Youngstown & Niles Electric Railway' way is a different company and was not used). Nominatim geocodes checked by type: 'Warren, Ohio' returned Warren County (hand-pinned to Courthouse Square, -80.8184, 41.2376) and Leavittsburg's census-place point lay 1 km north of the village (hand-pinned to -80.8786, 41.2395). Topo georeferencing is good to roughly 50-200 m, so points read off the sheets carry that positional error.",
+    "geometry_quality": "Traced 5.2 mi from Niles (Mill & Main area) to the Warren Erie depot (placed 0.3 mi west of Park Ave on Market St, per [BLK]'s 3.2/3.5 mileposts) against 5.8 mi documented for Niles Mill & Main - Warren Erie Depot ([BLK] table 268: 9.0 - 3.2); the report's 'c. 4.7 mi' is from Niles Main Street (7.9): 90% of the 5.8 mi figure. LEGS: Niles (Main St north): 0.9 mi ROAD PROXY routed over modern OSM streets (North Main Street, North Road); Niles - Deforest - Warren (private right of way): 3.72 mi approximated - straight segments between points hand-read off the 1908 USGS sheet at 0.3-1.5 km spacing along the printed line, not ink-traced; Warren (Park Ave, Market St) - Erie depot: 0.57 mi ROAD PROXY - approximated by a polyline through modern OSM street vertices. Points read off the 1908 sheets carry roughly 50-200 m positional error from the sheet georeferencing; road-proxy legs use the MODERN OSM street alignment, i.e. a later alignment than the line's own era (street names and widths changed; in Youngstown and Warren the exact streets used before 1932 are inferred from the [BLK] stop names, not traced). Interurban mode drawn per Rule 7; no leg is routed on a steam railroad's track.",
+    "segments": [
+     {
+      "start": 1893,
+      "end": 1905,
+      "headway_min": 30,
+      "note": "Opened 14 Jun 1893 per jtbell.net; 'June 1893' per the Niles Historical Society. The 1893 BUILDER IS NOT NAMED in any source read; the line was part of the Mahoning Valley Railway system by c.1896 and operated by the Pennsylvania & Mahoning Valley c.1902-1906 (chain: Mahoning Valley Electric Ry -> Mahoning Valley Ry -> P&MV). Drawn under the Mahoning Valley Railway for its whole pre-1906 span - the 1893-1895 operator is unproven (metadata not_yet_sourced). An 1898 company timetable lists Warren (Erie Depot, Park Ave, P.Y.&A. Depot, P.P.&F. Crossing) and De Forest Road stops ([BLK] table 268). Operator change at 1906: the predecessor companies were consolidated into the Mahoning & Shenango Railway & Light Co. in 1906 per transphoto.org, scripophily.net and chicagorailfan.com; jtbell.net and the Niles Historical Society give 1905 (conflict recorded in metadata; the majority year 1906 is used for the Rule 4 split). headway_min is an ESTIMATE (no frequency was taken from the 1908 timetable reproduced by jtbell.net); treat it as a placeholder.",
+      "sources": [
+       "Segment-level: the dates in this segment's note are taken from the sources listed here, as quoted in the research report research/branches/mahoning_and_shenango_railway_and_light.txt (read 2026-12-18); none is a primary newspaper/ICC source. headway_min is an estimate, not sourced.",
+       "http://www.jtbell.net/transit/Youngstown/",
+       "https://nileshistoricalsociety.org/Stories2/NilesBus.htm",
+       "https://www.branchline.uk/jfpdf/ohiointerurbanrlys.pdf",
+       "https://www.chicagorailfan.com/aatogzin.html"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -80.765177,
+      41.1811
+     ],
+     [
+      -80.764961,
+      41.187236
+     ],
+     [
+      -80.765207,
+      41.187745
+     ],
+     [
+      -80.769047,
+      41.191913
+     ],
+     [
+      -80.768694,
+      41.193103
+     ],
+     [
+      -80.77,
+      41.1937
+     ],
+     [
+      -80.7902,
+      41.217
+     ],
+     [
+      -80.7974,
+      41.2237
+     ],
+     [
+      -80.8076,
+      41.2314
+     ],
+     [
+      -80.8133,
+      41.2348
+     ],
+     [
+      -80.8162,
+      41.2361
+     ],
+     [
+      -80.8213,
+      41.2361
+     ],
+     [
+      -80.8237,
+      41.2354
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Mahoning and Shenango Railway and Light (Penn-Ohio Electric from 1920)",
+    "line": "Mahoning and Shenango: Niles – Warren",
+    "id": "ms-niles-warren",
+    "color": "#FF114A",
+    "mode": "interurban",
+    "avg_speed_kmh": 25,
+    "speed_source": "ESTIMATE, not sourced: 25 km/h is a typical figure for an Ohio/Pennsylvania interurban with street running at each end; no running time was taken from the 1908 timetable. Treat as a placeholder.",
+    "geometry_source": "Assembled 2026-12-19 from (a) USGS 1:62,500 15-minute topographic sheets Warren OH 1908, Youngstown OH 1908, Neshannock PA 1907 and New Castle PA 1904 (TNM historical topo GeoTIFFs, georeferenced from their +proj=poly tags, NAD27 shifted to WGS84), which print these lines as 'ELECTRIC R.R.'; (b) OSM streets (maps.mail.ru Overpass) for street-running and roadside stretches; (c) OpenHistoricalMap way 201265093 'Youngstown & Sharon Street Railway' (geometry only - its dates are not used). Probed with opstrace.py: no OSM way in lon -80.92..-80.30, lat 40.97..41.27 carries an old_railway_operator for Penn-Ohio, Pennsylvania-Ohio, Mahoning, Shenango, M&S, Youngstown-Sharon or any traction company (only 'Youngstown and Southern Railway' and 'Youngstown and Northern Railroad', other companies); fetch_gap found only unrelated trails; OHM has no M&S/Penn-Ohio-named way (its 'Youngstown & Niles Electric Railway' way is a different company and was not used). Nominatim geocodes checked by type: 'Warren, Ohio' returned Warren County (hand-pinned to Courthouse Square, -80.8184, 41.2376) and Leavittsburg's census-place point lay 1 km north of the village (hand-pinned to -80.8786, 41.2395). Topo georeferencing is good to roughly 50-200 m, so points read off the sheets carry that positional error.",
+    "geometry_quality": "Traced 5.2 mi from Niles (Mill & Main area) to the Warren Erie depot (placed 0.3 mi west of Park Ave on Market St, per [BLK]'s 3.2/3.5 mileposts) against 5.8 mi documented for Niles Mill & Main - Warren Erie Depot ([BLK] table 268: 9.0 - 3.2); the report's 'c. 4.7 mi' is from Niles Main Street (7.9): 90% of the 5.8 mi figure. LEGS: Niles (Main St north): 0.9 mi ROAD PROXY routed over modern OSM streets (North Main Street, North Road); Niles - Deforest - Warren (private right of way): 3.72 mi approximated - straight segments between points hand-read off the 1908 USGS sheet at 0.3-1.5 km spacing along the printed line, not ink-traced; Warren (Park Ave, Market St) - Erie depot: 0.57 mi ROAD PROXY - approximated by a polyline through modern OSM street vertices. Points read off the 1908 sheets carry roughly 50-200 m positional error from the sheet georeferencing; road-proxy legs use the MODERN OSM street alignment, i.e. a later alignment than the line's own era (street names and widths changed; in Youngstown and Warren the exact streets used before 1932 are inferred from the [BLK] stop names, not traced). Interurban mode drawn per Rule 7; no leg is routed on a steam railroad's track.",
+    "segments": [
+     {
+      "start": 1906,
+      "end": 1919,
+      "headway_min": 30,
+      "note": "Part of the M&S Main Line (1908 timetable 'Mineral Ridge - Niles - Warren - Leavittsburg' and the Warren - New Castle Limiteds, jtbell.net/CERA 108). Operator change at 1906: the predecessor companies were consolidated into the Mahoning & Shenango Railway & Light Co. in 1906 per transphoto.org, scripophily.net and chicagorailfan.com; jtbell.net and the Niles Historical Society give 1905 (conflict recorded in metadata; the majority year 1906 is used for the Rule 4 split). headway_min is an ESTIMATE (no frequency was taken from the 1908 timetable reproduced by jtbell.net); treat it as a placeholder.",
+      "sources": [
+       "Segment-level: the dates in this segment's note are taken from the sources listed here, as quoted in the research report research/branches/mahoning_and_shenango_railway_and_light.txt (read 2026-12-18); none is a primary newspaper/ICC source. headway_min is an estimate, not sourced.",
+       "http://www.jtbell.net/transit/Youngstown/",
+       "https://nileshistoricalsociety.org/Stories2/NilesBus.htm",
+       "https://www.branchline.uk/jfpdf/ohiointerurbanrlys.pdf",
+       "scripophily.net - Mahoning & Shenango Railway & Light Co. 1918 certificate history"
+      ]
+     },
+     {
+      "start": 1920,
+      "end": 1931,
+      "headway_min": 30,
+      "note": "Run under the Penn-Ohio name. 1920: the Mahoning & Shenango Railway & Light Co. was RENAMED the Pennsylvania-Ohio Electric Co. ('Penn-Ohio') per jtbell.net, scripophily.net, the Niles Historical Society and transphoto.org (2204) - the same corporation, so the same company string and colour; the segment split at 1920 marks the name only. Penn-Ohio Edison's 1923 stock purchase and the 1920 'East End'/'West End Traction' subsidiaries are holding-company / corporate-shell changes that did not change who ran the cars (research report ownership_split). Last day 31 Dec 1931 per jtbell.net; Niles Historical Society: Warren-Youngstown service through Niles shut down 1 Jan 1932. headway_min is an ESTIMATE (no frequency was taken from the 1908 timetable reproduced by jtbell.net); treat it as a placeholder.",
+      "sources": [
+       "Segment-level: the dates in this segment's note are taken from the sources listed here, as quoted in the research report research/branches/mahoning_and_shenango_railway_and_light.txt (read 2026-12-18); none is a primary newspaper/ICC source. headway_min is an estimate, not sourced.",
+       "http://www.jtbell.net/transit/Youngstown/",
+       "https://nileshistoricalsociety.org/Stories2/NilesBus.htm",
+       "https://www.branchline.uk/jfpdf/ohiointerurbanrlys.pdf",
+       "scripophily.net - Mahoning & Shenango Railway & Light Co. 1918 certificate history"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -80.765177,
+      41.1811
+     ],
+     [
+      -80.764961,
+      41.187236
+     ],
+     [
+      -80.765207,
+      41.187745
+     ],
+     [
+      -80.769047,
+      41.191913
+     ],
+     [
+      -80.768694,
+      41.193103
+     ],
+     [
+      -80.77,
+      41.1937
+     ],
+     [
+      -80.7902,
+      41.217
+     ],
+     [
+      -80.7974,
+      41.2237
+     ],
+     [
+      -80.8076,
+      41.2314
+     ],
+     [
+      -80.8133,
+      41.2348
+     ],
+     [
+      -80.8162,
+      41.2361
+     ],
+     [
+      -80.8213,
+      41.2361
+     ],
+     [
+      -80.8237,
+      41.2354
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Mahoning Valley Railway",
+    "line": "Mahoning Valley: Warren – Leavittsburg",
+    "id": "mv-warren-leavittsburg",
+    "color": "#243AFF",
+    "mode": "interurban",
+    "avg_speed_kmh": 25,
+    "speed_source": "ESTIMATE, not sourced: 25 km/h is a typical figure for an Ohio/Pennsylvania interurban with street running at each end; no running time was taken from the 1908 timetable. Treat as a placeholder.",
+    "geometry_source": "Assembled 2026-12-19 from (a) USGS 1:62,500 15-minute topographic sheets Warren OH 1908, Youngstown OH 1908, Neshannock PA 1907 and New Castle PA 1904 (TNM historical topo GeoTIFFs, georeferenced from their +proj=poly tags, NAD27 shifted to WGS84), which print these lines as 'ELECTRIC R.R.'; (b) OSM streets (maps.mail.ru Overpass) for street-running and roadside stretches; (c) OpenHistoricalMap way 201265093 'Youngstown & Sharon Street Railway' (geometry only - its dates are not used). Probed with opstrace.py: no OSM way in lon -80.92..-80.30, lat 40.97..41.27 carries an old_railway_operator for Penn-Ohio, Pennsylvania-Ohio, Mahoning, Shenango, M&S, Youngstown-Sharon or any traction company (only 'Youngstown and Southern Railway' and 'Youngstown and Northern Railroad', other companies); fetch_gap found only unrelated trails; OHM has no M&S/Penn-Ohio-named way (its 'Youngstown & Niles Electric Railway' way is a different company and was not used). Nominatim geocodes checked by type: 'Warren, Ohio' returned Warren County (hand-pinned to Courthouse Square, -80.8184, 41.2376) and Leavittsburg's census-place point lay 1 km north of the village (hand-pinned to -80.8786, 41.2395). Topo georeferencing is good to roughly 50-200 m, so points read off the sheets carry that positional error.",
+    "geometry_quality": "Traced 3.47 mi against 3.2 mi documented (Leavittsburg 0.0 - Warren Erie Depot 3.2, [BLK] table 268): 108%. The Leavittsburg terminal (junction with the CA&MV) is not located; the line is ended at the west end of the village on West Market St. LEGS: Warren Erie depot - Leavittsburg (West Market St): 3.47 mi ROAD PROXY - approximated by a polyline through modern OSM street vertices. Points read off the 1908 sheets carry roughly 50-200 m positional error from the sheet georeferencing; road-proxy legs use the MODERN OSM street alignment, i.e. a later alignment than the line's own era (street names and widths changed; in Youngstown and Warren the exact streets used before 1932 are inferred from the [BLK] stop names, not traced). Interurban mode drawn per Rule 7; no leg is routed on a steam railroad's track.",
+    "segments": [
+     {
+      "start": 1901,
+      "end": 1905,
+      "headway_min": 60,
+      "note": "Opened 27 Nov 1901 per jtbell.net; chicagorailfan 'constructed 1901'. Operator 1901-1906 inferred from the Main Line it extended (Mahoning Valley Railway system, P&MV-operated c.1902-1906) - not stated by any source for this extension. Operator change at 1906: the predecessor companies were consolidated into the Mahoning & Shenango Railway & Light Co. in 1906 per transphoto.org, scripophily.net and chicagorailfan.com; jtbell.net and the Niles Historical Society give 1905 (conflict recorded in metadata; the majority year 1906 is used for the Rule 4 split). headway_min is an ESTIMATE (no frequency was taken from the 1908 timetable reproduced by jtbell.net); treat it as a placeholder.",
+      "sources": [
+       "Segment-level: the dates in this segment's note are taken from the sources listed here, as quoted in the research report research/branches/mahoning_and_shenango_railway_and_light.txt (read 2026-12-18); none is a primary newspaper/ICC source. headway_min is an estimate, not sourced.",
+       "http://www.jtbell.net/transit/Youngstown/",
+       "https://www.chicagorailfan.com/aatogzin.html",
+       "https://www.branchline.uk/jfpdf/ohiointerurbanrlys.pdf"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -80.8237,
+      41.2354
+     ],
+     [
+      -80.8265,
+      41.234
+     ],
+     [
+      -80.8326,
+      41.2341
+     ],
+     [
+      -80.8355,
+      41.2343
+     ],
+     [
+      -80.8553,
+      41.2372
+     ],
+     [
+      -80.8752,
+      41.2399
+     ],
+     [
+      -80.8783,
+      41.2398
+     ],
+     [
+      -80.8826,
+      41.2384
+     ],
+     [
+      -80.8845,
+      41.2388
+     ],
+     [
+      -80.8877,
+      41.2409
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Mahoning and Shenango Railway and Light (Penn-Ohio Electric from 1920)",
+    "line": "Mahoning and Shenango: Warren – Leavittsburg",
+    "id": "ms-warren-leavittsburg",
+    "color": "#FF114A",
+    "mode": "interurban",
+    "avg_speed_kmh": 25,
+    "speed_source": "ESTIMATE, not sourced: 25 km/h is a typical figure for an Ohio/Pennsylvania interurban with street running at each end; no running time was taken from the 1908 timetable. Treat as a placeholder.",
+    "geometry_source": "Assembled 2026-12-19 from (a) USGS 1:62,500 15-minute topographic sheets Warren OH 1908, Youngstown OH 1908, Neshannock PA 1907 and New Castle PA 1904 (TNM historical topo GeoTIFFs, georeferenced from their +proj=poly tags, NAD27 shifted to WGS84), which print these lines as 'ELECTRIC R.R.'; (b) OSM streets (maps.mail.ru Overpass) for street-running and roadside stretches; (c) OpenHistoricalMap way 201265093 'Youngstown & Sharon Street Railway' (geometry only - its dates are not used). Probed with opstrace.py: no OSM way in lon -80.92..-80.30, lat 40.97..41.27 carries an old_railway_operator for Penn-Ohio, Pennsylvania-Ohio, Mahoning, Shenango, M&S, Youngstown-Sharon or any traction company (only 'Youngstown and Southern Railway' and 'Youngstown and Northern Railroad', other companies); fetch_gap found only unrelated trails; OHM has no M&S/Penn-Ohio-named way (its 'Youngstown & Niles Electric Railway' way is a different company and was not used). Nominatim geocodes checked by type: 'Warren, Ohio' returned Warren County (hand-pinned to Courthouse Square, -80.8184, 41.2376) and Leavittsburg's census-place point lay 1 km north of the village (hand-pinned to -80.8786, 41.2395). Topo georeferencing is good to roughly 50-200 m, so points read off the sheets carry that positional error.",
+    "geometry_quality": "Traced 3.47 mi against 3.2 mi documented (Leavittsburg 0.0 - Warren Erie Depot 3.2, [BLK] table 268): 108%. The Leavittsburg terminal (junction with the CA&MV) is not located; the line is ended at the west end of the village on West Market St. LEGS: Warren Erie depot - Leavittsburg (West Market St): 3.47 mi ROAD PROXY - approximated by a polyline through modern OSM street vertices. Points read off the 1908 sheets carry roughly 50-200 m positional error from the sheet georeferencing; road-proxy legs use the MODERN OSM street alignment, i.e. a later alignment than the line's own era (street names and widths changed; in Youngstown and Warren the exact streets used before 1932 are inferred from the [BLK] stop names, not traced). Interurban mode drawn per Rule 7; no leg is routed on a steam railroad's track.",
+    "segments": [
+     {
+      "start": 1906,
+      "end": 1919,
+      "headway_min": 60,
+      "note": "In the 1908 M&S timetable table 'Mineral Ridge - Niles - Warren - Leavittsburg' (jtbell.net/CERA 108); Leavittsburg was the junction with the Cleveland, Alliance & Mahoning Valley / NOT&L line. Operator change at 1906: the predecessor companies were consolidated into the Mahoning & Shenango Railway & Light Co. in 1906 per transphoto.org, scripophily.net and chicagorailfan.com; jtbell.net and the Niles Historical Society give 1905 (conflict recorded in metadata; the majority year 1906 is used for the Rule 4 split). headway_min is an ESTIMATE (no frequency was taken from the 1908 timetable reproduced by jtbell.net); treat it as a placeholder.",
+      "sources": [
+       "Segment-level: the dates in this segment's note are taken from the sources listed here, as quoted in the research report research/branches/mahoning_and_shenango_railway_and_light.txt (read 2026-12-18); none is a primary newspaper/ICC source. headway_min is an estimate, not sourced.",
+       "http://www.jtbell.net/transit/Youngstown/",
+       "https://www.chicagorailfan.com/aatogzin.html",
+       "https://www.branchline.uk/jfpdf/ohiointerurbanrlys.pdf",
+       "scripophily.net - Mahoning & Shenango Railway & Light Co. 1918 certificate history"
+      ]
+     },
+     {
+      "start": 1920,
+      "end": 1924,
+      "headway_min": 60,
+      "note": "Run under the Penn-Ohio name. 1920: the Mahoning & Shenango Railway & Light Co. was RENAMED the Pennsylvania-Ohio Electric Co. ('Penn-Ohio') per jtbell.net, scripophily.net, the Niles Historical Society and transphoto.org (2204) - the same corporation, so the same company string and colour; the segment split at 1920 marks the name only. Penn-Ohio Edison's 1923 stock purchase and the 1920 'East End'/'West End Traction' subsidiaries are holding-company / corporate-shell changes that did not change who ran the cars (research report ownership_split). END CONFLICT: chicagorailfan says 'discontinued 1924'; jtbell.net gives 31 Dec 1931. The earlier, confirmed-by-both year 1924 is drawn - this is NOT a known end. Service may have run to 1931; do not extend without evidence. headway_min is an ESTIMATE (no frequency was taken from the 1908 timetable reproduced by jtbell.net); treat it as a placeholder.",
+      "sources": [
+       "Segment-level: the dates in this segment's note are taken from the sources listed here, as quoted in the research report research/branches/mahoning_and_shenango_railway_and_light.txt (read 2026-12-18); none is a primary newspaper/ICC source. headway_min is an estimate, not sourced.",
+       "http://www.jtbell.net/transit/Youngstown/",
+       "https://www.chicagorailfan.com/aatogzin.html",
+       "https://www.branchline.uk/jfpdf/ohiointerurbanrlys.pdf"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -80.8237,
+      41.2354
+     ],
+     [
+      -80.8265,
+      41.234
+     ],
+     [
+      -80.8326,
+      41.2341
+     ],
+     [
+      -80.8355,
+      41.2343
+     ],
+     [
+      -80.8553,
+      41.2372
+     ],
+     [
+      -80.8752,
+      41.2399
+     ],
+     [
+      -80.8783,
+      41.2398
+     ],
+     [
+      -80.8826,
+      41.2384
+     ],
+     [
+      -80.8845,
+      41.2388
+     ],
+     [
+      -80.8877,
+      41.2409
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Mahoning Valley Railway",
+    "line": "Mahoning Valley: Niles – Mineral Ridge",
+    "id": "mv-niles-mineral-ridge",
+    "color": "#243AFF",
+    "mode": "interurban",
+    "avg_speed_kmh": 20,
+    "speed_source": "ESTIMATE, not sourced: 20 km/h is a typical figure for an Ohio/Pennsylvania interurban with street running at each end; no running time was taken from the 1908 timetable. Treat as a placeholder.",
+    "geometry_source": "Assembled 2026-12-19 from (a) USGS 1:62,500 15-minute topographic sheets Warren OH 1908, Youngstown OH 1908, Neshannock PA 1907 and New Castle PA 1904 (TNM historical topo GeoTIFFs, georeferenced from their +proj=poly tags, NAD27 shifted to WGS84), which print these lines as 'ELECTRIC R.R.'; (b) OSM streets (maps.mail.ru Overpass) for street-running and roadside stretches; (c) OpenHistoricalMap way 201265093 'Youngstown & Sharon Street Railway' (geometry only - its dates are not used). Probed with opstrace.py: no OSM way in lon -80.92..-80.30, lat 40.97..41.27 carries an old_railway_operator for Penn-Ohio, Pennsylvania-Ohio, Mahoning, Shenango, M&S, Youngstown-Sharon or any traction company (only 'Youngstown and Southern Railway' and 'Youngstown and Northern Railroad', other companies); fetch_gap found only unrelated trails; OHM has no M&S/Penn-Ohio-named way (its 'Youngstown & Niles Electric Railway' way is a different company and was not used). Nominatim geocodes checked by type: 'Warren, Ohio' returned Warren County (hand-pinned to Courthouse Square, -80.8184, 41.2376) and Leavittsburg's census-place point lay 1 km north of the village (hand-pinned to -80.8786, 41.2395). Topo georeferencing is good to roughly 50-200 m, so points read off the sheets carry that positional error.",
+    "geometry_quality": "Traced 2.91 mi against 3.3 mi documented (Niles Mill & Main 9.0 - Mineral Ridge 12.3, [BLK] table 268): 88%. LEGS: Niles - Mineral Ridge: 2.91 mi ROAD PROXY routed over modern OSM streets (South Main Street, North Main Street, Depot Street). Points read off the 1908 sheets carry roughly 50-200 m positional error from the sheet georeferencing; road-proxy legs use the MODERN OSM street alignment, i.e. a later alignment than the line's own era (street names and widths changed; in Youngstown and Warren the exact streets used before 1932 are inferred from the [BLK] stop names, not traced). Interurban mode drawn per Rule 7; no leg is routed on a steam railroad's track.",
+    "segments": [
+     {
+      "start": 1892,
+      "end": 1905,
+      "headway_min": 60,
+      "note": "Opened 5 Dec 1892 per jtbell.net; the Niles Historical Society describes the trial run of the first 'single interurban car' in December 1892 and calls it an electric line (no horse era reported - Rule 5). START CONFLICT: chicagorailfan says 'constructed 1899'; two sources against one, so 1892 is drawn - if the 1899 date is right, 1892-1898 is overstated. OPERATOR: the 1892 builder is not established (american-rails.com, low reliability, names a 'Mineral Ridge & Niles' electric street railway); the line was in the Mahoning Valley Railway system by c.1896 (chain Mahoning Valley Electric Ry -> Mahoning Valley Ry -> P&MV). Drawn under the Mahoning Valley Railway for the whole pre-1906 span; the 1892-1895 operator is unproven (metadata not_yet_sourced). Operator change at 1906: the predecessor companies were consolidated into the Mahoning & Shenango Railway & Light Co. in 1906 per transphoto.org, scripophily.net and chicagorailfan.com; jtbell.net and the Niles Historical Society give 1905 (conflict recorded in metadata; the majority year 1906 is used for the Rule 4 split). headway_min is an ESTIMATE (no frequency was taken from the 1908 timetable reproduced by jtbell.net); treat it as a placeholder.",
+      "sources": [
+       "Segment-level: the dates in this segment's note are taken from the sources listed here, as quoted in the research report research/branches/mahoning_and_shenango_railway_and_light.txt (read 2026-12-18); none is a primary newspaper/ICC source. headway_min is an estimate, not sourced.",
+       "http://www.jtbell.net/transit/Youngstown/",
+       "https://nileshistoricalsociety.org/Stories2/NilesBus.htm",
+       "https://www.chicagorailfan.com/aatogzin.html",
+       "https://www.branchline.uk/jfpdf/ohiointerurbanrlys.pdf"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -80.765177,
+      41.1811
+     ],
+     [
+      -80.765264,
+      41.177359
+     ],
+     [
+      -80.765611,
+      41.176481
+     ],
+     [
+      -80.767514,
+      41.173282
+     ],
+     [
+      -80.767667,
+      41.172619
+     ],
+     [
+      -80.766105,
+      41.166978
+     ],
+     [
+      -80.766145,
+      41.166066
+     ],
+     [
+      -80.766866,
+      41.163559
+     ],
+     [
+      -80.768577,
+      41.161355
+     ],
+     [
+      -80.768783,
+      41.160757
+     ],
+     [
+      -80.768857,
+      41.140227
+     ],
+     [
+      -80.768962,
+      41.139913
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Mahoning and Shenango Railway and Light (Penn-Ohio Electric from 1920)",
+    "line": "Mahoning and Shenango: Niles – Mineral Ridge",
+    "id": "ms-niles-mineral-ridge",
+    "color": "#FF114A",
+    "mode": "interurban",
+    "avg_speed_kmh": 20,
+    "speed_source": "ESTIMATE, not sourced: 20 km/h is a typical figure for an Ohio/Pennsylvania interurban with street running at each end; no running time was taken from the 1908 timetable. Treat as a placeholder.",
+    "geometry_source": "Assembled 2026-12-19 from (a) USGS 1:62,500 15-minute topographic sheets Warren OH 1908, Youngstown OH 1908, Neshannock PA 1907 and New Castle PA 1904 (TNM historical topo GeoTIFFs, georeferenced from their +proj=poly tags, NAD27 shifted to WGS84), which print these lines as 'ELECTRIC R.R.'; (b) OSM streets (maps.mail.ru Overpass) for street-running and roadside stretches; (c) OpenHistoricalMap way 201265093 'Youngstown & Sharon Street Railway' (geometry only - its dates are not used). Probed with opstrace.py: no OSM way in lon -80.92..-80.30, lat 40.97..41.27 carries an old_railway_operator for Penn-Ohio, Pennsylvania-Ohio, Mahoning, Shenango, M&S, Youngstown-Sharon or any traction company (only 'Youngstown and Southern Railway' and 'Youngstown and Northern Railroad', other companies); fetch_gap found only unrelated trails; OHM has no M&S/Penn-Ohio-named way (its 'Youngstown & Niles Electric Railway' way is a different company and was not used). Nominatim geocodes checked by type: 'Warren, Ohio' returned Warren County (hand-pinned to Courthouse Square, -80.8184, 41.2376) and Leavittsburg's census-place point lay 1 km north of the village (hand-pinned to -80.8786, 41.2395). Topo georeferencing is good to roughly 50-200 m, so points read off the sheets carry that positional error.",
+    "geometry_quality": "Traced 2.91 mi against 3.3 mi documented (Niles Mill & Main 9.0 - Mineral Ridge 12.3, [BLK] table 268): 88%. LEGS: Niles - Mineral Ridge: 2.91 mi ROAD PROXY routed over modern OSM streets (South Main Street, North Main Street, Depot Street). Points read off the 1908 sheets carry roughly 50-200 m positional error from the sheet georeferencing; road-proxy legs use the MODERN OSM street alignment, i.e. a later alignment than the line's own era (street names and widths changed; in Youngstown and Warren the exact streets used before 1932 are inferred from the [BLK] stop names, not traced). Interurban mode drawn per Rule 7; no leg is routed on a steam railroad's track.",
+    "segments": [
+     {
+      "start": 1906,
+      "end": 1919,
+      "headway_min": 60,
+      "note": "1908 M&S timetable table 'Mineral Ridge - Niles - Warren - Leavittsburg' (jtbell.net/CERA 108). Operator change at 1906: the predecessor companies were consolidated into the Mahoning & Shenango Railway & Light Co. in 1906 per transphoto.org, scripophily.net and chicagorailfan.com; jtbell.net and the Niles Historical Society give 1905 (conflict recorded in metadata; the majority year 1906 is used for the Rule 4 split). headway_min is an ESTIMATE (no frequency was taken from the 1908 timetable reproduced by jtbell.net); treat it as a placeholder.",
+      "sources": [
+       "Segment-level: the dates in this segment's note are taken from the sources listed here, as quoted in the research report research/branches/mahoning_and_shenango_railway_and_light.txt (read 2026-12-18); none is a primary newspaper/ICC source. headway_min is an estimate, not sourced.",
+       "http://www.jtbell.net/transit/Youngstown/",
+       "https://nileshistoricalsociety.org/Stories2/NilesBus.htm",
+       "https://www.chicagorailfan.com/aatogzin.html",
+       "https://www.branchline.uk/jfpdf/ohiointerurbanrlys.pdf",
+       "scripophily.net - Mahoning & Shenango Railway & Light Co. 1918 certificate history"
+      ]
+     },
+     {
+      "start": 1920,
+      "end": 1927,
+      "headway_min": 60,
+      "note": "Run under the Penn-Ohio name. 1920: the Mahoning & Shenango Railway & Light Co. was RENAMED the Pennsylvania-Ohio Electric Co. ('Penn-Ohio') per jtbell.net, scripophily.net, the Niles Historical Society and transphoto.org (2204) - the same corporation, so the same company string and colour; the segment split at 1920 marks the name only. Penn-Ohio Edison's 1923 stock purchase and the 1920 'East End'/'West End Traction' subsidiaries are holding-company / corporate-shell changes that did not change who ran the cars (research report ownership_split). Abandoned 14 Jun 1927 per jtbell.net; 1927 also per the Niles Historical Society and chicagorailfan. (A 1941 article quoted by the Niles Historical Society speaks of abandonment '20 years ago', i.e. c.1921 - a journalist's round figure, recorded and not used.) headway_min is an ESTIMATE (no frequency was taken from the 1908 timetable reproduced by jtbell.net); treat it as a placeholder.",
+      "sources": [
+       "Segment-level: the dates in this segment's note are taken from the sources listed here, as quoted in the research report research/branches/mahoning_and_shenango_railway_and_light.txt (read 2026-12-18); none is a primary newspaper/ICC source. headway_min is an estimate, not sourced.",
+       "http://www.jtbell.net/transit/Youngstown/",
+       "https://nileshistoricalsociety.org/Stories2/NilesBus.htm",
+       "https://www.chicagorailfan.com/aatogzin.html",
+       "https://www.branchline.uk/jfpdf/ohiointerurbanrlys.pdf"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -80.765177,
+      41.1811
+     ],
+     [
+      -80.765264,
+      41.177359
+     ],
+     [
+      -80.765611,
+      41.176481
+     ],
+     [
+      -80.767514,
+      41.173282
+     ],
+     [
+      -80.767667,
+      41.172619
+     ],
+     [
+      -80.766105,
+      41.166978
+     ],
+     [
+      -80.766145,
+      41.166066
+     ],
+     [
+      -80.766866,
+      41.163559
+     ],
+     [
+      -80.768577,
+      41.161355
+     ],
+     [
+      -80.768783,
+      41.160757
+     ],
+     [
+      -80.768857,
+      41.140227
+     ],
+     [
+      -80.768962,
+      41.139913
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Youngstown-Sharon Railway and Light",
+    "line": "Youngstown-Sharon Railway and Light: Youngstown – Sharon",
+    "id": "ysrl-youngstown-sharon",
+    "color": "#FE0E9F",
+    "mode": "interurban",
+    "avg_speed_kmh": 25,
+    "speed_source": "ESTIMATE, not sourced: 25 km/h is a typical figure for an Ohio/Pennsylvania interurban with street running at each end; no running time was taken from the 1908 timetable. Treat as a placeholder.",
+    "geometry_source": "Assembled 2026-12-19 from (a) USGS 1:62,500 15-minute topographic sheets Warren OH 1908, Youngstown OH 1908, Neshannock PA 1907 and New Castle PA 1904 (TNM historical topo GeoTIFFs, georeferenced from their +proj=poly tags, NAD27 shifted to WGS84), which print these lines as 'ELECTRIC R.R.'; (b) OSM streets (maps.mail.ru Overpass) for street-running and roadside stretches; (c) OpenHistoricalMap way 201265093 'Youngstown & Sharon Street Railway' (geometry only - its dates are not used). Probed with opstrace.py: no OSM way in lon -80.92..-80.30, lat 40.97..41.27 carries an old_railway_operator for Penn-Ohio, Pennsylvania-Ohio, Mahoning, Shenango, M&S, Youngstown-Sharon or any traction company (only 'Youngstown and Southern Railway' and 'Youngstown and Northern Railroad', other companies); fetch_gap found only unrelated trails; OHM has no M&S/Penn-Ohio-named way (its 'Youngstown & Niles Electric Railway' way is a different company and was not used). Nominatim geocodes checked by type: 'Warren, Ohio' returned Warren County (hand-pinned to Courthouse Square, -80.8184, 41.2376) and Leavittsburg's census-place point lay 1 km north of the village (hand-pinned to -80.8786, 41.2395). Topo georeferencing is good to roughly 50-200 m, so points read off the sheets carry that positional error.",
+    "geometry_quality": "Traced 14.52 mi. No documented mileage: [BLK] table 270 prints stop numbers only; the report's 'c. 15 mi' is an unsourced road-distance estimate (traced 97% of it). LEGS: Youngstown Public Square - east side: 2.12 mi ROAD PROXY routed over modern OSM streets (Himrod Avenue, East Federal Street, Shehy Street, Early Road); Youngstown east side - Coitsville (private right of way): 2.19 mi approximated - straight segments between points hand-read off the 1908 USGS sheet at 0.3-1.5 km spacing along the printed line, not ink-traced; Coitsville - Hubbard - Brookfield (OHM way 201265093): 6.4 mi from OpenHistoricalMap way 201265093 (matches the 1908 sheet's 'Y.S. and M.S. Electric' line within about 100 m); Brookfield - Masury: 1.57 mi approximated - straight segments between points hand-read off the 1908 USGS sheet at 0.3-1.5 km spacing along the printed line, not ink-traced; Masury - Shenango River - Sharon: 2.31 mi approximated - straight segments between points hand-read off the 1908 USGS sheet at 0.3-1.5 km spacing along the printed line, not ink-traced. Points read off the 1908 sheets carry roughly 50-200 m positional error from the sheet georeferencing; road-proxy legs use the MODERN OSM street alignment, i.e. a later alignment than the line's own era (street names and widths changed; in Youngstown and Warren the exact streets used before 1932 are inferred from the [BLK] stop names, not traced). Interurban mode drawn per Rule 7; no leg is routed on a steam railroad's track.",
+    "segments": [
+     {
+      "start": 1901,
+      "end": 1905,
+      "headway_min": 30,
+      "note": "Opened 28 Oct 1901 per jtbell.net; chicagorailfan 'constructed 1901'. Built and run by the Youngstown-Sharon Railway & Light Co., merged into the M&S in the 1906 consolidation per scripophily.net. CONFLICT: chicagorailfan's PA page has Y-S Ry & Light running Sharon until 1914 - that entry is for the Sharon city lines and may not apply to the interurban; the 1906 split follows scripophily. Operator change at 1906: the predecessor companies were consolidated into the Mahoning & Shenango Railway & Light Co. in 1906 per transphoto.org, scripophily.net and chicagorailfan.com; jtbell.net and the Niles Historical Society give 1905 (conflict recorded in metadata; the majority year 1906 is used for the Rule 4 split). headway_min is an ESTIMATE (no frequency was taken from the 1908 timetable reproduced by jtbell.net); treat it as a placeholder.",
+      "sources": [
+       "Segment-level: the dates in this segment's note are taken from the sources listed here, as quoted in the research report research/branches/mahoning_and_shenango_railway_and_light.txt (read 2026-12-18); none is a primary newspaper/ICC source. headway_min is an estimate, not sourced.",
+       "http://www.jtbell.net/transit/Youngstown/",
+       "https://www.chicagorailfan.com/aatogzin.html",
+       "https://www.chicagorailfan.com/aatpa1.html",
+       "https://nileshistoricalsociety.org/Stories2/NilesBus.htm",
+       "https://www.branchline.uk/jfpdf/ohiointerurbanrlys.pdf",
+       "scripophily.net - Mahoning & Shenango Railway & Light Co. 1918 certificate history"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -80.649649,
+      41.099563
+     ],
+     [
+      -80.649178,
+      41.09999
+     ],
+     [
+      -80.640227,
+      41.096116
+     ],
+     [
+      -80.638625,
+      41.096058
+     ],
+     [
+      -80.637814,
+      41.096247
+     ],
+     [
+      -80.636452,
+      41.096305
+     ],
+     [
+      -80.622023,
+      41.096318
+     ],
+     [
+      -80.621999,
+      41.095082
+     ],
+     [
+      -80.616279,
+      41.095107
+     ],
+     [
+      -80.6158,
+      41.095277
+     ],
+     [
+      -80.615064,
+      41.095818
+     ],
+     [
+      -80.615544,
+      41.096603
+     ],
+     [
+      -80.613,
+      41.1005
+     ],
+     [
+      -80.6047,
+      41.1101
+     ],
+     [
+      -80.6012,
+      41.1128
+     ],
+     [
+      -80.5988,
+      41.1151
+     ],
+     [
+      -80.587582,
+      41.119548
+     ],
+     [
+      -80.587419,
+      41.119888
+     ],
+     [
+      -80.587298,
+      41.133374
+     ],
+     [
+      -80.587308,
+      41.154449
+     ],
+     [
+      -80.584603,
+      41.156065
+     ],
+     [
+      -80.58392,
+      41.15629
+     ],
+     [
+      -80.569357,
+      41.156368
+     ],
+     [
+      -80.568904,
+      41.15648
+     ],
+     [
+      -80.568805,
+      41.156773
+     ],
+     [
+      -80.568907,
+      41.166211
+     ],
+     [
+      -80.568626,
+      41.172641
+     ],
+     [
+      -80.568511,
+      41.173822
+     ],
+     [
+      -80.568315,
+      41.174238
+     ],
+     [
+      -80.567494,
+      41.174551
+     ],
+     [
+      -80.564138,
+      41.174867
+     ],
+     [
+      -80.553724,
+      41.17488
+     ],
+     [
+      -80.552529,
+      41.175045
+     ],
+     [
+      -80.552171,
+      41.175235
+     ],
+     [
+      -80.551317,
+      41.176306
+     ],
+     [
+      -80.550142,
+      41.179134
+     ],
+     [
+      -80.548715,
+      41.181621
+     ],
+     [
+      -80.544488,
+      41.18645
+     ],
+     [
+      -80.541,
+      41.193
+     ],
+     [
+      -80.5375,
+      41.2005
+     ],
+     [
+      -80.5362,
+      41.2082
+     ],
+     [
+      -80.5275,
+      41.2117
+     ],
+     [
+      -80.521,
+      41.2195
+     ],
+     [
+      -80.5155,
+      41.2265
+     ],
+     [
+      -80.5105,
+      41.2315
+     ],
+     [
+      -80.5078,
+      41.2329
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Mahoning and Shenango Railway and Light (Penn-Ohio Electric from 1920)",
+    "line": "Penn-Ohio: Youngstown – Sharon (via Hubbard)",
+    "id": "ms-youngstown-sharon",
+    "color": "#FF114A",
+    "mode": "interurban",
+    "avg_speed_kmh": 25,
+    "speed_source": "ESTIMATE, not sourced: 25 km/h is a typical figure for an Ohio/Pennsylvania interurban with street running at each end; no running time was taken from the 1908 timetable. Treat as a placeholder.",
+    "geometry_source": "Assembled 2026-12-19 from (a) USGS 1:62,500 15-minute topographic sheets Warren OH 1908, Youngstown OH 1908, Neshannock PA 1907 and New Castle PA 1904 (TNM historical topo GeoTIFFs, georeferenced from their +proj=poly tags, NAD27 shifted to WGS84), which print these lines as 'ELECTRIC R.R.'; (b) OSM streets (maps.mail.ru Overpass) for street-running and roadside stretches; (c) OpenHistoricalMap way 201265093 'Youngstown & Sharon Street Railway' (geometry only - its dates are not used). Probed with opstrace.py: no OSM way in lon -80.92..-80.30, lat 40.97..41.27 carries an old_railway_operator for Penn-Ohio, Pennsylvania-Ohio, Mahoning, Shenango, M&S, Youngstown-Sharon or any traction company (only 'Youngstown and Southern Railway' and 'Youngstown and Northern Railroad', other companies); fetch_gap found only unrelated trails; OHM has no M&S/Penn-Ohio-named way (its 'Youngstown & Niles Electric Railway' way is a different company and was not used). Nominatim geocodes checked by type: 'Warren, Ohio' returned Warren County (hand-pinned to Courthouse Square, -80.8184, 41.2376) and Leavittsburg's census-place point lay 1 km north of the village (hand-pinned to -80.8786, 41.2395). Topo georeferencing is good to roughly 50-200 m, so points read off the sheets carry that positional error.",
+    "geometry_quality": "Traced 14.52 mi. No documented mileage: [BLK] table 270 prints stop numbers only; the report's 'c. 15 mi' is an unsourced road-distance estimate (traced 97% of it). LEGS: Youngstown Public Square - east side: 2.12 mi ROAD PROXY routed over modern OSM streets (Himrod Avenue, East Federal Street, Shehy Street, Early Road); Youngstown east side - Coitsville (private right of way): 2.19 mi approximated - straight segments between points hand-read off the 1908 USGS sheet at 0.3-1.5 km spacing along the printed line, not ink-traced; Coitsville - Hubbard - Brookfield (OHM way 201265093): 6.4 mi from OpenHistoricalMap way 201265093 (matches the 1908 sheet's 'Y.S. and M.S. Electric' line within about 100 m); Brookfield - Masury: 1.57 mi approximated - straight segments between points hand-read off the 1908 USGS sheet at 0.3-1.5 km spacing along the printed line, not ink-traced; Masury - Shenango River - Sharon: 2.31 mi approximated - straight segments between points hand-read off the 1908 USGS sheet at 0.3-1.5 km spacing along the printed line, not ink-traced. Points read off the 1908 sheets carry roughly 50-200 m positional error from the sheet georeferencing; road-proxy legs use the MODERN OSM street alignment, i.e. a later alignment than the line's own era (street names and widths changed; in Youngstown and Warren the exact streets used before 1932 are inferred from the [BLK] stop names, not traced). Interurban mode drawn per Rule 7; no leg is routed on a steam railroad's track.",
+    "segments": [
+     {
+      "start": 1906,
+      "end": 1919,
+      "headway_min": 30,
+      "note": "Mahoning & Shenango; the 1908 timetable has a separate Youngstown - Sharon table (jtbell.net/CERA 108); 'Stop 28 (terminus of short runs)' per [BLK] table 270. Operator change at 1906: the predecessor companies were consolidated into the Mahoning & Shenango Railway & Light Co. in 1906 per transphoto.org, scripophily.net and chicagorailfan.com; jtbell.net and the Niles Historical Society give 1905 (conflict recorded in metadata; the majority year 1906 is used for the Rule 4 split). headway_min is an ESTIMATE (no frequency was taken from the 1908 timetable reproduced by jtbell.net); treat it as a placeholder.",
+      "sources": [
+       "Segment-level: the dates in this segment's note are taken from the sources listed here, as quoted in the research report research/branches/mahoning_and_shenango_railway_and_light.txt (read 2026-12-18); none is a primary newspaper/ICC source. headway_min is an estimate, not sourced.",
+       "http://www.jtbell.net/transit/Youngstown/",
+       "https://www.chicagorailfan.com/aatogzin.html",
+       "https://www.chicagorailfan.com/aatpa1.html",
+       "https://nileshistoricalsociety.org/Stories2/NilesBus.htm",
+       "https://www.branchline.uk/jfpdf/ohiointerurbanrlys.pdf",
+       "scripophily.net - Mahoning & Shenango Railway & Light Co. 1918 certificate history"
+      ]
+     },
+     {
+      "start": 1920,
+      "end": 1939,
+      "headway_min": 30,
+      "note": "Run under the Penn-Ohio name - the last Penn-Ohio interurban. 1920: the Mahoning & Shenango Railway & Light Co. was RENAMED the Pennsylvania-Ohio Electric Co. ('Penn-Ohio') per jtbell.net, scripophily.net, the Niles Historical Society and transphoto.org (2204) - the same corporation, so the same company string and colour; the segment split at 1920 marks the name only. Penn-Ohio Edison's 1923 stock purchase and the 1920 'East End'/'West End Traction' subsidiaries are holding-company / corporate-shell changes that did not change who ran the cars (research report ownership_split). Rail service ended 10 Mar 1939 per jtbell.net; the year 1939 also per chicagorailfan (OH and PA), the Niles Historical Society and scripophily - the best-dated line on the system. headway_min is an ESTIMATE (no frequency was taken from the 1908 timetable reproduced by jtbell.net); treat it as a placeholder.",
+      "sources": [
+       "Segment-level: the dates in this segment's note are taken from the sources listed here, as quoted in the research report research/branches/mahoning_and_shenango_railway_and_light.txt (read 2026-12-18); none is a primary newspaper/ICC source. headway_min is an estimate, not sourced.",
+       "http://www.jtbell.net/transit/Youngstown/",
+       "https://www.chicagorailfan.com/aatogzin.html",
+       "https://www.chicagorailfan.com/aatpa1.html",
+       "https://nileshistoricalsociety.org/Stories2/NilesBus.htm",
+       "https://www.branchline.uk/jfpdf/ohiointerurbanrlys.pdf",
+       "scripophily.net - Mahoning & Shenango Railway & Light Co. 1918 certificate history"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -80.649649,
+      41.099563
+     ],
+     [
+      -80.649178,
+      41.09999
+     ],
+     [
+      -80.640227,
+      41.096116
+     ],
+     [
+      -80.638625,
+      41.096058
+     ],
+     [
+      -80.637814,
+      41.096247
+     ],
+     [
+      -80.636452,
+      41.096305
+     ],
+     [
+      -80.622023,
+      41.096318
+     ],
+     [
+      -80.621999,
+      41.095082
+     ],
+     [
+      -80.616279,
+      41.095107
+     ],
+     [
+      -80.6158,
+      41.095277
+     ],
+     [
+      -80.615064,
+      41.095818
+     ],
+     [
+      -80.615544,
+      41.096603
+     ],
+     [
+      -80.613,
+      41.1005
+     ],
+     [
+      -80.6047,
+      41.1101
+     ],
+     [
+      -80.6012,
+      41.1128
+     ],
+     [
+      -80.5988,
+      41.1151
+     ],
+     [
+      -80.587582,
+      41.119548
+     ],
+     [
+      -80.587419,
+      41.119888
+     ],
+     [
+      -80.587298,
+      41.133374
+     ],
+     [
+      -80.587308,
+      41.154449
+     ],
+     [
+      -80.584603,
+      41.156065
+     ],
+     [
+      -80.58392,
+      41.15629
+     ],
+     [
+      -80.569357,
+      41.156368
+     ],
+     [
+      -80.568904,
+      41.15648
+     ],
+     [
+      -80.568805,
+      41.156773
+     ],
+     [
+      -80.568907,
+      41.166211
+     ],
+     [
+      -80.568626,
+      41.172641
+     ],
+     [
+      -80.568511,
+      41.173822
+     ],
+     [
+      -80.568315,
+      41.174238
+     ],
+     [
+      -80.567494,
+      41.174551
+     ],
+     [
+      -80.564138,
+      41.174867
+     ],
+     [
+      -80.553724,
+      41.17488
+     ],
+     [
+      -80.552529,
+      41.175045
+     ],
+     [
+      -80.552171,
+      41.175235
+     ],
+     [
+      -80.551317,
+      41.176306
+     ],
+     [
+      -80.550142,
+      41.179134
+     ],
+     [
+      -80.548715,
+      41.181621
+     ],
+     [
+      -80.544488,
+      41.18645
+     ],
+     [
+      -80.541,
+      41.193
+     ],
+     [
+      -80.5375,
+      41.2005
+     ],
+     [
+      -80.5362,
+      41.2082
+     ],
+     [
+      -80.5275,
+      41.2117
+     ],
+     [
+      -80.521,
+      41.2195
+     ],
+     [
+      -80.5155,
+      41.2265
+     ],
+     [
+      -80.5105,
+      41.2315
+     ],
+     [
+      -80.5078,
+      41.2329
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Pennsylvania and Mahoning Valley Railway",
+    "line": "Pennsylvania and Mahoning Valley: Hubbard Junction – New Castle",
+    "id": "pmv-hubbard-new-castle",
+    "color": "#8B84FF",
+    "mode": "interurban",
+    "avg_speed_kmh": 25,
+    "speed_source": "ESTIMATE, not sourced: 25 km/h is a typical figure for an Ohio/Pennsylvania interurban with street running at each end; no running time was taken from the 1908 timetable. Treat as a placeholder.",
+    "geometry_source": "Assembled 2026-12-19 from (a) USGS 1:62,500 15-minute topographic sheets Warren OH 1908, Youngstown OH 1908, Neshannock PA 1907 and New Castle PA 1904 (TNM historical topo GeoTIFFs, georeferenced from their +proj=poly tags, NAD27 shifted to WGS84), which print these lines as 'ELECTRIC R.R.'; (b) OSM streets (maps.mail.ru Overpass) for street-running and roadside stretches; (c) OpenHistoricalMap way 201265093 'Youngstown & Sharon Street Railway' (geometry only - its dates are not used). Probed with opstrace.py: no OSM way in lon -80.92..-80.30, lat 40.97..41.27 carries an old_railway_operator for Penn-Ohio, Pennsylvania-Ohio, Mahoning, Shenango, M&S, Youngstown-Sharon or any traction company (only 'Youngstown and Southern Railway' and 'Youngstown and Northern Railroad', other companies); fetch_gap found only unrelated trails; OHM has no M&S/Penn-Ohio-named way (its 'Youngstown & Niles Electric Railway' way is a different company and was not used). Nominatim geocodes checked by type: 'Warren, Ohio' returned Warren County (hand-pinned to Courthouse Square, -80.8184, 41.2376) and Leavittsburg's census-place point lay 1 km north of the village (hand-pinned to -80.8786, 41.2395). Topo georeferencing is good to roughly 50-200 m, so points read off the sheets carry that positional error.",
+    "geometry_quality": "Traced 17.05 mi. No documented mileage ([BLK] table 271 prints stop numbers only). The report's 'c. 13 mi' estimate cannot be right - the straight-line distance Hubbard - New Castle is about 16 mi - so it is not used as a check. LEGS: Hubbard Junction - Hubbard south (connection not legible): 1.78 mi approximated - straight segments between points hand-read off the 1908 USGS sheet at 0.3-1.5 km spacing along the printed line, not ink-traced; Hubbard - New Bedford (private right of way): 4.53 mi approximated - straight segments between points hand-read off the 1908 USGS sheet at 0.3-1.5 km spacing along the printed line, not ink-traced; New Bedford - Marr - Harbor Bridge (private right of way): 6.43 mi approximated - straight segments between points hand-read off the 1908 USGS sheet at 0.3-1.5 km spacing along the printed line, not ink-traced; Harbor Bridge - New Castle north (along Shenango River): 3.21 mi approximated - straight segments between points hand-read off the 1908 USGS sheet at 0.3-1.5 km spacing along the printed line, not ink-traced; New Castle north - Grant St - Mill St: 1.11 mi ROAD PROXY - approximated by a polyline through modern OSM street vertices. Points read off the 1908 sheets carry roughly 50-200 m positional error from the sheet georeferencing; road-proxy legs use the MODERN OSM street alignment, i.e. a later alignment than the line's own era (street names and widths changed; in Youngstown and Warren the exact streets used before 1932 are inferred from the [BLK] stop names, not traced). Interurban mode drawn per Rule 7; no leg is routed on a steam railroad's track.",
+    "segments": [
+     {
+      "start": 1902,
+      "end": 1905,
+      "headway_min": 60,
+      "note": "Opened 16 Aug 1902 per jtbell.net; chicagorailfan 'constructed 1902'. OPERATOR NOT ESTABLISHED: possibly the Sharon & New Castle Street Railway Co., named as leased to the M&S in the 1908 Lawrence County history (search snippet only). Attributed here to the Pennsylvania & Mahoning Valley Railway, which chicagorailfan's PA page has running New Castle 1903-1906 - NOT SOURCED for this line (metadata not_yet_sourced). Operator change at 1906: the predecessor companies were consolidated into the Mahoning & Shenango Railway & Light Co. in 1906 per transphoto.org, scripophily.net and chicagorailfan.com; jtbell.net and the Niles Historical Society give 1905 (conflict recorded in metadata; the majority year 1906 is used for the Rule 4 split). headway_min is an ESTIMATE (no frequency was taken from the 1908 timetable reproduced by jtbell.net); treat it as a placeholder.",
+      "sources": [
+       "Segment-level: the dates in this segment's note are taken from the sources listed here, as quoted in the research report research/branches/mahoning_and_shenango_railway_and_light.txt (read 2026-12-18); none is a primary newspaper/ICC source. headway_min is an estimate, not sourced.",
+       "http://www.jtbell.net/transit/Youngstown/",
+       "https://www.chicagorailfan.com/aatogzin.html",
+       "https://www.branchline.uk/jfpdf/ohiointerurbanrlys.pdf",
+       "https://www.chicagorailfan.com/aatpa1.html"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -80.5695,
+      41.163
+     ],
+     [
+      -80.5651,
+      41.1641
+     ],
+     [
+      -80.5605,
+      41.1582
+     ],
+     [
+      -80.5593,
+      41.1524
+     ],
+     [
+      -80.5593,
+      41.1465
+     ],
+     [
+      -80.5245,
+      41.1241
+     ],
+     [
+      -80.5169,
+      41.117
+     ],
+     [
+      -80.5039,
+      41.0994
+     ],
+     [
+      -80.497,
+      41.098
+     ],
+     [
+      -80.471,
+      41.0777
+     ],
+     [
+      -80.4509,
+      41.0659
+     ],
+     [
+      -80.4391,
+      41.0577
+     ],
+     [
+      -80.4119,
+      41.0414
+     ],
+     [
+      -80.4036,
+      41.0377
+     ],
+     [
+      -80.3918,
+      41.0295
+     ],
+     [
+      -80.38,
+      41.0232
+     ],
+     [
+      -80.3682,
+      41.0177
+     ],
+     [
+      -80.361,
+      41.014
+     ],
+     [
+      -80.3564,
+      41.0086
+     ],
+     [
+      -80.3535,
+      41.0034
+     ],
+     [
+      -80.3473,
+      41.0035
+     ],
+     [
+      -80.3472,
+      41.0
+     ],
+     [
+      -80.3443,
+      41.0
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Mahoning and Shenango Railway and Light (Penn-Ohio Electric from 1920)",
+    "line": "Mahoning and Shenango: Hubbard Junction – New Castle",
+    "id": "ms-hubbard-new-castle",
+    "color": "#FF114A",
+    "mode": "interurban",
+    "avg_speed_kmh": 25,
+    "speed_source": "ESTIMATE, not sourced: 25 km/h is a typical figure for an Ohio/Pennsylvania interurban with street running at each end; no running time was taken from the 1908 timetable. Treat as a placeholder.",
+    "geometry_source": "Assembled 2026-12-19 from (a) USGS 1:62,500 15-minute topographic sheets Warren OH 1908, Youngstown OH 1908, Neshannock PA 1907 and New Castle PA 1904 (TNM historical topo GeoTIFFs, georeferenced from their +proj=poly tags, NAD27 shifted to WGS84), which print these lines as 'ELECTRIC R.R.'; (b) OSM streets (maps.mail.ru Overpass) for street-running and roadside stretches; (c) OpenHistoricalMap way 201265093 'Youngstown & Sharon Street Railway' (geometry only - its dates are not used). Probed with opstrace.py: no OSM way in lon -80.92..-80.30, lat 40.97..41.27 carries an old_railway_operator for Penn-Ohio, Pennsylvania-Ohio, Mahoning, Shenango, M&S, Youngstown-Sharon or any traction company (only 'Youngstown and Southern Railway' and 'Youngstown and Northern Railroad', other companies); fetch_gap found only unrelated trails; OHM has no M&S/Penn-Ohio-named way (its 'Youngstown & Niles Electric Railway' way is a different company and was not used). Nominatim geocodes checked by type: 'Warren, Ohio' returned Warren County (hand-pinned to Courthouse Square, -80.8184, 41.2376) and Leavittsburg's census-place point lay 1 km north of the village (hand-pinned to -80.8786, 41.2395). Topo georeferencing is good to roughly 50-200 m, so points read off the sheets carry that positional error.",
+    "geometry_quality": "Traced 17.05 mi. No documented mileage ([BLK] table 271 prints stop numbers only). The report's 'c. 13 mi' estimate cannot be right - the straight-line distance Hubbard - New Castle is about 16 mi - so it is not used as a check. LEGS: Hubbard Junction - Hubbard south (connection not legible): 1.78 mi approximated - straight segments between points hand-read off the 1908 USGS sheet at 0.3-1.5 km spacing along the printed line, not ink-traced; Hubbard - New Bedford (private right of way): 4.53 mi approximated - straight segments between points hand-read off the 1908 USGS sheet at 0.3-1.5 km spacing along the printed line, not ink-traced; New Bedford - Marr - Harbor Bridge (private right of way): 6.43 mi approximated - straight segments between points hand-read off the 1908 USGS sheet at 0.3-1.5 km spacing along the printed line, not ink-traced; Harbor Bridge - New Castle north (along Shenango River): 3.21 mi approximated - straight segments between points hand-read off the 1908 USGS sheet at 0.3-1.5 km spacing along the printed line, not ink-traced; New Castle north - Grant St - Mill St: 1.11 mi ROAD PROXY - approximated by a polyline through modern OSM street vertices. Points read off the 1908 sheets carry roughly 50-200 m positional error from the sheet georeferencing; road-proxy legs use the MODERN OSM street alignment, i.e. a later alignment than the line's own era (street names and widths changed; in Youngstown and Warren the exact streets used before 1932 are inferred from the [BLK] stop names, not traced). Interurban mode drawn per Rule 7; no leg is routed on a steam railroad's track.",
+    "segments": [
+     {
+      "start": 1906,
+      "end": 1919,
+      "headway_min": 60,
+      "note": "1908 M&S timetable table 'New Castle - Hubbard Junction' (jtbell.net/CERA 108); with the Youngstown - Sharon line it formed a Sharon/Hubbard - New Castle route. Operator change at 1906: the predecessor companies were consolidated into the Mahoning & Shenango Railway & Light Co. in 1906 per transphoto.org, scripophily.net and chicagorailfan.com; jtbell.net and the Niles Historical Society give 1905 (conflict recorded in metadata; the majority year 1906 is used for the Rule 4 split). headway_min is an ESTIMATE (no frequency was taken from the 1908 timetable reproduced by jtbell.net); treat it as a placeholder.",
+      "sources": [
+       "Segment-level: the dates in this segment's note are taken from the sources listed here, as quoted in the research report research/branches/mahoning_and_shenango_railway_and_light.txt (read 2026-12-18); none is a primary newspaper/ICC source. headway_min is an estimate, not sourced.",
+       "http://www.jtbell.net/transit/Youngstown/",
+       "https://www.chicagorailfan.com/aatogzin.html",
+       "https://www.branchline.uk/jfpdf/ohiointerurbanrlys.pdf",
+       "scripophily.net - Mahoning & Shenango Railway & Light Co. 1918 certificate history"
+      ]
+     },
+     {
+      "start": 1920,
+      "end": 1925,
+      "headway_min": 60,
+      "note": "Run under the Penn-Ohio name. 1920: the Mahoning & Shenango Railway & Light Co. was RENAMED the Pennsylvania-Ohio Electric Co. ('Penn-Ohio') per jtbell.net, scripophily.net, the Niles Historical Society and transphoto.org (2204) - the same corporation, so the same company string and colour; the segment split at 1920 marks the name only. Penn-Ohio Edison's 1923 stock purchase and the 1920 'East End'/'West End Traction' subsidiaries are holding-company / corporate-shell changes that did not change who ran the cars (research report ownership_split). Rail service ended 27 Oct 1925 per jtbell.net; chicagorailfan 'discontinued 1925'. headway_min is an ESTIMATE (no frequency was taken from the 1908 timetable reproduced by jtbell.net); treat it as a placeholder.",
+      "sources": [
+       "Segment-level: the dates in this segment's note are taken from the sources listed here, as quoted in the research report research/branches/mahoning_and_shenango_railway_and_light.txt (read 2026-12-18); none is a primary newspaper/ICC source. headway_min is an estimate, not sourced.",
+       "http://www.jtbell.net/transit/Youngstown/",
+       "https://www.chicagorailfan.com/aatogzin.html",
+       "https://www.branchline.uk/jfpdf/ohiointerurbanrlys.pdf"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -80.5695,
+      41.163
+     ],
+     [
+      -80.5651,
+      41.1641
+     ],
+     [
+      -80.5605,
+      41.1582
+     ],
+     [
+      -80.5593,
+      41.1524
+     ],
+     [
+      -80.5593,
+      41.1465
+     ],
+     [
+      -80.5245,
+      41.1241
+     ],
+     [
+      -80.5169,
+      41.117
+     ],
+     [
+      -80.5039,
+      41.0994
+     ],
+     [
+      -80.497,
+      41.098
+     ],
+     [
+      -80.471,
+      41.0777
+     ],
+     [
+      -80.4509,
+      41.0659
+     ],
+     [
+      -80.4391,
+      41.0577
+     ],
+     [
+      -80.4119,
+      41.0414
+     ],
+     [
+      -80.4036,
+      41.0377
+     ],
+     [
+      -80.3918,
+      41.0295
+     ],
+     [
+      -80.38,
+      41.0232
+     ],
+     [
+      -80.3682,
+      41.0177
+     ],
+     [
+      -80.361,
+      41.014
+     ],
+     [
+      -80.3564,
+      41.0086
+     ],
+     [
+      -80.3535,
+      41.0034
+     ],
+     [
+      -80.3473,
+      41.0035
+     ],
+     [
+      -80.3472,
+      41.0
+     ],
+     [
+      -80.3443,
+      41.0
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Mahoning and Shenango Railway and Light (Penn-Ohio Electric from 1920)",
+    "line": "Mahoning and Shenango: Sharon – West Middlesex",
+    "id": "ms-sharon-west-middlesex",
+    "color": "#FF114A",
+    "mode": "interurban",
+    "avg_speed_kmh": 20,
+    "speed_source": "ESTIMATE, not sourced: 20 km/h is a typical figure for an Ohio/Pennsylvania interurban with street running at each end; no running time was taken from the 1908 timetable. Treat as a placeholder.",
+    "geometry_source": "Assembled 2026-12-19 from (a) USGS 1:62,500 15-minute topographic sheets Warren OH 1908, Youngstown OH 1908, Neshannock PA 1907 and New Castle PA 1904 (TNM historical topo GeoTIFFs, georeferenced from their +proj=poly tags, NAD27 shifted to WGS84), which print these lines as 'ELECTRIC R.R.'; (b) OSM streets (maps.mail.ru Overpass) for street-running and roadside stretches; (c) OpenHistoricalMap way 201265093 'Youngstown & Sharon Street Railway' (geometry only - its dates are not used). Probed with opstrace.py: no OSM way in lon -80.92..-80.30, lat 40.97..41.27 carries an old_railway_operator for Penn-Ohio, Pennsylvania-Ohio, Mahoning, Shenango, M&S, Youngstown-Sharon or any traction company (only 'Youngstown and Southern Railway' and 'Youngstown and Northern Railroad', other companies); fetch_gap found only unrelated trails; OHM has no M&S/Penn-Ohio-named way (its 'Youngstown & Niles Electric Railway' way is a different company and was not used). Nominatim geocodes checked by type: 'Warren, Ohio' returned Warren County (hand-pinned to Courthouse Square, -80.8184, 41.2376) and Leavittsburg's census-place point lay 1 km north of the village (hand-pinned to -80.8786, 41.2395). Topo georeferencing is good to roughly 50-200 m, so points read off the sheets carry that positional error.",
+    "geometry_quality": "Traced 5.71 mi against the report's unsourced 'c. 6 mi' estimate (95%). LEGS: Sharon - South Sharon (Farrell) - Wheatland: 2.68 mi ROAD PROXY routed over modern OSM streets (South Dock Street, Wallis Avenue, Martin Luther King Jr. Boulevard, Broadway Avenue); Wheatland - West Middlesex: 3.04 mi approximated - straight segments between points hand-read off the 1908 USGS sheet at 0.3-1.5 km spacing along the printed line, not ink-traced. Points read off the 1908 sheets carry roughly 50-200 m positional error from the sheet georeferencing; road-proxy legs use the MODERN OSM street alignment, i.e. a later alignment than the line's own era (street names and widths changed; in Youngstown and Warren the exact streets used before 1932 are inferred from the [BLK] stop names, not traced). Interurban mode drawn per Rule 7; no leg is routed on a steam railroad's track.",
+    "segments": [
+     {
+      "start": 1906,
+      "end": 1919,
+      "headway_min": 30,
+      "note": "Wheatland - West Middlesex opened 3 Jul 1906 per jtbell.net (single source); the 1908 M&S timetable prints 'Sharon - West Middlesex' as its own table. The Sharon - Wheatland part was presumably served earlier by the Sharon city cars, but no date for it is in hand, so the whole feature is drawn from 1906 (not earlier). M&S-operated from opening, so no pre-1906 feature. headway_min is an ESTIMATE (no frequency was taken from the 1908 timetable reproduced by jtbell.net); treat it as a placeholder.",
+      "sources": [
+       "Segment-level: the dates in this segment's note are taken from the sources listed here, as quoted in the research report research/branches/mahoning_and_shenango_railway_and_light.txt (read 2026-12-18); none is a primary newspaper/ICC source. headway_min is an estimate, not sourced.",
+       "http://www.jtbell.net/transit/Youngstown/"
+      ]
+     },
+     {
+      "start": 1920,
+      "end": 1932,
+      "headway_min": 30,
+      "note": "Run under the Penn-Ohio name. 1920: the Mahoning & Shenango Railway & Light Co. was RENAMED the Pennsylvania-Ohio Electric Co. ('Penn-Ohio') per jtbell.net, scripophily.net, the Niles Historical Society and transphoto.org (2204) - the same corporation, so the same company string and colour; the segment split at 1920 marks the name only. Penn-Ohio Edison's 1923 stock purchase and the 1920 'East End'/'West End Traction' subsidiaries are holding-company / corporate-shell changes that did not change who ran the cars (research report ownership_split). Rail service ended 20 Nov 1932 per jtbell.net - no second source. headway_min is an ESTIMATE (no frequency was taken from the 1908 timetable reproduced by jtbell.net); treat it as a placeholder.",
+      "sources": [
+       "Segment-level: the dates in this segment's note are taken from the sources listed here, as quoted in the research report research/branches/mahoning_and_shenango_railway_and_light.txt (read 2026-12-18); none is a primary newspaper/ICC source. headway_min is an estimate, not sourced.",
+       "http://www.jtbell.net/transit/Youngstown/"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -80.507751,
+      41.232895
+     ],
+     [
+      -80.508005,
+      41.231569
+     ],
+     [
+      -80.506494,
+      41.231425
+     ],
+     [
+      -80.506269,
+      41.2312
+     ],
+     [
+      -80.5062,
+      41.230769
+     ],
+     [
+      -80.507226,
+      41.226278
+     ],
+     [
+      -80.506676,
+      41.224379
+     ],
+     [
+      -80.505897,
+      41.222679
+     ],
+     [
+      -80.507439,
+      41.218711
+     ],
+     [
+      -80.507049,
+      41.214937
+     ],
+     [
+      -80.506528,
+      41.21353
+     ],
+     [
+      -80.505988,
+      41.213538
+     ],
+     [
+      -80.505306,
+      41.211943
+     ],
+     [
+      -80.501463,
+      41.211957
+     ],
+     [
+      -80.501398,
+      41.202182
+     ],
+     [
+      -80.49961,
+      41.201714
+     ],
+     [
+      -80.497858,
+      41.200881
+     ],
+     [
+      -80.487,
+      41.197
+     ],
+     [
+      -80.463,
+      41.186
+     ],
+     [
+      -80.457,
+      41.179
+     ],
+     [
+      -80.4534,
+      41.1742
+     ]
+    ]
+   }
+  }
+ ]
+}
