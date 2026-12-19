@@ -1,0 +1,583 @@
+{
+ "type": "FeatureCollection",
+ "metadata": {
+  "railroad": "Lorain Street Railway / Lorain Street Railroad (Lorain - Elyria) and the Avon Beach & Southern",
+  "research_report": "research/branches/lorain_street_railroad.txt (historical-trains repo)",
+  "traced": "2026-12-18",
+  "colour_note": "Rule 4: Lorain Street Railway (Johnson era, 1894-1905) takes a new colour #F0C810 (yellow, for the 'Yellow Line'), checked programmatically as unused by any company in data/ or in the dataset PR #410 lake_shore_electric_railway.geojson. The 1906-1938 features carry the Lake Shore Electric's #2E7D9A, pulled programmatically from data/lake_shore_electric_railway.geojson on the open dataset PR #410 branch (claude/add-lake-shore-electric-railway). THIS COLOUR DEPENDS ON PR #410: if that PR changes the LSE colour or is not merged, these three features must follow it. Decision recorded: the Lorain Street Railroad was an LSE subsidiary whose cars the LSE ran as one system with its Lorain city lines (lakeshorecoach, lorain.html, Fowler's table 252A 'LSE: Lorain - Elyria'), so the post-takeover features carry the LSE company and colour rather than a separate 'Lorain Street Railroad' colour (research report UNRESOLVED 1).",
+  "ownership_split": "Lorain - Elyria is split at 1906 into two features with identical geometry: Lorain Street Railway 1894-1905, Lake Shore Electric 1906-1938.",
+  "source_conflicts": [
+   "Split year 1905 vs 1906: avonbeachsouthern.html dates the official change of ownership of the Lorain Street Railway to LSE nominees Warren Bicknell and E. B. Hale to 11 Mar 1905; lorain.html and transphoto put the LSE purchase from Johnson and the reorganization as the Lorain Street Railroad in 1906. Split taken at 1906.",
+   "Avon Beach & Southern end 1924 vs 1925: lakeshorerailmaps says the line was never repaired after the 28 Jun 1924 tornado; the Sheffield Bicentennial History says service was restored ~2 weeks later and the line abandoned 1 Apr 1925. Drawn to 1924.",
+   "Lorain - Elyria last day 7 May 1938 (transphoto / Harwood & Korach) vs 14 May 1938 (lakeshorecoach, LSE's last rail day). Year 1938 either way.",
+   "Lorain - Elyria length 8 mi (Sheffield) vs 10 mi (lakeshorecoach); lsry_page_two gives 11.5 mi of track at opening including double track and sidings.",
+   "Avon Beach & Southern length 7 mi (Sheffield) vs 8 mi (lakeshorecoach).",
+   "Horse-car start 1888/89 (lsry.html) vs 1885 (Sheffield) - irrelevant to drawing (Rule 5)."
+  ],
+  "omitted": "Not drawn: [3] the Lorain Street Railway horse cars on Broadway, 1888/89 - 14 Jul 1894 (Rule 5; the Broadway track is drawn from the 15 Sep 1894 electric opening only). [6] the 31st Street branch, South Lorain - only its 5 Sep 1937 conversion to bus is sourced and its route is not established (possibly the inner end of the AB&S track, already drawn 1905-1924); a 1937 anchor was not drawn without geometry. [7] the West Erie Ave and Colorado Ave city lines - routes, operator and start years not sourced (only the 30 Apr 1938 closing). [8] the East Erie local - an LSE-proper line, covered by the LSE layer (PR #410). [9] the Cleveland, Southwestern & Columbus 'Green Line' Lorain - Elyria via Penfield Jn - a different company. [10] the Lorain & Cleveland / East Lorain Street Railway - a different company, drawn in PR #410. The CSW-era Oberlin Ave belt before Nov 1923 (not researched). Freight only (Rule 1): the Eschtruth quarry spur (1894) and the AB&S remnant sold 1925 to CEI's Avon Railroad. Post-May 1938 dismantling (into 1939) is not service.",
+  "horsecar_note": "Rule 5: the 1888/89-1894 horse-car line is excluded; no segment starts before 1894.",
+  "not_yet_sourced": [
+   "Who managed the Lorain Street Railway cars during 1905 (between the 11 Mar 1905 ownership change and the 1906 purchase).",
+   "Whether the Lorain - Elyria cars left the 21st St / North Fulton routing for Broadway - 28th St after the 1913-14 28th St underpass, and the exact position of the private right-of-way between South Lorain and Elyria (drawn on Grove Ave / Lorain Blvd). The USGS 1903 Oberlin 15' sheet should settle both.",
+   "Any headway after the 1894 opening (Lorain - Elyria) or after the 1905-06 opening months (AB&S); any Oberlin Ave belt headway. All headways and speeds are estimates except the two opening figures.",
+   "The 31st Street branch route and start; the West Erie and Colorado Ave lines' routes, operator and start years.",
+   "The Oberlin Ave belt's CSW-era start year.",
+   "Harwood & Korach, The Lake Shore Electric Railway Story (2000) was not consulted."
+  ],
+  "method": "OSM has no old_railway_operator for the Lorain Street Railway, the Avon Beach & Southern or the LSE in 41.30-41.52 N, 82.25-81.95 W (probed with opstrace.fetch_operator_ways: zero ways); the gap fetch found only steam roads' tags and modern trails. OpenHistoricalMap supplied one 'Lorain Street Railway' tram way and one 'Avon Beach & Southern Electric Railway' tram way (geometry only - OHM dates not used). The rest is street routing over today's OSM named streets (shortest path on the named streets, other streets 8x cost), following the street lists in lakeshorerailmaps lsry_page_two, avonbeachsouthern and lorain pages; every waypoint is an OSM street intersection or an OHM way end, so no Nominatim geocode was used. Simplified with Douglas-Peucker (5 m) and opstrace.trim_reversals."
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Lorain Street Railway",
+    "line": "Lorain Street Railway: Lorain – Elyria",
+    "id": "lorain-street-railway-lorain-elyria",
+    "color": "#F0C810",
+    "mode": "interurban",
+    "avg_speed_kmh": 30,
+    "speed_source": "ESTIMATE ~30 km/h end to end. lsry_page_two says the cars ran 'at an impressive 25 to 30 miles per hour' (40-48 km/h) - a running speed, not a schedule; the Broadway street section and stops would pull the average well below it. No timetable found.",
+    "geometry_source": "OpenHistoricalMap way 201242041 (CC0) for E. 28th St - Grove Ave; OSM streets (ODbL) for Broadway, 21st St, Grove Ave / Lorain Blvd and Lake Ave, routed on the street names given by lakeshorerailmaps lsry_page_two.",
+    "geometry_quality": "Traced 9.3 mi vs documented 8 mi (Sheffield Bicentennial History) / 10 mi (lakeshorecoach) Lorain - Elyria; lsry_page_two gives 11.5 mi of TRACK at opening including double-track sections and passing sidings, so the route length is below that. Route per lsry_page_two: Broadway (then Penfield Ave) - Dexter St (21st St) - North Fulton - 10th Ave (E. 28th St) - Grove Ave - private right-of-way to Elyria - Lodi St (today's Lake Ave) - loop at the LS&MS tracks. OpenHistoricalMap 'Lorain Street Railway' tram way 201242041 (CC0, geometry only; its dates were not used): E. 28th St from Fulton Rd east to Grove Ave and Grove Ave south to E. 36th St, 2.2 mi. ROAD PROXY legs (drawn on today's OSM street because the line ran in it or beside it and no rail geometry survives): Broadway, Erie Ave - 21st St, street running, 1.35 mi; W./E. 21st St (Dexter St) east from Broadway to its present east end, street running, 0.3 mi (includes a 0.06 mi jog on Henderson Dr where 21st St is offset at Broadway); Grove Ave and Lorain Blvd (SR 57) from E. 36th St to Lake Ave, Elyria, 4.3 mi - the railway was PRIVATE RIGHT-OF-WAY beside or near this road (exact offset unknown; lakeshorecoach says the later buses could not use it), so this leg is the least certain; Lake Ave (Lodi St), Elyria, 0.5 mi, street running. STRAIGHT-LINE (approximated) leg: North Fulton, from the east end of today's E. 21st St to E. 28th St at Fulton Rd, 0.6 mi - the road was severed by the steel plant and is gone. Plus approximated joins between pieces under 0.1 mi in all. The Elyria loop at the LS&MS (now NS) tracks and the Lorain loop circle are not drawn; the line ends at Lake Ave / West Ave about 0.1 mi short of the tracks. ALIGNMENT ERA: this draws the 1894 opening route via 21st St and North Fulton for the whole span. Whether the cars were later moved to Broadway - 28th St (after the 28th St underpass of 1913-14) was not found; if so, the later years draw an EARLIER alignment than the cars used. The 1919 move of the Lorain terminal to private property north on Broadway (city hall parking lot) is too small to draw.",
+    "segments": [
+     {
+      "start": 1894,
+      "end": 1905,
+      "headway_min": 15,
+      "note": "Electric Lorain Street Railway (Tom L. Johnson / the Johnson Company), Lorain (the Loop, Broadway at Erie Ave) - South Lorain steel works - Elyria (Lodi St loop at the LS&MS tracks). Opening day 15 Sep 1894 (lakeshorerailmaps lsry_page_two); the horse cars on Broadway ran to 14 Jul 1894 and are excluded (Rule 5). Built to carry workers to Johnson's new South Lorain steel mill; the 'Yellow Line'. Headway: lsry_page_two says the cars 'soon' ran on a fifteen-minute headway after opening - an 1894 figure held across the span as an ESTIMATE for later years. Positive evidence of service in 1902: wreck of car 37 at the Lodi St curve, Elyria, 17 Jul 1902 (research report). Ends 1905: the LSE bought the line from Johnson in 1906 (lorain.html: 'In 1906 the LSE purchased the Lorain Street Railway from Tom Johnson') and reorganized it with the Avon Beach & Southern as the Lorain Street Railroad. SOURCE CONFLICT: avonbeachsouthern.html dates the official change of ownership to LSE nominees Bicknell and Hale to 11 Mar 1905; who managed the cars during 1905 is unknown. Split taken at 1906, so 1905 is drawn as Johnson-era. The Eschtruth quarry spur carried stone only (freight, not drawn).",
+      "sources": [
+       "Segment-level: start 1894 (electric opening 15 Sep 1894) and the 15-minute headway from lakeshorerailmaps lsry_page_two; end 1905 from lorain.html's 1906 LSE purchase, conflicting with avonbeachsouthern.html's 11 Mar 1905 ownership change (checked 2026-12-18). Later-year headway is an estimate.",
+       "https://lakeshorerailmaps.com/lsry_page_two.html",
+       "https://www.lakeshorerailmaps.com/lorain.html",
+       "https://lakeshorerailmaps.com/avonbeachsouthern.html",
+       "https://lakeshorerailmaps.com/lsry.html"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -82.17819,
+      41.468296
+     ],
+     [
+      -82.175788,
+      41.466405
+     ],
+     [
+      -82.172422,
+      41.462601
+     ],
+     [
+      -82.171553,
+      41.461223
+     ],
+     [
+      -82.170636,
+      41.460223
+     ],
+     [
+      -82.169542,
+      41.459347
+     ],
+     [
+      -82.166946,
+      41.456412
+     ],
+     [
+      -82.166088,
+      41.451577
+     ],
+     [
+      -82.164982,
+      41.451686
+     ],
+     [
+      -82.164346,
+      41.451608
+     ],
+     [
+      -82.159863,
+      41.451524
+     ],
+     [
+      -82.15211,
+      41.44527
+     ],
+     [
+      -82.120212,
+      41.445778
+     ],
+     [
+      -82.120075,
+      41.445704
+     ],
+     [
+      -82.119259,
+      41.41861
+     ],
+     [
+      -82.116865,
+      41.402653
+     ],
+     [
+      -82.116649,
+      41.40045
+     ],
+     [
+      -82.116581,
+      41.398632
+     ],
+     [
+      -82.11674,
+      41.389862
+     ],
+     [
+      -82.117192,
+      41.375957
+     ],
+     [
+      -82.117341,
+      41.375476
+     ],
+     [
+      -82.117893,
+      41.374781
+     ],
+     [
+      -82.112828,
+      41.37216
+     ],
+     [
+      -82.110474,
+      41.37048
+     ],
+     [
+      -82.110249,
+      41.370234
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Lake Shore Electric Railway",
+    "line": "Lake Shore Electric: Lorain – Elyria (Lorain Street Railroad)",
+    "id": "lake-shore-electric-lorain-elyria",
+    "color": "#2E7D9A",
+    "mode": "interurban",
+    "avg_speed_kmh": 30,
+    "speed_source": "ESTIMATE ~30 km/h, carried over from the Johnson-era feature; no LSE-era schedule for this branch was found.",
+    "geometry_source": "OpenHistoricalMap way 201242041 (CC0) for E. 28th St - Grove Ave; OSM streets (ODbL) for Broadway, 21st St, Grove Ave / Lorain Blvd and Lake Ave, routed on the street names given by lakeshorerailmaps lsry_page_two.",
+    "geometry_quality": "Traced 9.3 mi vs documented 8 mi (Sheffield Bicentennial History) / 10 mi (lakeshorecoach) Lorain - Elyria; lsry_page_two gives 11.5 mi of TRACK at opening including double-track sections and passing sidings, so the route length is below that. Route per lsry_page_two: Broadway (then Penfield Ave) - Dexter St (21st St) - North Fulton - 10th Ave (E. 28th St) - Grove Ave - private right-of-way to Elyria - Lodi St (today's Lake Ave) - loop at the LS&MS tracks. OpenHistoricalMap 'Lorain Street Railway' tram way 201242041 (CC0, geometry only; its dates were not used): E. 28th St from Fulton Rd east to Grove Ave and Grove Ave south to E. 36th St, 2.2 mi. ROAD PROXY legs (drawn on today's OSM street because the line ran in it or beside it and no rail geometry survives): Broadway, Erie Ave - 21st St, street running, 1.35 mi; W./E. 21st St (Dexter St) east from Broadway to its present east end, street running, 0.3 mi (includes a 0.06 mi jog on Henderson Dr where 21st St is offset at Broadway); Grove Ave and Lorain Blvd (SR 57) from E. 36th St to Lake Ave, Elyria, 4.3 mi - the railway was PRIVATE RIGHT-OF-WAY beside or near this road (exact offset unknown; lakeshorecoach says the later buses could not use it), so this leg is the least certain; Lake Ave (Lodi St), Elyria, 0.5 mi, street running. STRAIGHT-LINE (approximated) leg: North Fulton, from the east end of today's E. 21st St to E. 28th St at Fulton Rd, 0.6 mi - the road was severed by the steel plant and is gone. Plus approximated joins between pieces under 0.1 mi in all. The Elyria loop at the LS&MS (now NS) tracks and the Lorain loop circle are not drawn; the line ends at Lake Ave / West Ave about 0.1 mi short of the tracks. ALIGNMENT ERA: this draws the 1894 opening route via 21st St and North Fulton for the whole span. Whether the cars were later moved to Broadway - 28th St (after the 28th St underpass of 1913-14) was not found; if so, the later years draw an EARLIER alignment than the cars used. The 1919 move of the Lorain terminal to private property north on Broadway (city hall parking lot) is too small to draw.",
+    "segments": [
+     {
+      "start": 1906,
+      "end": 1938,
+      "headway_min": 30,
+      "note": "Lorain - Elyria under the Lake Shore Electric, through its subsidiary the Lorain Street Railroad Co. (formed 1906 by merging the renamed Lorain Street Railway with the Avon Beach & Southern; lakeshorecoach: the 10-mile Lorain - Elyria branch 'was owned by the subsidiary Lorain Street Railroad Co.'). The LSE ran the Lorain lines as one system, so this era carries the LSE company and colour. Start 1906 per lorain.html (LSE purchase from Johnson); SOURCE CONFLICT with the 11 Mar 1905 ownership change on avonbeachsouthern.html - see the Johnson-era feature. Lorain terminal moved in 1919 from the loop at Broadway and Erie Ave to private property north on Broadway (lorain.html). Cars on the Broadway line were wrecked by the 28 Jun 1924 tornado and service restored. A Lorain Street Railroad interurban is photographed in Lorain in 1937 (lakeshorecoach caption). End 1938: lakeshorecoach gives 14 May 1938 as the LSE's last day as a rail operator; transphoto (citing Harwood & Korach 2000, per the research report) gives 7 May 1938 for the closure of the Lorain - Elyria line. Day conflict, year agreed. Dismantling ran into 1939 - demolition, not service, so nothing is drawn after 1938. headway_min 30 is an ESTIMATE: no LSE-era headway was found (the only sourced figure is 15 min at the 1894 opening).",
+      "sources": [
+       "Segment-level: start 1906 from lorain.html (LSE purchase), conflicting with avonbeachsouthern.html (11 Mar 1905); end 1938 from lakeshorecoach (last LSE rail day 14 May 1938), checked 2026-12-18; the transphoto 7 May 1938 date is taken from the research report, not re-checked. Headway is an estimate.",
+       "https://www.lakeshorerailmaps.com/lorain.html",
+       "https://lakeshorerailmaps.com/lakeshorecoach.html",
+       "https://lakeshorerailmaps.com/avonbeachsouthern.html",
+       "https://transphoto.org/city/1463/",
+       "https://clientsheffieldcom.blob.core.windows.net/site-sheffield-com/uploaded_media/sheffieldvillage_com/historical-publications/Bicentennial-History-Sheffield-Village-13-Railroads-pt4__1571413663.pdf"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -82.17819,
+      41.468296
+     ],
+     [
+      -82.175788,
+      41.466405
+     ],
+     [
+      -82.172422,
+      41.462601
+     ],
+     [
+      -82.171553,
+      41.461223
+     ],
+     [
+      -82.170636,
+      41.460223
+     ],
+     [
+      -82.169542,
+      41.459347
+     ],
+     [
+      -82.166946,
+      41.456412
+     ],
+     [
+      -82.166088,
+      41.451577
+     ],
+     [
+      -82.164982,
+      41.451686
+     ],
+     [
+      -82.164346,
+      41.451608
+     ],
+     [
+      -82.159863,
+      41.451524
+     ],
+     [
+      -82.15211,
+      41.44527
+     ],
+     [
+      -82.120212,
+      41.445778
+     ],
+     [
+      -82.120075,
+      41.445704
+     ],
+     [
+      -82.119259,
+      41.41861
+     ],
+     [
+      -82.116865,
+      41.402653
+     ],
+     [
+      -82.116649,
+      41.40045
+     ],
+     [
+      -82.116581,
+      41.398632
+     ],
+     [
+      -82.11674,
+      41.389862
+     ],
+     [
+      -82.117192,
+      41.375957
+     ],
+     [
+      -82.117341,
+      41.375476
+     ],
+     [
+      -82.117893,
+      41.374781
+     ],
+     [
+      -82.112828,
+      41.37216
+     ],
+     [
+      -82.110474,
+      41.37048
+     ],
+     [
+      -82.110249,
+      41.370234
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Lake Shore Electric Railway",
+    "line": "Lake Shore Electric: Beach Park – South Lorain (Avon Beach & Southern)",
+    "id": "lake-shore-electric-avon-beach-southern",
+    "color": "#2E7D9A",
+    "mode": "interurban",
+    "avg_speed_kmh": 35,
+    "speed_source": "ESTIMATE ~35 km/h for a private-right-of-way rural line; no schedule found beyond the opening hourly service.",
+    "geometry_source": "OSM streets (ODbL) Miller Rd and Recreation Lane, then OpenHistoricalMap way 201246443 (CC0), following the route described in lakeshorerailmaps avonbeachsouthern.html.",
+    "geometry_quality": "Traced 6.8 mi vs documented 7 mi (Sheffield Bicentennial History) / 8 mi (lakeshorecoach) Beach Park - South Lorain. The feature starts where the AB&S turned south off the LSE main line at Miller Road; the 'third track' that ran west beside the main line from Beach Park station to that point is not drawn separately (it lies on the LSE main-line geometry of dataset PR #410). Route per lakeshorerailmaps avonbeachsouthern.html. ROAD PROXY legs: Miller Rd from the LSE main line south to Colorado Ave, 2.3 mi - the right-of-way 'followed the east side of Miller Road', so drawn on the road a few tens of metres off; Recreation Lane south of Colorado Ave, 0.5 mi - the source says this road follows the AB&S right-of-way. STRAIGHT-LINE (approximated) leg: Recreation Lane to the OHM way south of I-90, 0.2 mi. OpenHistoricalMap 'Avon Beach & Southern Electric Railway' tram way 201246443 (CC0, geometry only; its start_date 1900 is wrong and was not used) from south of I-90 past French Creek Rd, west across the LS&MS Lorain branch, I-90 near Abbe Rd, the L&WV yard and the Black River trestle (just south of the E. 31st St bridge) to E. 31st St at Grove Ave, 3.8 mi. The OHM way lies up to ~150 m west of Recreation Lane where the two overlap, so the true line here is uncertain by about that much. ALIGNMENT ERA: the source says the LSE moved its track further south at the L&WV yard in 1907; the OHM way is undated there, so it may draw the post-1907 position - a LATER alignment than 1905-1907 for that short stretch (offset of order 100 m, unverified).",
+    "segments": [
+     {
+      "start": 1905,
+      "end": 1924,
+      "headway_min": 60,
+      "note": "Avon Beach & Southern Railroad, Beach Park (LSE station, power house and carbarn, Avon Lake) - Miller Rd - French Creek - Black River trestle - E. 31st St at Grove Ave, South Lorain, junction with the Lorain - Elyria line. Built by LSE interests after the March 1905 purchase of the Lorain Street Railway; LSE ran the cars from opening (company merged with the Lorain Street Railroad 1906 per a photo caption; still a separate owner per lakeshorecoach - corporate detail only, the LSE operated throughout). First run LSE car 70 on 20 Dec 1905 carrying dignitaries Elyria - Cleveland; regular service from 21 Dec 1905, hourly 6:30 a.m. - 9:30 p.m. (avonbeachsouthern.html). Within a year the through Elyria - Cleveland cars were cut back to a South Lorain - Avon Beach shuttle and the hourly schedule reduced, so headway_min 60 is the opening figure and an ESTIMATE (probably optimistic) for later years. SOURCE CONFLICT on the end: avonbeachsouthern.html says after the 28 Jun 1924 tornado the AB&S lines were not repaired and the line was finished, sold 1925 to CEI's Avon Railroad; the Sheffield Bicentennial History says service was restored about two weeks after the tornado and the line officially abandoned 1 Apr 1925. Drawn to 1924, the year both agree carried passengers. The Avon Railroad kept only the Nickel Plate connection for freight (not drawn, Rule 1).",
+      "sources": [
+       "Segment-level: start 20/21 Dec 1905, the opening hourly headway and the 1924 end from lakeshorerailmaps avonbeachsouthern.html (checked 2026-12-18); the 1925 alternative from the Sheffield Bicentennial History pt4 as quoted in the research report, not re-checked. Later-year headway is an estimate.",
+       "https://lakeshorerailmaps.com/avonbeachsouthern.html",
+       "https://clientsheffieldcom.blob.core.windows.net/site-sheffield-com/uploaded_media/sheffieldvillage_com/historical-publications/Bicentennial-History-Sheffield-Village-13-Railroads-pt4__1571413663.pdf",
+       "https://lakeshorerailmaps.com/lakeshorecoach.html"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -82.061668,
+      41.500565
+     ],
+     [
+      -82.061638,
+      41.494655
+     ],
+     [
+      -82.061504,
+      41.492785
+     ],
+     [
+      -82.061618,
+      41.486481
+     ],
+     [
+      -82.061508,
+      41.485386
+     ],
+     [
+      -82.061147,
+      41.483796
+     ],
+     [
+      -82.061194,
+      41.478904
+     ],
+     [
+      -82.061451,
+      41.478065
+     ],
+     [
+      -82.064155,
+      41.472132
+     ],
+     [
+      -82.064263,
+      41.467484
+     ],
+     [
+      -82.064107,
+      41.466932
+     ],
+     [
+      -82.064042,
+      41.465772
+     ],
+     [
+      -82.064055,
+      41.461804
+     ],
+     [
+      -82.06394,
+      41.46146
+     ],
+     [
+      -82.063552,
+      41.461138
+     ],
+     [
+      -82.06513,
+      41.45816
+     ],
+     [
+      -82.065072,
+      41.447346
+     ],
+     [
+      -82.065195,
+      41.446459
+     ],
+     [
+      -82.065386,
+      41.445969
+     ],
+     [
+      -82.065805,
+      41.445355
+     ],
+     [
+      -82.066396,
+      41.444824
+     ],
+     [
+      -82.067222,
+      41.444334
+     ],
+     [
+      -82.06831,
+      41.443974
+     ],
+     [
+      -82.069414,
+      41.443746
+     ],
+     [
+      -82.07846,
+      41.443659
+     ],
+     [
+      -82.083263,
+      41.443777
+     ],
+     [
+      -82.08785,
+      41.444868
+     ],
+     [
+      -82.088692,
+      41.444964
+     ],
+     [
+      -82.099104,
+      41.445037
+     ],
+     [
+      -82.101638,
+      41.445291
+     ],
+     [
+      -82.10202,
+      41.445275
+     ],
+     [
+      -82.102636,
+      41.445111
+     ],
+     [
+      -82.103032,
+      41.444888
+     ],
+     [
+      -82.104377,
+      41.443838
+     ],
+     [
+      -82.104901,
+      41.44354
+     ],
+     [
+      -82.106336,
+      41.443068
+     ],
+     [
+      -82.107722,
+      41.442795
+     ],
+     [
+      -82.11024,
+      41.442656
+     ],
+     [
+      -82.119683,
+      41.442517
+     ],
+     [
+      -82.119874,
+      41.442582
+     ],
+     [
+      -82.119983,
+      41.442794
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Lake Shore Electric Railway",
+    "line": "Lake Shore Electric: Oberlin Avenue (Lorain)",
+    "id": "lake-shore-electric-oberlin-avenue-belt",
+    "color": "#2E7D9A",
+    "mode": "streetcar",
+    "avg_speed_kmh": 14,
+    "speed_source": "ESTIMATE ~14 km/h for single-track city street running with a passing siding; no schedule found.",
+    "geometry_source": "OSM streets (ODbL), routed on the street list in lakeshorerailmaps lorain.html.",
+    "geometry_quality": "Traced 3.4 mi; no documented length (the research report's 3-3.5 mi round-the-loop figure is an unsourced estimate). Route per lakeshorerailmaps lorain.html: from the West Erie interurban station south on Broadway, west on 21st St, north on Washington Ave, west on 19th St, north on Oberlin Ave, back along West Erie Ave to the station. Entirely ROAD PROXY on today's OSM streets (street running, single track with a passing siding on 19th St): Broadway 1.35 mi, W. 21st St 0.7 mi, Washington Ave 0.1 mi, W. 19th St 0.3 mi, Oberlin Ave 1.0 mi. NOT DRAWN: the closing leg on West Erie Ave from Oberlin Ave back to Broadway (~0.35 mi), which is LSE main-line street track already drawn in dataset PR #410 and would make this a closed ring. No straight-line leg. The Broadway leg shares street track with the Lorain - Elyria features.",
+    "segments": [
+     {
+      "start": 1923,
+      "end": 1938,
+      "headway_min": 30,
+      "note": "Oberlin Avenue belt line, a one-way-round loop from the West Erie interurban station: Broadway - 21st St - Washington Ave - 19th St - Oberlin Ave - West Erie. The Cleveland, Southwestern & Columbus's only Lorain city route; the Lorain Street Railroad (LSE) took it over in November 1923 (lorain.html; lakeshorecoach: 'in 1923 ... the Lorain Street Railroad took over the Oberlin Ave. local line in Lorain from the Cleveland Southwestern & Columbus'), and it was pooled with the LSE's other city routes in March 1925. Its earlier CSW era is not researched and not drawn. Worked by two cars running in opposite directions, passing on 19th St; Birneys 132 and 134 photographed there. End: transphoto gives 30 Apr 1938 for the West Erie, Colorado Ave and Oberlin Ave lines (per the research report, not re-checked). headway_min 30 is an ESTIMATE from one car each way round a ~3.8 mi loop; no timetable found.",
+      "sources": [
+       "Segment-level: start Nov 1923 from lakeshorerailmaps lorain.html and lakeshorecoach (checked 2026-12-18); end 30 Apr 1938 from transphoto as quoted in the research report, not re-checked. Headway is an estimate.",
+       "https://www.lakeshorerailmaps.com/lorain.html",
+       "https://www.lakeshorerailmaps.com/lorain_page_two.html",
+       "https://lakeshorerailmaps.com/lakeshorecoach.html",
+       "https://transphoto.org/city/1463/"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -82.17819,
+      41.468296
+     ],
+     [
+      -82.175788,
+      41.466405
+     ],
+     [
+      -82.172422,
+      41.462601
+     ],
+     [
+      -82.171553,
+      41.461223
+     ],
+     [
+      -82.170636,
+      41.460223
+     ],
+     [
+      -82.169542,
+      41.459347
+     ],
+     [
+      -82.166946,
+      41.456412
+     ],
+     [
+      -82.166088,
+      41.451577
+     ],
+     [
+      -82.174155,
+      41.450793
+     ],
+     [
+      -82.179137,
+      41.450819
+     ],
+     [
+      -82.179107,
+      41.452584
+     ],
+     [
+      -82.185126,
+      41.45271
+     ],
+     [
+      -82.18487,
+      41.466882
+     ]
+    ]
+   }
+  }
+ ]
+}
