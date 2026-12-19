@@ -1,0 +1,538 @@
+{
+ "type": "FeatureCollection",
+ "metadata": {
+  "note": "The Dayton & Troy Electric Railway (OH): Dayton - Vandalia - Tippecanoe City - Troy, opened December 1901, and Troy - Piqua, the Miami Valley Railway's line leased in perpetuity from 1902; abandoned 10 August 1932 after receivership and the collapse of its Great Miami bridge at Dayton. Part of the \"Lima Route\" with the Western Ohio and the TBG&S. Research report: research/branches/dayton_and_troy_electric_railway.txt (researched 2026-12-19).",
+  "sources": [
+   "https://daytontrolleys.net/history/interurbans/din_m_changesthrutheyears1901.htm",
+   "https://daytontrolleys.net/history/interurbans/din_m_changesthrutheyears1903.htm",
+   "https://daytontrolleys.net/history/interurbans/din_m_changesthrutheyears1932.htm",
+   "https://donsdepot.irm.org/dr1578.htm",
+   "https://www.branchline.uk/jfpdf/ohiointerurbanrlys.pdf",
+   "https://www.daytonhistorybooks.com/sullivantractions.html",
+   "https://libraryarchives.metro.net/DPGTL/ERJ/srj-street-railway-journal/1904-srj-volume-24-no-04-july-23.pdf",
+   "https://chicagorailfan.com/aatoh2.html",
+   "Street Railway Journal vol 10 no 6, June 1894, directory p.22 (Miami Valley Ry, Piqua): https://libraryarchives.metro.net/DPGTL/ERJ/srj-street-railway-journal/1894-srj-volume-10-no-06-june-complete.pdf"
+  ],
+  "operator_split": "No Rule 4 split on the drawn features: both are D&T-operated for every drawn year. The 1932 receivership is the same company. The only operator change in the report is Troy - Piqua's Miami Valley Ry era before the 1902 lease, which is not drawn (see not_yet_sourced).",
+  "company_name": "\"Dayton and Troy\" (Rule 6 display name for The Dayton & Troy Electric Railway Company).",
+  "colour_choice": "#2E7A6B, new: no feature in data/ carries a Dayton and Troy (or Miami Valley Railway) company. Checked programmatically on 2026-12-19 against every colour in data/**/*.geojson (1,146 distinct) - unused by any other company.",
+  "interurban_audit": "Both features mode \"interurban\" (Rule 7): an electric line linking Dayton, Vandalia, Tipp City, Troy and Piqua.",
+  "freight_only_audit": "Nothing excluded: the D&T carried freight alongside passengers, but no freight-only branch or afterlife exists - the whole line was abandoned 10 Aug 1932 and replaced by buses and trucks.",
+  "horsecar_audit": "Nothing trimmed: the D&T opened electric in 1901, and its Dayton street running used People's Railway track already electric. The Piqua Street Railway (1890-1893, traction unknown) is not drawn.",
+  "omitted": "Report block [3], Miami Valley Railway: Troy - Piqua (report drawable 1894-1902, LOW CONFIDENCE) is deliberately NOT drawn. Its Troy - Piqua dates rest only on secondary sources (DONS, CRF); the one contemporary source (Street Railway Journal, June 1894) proves an electric Miami Valley Ry at Piqua with 14 mi of track but does not name Troy. Also not drawn (separate companies or operations): the D&T / Miami Valley Ry Piqua city streetcars; the Dayton, Covington & Piqua; the Springfield, Troy & Piqua; the Western Ohio.",
+  "not_yet_sourced": [
+   "Miami Valley Railway Troy - Piqua before the 1902 D&T lease (report block [3]) is omitted: no source from the time names Troy. A contemporary directory entry naming \"Piqua to Troy\" (e.g. an 1894-1901 SRJ American Street Railway Investments) would allow a Miami Valley Railway feature on the same geometry.",
+   "Troy - Piqua start 1902 rests on DONS and FOWLER (secondary); earliest contemporary proof is SRJ July 1904.",
+   "headway_min and avg_speed_kmh are estimates; the 1915 public and 1929 working timetables FOWLER cites were not read.",
+   "Mileage conflict: DONS 20 + 11 = 31 mi vs FOWLER 22.0 + 8.5 = 30.5 mi; trace 22.40 + 8.14 = 30.54 mi.",
+   "Whether cars ran on the severed north section between the 3 Aug 1932 bridge collapse and the 10 Aug last car.",
+   "Geometry is road-snapped; the exact private right-of-way, especially through Tipp City and at the Dayton river crossing, needs the USGS Dayton 1904/1906 (items 224631/224632) and Troy 1914 (226828/226831) sheets, not read for this layer."
+  ],
+  "geometry_method": "Staged shortest path over the OSM road graph following a named-street list (see each feature's geometry_source); OSM extract via the maps.mail.ru Overpass mirror, 2026-12-19. Terminals and stage junctions taken as OSM street-pair intersections, not Nominatim geocodes, so the Troy/Piqua/Vandalia namesake trap does not arise; place-node checks used OSM place=* nodes inside the corridor bbox only."
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Dayton and Troy",
+    "line": "Dayton and Troy: Dayton – Troy",
+    "id": "dayton-and-troy-dayton-troy",
+    "color": "#2E7A6B",
+    "mode": "interurban",
+    "avg_speed_kmh": 35,
+    "speed_source": "estimate, NOT SOURCED: no D&T timetable was read (FOWLER cites a 1915 public and a 1929 working timetable, neither seen). 35 km/h assumes a largely private-right-of-way interurban (DONS: \"operated more as a railroad than as a local interurban\") slowed by city street running at Dayton, Troy and Piqua.",
+    "geometry_source": "Road-snapped to today's OpenStreetMap road grid (ODbL), not traced from the railway: OSM has no old_railway_operator, name or abandoned-railway way for the D&T in the corridor, and OpenHistoricalMap has only the steam roads there (probed 2026-12-19: old_railway_operator~\"D&T|Dayton|Troy|Miami Valley\", railway~abandoned|disused|razed with name~Electric|Traction|Troy|Interurban, highway name~Traction|Interurban|Trolley|Electric - the only hit was a residential Electric Avenue in south Piqua, ~0.6 km off the Main St route and not used; OHM railway ways in bbox 39.74,-84.30,40.17,-84.15 are all D&M, CP&I, DC&T, D&W, OI&W or untagged steam-road track). Route chosen by a staged shortest path over the OSM highway graph that follows a named street list (street-running-trace pipeline), then Douglas-Peucker 5 m. The street list comes from the research report's route description (Sullivan: People's Railway tracks on S. Jefferson \"to Valley street then on up the Dixie to near Tipp city where they went across through it and back to the pike close to Troy and then to Piqua\") and FOWLER's station list. No USGS topographic sheet was read.",
+    "geometry_quality": "22.40 mi drawn, Dayton (S. Jefferson St at E. 3rd St, the 1907-1932 terminal) - Troy (public square, S. Market St at W. Main St). Documented: 22.0 mi by FOWLER mileposts; DONS says \"20 mile line\". Trace +1.8% on FOWLER. Intermediate check on the unsimplified route: Vandalia at mi 9.9 (FOWLER 10.2), Tipp City (Hyatt St x Main St) at mi 16.2 (FOWLER 15.7), Troy at 22.4 (FOWLER 22.0). ROAD-SNAPPED THROUGHOUT - this draws the parallel highway and streets, not the lifted grade. Legs and offset judgement: (a) Dayton city, 2.8 mi, S. Jefferson St - E. Monument Ave - N. Keowee St: the D&T used People's Railway city track on S. Jefferson to Valley St; how those tracks reached Valley St is not sourced, so Monument Ave and Keowee St are an inferred connection (offset unknown, likely within a few blocks). (b) Great Miami crossing, ~0.3 mi: drawn on today's Keowee St / N. Dixie Dr bridge (82 m on an unnamed connector). The D&T's own bridge, near Triangle Park / McCook Field, stood a few hundred metres west of this; it collapsed in 1932 and is gone. Offset ~0.2-0.5 km. (c) N. Dixie Dr, Dayton - Vandalia - Ginghamsburg, ~10.5 mi, then S. County Rd 25A to Evanston Rd: the line ran alongside the Dixie Highway (old US 25) here, largely on private right-of-way beside the road; offset judged under ~50 m but unverified. (d) Tipp City, ~5.5 mi, E. Evanston Rd - S./N. Hyatt St - Tipp-Cowlesville Rd back to County Rd 25A at Cowlesville: INFERRED. Sources say only that the line left the pike near Tipp City, went \"across through it\" and rejoined the pike towards Troy, with stops at Evanston, Tippecanoe City and Cowlesville; these roads connect those stops through the town, but the actual private right-of-way likely ran on a shorter diagonal. Offset could reach ~0.5-1 km in places; this leg is the least certain and accounts for the 0.5 mi surplus at Tipp City. (e) S. County Rd 25A, Cowlesville - Dye Mill Rd - S. Market St, Troy, ~3.4 mi: beside the pike; offset judged under ~50 m, unverified. No straight-line legs. Era: today's roads, which may have been realigned since 1932 (e.g. the Dixie Dr / I-75 interchanges); there is no evidence of a D&T realignment during 1901-1932, but none was checked. The 1901-1904 Troy station on W. Main St and the pre-1907 Dayton terminals (Jefferson/5th; Dayton Interurban Station) are not separately drawn - the whole span uses the later terminals.",
+    "segments": [
+     {
+      "start": 1901,
+      "end": 1932,
+      "headway_min": 60,
+      "note": "Dayton & Troy Electric Railway main line, Dayton (Jefferson & 3rd from 1907) - Vandalia - Tippecanoe City - Troy, over People's Railway city track in Dayton then largely private right-of-way beside the Dixie Highway. Opened December 1901 (DTN 1901; DONS \"in 1901\"). Ran with the Western Ohio and the Toledo, Bowling Green & Southern as the \"Lima Route\" via Piqua (DONS). Western Ohio passenger service ended January 1932; receivership March 1932 (same company, not an operator change); the company's Great Miami bridge at Dayton collapsed 3 Aug 1932 under a freight motor and trailer, and the last car ran 10 August 1932 (DONS; DTN 1932; SULL). Buses and trucks replaced it; no rail successor. Opened electric - no animal traction (Rule 5). headway_min 60 is an ESTIMATE, NOT SOURCED: the 1915 and 1929 timetables FOWLER cites were not read.",
+      "sources": [
+       "Segment-level: start Dec 1901 from DTN 1901 and DONS; end 10 Aug 1932 from DONS and DTN 1932; route and bridge collapse from SULL and DONS; mileposts from FOWLER table 230. headway_min NOT SOURCED (estimate).",
+       "https://daytontrolleys.net/history/interurbans/din_m_changesthrutheyears1901.htm",
+       "https://daytontrolleys.net/history/interurbans/din_m_changesthrutheyears1932.htm",
+       "https://donsdepot.irm.org/dr1578.htm",
+       "https://www.branchline.uk/jfpdf/ohiointerurbanrlys.pdf",
+       "https://www.daytonhistorybooks.com/sullivantractions.html"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -84.190025,
+      39.759821
+     ],
+     [
+      -84.191226,
+      39.763974
+     ],
+     [
+      -84.17708,
+      39.766299
+     ],
+     [
+      -84.177163,
+      39.767927
+     ],
+     [
+      -84.176936,
+      39.769428
+     ],
+     [
+      -84.177033,
+      39.769921
+     ],
+     [
+      -84.177472,
+      39.770447
+     ],
+     [
+      -84.178293,
+      39.771067
+     ],
+     [
+      -84.179664,
+      39.771929
+     ],
+     [
+      -84.180428,
+      39.772552
+     ],
+     [
+      -84.180895,
+      39.773191
+     ],
+     [
+      -84.181567,
+      39.774456
+     ],
+     [
+      -84.188146,
+      39.78172
+     ],
+     [
+      -84.188787,
+      39.782704
+     ],
+     [
+      -84.18907,
+      39.783914
+     ],
+     [
+      -84.18904,
+      39.784546
+     ],
+     [
+      -84.188778,
+      39.78595
+     ],
+     [
+      -84.188921,
+      39.786745
+     ],
+     [
+      -84.190061,
+      39.790281
+     ],
+     [
+      -84.19181,
+      39.79522
+     ],
+     [
+      -84.192553,
+      39.796712
+     ],
+     [
+      -84.193994,
+      39.800029
+     ],
+     [
+      -84.196019,
+      39.805549
+     ],
+     [
+      -84.197829,
+      39.812073
+     ],
+     [
+      -84.198155,
+      39.813549
+     ],
+     [
+      -84.198278,
+      39.817465
+     ],
+     [
+      -84.198368,
+      39.8275
+     ],
+     [
+      -84.198636,
+      39.835395
+     ],
+     [
+      -84.199335,
+      39.881105
+     ],
+     [
+      -84.199336,
+      39.883643
+     ],
+     [
+      -84.199229,
+      39.885387
+     ],
+     [
+      -84.198372,
+      39.893634
+     ],
+     [
+      -84.199365,
+      39.90841
+     ],
+     [
+      -84.198703,
+      39.922708
+     ],
+     [
+      -84.198986,
+      39.944663
+     ],
+     [
+      -84.188688,
+      39.944778
+     ],
+     [
+      -84.184701,
+      39.94489
+     ],
+     [
+      -84.177674,
+      39.944914
+     ],
+     [
+      -84.172581,
+      39.945038
+     ],
+     [
+      -84.175306,
+      39.952275
+     ],
+     [
+      -84.175714,
+      39.954704
+     ],
+     [
+      -84.178025,
+      39.959539
+     ],
+     [
+      -84.180664,
+      39.966423
+     ],
+     [
+      -84.182433,
+      39.969601
+     ],
+     [
+      -84.185341,
+      39.97449
+     ],
+     [
+      -84.185447,
+      39.974907
+     ],
+     [
+      -84.185666,
+      39.98146
+     ],
+     [
+      -84.186105,
+      39.98401
+     ],
+     [
+      -84.18635,
+      39.984909
+     ],
+     [
+      -84.188159,
+      39.988941
+     ],
+     [
+      -84.188745,
+      39.989785
+     ],
+     [
+      -84.189351,
+      39.990347
+     ],
+     [
+      -84.193568,
+      39.993056
+     ],
+     [
+      -84.194072,
+      39.99311
+     ],
+     [
+      -84.200437,
+      39.992944
+     ],
+     [
+      -84.200716,
+      40.004653
+     ],
+     [
+      -84.200743,
+      40.015264
+     ],
+     [
+      -84.200904,
+      40.021173
+     ],
+     [
+      -84.201304,
+      40.022006
+     ],
+     [
+      -84.207786,
+      40.028663
+     ],
+     [
+      -84.208203,
+      40.029229
+     ],
+     [
+      -84.208486,
+      40.029907
+     ],
+     [
+      -84.20854,
+      40.030283
+     ],
+     [
+      -84.208587,
+      40.032456
+     ],
+     [
+      -84.203616,
+      40.03925
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Dayton and Troy",
+    "line": "Dayton and Troy: Troy – Piqua",
+    "id": "dayton-and-troy-troy-piqua",
+    "color": "#2E7A6B",
+    "mode": "interurban",
+    "avg_speed_kmh": 35,
+    "speed_source": "estimate, NOT SOURCED: no D&T timetable was read (FOWLER cites a 1915 public and a 1929 working timetable, neither seen). 35 km/h assumes a largely private-right-of-way interurban (DONS: \"operated more as a railroad than as a local interurban\") slowed by city street running at Dayton, Troy and Piqua.",
+    "geometry_source": "Road-snapped to today's OpenStreetMap road grid (ODbL), not traced from the railway: OSM has no old_railway_operator, name or abandoned-railway way for the D&T in the corridor, and OpenHistoricalMap has only the steam roads there (probed 2026-12-19: old_railway_operator~\"D&T|Dayton|Troy|Miami Valley\", railway~abandoned|disused|razed with name~Electric|Traction|Troy|Interurban, highway name~Traction|Interurban|Trolley|Electric - the only hit was a residential Electric Avenue in south Piqua, ~0.6 km off the Main St route and not used; OHM railway ways in bbox 39.74,-84.30,40.17,-84.15 are all D&M, CP&I, DC&T, D&W, OI&W or untagged steam-road track). Route chosen by a staged shortest path over the OSM highway graph that follows a named street list (street-running-trace pipeline), then Douglas-Peucker 5 m. The street list comes from the research report's route description (Sullivan: People's Railway tracks on S. Jefferson \"to Valley street then on up the Dixie to near Tipp city where they went across through it and back to the pike close to Troy and then to Piqua\") and FOWLER's station list. No USGS topographic sheet was read.",
+    "geometry_quality": "8.14 mi drawn, Troy (public square) - W. Main St - Elm St - County Rd 25A past the Troy Fairgrounds, Eldean, Midway and Farrington - S./N. Main St, Piqua - Main St at Ash St (the 1902-1927 terminal). Documented: 8.5 mi by FOWLER mileposts (22.0 -> 30.5); DONS gives the Miami Valley Ry as \"11 mile\", probably including Piqua city track. Trace -4% on FOWLER. ROAD-SNAPPED THROUGHOUT - this draws the parallel road (the \"pike\", County Rd 25A / I-75 Business), not the lifted grade. Offset judgement: Troy city streets 0.6 mi (W. Main St to Elm St, inferred from FOWLER's courthouse and Elm St stops; 71 m on an unnamed connector at the square); County Rd 25A 6.3 mi, line ran beside the road, offset judged under ~50-100 m but unverified; Piqua S./N. Main St 1.2 mi, inferred from FOWLER's South St and Young St stops, which are Main St cross streets. No straight-line legs. Era: today's roads; the 1927-1932 Public Square terminal in Piqua is not separately drawn.",
+    "segments": [
+     {
+      "start": 1902,
+      "end": 1932,
+      "headway_min": 60,
+      "note": "Troy - Piqua, built by the Miami Valley Railway (1893, per DONS and CRF) and leased in perpetuity to the Dayton & Troy in 1902 (DONS; FOWLER dates the D&T's first Piqua station 1902>1927). The 1902 start rests on those two secondary sources; the earliest CONTEMPORARY proof of D&T cars to Piqua is the Street Railway Journal of 23 July 1904 (\"Dayton & Troy Railway for Dayton, Piqua and Lima\"), and DTN 1903 records the Western Ohio connecting with the D&T on 6 June 1903. Junction at Piqua with the Western Ohio for Sidney, Lima and Findlay (the \"Lima Route\"). Piqua terminal Main & Ash Sts 1902-1927, Public Square 1927-1932 (FOWLER). Last car 10 August 1932 (DONS; DTN 1932; CRF). The Miami Valley Ry's own pre-1902 operation of this line is not drawn (see metadata.not_yet_sourced); the D&T's Piqua city streetcars are a separate streetcar operation and are not part of this feature. headway_min 60 is an ESTIMATE, NOT SOURCED.",
+      "sources": [
+       "Segment-level: start 1902 (lease) from DONS and FOWLER table 230, with contemporary confirmation only from 1904 (SRJ 23 Jul 1904 p.121) and DTN 1903; end 10 Aug 1932 from DONS, DTN 1932 and CRF. headway_min NOT SOURCED (estimate).",
+       "https://donsdepot.irm.org/dr1578.htm",
+       "https://www.branchline.uk/jfpdf/ohiointerurbanrlys.pdf",
+       "https://libraryarchives.metro.net/DPGTL/ERJ/srj-street-railway-journal/1904-srj-volume-24-no-04-july-23.pdf",
+       "https://daytontrolleys.net/history/interurbans/din_m_changesthrutheyears1903.htm",
+       "https://daytontrolleys.net/history/interurbans/din_m_changesthrutheyears1932.htm",
+       "https://chicagorailfan.com/aatoh2.html"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -84.203612,
+      40.039256
+     ],
+     [
+      -84.203603,
+      40.039508
+     ],
+     [
+      -84.203808,
+      40.039851
+     ],
+     [
+      -84.211305,
+      40.043095
+     ],
+     [
+      -84.211262,
+      40.045967
+     ],
+     [
+      -84.212804,
+      40.050631
+     ],
+     [
+      -84.213061,
+      40.054754
+     ],
+     [
+      -84.21421,
+      40.063297
+     ],
+     [
+      -84.216088,
+      40.069639
+     ],
+     [
+      -84.216759,
+      40.071065
+     ],
+     [
+      -84.218619,
+      40.074253
+     ],
+     [
+      -84.219019,
+      40.075134
+     ],
+     [
+      -84.219261,
+      40.076021
+     ],
+     [
+      -84.2196,
+      40.078614
+     ],
+     [
+      -84.219977,
+      40.079798
+     ],
+     [
+      -84.222149,
+      40.083556
+     ],
+     [
+      -84.222848,
+      40.085432
+     ],
+     [
+      -84.224232,
+      40.090087
+     ],
+     [
+      -84.224432,
+      40.094519
+     ],
+     [
+      -84.22453,
+      40.095588
+     ],
+     [
+      -84.224775,
+      40.096498
+     ],
+     [
+      -84.225987,
+      40.098898
+     ],
+     [
+      -84.22857,
+      40.103453
+     ],
+     [
+      -84.229064,
+      40.104128
+     ],
+     [
+      -84.230898,
+      40.105938
+     ],
+     [
+      -84.231617,
+      40.106808
+     ],
+     [
+      -84.232743,
+      40.108713
+     ],
+     [
+      -84.235189,
+      40.112115
+     ],
+     [
+      -84.235898,
+      40.113835
+     ],
+     [
+      -84.236802,
+      40.116978
+     ],
+     [
+      -84.236878,
+      40.119448
+     ],
+     [
+      -84.236487,
+      40.124634
+     ],
+     [
+      -84.236165,
+      40.126924
+     ],
+     [
+      -84.236121,
+      40.128469
+     ],
+     [
+      -84.236612,
+      40.131549
+     ],
+     [
+      -84.237752,
+      40.133754
+     ],
+     [
+      -84.238195,
+      40.134857
+     ],
+     [
+      -84.23841,
+      40.135423
+     ],
+     [
+      -84.238673,
+      40.136942
+     ],
+     [
+      -84.239133,
+      40.14074
+     ],
+     [
+      -84.239705,
+      40.144461
+     ],
+     [
+      -84.23951,
+      40.145592
+     ],
+     [
+      -84.239606,
+      40.149748
+     ]
+    ]
+   }
+  }
+ ]
+}
