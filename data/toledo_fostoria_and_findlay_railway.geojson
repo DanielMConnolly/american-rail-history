@@ -1,0 +1,905 @@
+{
+ "type": "FeatureCollection",
+ "metadata": {
+  "railroad": "Toledo, Fostoria and Findlay Railway (Toledo, Fostoria & Findlay Electric Railway Co., organized 1900), and the Western Ohio Railway & Power Co. on Fostoria - Findlay 1930-1932",
+  "research_report": "research/branches/toledo_fostoria_and_findlay_railway.txt (2026-12-19)",
+  "traced": "2026-12-20",
+  "note": "Ohio electric interurban Toledo - Walbridge - Luckey - Pemberville - Bradner - Risingsun - Fostoria - Arcadia - Findlay (52.0 mi by Fowler's mileposts), built Fostoria - Findlay 1901, Pemberville - Fostoria 1905, Toledo - Pemberville 1908, with the TF&F-era Bowling Green branch (ex-LEBG&N) and Tiffin branch (ex-Tiffin, Fostoria & Eastern). Rule 4: Fostoria - Findlay is split at 1930 into a TF&F feature and a Western Ohio feature over identical geometry. All features are mode interurban (Rule 7). Not to be confused with the parallel steam roads - the Lake Erie & Western / NKP beside SR 12 Fostoria - Findlay, the Hocking Valley / C&O Toledo - Pemberville - Fostoria, B&O, T&OC, PRR Tiffin branch - nor with the Toledo, Bowling Green & Southern (Toledo - Bowling Green - Findlay), a different company.",
+  "colour_note": "Both companies are new to the dataset (no feature in data/ has a company containing Western Ohio, Fostoria, Findlay or Tiffin). Every colour in data/ was pulled programmatically and two chosen that no company uses, each >45 RGB distance from every existing colour: #3200EB for the Toledo, Fostoria and Findlay, #BEEB3C for the Western Ohio. Verified after writing that each company string has exactly one colour across data/.",
+  "omitted": "Report block [6], Bowling Green city streetcars under the TF&F (chicagorailfan 1916-1930): drawable NONE - no route, mileage or primary date. Also not drawn: the LEBG&N years of the Bowling Green line and its Pemberville - Woodville and Bowling Green - Tontogany pieces; the Tiffin, Fostoria & Eastern years of the Tiffin line; the Fostoria & Fremont and the Western Ohio's own Lima - Findlay line (separate companies, still missing from the dataset); the Lima Route through cars (not a separate TF&F service).",
+  "not_yet_sourced": [
+   "Bowling Green branch start is [OPEN]: drawn from 1923 (Russell's Guide letter in Fowler); TF&F service from 1916-1918 is plausible but unproven.",
+   "Western Ohio era of Fostoria - Findlay (1930-1932) rests on chicagorailfan and American-Rails; the 1944 RRB memo on WO property does not list it. Its 16/17 Jan 1932 end is inferred from the WO system shutdown.",
+   "Every 1930 end (Toledo - Pemberville, Pemberville - Fostoria, Tiffin branch, the TF&F-to-WO transfer) is a year from secondary sources; no last-car date. Tiffin branch end rests on American-Rails alone.",
+   "Fostoria - Findlay opening: 1901 from two secondary sources; primary floor 1902 (McGraw 1905 earnings).",
+   "Toledo - Pemberville: 1908 opening day and whether 1908 cars reached downtown Toledo before the early-1909 Toledo Railways & Light contract.",
+   "Geometry: Toledo - Pemberville is mostly straight legs; Pemberville - Longley is drawn on the C&O centreline (adjacency attested only at Risingsun); the Fostoria, Findlay, Toledo, Bowling Green and Tiffin terminals and street routes are not established beyond fostoriamuseum ?p=143 for Fostoria.",
+   "Every headway_min and avg_speed_kmh is an estimate; no TF&F timetable was read. Hilton & Due (archive.org electricinterurb00hilt, lending-only) not consulted."
+  ],
+  "geometry_method": "opstrace over OSM: road-proxy pieces routed on OSM roads only (every through road marked as the operator, all rail edges pruned), the Pemberville - Longley piece on C&O-tagged rail only; Douglas-Peucker 8 m then trim_reversals. Checked by overlay on the georeferenced USGS sheets. USGS 15-minute (1:62,500) historical sheets read: Fostoria 1903 (GeoTIFF id 225083), Findlay 1903 (225045), Tiffin 1906 (226781), Elmore 1903 (224998, surveyed 1901); 1:24,000 Bradner 1958 (224175), Pemberville 1959 (227486), Fostoria 1960 (225084), Walbridge 1935 (226686), Rossford 1934 (227231) - georeferenced from their GeoTIFF tags (polyconic NAD27). No OSM way carries old_railway_operator or name= for the TF&F (all operator values and every railway=abandoned/razed way in 40.95-41.72 N, 83.75-83.10 W were probed: only steam roads, the Lima & Toledo names, and untagged yard tracks), and OpenHistoricalMap has no TF&F, Western Ohio or Tiffin-line way in the same box. Nominatim geocodes (Toledo, Walbridge, Lemoyne, Luckey, Pemberville, Bradner, Risingsun, Fostoria, Arcadia, Findlay, Tiffin, Bascom, Bowling Green, Scotch Ridge) were each checked: every one is a municipality or hamlet, none a county, so none needed pin()."
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Toledo, Fostoria and Findlay Railway",
+    "line": "Toledo, Fostoria and Findlay: Fostoria – Findlay",
+    "id": "tff-fostoria-findlay",
+    "color": "#3200EB",
+    "mode": "interurban",
+    "avg_speed_kmh": 35,
+    "speed_source": "ESTIMATE, NOT SOURCED: 35 km/h is a typical figure for a single-track Ohio interurban on private right of way with street running at the ends; no TF&F running time was read.",
+    "geometry_source": "Road proxy over OpenStreetMap: SR 12 (Findlay Street / Fostoria Road / Tiffin Avenue) between Fostoria and Findlay, plus Fostoria streets W. Fourth St and S. Main St; routed with opstrace over OSM roads only, Douglas-Peucker 8 m, reversal-trimmed. Checked against the 1903 USGS Fostoria and Findlay 15-minute sheets, which print the line itself, labelled \"TOLEDO FOSTORIA AND FINDLAY\", on its own grade immediately beside the road that is now SR 12 (the parallel ticked line ~70 m to the NW is the Lake Erie & Western, today the NS Fostoria District - NOT used). No OSM way carries old_railway_operator or name= for the TF&F (all operator values and every railway=abandoned/razed way in 40.95-41.72 N, 83.75-83.10 W were probed: only steam roads, the Lima & Toledo names, and untagged yard tracks), and OpenHistoricalMap has no TF&F, Western Ohio or Tiffin-line way in the same box.",
+    "geometry_quality": "Traced 15.4 mi Fostoria (S. Main St at Center St, the interurban station) - Findlay (Main St at Main Cross St) against 15.5 mi by Fowler's mileposts (Fostoria 36.5 - Findlay 52.0; McGraw 1903/1905 say \"17 miles\"). Rural ~13 mi: drawn on the centreline of SR 12, which the 1903 sheet shows the electric line hugging from the Fostoria city edge to the Findlay city edge, so the drawn line sits within ~20-60 m of the real track (sheet digitising error is of the same order). STREET-PROXY legs, alignment not seen on any source: (1) Fostoria, Main St / Fourth St / Findlay St, ~1.4 mi, routed as fostoriamuseum describes (\"Findlay street ... turned onto Fourth Street ... South Main where it turned north, crossed the B&O and Nickel Plate\"); (2) Findlay, ~1.0 mi from the city edge along Tiffin Ave / Main Cross St to Main St - the Findlay terminal and street route are NOT established. No straight-line legs. ALIGNMENT ERA: the 1903 sheets are inside the line's own years; SR 12 is the modern road, so any later road widening/realignment near Arcadia (where SR 12 passes ~200 m south of the 1903 line through the village) is drawn as today's road.",
+    "segments": [
+     {
+      "start": 1901,
+      "end": 1930,
+      "headway_min": 60,
+      "note": "Toledo, Fostoria & Findlay (Electric) Railway, Fostoria - Car Barn - Arcadia - Findlay, the first TF&F section. 1901 opening rests on two secondary sources agreeing (Fostoria Area Historical Museum \"opened in 1901\"; chicagorailfan \"constructed 1901\"); the earliest PRIMARY evidence is McGraw's May 1905 manual, which prints passenger earnings for calendar 1902, and the Mar 1903 edition showing 17 mi in operation. Exact opening day not found. From 1911 the through \"Lima Route\" cars (Western Ohio - TF&F - Fostoria & Fremont - Lake Shore Electric) also ran over it. Ends 1930 because the segment passed to the Western Ohio Railway & Power that year (see the Western Ohio feature over the same geometry) - an operator change, not an end of service; month not established. headway_min is an ESTIMATE (NOT SOURCED) - no TF&F timetable was read; Fowler's stop list is from an undated working timetable.",
+      "sources": [
+       "Segment-level: 1902 passenger earnings and 17 mi in operation from McGraw 1905/1903 (FINDLAY entries); 1901 opening from fostoriamuseum ?p=93 and chicagorailfan; 1930 transfer to Western Ohio from chicagorailfan and American-Rails (secondary, possibly not independent). Headway NOT SOURCED.",
+       "https://archive.org/details/mcgrawelectricr00jourgoog",
+       "https://archive.org/details/americanstreetr00unkngoog",
+       "https://fostoriamuseum.org/?p=93",
+       "https://chicagorailfan.com/aatocain.html",
+       "https://www.american-rails.com/ohintehst.html"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -83.414071,
+      41.157562
+     ],
+     [
+      -83.414082,
+      41.150457
+     ],
+     [
+      -83.418836,
+      41.150465
+     ],
+     [
+      -83.418843,
+      41.151582
+     ],
+     [
+      -83.428875,
+      41.151474
+     ],
+     [
+      -83.451422,
+      41.139923
+     ],
+     [
+      -83.50258,
+      41.114108
+     ],
+     [
+      -83.558039,
+      41.087381
+     ],
+     [
+      -83.616402,
+      41.058965
+     ],
+     [
+      -83.619346,
+      41.057069
+     ],
+     [
+      -83.627342,
+      41.051301
+     ],
+     [
+      -83.630484,
+      41.048853
+     ],
+     [
+      -83.637507,
+      41.04688
+     ],
+     [
+      -83.641329,
+      41.045419
+     ],
+     [
+      -83.641317,
+      41.044052
+     ],
+     [
+      -83.64266,
+      41.043429
+     ],
+     [
+      -83.643093,
+      41.043068
+     ],
+     [
+      -83.643355,
+      41.042625
+     ],
+     [
+      -83.643693,
+      41.041327
+     ],
+     [
+      -83.64428,
+      41.040631
+     ],
+     [
+      -83.644781,
+      41.040267
+     ],
+     [
+      -83.6468,
+      41.039102
+     ],
+     [
+      -83.650243,
+      41.039144
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Western Ohio Railway",
+    "line": "Western Ohio: Fostoria – Findlay",
+    "id": "western-ohio-fostoria-findlay",
+    "color": "#BEEB3C",
+    "mode": "interurban",
+    "avg_speed_kmh": 35,
+    "speed_source": "ESTIMATE, NOT SOURCED: 35 km/h is a typical figure for a single-track Ohio interurban on private right of way with street running at the ends; no TF&F running time was read.",
+    "geometry_source": "Road proxy over OpenStreetMap: SR 12 (Findlay Street / Fostoria Road / Tiffin Avenue) between Fostoria and Findlay, plus Fostoria streets W. Fourth St and S. Main St; routed with opstrace over OSM roads only, Douglas-Peucker 8 m, reversal-trimmed. Checked against the 1903 USGS Fostoria and Findlay 15-minute sheets, which print the line itself, labelled \"TOLEDO FOSTORIA AND FINDLAY\", on its own grade immediately beside the road that is now SR 12 (the parallel ticked line ~70 m to the NW is the Lake Erie & Western, today the NS Fostoria District - NOT used). No OSM way carries old_railway_operator or name= for the TF&F (all operator values and every railway=abandoned/razed way in 40.95-41.72 N, 83.75-83.10 W were probed: only steam roads, the Lima & Toledo names, and untagged yard tracks), and OpenHistoricalMap has no TF&F, Western Ohio or Tiffin-line way in the same box.",
+    "geometry_quality": "Traced 15.4 mi Fostoria (S. Main St at Center St, the interurban station) - Findlay (Main St at Main Cross St) against 15.5 mi by Fowler's mileposts (Fostoria 36.5 - Findlay 52.0; McGraw 1903/1905 say \"17 miles\"). Rural ~13 mi: drawn on the centreline of SR 12, which the 1903 sheet shows the electric line hugging from the Fostoria city edge to the Findlay city edge, so the drawn line sits within ~20-60 m of the real track (sheet digitising error is of the same order). STREET-PROXY legs, alignment not seen on any source: (1) Fostoria, Main St / Fourth St / Findlay St, ~1.4 mi, routed as fostoriamuseum describes (\"Findlay street ... turned onto Fourth Street ... South Main where it turned north, crossed the B&O and Nickel Plate\"); (2) Findlay, ~1.0 mi from the city edge along Tiffin Ave / Main Cross St to Main St - the Findlay terminal and street route are NOT established. No straight-line legs. ALIGNMENT ERA: the 1903 sheets are inside the line's own years; SR 12 is the modern road, so any later road widening/realignment near Arcadia (where SR 12 passes ~200 m south of the 1903 line through the village) is drawn as today's road.",
+    "segments": [
+     {
+      "start": 1930,
+      "end": 1932,
+      "headway_min": 60,
+      "note": "Western Ohio Railway & Power Co. era of Fostoria - Findlay, part of the Western Ohio's consolidated Lima Route (American-Rails: WO also bought the Fostoria & Fremont in 1930). Start 1930 = year of the takeover from the TF&F, month not established; whether WO bought, leased or merely operated it is not established. End 1932: the Western Ohio system ran its last cars 16 Jan 1932 (1944 Railroad Retirement Board memo; transportationhistory.org) - that Fostoria - Findlay closed the same day is INFERRED (chicagorailfan \"discontinued 1932\"), not read in a source naming this segment. CAUTION: the 1944 RRB memo listing WO property does not mention Fostoria - Findlay; the WO era rests on chicagorailfan and American-Rails. If a reviewer rejects the takeover, merge back into the TF&F feature as 1901-1932 - the drawn years do not change, only the colour. headway_min is an ESTIMATE (NOT SOURCED) - no TF&F timetable was read; Fowler's stop list is from an undated working timetable.",
+      "sources": [
+       "Segment-level: 1930-1932 under Western Ohio Railway & Power from chicagorailfan and American-Rails; WO system shutdown 16 Jan 1932 from the RRB memo and transportationhistory.org (inferred to cover this segment). Headway NOT SOURCED.",
+       "https://chicagorailfan.com/aatocain.html",
+       "https://www.american-rails.com/ohintehst.html",
+       "https://transportationhistory.org/2025/01/16/1932-the-last-hurrah-for-a-major-interurban-transit-line-in-ohio",
+       "https://www.govinfo.gov/content/pkg/GOVPUB-RR-28803956211db7e9a20ba375dbffba69/pdf/GOVPUB-RR-28803956211db7e9a20ba375dbffba69.pdf"
+      ]
+     }
+    ],
+    "ownership_note": "Rule 4 split of the Fostoria - Findlay line at the 1930 transfer to the Western Ohio Railway & Power; identical geometry to tff-fostoria-findlay."
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -83.414071,
+      41.157562
+     ],
+     [
+      -83.414082,
+      41.150457
+     ],
+     [
+      -83.418836,
+      41.150465
+     ],
+     [
+      -83.418843,
+      41.151582
+     ],
+     [
+      -83.428875,
+      41.151474
+     ],
+     [
+      -83.451422,
+      41.139923
+     ],
+     [
+      -83.50258,
+      41.114108
+     ],
+     [
+      -83.558039,
+      41.087381
+     ],
+     [
+      -83.616402,
+      41.058965
+     ],
+     [
+      -83.619346,
+      41.057069
+     ],
+     [
+      -83.627342,
+      41.051301
+     ],
+     [
+      -83.630484,
+      41.048853
+     ],
+     [
+      -83.637507,
+      41.04688
+     ],
+     [
+      -83.641329,
+      41.045419
+     ],
+     [
+      -83.641317,
+      41.044052
+     ],
+     [
+      -83.64266,
+      41.043429
+     ],
+     [
+      -83.643093,
+      41.043068
+     ],
+     [
+      -83.643355,
+      41.042625
+     ],
+     [
+      -83.643693,
+      41.041327
+     ],
+     [
+      -83.64428,
+      41.040631
+     ],
+     [
+      -83.644781,
+      41.040267
+     ],
+     [
+      -83.6468,
+      41.039102
+     ],
+     [
+      -83.650243,
+      41.039144
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Toledo, Fostoria and Findlay Railway",
+    "line": "Toledo, Fostoria and Findlay: Pemberville – Fostoria",
+    "id": "tff-pemberville-fostoria",
+    "color": "#3200EB",
+    "mode": "interurban",
+    "avg_speed_kmh": 35,
+    "speed_source": "ESTIMATE, NOT SOURCED: 35 km/h is a typical figure for a single-track Ohio interurban on private right of way with street running at the ends; no TF&F running time was read.",
+    "geometry_source": "Composite proxy. Pemberville - Longley: OpenStreetMap CSX Pemberville Subdivision (old_railway_operator=C&O, the former Hocking Valley), routed with opstrace on C&O-tagged ways only - fostoriamuseum ?p=143 says of the Risingsun stop that \"the electric line was adjacent to the steam line tracks\". Longley - Fostoria: one straight leg, then OSM streets N. Union St / Perry St / Main St per fostoriamuseum (\"north on Main to Perry, then north on Union. The first stop north was Longley ... where the C&O railroad tracks now cross U.S. 23\"). The line was built 1904-05, after the 1901 survey of the Elmore sheet, and is not on any period USGS sheet; the 1958-60 1:24,000 sheets show no surviving grade. No OSM way carries old_railway_operator or name= for the TF&F (all operator values and every railway=abandoned/razed way in 40.95-41.72 N, 83.75-83.10 W were probed: only steam roads, the Lima & Toledo names, and untagged yard tracks), and OpenHistoricalMap has no TF&F, Western Ohio or Tiffin-line way in the same box.",
+    "geometry_quality": "Traced 18.0 mi Pemberville station (C&O at Front St) - Fostoria station (Main St at Center St) against 18.1 mi by Fowler's mileposts (Pemberville 18.4 - Fostoria 36.5; Bradner 24.8, Risingsun 28.7, Longley 31.8). DRAWN ON ANOTHER RAILROAD'S TRACK: 13.1 mi Pemberville - Bradner - Risingsun - Longley is the centreline of the C&O (Hocking Valley) as a proxy for the TF&F's own track beside it; adjacency is attested only at Risingsun, so elsewhere the real line may have been tens of metres to ~1 km off (Bradner's TF&F station site and the Hoyman / Campbell / Billman / Witmore stops are unplaced). APPROXIMATED, STRAIGHT-LINE leg: Longley (C&O at SR 199) - N. Union St north end, Fostoria, 2.7 mi (it parallels SR 199 / old US 23 ~150-200 m to the east; real route unknown). STREET-PROXY: Fostoria, Union St / Perry St / Main St, 2.2 mi. ALIGNMENT ERA: the C&O tangent is the 1870s steam alignment and was there throughout the TF&F's years.",
+    "segments": [
+     {
+      "start": 1905,
+      "end": 1930,
+      "headway_min": 60,
+      "note": "Toledo, Fostoria & Findlay, Fostoria - Longley - Risingsun - Bradner - Pemberville. 1905: fostoriamuseum \"In 1905 the line was extended to Pemberville\"; chicagorailfan \"constructed 1905\"; PRIMARY: McGraw dated May 1905 already reports 36 miles built Findlay - Pemberville naming Rising Sun, Prairie Depot, Bradner, Pemberville (it may have opened late 1904; not drawn earlier without evidence). Ends 1930: chicagorailfan \"discontinued 1930\"; American-Rails \"TF&F discontinued in 1930\" - month/day not found. headway_min is an ESTIMATE (NOT SOURCED) - no TF&F timetable was read; Fowler's stop list is from an undated working timetable.",
+      "sources": [
+       "Segment-level: 1905 from McGraw May 1905 (FINDLAY entry), fostoriamuseum ?p=93 and chicagorailfan; 1930 end from chicagorailfan and American-Rails (secondary). Headway NOT SOURCED.",
+       "https://archive.org/details/mcgrawelectricr00jourgoog",
+       "https://fostoriamuseum.org/?p=93",
+       "https://chicagorailfan.com/aatocain.html",
+       "https://www.american-rails.com/ohintehst.html",
+       "https://www.branchline.uk/jfpdf/ohiointerurbanrlys.pdf"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -83.453827,
+      41.412666
+     ],
+     [
+      -83.420794,
+      41.224871
+     ],
+     [
+      -83.418453,
+      41.185939
+     ],
+     [
+      -83.418779,
+      41.158508
+     ],
+     [
+      -83.414068,
+      41.158518
+     ],
+     [
+      -83.414071,
+      41.157562
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Toledo, Fostoria and Findlay Railway",
+    "line": "Toledo, Fostoria and Findlay: Toledo – Pemberville",
+    "id": "tff-toledo-pemberville",
+    "color": "#3200EB",
+    "mode": "interurban",
+    "avg_speed_kmh": 35,
+    "speed_source": "ESTIMATE, NOT SOURCED: 35 km/h is a typical figure for a single-track Ohio interurban on private right of way with street running at the ends; no TF&F running time was read.",
+    "geometry_source": "Composite proxy. Downtown Toledo - East Toledo: OSM streets (Superior St, Summit St, Cherry St bridge, Main St, Woodville Rd), routed with opstrace over roads only, standing in for the Toledo Railways & Light street track the TF&F used by a contract ratified early 1909 (ERJ vol 33). Woodville Rd - Walbridge - Lemoyne - Luckey - Pemberville: straight legs between the Nominatim positions of the villages (each checked: municipality or hamlet, not a county) and the Pemberville station point on the C&O. No period USGS sheet shows this 1907-08 line (Elmore 1903 predates it; Walbridge 1935 and Rossford 1934 were surveyed after abandonment and show no grade). No OSM way carries old_railway_operator or name= for the TF&F (all operator values and every railway=abandoned/razed way in 40.95-41.72 N, 83.75-83.10 W were probed: only steam roads, the Lima & Toledo names, and untagged yard tracks), and OpenHistoricalMap has no TF&F, Western Ohio or Tiffin-line way in the same box.",
+    "geometry_quality": "Traced 18.4 mi Toledo (Superior St at Adams St) - Pemberville station (C&O at Front St) against 18.4 mi by Fowler's mileposts (Toledo 0 - Woodville Street 2.7 - Subway 4.5 - Walbridge 6.2 - Le Moyne 12.5 - Luckey 16.0 - Pemberville 18.4). STREET-PROXY: Toledo downtown - Cherry St bridge - Main St - Woodville Rd, 2.85 mi (Fowler's Woodville Street stop is at 2.7); the downtown terminal and street route are NOT established, and the Cherry St (Martin Luther King) bridge drawn is the 1914 structure on the older crossing's site - LATER ALIGNMENT than 1908-1914. APPROXIMATED, STRAIGHT-LINE legs: Woodville Rd (Northwood) - Walbridge 2.8 mi (Fowler 3.5, via the unplaced \"Subway\" stop); Walbridge - Lemoyne 6.4 mi (Fowler 6.3; this leg nearly coincides with the parallel C&O, which it was probably beside, unconfirmed); Lemoyne - Luckey 3.2 mi (Fowler 3.5); Luckey - Pemberville 3.2 mi (Fowler 2.4 - the Pemberville station site is uncertain). Total straight 15.6 mi of 18.4.",
+    "segments": [
+     {
+      "start": 1908,
+      "end": 1930,
+      "headway_min": 60,
+      "note": "Toledo, Fostoria & Findlay, Toledo - Walbridge - Le Moyne - Luckey - Pemberville, the last section built. 1908: fostoriamuseum \"not until 1908 that the final stretch of tracks to Toledo were completed\"; chicagorailfan \"constructed 1908\"; ERJ's 1908 new-track table credits the TF&F with 4.00 mi in 1908. The downtown entry over Toledo Railways & Light track was ratified only early 1909 (ERJ vol 33), so 1908 cars may have terminated at the city edge - the drawn geometry runs downtown for all years. Fowler's \"Le Moyne a\" puts that stop in the 1915 Central States guide (primary-derived touchdown). Ends 1930: chicagorailfan \"discontinued 1930\" - month/day not found. headway_min is an ESTIMATE (NOT SOURCED) - no TF&F timetable was read; Fowler's stop list is from an undated working timetable.",
+      "sources": [
+       "Segment-level: 1908 from fostoriamuseum ?p=93, chicagorailfan and the ERJ 1908 track table; 1909 Toledo entry contract from ERJ vol 33; 1915 touchdown from Fowler line 288; 1930 end from chicagorailfan (secondary). Headway NOT SOURCED.",
+       "https://fostoriamuseum.org/?p=93",
+       "https://chicagorailfan.com/aatocain.html",
+       "https://archive.org/details/electricrailway331909newy",
+       "https://www.branchline.uk/jfpdf/ohiointerurbanrlys.pdf"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -83.53473,
+      41.653098
+     ],
+     [
+      -83.533197,
+      41.654904
+     ],
+     [
+      -83.531106,
+      41.655919
+     ],
+     [
+      -83.530794,
+      41.655859
+     ],
+     [
+      -83.529083,
+      41.65359
+     ],
+     [
+      -83.518335,
+      41.643795
+     ],
+     [
+      -83.518167,
+      41.639843
+     ],
+     [
+      -83.5179,
+      41.639848
+     ],
+     [
+      -83.517833,
+      41.637357
+     ],
+     [
+      -83.516781,
+      41.637362
+     ],
+     [
+      -83.51672,
+      41.635287
+     ],
+     [
+      -83.506388,
+      41.629394
+     ],
+     [
+      -83.503887,
+      41.627814
+     ],
+     [
+      -83.4933,
+      41.587804
+     ],
+     [
+      -83.474097,
+      41.495885
+     ],
+     [
+      -83.48743,
+      41.450608
+     ],
+     [
+      -83.453827,
+      41.412666
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Toledo, Fostoria and Findlay Railway",
+    "line": "Toledo, Fostoria and Findlay: Bowling Green Branch",
+    "id": "tff-bowling-green-branch",
+    "color": "#3200EB",
+    "mode": "interurban",
+    "avg_speed_kmh": 35,
+    "speed_source": "ESTIMATE, NOT SOURCED: 35 km/h is a typical figure for a single-track Ohio interurban on private right of way with street running at the ends; no TF&F running time was read.",
+    "geometry_source": "Road proxy over OpenStreetMap: Front St, Pemberville, then SR 105 (Scotch Ridge Road / E. Wooster St) to Main St, Bowling Green, routed with opstrace over roads only. Checked against the 1903 USGS Elmore sheet (surveyed 1901), which prints a ticked line labelled \"T F AND F\" beside this road for the first ~2.5 mi west of Pemberville - the Lake Erie, Bowling Green & Napoleon grade the TF&F later operated (the label is the sheet's; the LEBG&N opened 26 Nov 1902). West of -83.50 the line is on no period sheet (Bowling Green 1901 predates it). No OSM way carries old_railway_operator or name= for the TF&F (all operator values and every railway=abandoned/razed way in 40.95-41.72 N, 83.75-83.10 W were probed: only steam roads, the Lima & Toledo names, and untagged yard tracks), and OpenHistoricalMap has no TF&F, Western Ohio or Tiffin-line way in the same box.",
+    "geometry_quality": "Traced 11.4 mi Pemberville station (C&O at Front St) - Bowling Green (Main St at Wooster St) against ~11.5 mi Pemberville - Bowling Green (Hicks Car Works, LEBG&N history). Drawn on the centreline of SR 105 throughout: the first ~2.5 mi west of Pemberville match the 1903 sheet within ~50 m; the remaining ~8 mi through Scotch Ridge and Center Church is a ROAD PROXY, alignment unseen (the road is the obvious corridor and the mileage fits). Pemberville and Bowling Green street running, ~1.5 mi in all, are street proxies; the Bowling Green terminal is not established. No straight-line legs. Drawn from the station point rather than Fowler's \"Pemberville Junction\" (MP 19), whose position is not established.",
+    "segments": [
+     {
+      "start": 1923,
+      "end": 1925,
+      "headway_min": 120,
+      "note": "Toledo, Fostoria & Findlay operation of the former Lake Erie, Bowling Green & Napoleon line Pemberville - Scotch Ridge - Center Church - Bowling Green. START IS [OPEN]: 1923 is the only primary-derived touchdown (Fowler: \"Pemberville 1923RG\", the 1923 Russell's Guide). The TF&F bought the line 6 Aug 1916 and ERJ 1918 says \"another road has arranged to operate a portion of the line\", so TF&F service very probably began earlier than 1923 by an unknown amount - this is a withheld unknown, not a known start; do not move it earlier without a dated source. A service gap after the LEBG&N collapse (~1915-16) is likely. End: abandoned 15 May 1925 (Hicks Car Works, citing CERA Bulletin 96 / Hilton & Due). Conflict recorded: chicagorailfan runs TF&F at Bowling Green to 1930, which appears to be Bowling Green city streetcars (not drawn). The LEBG&N years (1902-1915/16) belong to a separate LEBG&N feature, not drawn here. headway_min is an ESTIMATE (NOT SOURCED) - no TF&F timetable was read; Fowler's stop list is from an undated working timetable.",
+      "sources": [
+       "Segment-level: 1923 start from Fowler line 289 (1923 Russell's Guide letter); 1916 purchase and 15 May 1925 abandonment from Hicks Car Works (secondary, citing CERA Bulletin 96); ERJ 1918 \"Abandonment Confirmed\". Headway NOT SOURCED.",
+       "https://www.branchline.uk/jfpdf/ohiointerurbanrlys.pdf",
+       "https://hickscarworks.blogspot.com/2024/07/unbridled-optimism-about-lake-erie.html",
+       "https://archive.org/details/electricrailwayj511mcgrrich"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -83.4556,
+      41.412665
+     ],
+     [
+      -83.464098,
+      41.40795
+     ],
+     [
+      -83.474232,
+      41.404356
+     ],
+     [
+      -83.477042,
+      41.403717
+     ],
+     [
+      -83.484109,
+      41.40302
+     ],
+     [
+      -83.488999,
+      41.403663
+     ],
+     [
+      -83.488583,
+      41.403628
+     ],
+     [
+      -83.492883,
+      41.403853
+     ],
+     [
+      -83.494303,
+      41.40421
+     ],
+     [
+      -83.495834,
+      41.405272
+     ],
+     [
+      -83.497025,
+      41.405578
+     ],
+     [
+      -83.498874,
+      41.405457
+     ],
+     [
+      -83.50098,
+      41.404799
+     ],
+     [
+      -83.502669,
+      41.404855
+     ],
+     [
+      -83.505444,
+      41.405346
+     ],
+     [
+      -83.50594,
+      41.405694
+     ],
+     [
+      -83.506962,
+      41.406766
+     ],
+     [
+      -83.507703,
+      41.406977
+     ],
+     [
+      -83.508797,
+      41.406792
+     ],
+     [
+      -83.512067,
+      41.405383
+     ],
+     [
+      -83.514458,
+      41.404666
+     ],
+     [
+      -83.515667,
+      41.404404
+     ],
+     [
+      -83.518682,
+      41.404061
+     ],
+     [
+      -83.520402,
+      41.403684
+     ],
+     [
+      -83.524724,
+      41.40177
+     ],
+     [
+      -83.525464,
+      41.401708
+     ],
+     [
+      -83.526069,
+      41.401522
+     ],
+     [
+      -83.527968,
+      41.400461
+     ],
+     [
+      -83.530164,
+      41.399516
+     ],
+     [
+      -83.533016,
+      41.39765
+     ],
+     [
+      -83.534245,
+      41.397005
+     ],
+     [
+      -83.53593,
+      41.396527
+     ],
+     [
+      -83.538891,
+      41.396159
+     ],
+     [
+      -83.541411,
+      41.39614
+     ],
+     [
+      -83.542764,
+      41.396304
+     ],
+     [
+      -83.543409,
+      41.396244
+     ],
+     [
+      -83.546622,
+      41.395044
+     ],
+     [
+      -83.550029,
+      41.392977
+     ],
+     [
+      -83.551717,
+      41.392198
+     ],
+     [
+      -83.557176,
+      41.392142
+     ],
+     [
+      -83.561974,
+      41.389161
+     ],
+     [
+      -83.564165,
+      41.387975
+     ],
+     [
+      -83.566827,
+      41.38684
+     ],
+     [
+      -83.570689,
+      41.385869
+     ],
+     [
+      -83.571011,
+      41.385632
+     ],
+     [
+      -83.571543,
+      41.384631
+     ],
+     [
+      -83.572191,
+      41.383818
+     ],
+     [
+      -83.573795,
+      41.382801
+     ],
+     [
+      -83.575172,
+      41.382261
+     ],
+     [
+      -83.575778,
+      41.381777
+     ],
+     [
+      -83.578959,
+      41.376584
+     ],
+     [
+      -83.579504,
+      41.374158
+     ],
+     [
+      -83.611606,
+      41.374434
+     ],
+     [
+      -83.613202,
+      41.374412
+     ],
+     [
+      -83.613852,
+      41.374271
+     ],
+     [
+      -83.614254,
+      41.374417
+     ],
+     [
+      -83.615362,
+      41.374446
+     ],
+     [
+      -83.617672,
+      41.374336
+     ],
+     [
+      -83.61811,
+      41.374479
+     ],
+     [
+      -83.623589,
+      41.374485
+     ],
+     [
+      -83.623944,
+      41.37458
+     ],
+     [
+      -83.624571,
+      41.374488
+     ],
+     [
+      -83.6421,
+      41.374651
+     ],
+     [
+      -83.65046,
+      41.374898
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Toledo, Fostoria and Findlay Railway",
+    "line": "Toledo, Fostoria and Findlay: Tiffin Branch",
+    "id": "tff-tiffin-branch",
+    "color": "#3200EB",
+    "mode": "interurban",
+    "avg_speed_kmh": 35,
+    "speed_source": "ESTIMATE, NOT SOURCED: 35 km/h is a typical figure for a single-track Ohio interurban on private right of way with street running at the ends; no TF&F running time was read.",
+    "geometry_source": "Road proxy over OpenStreetMap: Fostoria E. Tiffin St and Columbus Ave, then SR 18 (Tiffin-Fostoria Road / W. Market St) via Bascom to Washington St, Tiffin, routed with opstrace over roads only. Checked against the 1906 USGS Tiffin 15-minute sheet, which prints the line as \"FOSTORIA AND TIFFIN ELECTRIC R.R.\" on the diagonal SR 18 still follows from the B&O near -83.25 to the Tiffin city edge. The Fostoria 1903 sheet (surveyed 1901) does not print the line at all. No OSM way carries old_railway_operator or name= for the TF&F (all operator values and every railway=abandoned/razed way in 40.95-41.72 N, 83.75-83.10 W were probed: only steam roads, the Lima & Toledo names, and untagged yard tracks), and OpenHistoricalMap has no TF&F, Western Ohio or Tiffin-line way in the same box.",
+    "geometry_quality": "Traced 13.7 mi Fostoria (Main St at Tiffin St) - Tiffin (Washington St at Market St) against 14.0 mi (Fowler line 290, Bascom 8.1; fostoriamuseum \"14-mile system\"). ~4.5 mi at the Tiffin end match the 1906 sheet's labelled electric line within ~50 m; the ~8.5 mi Fostoria - Bascom - county line beside the 1901 road (today SR 18, which runs beside the B&O east of Bascom) is a ROAD PROXY, alignment unseen; Fostoria (Tiffin St / Columbus Ave per fostoriamuseum ?p=143) and Tiffin street running, ~2 mi, are street proxies. No straight-line legs. Bascom is drawn through the village on SR 18; Fowler's Bascom (Meadowbrook Park) stop is not separately placed.",
+    "segments": [
+     {
+      "start": 1925,
+      "end": 1930,
+      "headway_min": 60,
+      "note": "Toledo, Fostoria & Findlay operation of the former Tiffin, Fostoria & Eastern Electric line Fostoria - Bascom - Tiffin. Start: Fostoria council's third reading on the plan for the TF&F to operate the Tiffin & Fostoria line was set for 21 Oct 1924 (ERJ vol 64); fostoriamuseum says the TF&F purchased the \"14-mile system\" in 1925 - drawn from 1925. End 1930 rests on ONE secondary source (American-Rails: TF&F \"operated it for about five more years before ending all service in 1930\") - low confidence, month not established. The TF&E years (1898-1924/25) belong to a separate TF&E feature with its own colour, not drawn here. headway_min is an ESTIMATE (NOT SOURCED) - no TF&F timetable was read; Fowler's stop list is from an undated working timetable.",
+      "sources": [
+       "Segment-level: late-1924 operating plan from ERJ vol 64; 1925 purchase from fostoriamuseum ?p=93; 1930 end from American-Rails only. Headway NOT SOURCED.",
+       "https://archive.org/details/electricrailwayj641mcgrrich",
+       "https://fostoriamuseum.org/?p=93",
+       "https://www.american-rails.com/ohintehst.html",
+       "https://www.branchline.uk/jfpdf/ohiointerurbanrlys.pdf"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -83.414069,
+      41.1566
+     ],
+     [
+      -83.411001,
+      41.156611
+     ],
+     [
+      -83.402269,
+      41.150863
+     ],
+     [
+      -83.398388,
+      41.147715
+     ],
+     [
+      -83.38989,
+      41.137907
+     ],
+     [
+      -83.38887,
+      41.137143
+     ],
+     [
+      -83.387754,
+      41.136549
+     ],
+     [
+      -83.386653,
+      41.136143
+     ],
+     [
+      -83.385405,
+      41.135852
+     ],
+     [
+      -83.377475,
+      41.135025
+     ],
+     [
+      -83.360099,
+      41.134269
+     ],
+     [
+      -83.354258,
+      41.133871
+     ],
+     [
+      -83.348419,
+      41.133906
+     ],
+     [
+      -83.33826,
+      41.135081
+     ],
+     [
+      -83.334998,
+      41.135115
+     ],
+     [
+      -83.330197,
+      41.134525
+     ],
+     [
+      -83.324101,
+      41.132945
+     ],
+     [
+      -83.32253,
+      41.132689
+     ],
+     [
+      -83.320583,
+      41.132536
+     ],
+     [
+      -83.314278,
+      41.132541
+     ],
+     [
+      -83.310152,
+      41.133324
+     ],
+     [
+      -83.308191,
+      41.13349
+     ],
+     [
+      -83.29885,
+      41.133391
+     ],
+     [
+      -83.295285,
+      41.133053
+     ],
+     [
+      -83.28896,
+      41.132989
+     ],
+     [
+      -83.269606,
+      41.131809
+     ],
+     [
+      -83.264758,
+      41.130719
+     ],
+     [
+      -83.260677,
+      41.130629
+     ],
+     [
+      -83.254029,
+      41.129736
+     ],
+     [
+      -83.251034,
+      41.128966
+     ],
+     [
+      -83.249477,
+      41.128309
+     ],
+     [
+      -83.248045,
+      41.127505
+     ],
+     [
+      -83.234037,
+      41.117739
+     ],
+     [
+      -83.220847,
+      41.108884
+     ],
+     [
+      -83.201319,
+      41.11223
+     ],
+     [
+      -83.176567,
+      41.114586
+     ]
+    ]
+   }
+  }
+ ]
+}
