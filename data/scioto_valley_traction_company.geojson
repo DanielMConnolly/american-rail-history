@@ -1,0 +1,744 @@
+{
+ "type": "FeatureCollection",
+ "metadata": {
+  "note": "The Scioto Valley Traction Co. (inc. 8 Sep 1899), Ohio's only third-rail interurban: Columbus (Third & Rich) - Obetz Junction, then the Lancaster Division (Obetz Jct - Groveport - Canal Winchester - Carroll - Lancaster, 31.0 mi from Columbus) and the Chillicothe Division (Obetz Jct - Ashville - Circleville - Kingston - Chillicothe, 47.0 mi from Columbus; 40 mi from Obetz Jct). Passenger service 21 Jul 1904 - 30 Sep 1930. Renamed The Scioto Valley Railway and Power Co. 1 Jun 1923 (same corporation, no Rule 4 split); renamed Ohio-Midland Light & Power 1932, after passenger service ended. One feature per drawable span from the research report; the Columbus - Obetz Jct trunk is drawn once, inside the Lancaster Division feature, so no mileage is double-counted. All mode interurban (Rule 7). Research report: research/branches/scioto_valley_traction_company.txt (researched 2026-12-19).",
+  "sources": [
+   "https://www.railsandtrails.com/SVTC/OMLP_Highlights%201949%20ST-Bc300lgu.pdf",
+   "https://www.railsandtrails.com/SVTC/index.html",
+   "https://www.branchline.uk/jfpdf/ohiointerurbanrlys.pdf",
+   "https://columbusrailroads.com/SVT.htm",
+   "https://ohioexploration.com/miscellaneous/groveportinterurban",
+   "http://www.loc.gov/resource/sn84025828/1904-10-01/ed-1/?sp=8",
+   "https://www.ghmchs.org/scioto-valley-traction-depot",
+   "https://en.wikipedia.org/wiki/Picway_Power_Plant"
+  ],
+  "colour_choice": "#33ADCC: new company, no prior colour in data/. Chosen programmatically 2026-12-19 as the HSV grid colour farthest (RGB distance ~22) from all 1,146 colours then in data/; confirmed unused.",
+  "operator_split": "None. 1923 rename to Scioto Valley Railway and Power Co. is the same corporation; the March 1905 handover from the 'Scioto Valley Pool' construction syndicate is not an operator change (cars ran in the Traction Co.'s name from 21 Jul 1904).",
+  "not_yet_sourced": [
+   "Lancaster street extension (svt-lancaster-columbus-street-main): drawn from 1917, the first CONFIRMED year (FOWLER 1917 timetable letter). The Lancaster station was built 1906 but its opening date and site are undated; true start lies 1904-1917.",
+   "Lancaster station site: FOWLER says Main & Front Sts; drawn to Columbus & Main.",
+   "Chillicothe terminal: OMLP1949 'Main Street on Bridge Street' (1908) vs FOWLER 'Main & 2nd Sts'; whether the 27 Jun 1912 station needed a further extension is not established.",
+   "Headways 1910-1928 assumed hourly; not sourced year by year. Service 'reduced' March 1929 (undated detail).",
+   "Columbus street tracks: SVT-owned or Columbus Railway & Light track not established.",
+   "Hilton & Due's SVT entry (p.~271) not read (archive.org copy lending-only).",
+   "Geometry: 9.3 mi (Lancaster Div.), 13.1 mi (Obetz Jct - Circleville) and the whole 18.9 mi Circleville - Chillicothe are straight-line approximations. Railsandtrails.com SVTC right-of-way maps (1910-1917) and USGS 15' topo sheets of c.1905-1925 would allow a real trace."
+  ],
+  "omitted": [
+   "Midway - Picway power-plant spur (block [10]): freight only, Rule 1.",
+   "All post-30 Sep 1930 freight use (Groveport - Obetz, Obetz - Midway, Picway) as Ohio-Midland Light & Power: freight only, Rule 1.",
+   "Boys' Industrial School, Lancaster (block [11]): no confirmed SVT track or passenger year.",
+   "Unbuilt Carroll - Buckeye Lake and Lancaster - Nelsonville surveys (block [12]).",
+   "Chillicothe city streetcars (block [13]): separate company, not researched.",
+   "1904-1905 inbound Innis Ave variant of the Columbus street route (outbound Barthman Ave path drawn)."
+  ],
+  "rule_notes": "Rule 1: every segment ends 1930; no freight-only years drawn. Rule 5: electric from opening (1904); no animal traction. Rule 9: Ohio only."
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -82.998617,
+      39.957607
+     ],
+     [
+      -82.993438,
+      39.958201
+     ],
+     [
+      -82.992669,
+      39.9542
+     ],
+     [
+      -82.994399,
+      39.953991
+     ],
+     [
+      -82.994516,
+      39.953682
+     ],
+     [
+      -82.994412,
+      39.953103
+     ],
+     [
+      -82.994168,
+      39.952722
+     ],
+     [
+      -82.993428,
+      39.952584
+     ],
+     [
+      -82.993682,
+      39.949158
+     ],
+     [
+      -82.992482,
+      39.943377
+     ],
+     [
+      -82.990246,
+      39.943633
+     ],
+     [
+      -82.990873,
+      39.936617
+     ],
+     [
+      -82.992532,
+      39.936691
+     ],
+     [
+      -82.993447,
+      39.924195
+     ],
+     [
+      -82.984491,
+      39.923786
+     ],
+     [
+      -82.984815,
+      39.919163
+     ]
+    ]
+   },
+   "properties": {
+    "company": "Scioto Valley Traction",
+    "line": "Scioto Valley Traction: Third & Rich – South Parsons Avenue (Columbus)",
+    "id": "svt-columbus-third-rich-parsons",
+    "color": "#33ADCC",
+    "mode": "interurban",
+    "avg_speed_kmh": 15,
+    "speed_source": "ESTIMATE, not sourced: about 15 km/h for overhead-wire street running in town. No running time for this street section alone was found.",
+    "geometry_source": "OpenStreetMap streets (Overpass via the maps.mail.ru mirror, 2026-12-19), routed by staged street-name Dijkstra along the outbound street list in CRR and FOWLER: East Rich St east from Third St to Fifth St, South Fifth St, the jog to Mohawk St, Reinhard Ave, Jaeger St, Hanford St, South Fourth St, East Barthman Ave, Parsons Ave south to the north end of OSM way 1201477720 (where the line left Parsons Ave for private right-of-way). Inbound cars used Innis Ave instead of Barthman; only the outbound path is drawn.",
+    "geometry_quality": "3.78 mi drawn, Third & Rich - Parsons Ave private-right-of-way start, against 3.6 mi documented (FOWLER line 275: South Parsons Avenue at milepost 3.6 from Third & Rich). No straight-line legs: the whole feature follows today's OSM streets; 0.23 mi of the route is off the named streets (the Fifth St - Mohawk St jog, on the connecting street). LATER ALIGNMENT: drawn on today's Parsons Avenue, which crosses the railroads south of Barthman on the viaduct built in 1913 (OMLP1949); 1905-1912 cars crossed at grade, so those years show the post-1913 alignment. Exact SVT track position on each street (and whether it was SVT's own track or Columbus Railway & Light's) is not established.",
+    "segments": [
+     {
+      "start": 1905,
+      "end": 1930,
+      "headway_min": 30,
+      "note": "SVT street approach to its own depot (a converted school house) at Third & Rich Sts, Columbus. Cars began using the Third and Rich station for passengers on Tuesday 5 Dec 1905 (OMLP1949); from Jul 1904 to Dec 1905 every SVT car started at South Parsons Avenue, so nothing is drawn here before 1905. Overhead-wire street running (trolley pole), not third rail. Not the Ohio Electric's Columbus Interurban Terminal, which opened at Third & Rich on 6 Jan 1912; SVT kept its own depot 1905-1930 (torn down 1933). Ends 1930: passenger service on the whole system was abandoned 30 Sep 1930 (stockholders voted 20 Jun 1930; last car No. 114 left Lancaster 7:05 p.m., last cars out of Chillicothe 7:30 and 11:30 p.m., per OMLP1949). Renamed The Scioto Valley Railway and Power Company 1 Jun 1923 - the same corporation running the same cars, so no Rule 4 split. headway_min 30 is DERIVED, not sourced: both divisions ran hourly (see the division features) over this street section. Whether SVT owned these street tracks or ran over Columbus Railway & Light tracks is not established.",
+      "sources": [
+       "Segment-level: start 5 Dec 1905 and end 30 Sep 1930 from OMLP1949 (company's own dated chronology); street list from CRR and FOWLER line 275. Research report research/branches/scioto_valley_traction_company.txt block [1].",
+       "https://www.railsandtrails.com/SVTC/OMLP_Highlights%201949%20ST-Bc300lgu.pdf",
+       "https://columbusrailroads.com/SVT.htm",
+       "https://www.branchline.uk/jfpdf/ohiointerurbanrlys.pdf"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -82.984817,
+      39.919129
+     ],
+     [
+      -82.984899,
+      39.915264
+     ],
+     [
+      -82.984588,
+      39.914428
+     ],
+     [
+      -82.983277,
+      39.912698
+     ],
+     [
+      -82.965173,
+      39.898681
+     ],
+     [
+      -82.963828,
+      39.898092
+     ],
+     [
+      -82.963043,
+      39.897911
+     ],
+     [
+      -82.962208,
+      39.897382
+     ],
+     [
+      -82.951538,
+      39.881929
+     ],
+     [
+      -82.950933,
+      39.879524
+     ],
+     [
+      -82.950731,
+      39.876937
+     ],
+     [
+      -82.950363,
+      39.876225
+     ],
+     [
+      -82.949744,
+      39.875678
+     ],
+     [
+      -82.895954,
+      39.854692
+     ],
+     [
+      -82.892097,
+      39.854943
+     ],
+     [
+      -82.891567,
+      39.855266
+     ],
+     [
+      -82.891488,
+      39.854937
+     ],
+     [
+      -82.88723,
+      39.854646
+     ],
+     [
+      -82.879397,
+      39.853344
+     ],
+     [
+      -82.87777,
+      39.853501
+     ],
+     [
+      -82.875195,
+      39.854479
+     ],
+     [
+      -82.874401,
+      39.854652
+     ],
+     [
+      -82.867955,
+      39.854709
+     ],
+     [
+      -82.865084,
+      39.854607
+     ],
+     [
+      -82.843786,
+      39.851287
+     ],
+     [
+      -82.841563,
+      39.850285
+     ],
+     [
+      -82.839118,
+      39.848819
+     ],
+     [
+      -82.837302,
+      39.847538
+     ],
+     [
+      -82.835844,
+      39.84694
+     ],
+     [
+      -82.829629,
+      39.846179
+     ],
+     [
+      -82.810803,
+      39.844561
+     ],
+     [
+      -82.801165,
+      39.840325
+     ],
+     [
+      -82.793369,
+      39.838467
+     ],
+     [
+      -82.787807,
+      39.838144
+     ],
+     [
+      -82.787085,
+      39.838029
+     ],
+     [
+      -82.786123,
+      39.837655
+     ],
+     [
+      -82.781937,
+      39.83508
+     ],
+     [
+      -82.779128,
+      39.83226
+     ],
+     [
+      -82.775866,
+      39.829895
+     ],
+     [
+      -82.7745,
+      39.829172
+     ],
+     [
+      -82.773423,
+      39.82875
+     ],
+     [
+      -82.772747,
+      39.828619
+     ],
+     [
+      -82.768611,
+      39.828328
+     ],
+     [
+      -82.767442,
+      39.828122
+     ],
+     [
+      -82.766305,
+      39.827734
+     ],
+     [
+      -82.765511,
+      39.827322
+     ],
+     [
+      -82.763998,
+      39.826045
+     ],
+     [
+      -82.762082,
+      39.82303
+     ],
+     [
+      -82.760441,
+      39.821719
+     ],
+     [
+      -82.759068,
+      39.821194
+     ],
+     [
+      -82.757707,
+      39.820806
+     ],
+     [
+      -82.74947,
+      39.819775
+     ],
+     [
+      -82.741634,
+      39.819292
+     ],
+     [
+      -82.740856,
+      39.819115
+     ],
+     [
+      -82.739758,
+      39.818645
+     ],
+     [
+      -82.728113,
+      39.812027
+     ],
+     [
+      -82.724465,
+      39.811005
+     ],
+     [
+      -82.723414,
+      39.81051
+     ],
+     [
+      -82.721311,
+      39.809126
+     ],
+     [
+      -82.708544,
+      39.801675
+     ],
+     [
+      -82.648,
+      39.7458
+     ],
+     [
+      -82.64601,
+      39.744903
+     ],
+     [
+      -82.640421,
+      39.743673
+     ],
+     [
+      -82.635115,
+      39.742003
+     ],
+     [
+      -82.632773,
+      39.74111
+     ],
+     [
+      -82.629264,
+      39.739135
+     ],
+     [
+      -82.628492,
+      39.738808
+     ],
+     [
+      -82.622871,
+      39.737694
+     ],
+     [
+      -82.620365,
+      39.736657
+     ],
+     [
+      -82.614607,
+      39.734926
+     ],
+     [
+      -82.613931,
+      39.734606
+     ],
+     [
+      -82.612683,
+      39.733499
+     ],
+     [
+      -82.611547,
+      39.73291
+     ],
+     [
+      -82.607554,
+      39.731354
+     ],
+     [
+      -82.606047,
+      39.730988
+     ],
+     [
+      -82.604789,
+      39.729122
+     ],
+     [
+      -82.604074,
+      39.727085
+     ],
+     [
+      -82.604115,
+      39.723981
+     ]
+    ]
+   },
+   "properties": {
+    "company": "Scioto Valley Traction",
+    "line": "Scioto Valley Traction: Lancaster Division",
+    "id": "svt-lancaster-division",
+    "color": "#33ADCC",
+    "mode": "interurban",
+    "avg_speed_kmh": 52,
+    "speed_source": "Measured on one run, applied as an ESTIMATE: the first regular car to Lancaster, 25 Jul 1904, left South Parsons Avenue 10:00 a.m. and reached Columbus Street, Lancaster, 10:51 a.m. (OMLP1949) - about 27 mi in 51 min, ~52 km/h (mileage from FOWLER). Not sourced for any other year.",
+    "geometry_source": "OpenStreetMap ways tagged only name=\"Scioto Valley Electric Railway\" (no old_railway_operator): 1201477720 (railway=razed, Parsons Ave south side, 2.04 mi), 1201477722 + 1201477721 + 706090785 (railway=abandoned, Groveport - Carroll, 11.3 mi). OpenHistoricalMap ways 201044647 (\"Scioto Valley Traction Railway\", at Obetz) and 201044648 (\"Scioto Valley Traction Railway — Lancaster Branch\", the junction leg). Lancaster end on OSM North Columbus Street. Name-tag variants probed 2026-12-19 (name/name_1/old_name/description ~ Scioto Valley|Traction|Electric, bbox 39.28,-83.15,40.0,-82.5): nothing else. opstrace fetch_gap over Columbus, Lancaster and the Chillicothe corridor found no other SVT grade or rail-trail - only the Hocking Valley/C&O Logan Sub, PRR and NYC, which were NOT used (Hocking Valley parallels Canal Winchester - Lancaster with near-identical mileposts). Simplified Douglas-Peucker 8 m + trim_reversals.",
+    "geometry_quality": "26.0 mi drawn, Parsons Ave (Columbus) - Lancaster city limits at North Columbus St x Fair Ave. Documented: South Parsons Ave 3.6 -> Lancaster Main & Front 31.0 (FOWLER) = 27.4 mi, of which the last ~0.7 mi is the separate Lancaster street feature. Drawn mileposts from Third & Rich (adding the 3.78 mi street feature) against FOWLER: Obetz Junction 7.4 (7.0), Groveport 11.2 (11.2), Canal Winchester 16.0 (15.4), Carroll 21.8 (22.1). Traced on SVT-named OSM/OHM ways 13.8 mi; on OSM streets 2.9 mi; STRAIGHT-LINE LEGS 9.3 mi: (1) south end of OSM 1201477720 - OHM trunk at Obetz, 1.2 mi; (2) Obetz Junction - Groveport, 3.2 mi; (3) Carroll - north end of North Columbus St, Lancaster, 4.9 mi (the Hocking Valley parallels this leg and was deliberately not followed). The North Columbus St piece (2.9 mi, incl. 'the big curve') follows today's street; whether SVT ran in the street or beside it outside the old city limits is not established. Groveport - Carroll OSM way is the abandoned SVT grade, so its alignment is era-correct.",
+    "segments": [
+     {
+      "start": 1904,
+      "end": 1930,
+      "headway_min": 60,
+      "note": "Columbus (South Parsons Ave) - Obetz Junction - Groveport - Canal Winchester - Carroll - Lancaster, third rail (600 V DC) on private right-of-way, street running in Groveport (Blacklick St) and Lancaster. First regular car 21 Jul 1904 (two-hourly South Parsons Ave - Canal Winchester); first regular car through to Columbus Street, Lancaster, 25 Jul 1904; hourly from 28 Jul 1904 (OMLP1949). Independent 1904 confirmation: head-on collision of two SVT cars 'near Hookers' (Chicago Eagle, 1 Oct 1904). OHX gives 16 Jul 1904 for a first car; OMLP1949 has the trial car 19 Jul and regular service 21 Jul - same year either way. Obetz Junction (junction station opened 18 Mar 1918) is the split between the Lancaster and Chillicothe Divisions; the Columbus - Obetz Jct trunk is drawn in this feature only. Lancaster limited parlor cars Jul 1927 - 30 Mar 1929. Ends 1930: passenger service on the whole system was abandoned 30 Sep 1930 (stockholders voted 20 Jun 1930; last car No. 114 left Lancaster 7:05 p.m., last cars out of Chillicothe 7:30 and 11:30 p.m., per OMLP1949). Renamed The Scioto Valley Railway and Power Company 1 Jun 1923 - the same corporation running the same cars, so no Rule 4 split. Groveport - Obetz stayed in FREIGHT-ONLY use after 1930 (Picway coal) - not drawn (Rule 1). headway_min is from single dated statements (hourly from 28 Jul 1904 on the Lancaster Division, hourly to Chillicothe from 26 Aug 1905, the 1 Dec 1907 timetable heading 'Trains Every Hour'); applying it to every year 1904-1930 is an ESTIMATE - service was 'reduced' March 1929 and no 1910-1928 headway is sourced year by year. ",
+      "sources": [
+       "Segment-level: start 21/25 Jul 1904 and end 30 Sep 1930 from OMLP1949; mileposts FOWLER line 275; 1904 corroborated by CHRON; first-car date conflict OHX vs OMLP1949 recorded. Research report research/branches/scioto_valley_traction_company.txt blocks [2]-[4].",
+       "https://www.railsandtrails.com/SVTC/OMLP_Highlights%201949%20ST-Bc300lgu.pdf",
+       "https://www.railsandtrails.com/SVTC/index.html",
+       "https://www.branchline.uk/jfpdf/ohiointerurbanrlys.pdf",
+       "http://www.loc.gov/resource/sn84025828/1904-10-01/ed-1/?sp=8",
+       "https://ohioexploration.com/miscellaneous/groveportinterurban"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -82.604119,
+      39.723904
+     ],
+     [
+      -82.604595,
+      39.71382
+     ]
+    ]
+   },
+   "properties": {
+    "company": "Scioto Valley Traction",
+    "line": "Scioto Valley Traction: Lancaster Division (Columbus St to Main St, Lancaster)",
+    "id": "svt-lancaster-columbus-street-main",
+    "color": "#33ADCC",
+    "mode": "interurban",
+    "avg_speed_kmh": 15,
+    "speed_source": "ESTIMATE, not sourced: about 15 km/h for overhead-wire street running in town. No running time for this street section alone was found.",
+    "geometry_source": "OpenStreetMap North Columbus Street, Lancaster, from Fair Ave south to Main St, routed on the named street.",
+    "geometry_quality": "0.7 mi drawn on today's North Columbus St, Fair Ave - Main St; documented only as 'short; under 1 mi' (not given separately). No straight-line legs. The terminal is drawn at Columbus & Main: FOWLER's station 'Main & Front Sts' could not be placed - OSM's Front Street in Lancaster lies ~250 m south of Main St and does not meet it - so the final block or so to the station may be missing or misplaced. Fair Ave is taken as the c.1904 city limit / end of the private right-of-way; that boundary is approximate.",
+    "segments": [
+     {
+      "start": 1917,
+      "end": 1930,
+      "headway_min": 60,
+      "note": "Street running on Columbus St into the Lancaster station at Main St. START IS NOT KNOWN - 1917 is the earliest CONFIRMED year, not the opening: the 1904 cars ran only to 'Columbus Street, Lancaster'; 'In 1906, the Lancaster station was built' (OMLP1949) but its opening date and site are not stated; the first proof of the Main St station is FOWLER's 1917 company-timetable letter (and a 1919 photo in OMLP1949). Service here very probably began between 1904 and 1917 (likely 1906). Do not move the start earlier without a dated source. Last car left 'the Main Street station' 7:05 p.m. 30 Sep 1930. Ends 1930: passenger service on the whole system was abandoned 30 Sep 1930 (stockholders voted 20 Jun 1930; last car No. 114 left Lancaster 7:05 p.m., last cars out of Chillicothe 7:30 and 11:30 p.m., per OMLP1949). Renamed The Scioto Valley Railway and Power Company 1 Jun 1923 - the same corporation running the same cars, so no Rule 4 split. headway_min is from single dated statements (hourly from 28 Jul 1904 on the Lancaster Division, hourly to Chillicothe from 26 Aug 1905, the 1 Dec 1907 timetable heading 'Trains Every Hour'); applying it to every year 1904-1930 is an ESTIMATE - service was 'reduced' March 1929 and no 1910-1928 headway is sourced year by year. ",
+      "sources": [
+       "Segment-level: start 1917 = FOWLER line 275 letter a (1917 company timetable) for 'Lancaster (Main & Front Sts)'; end 30 Sep 1930 from OMLP1949. Opening of the street extension NOT SOURCED. Research report research/branches/scioto_valley_traction_company.txt block [5].",
+       "https://www.branchline.uk/jfpdf/ohiointerurbanrlys.pdf",
+       "https://www.railsandtrails.com/SVTC/OMLP_Highlights%201949%20ST-Bc300lgu.pdf"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -82.950809,
+      39.87736
+     ],
+     [
+      -82.950681,
+      39.87493
+     ],
+     [
+      -82.96537,
+      39.810824
+     ],
+     [
+      -82.964781,
+      39.809755
+     ],
+     [
+      -82.963883,
+      39.808559
+     ],
+     [
+      -82.957714,
+      39.802857
+     ],
+     [
+      -82.957285,
+      39.80222
+     ],
+     [
+      -82.95681,
+      39.800666
+     ],
+     [
+      -82.958747,
+      39.773685
+     ],
+     [
+      -82.95916,
+      39.77207
+     ],
+     [
+      -82.959116,
+      39.769003
+     ],
+     [
+      -82.960322,
+      39.752128
+     ],
+     [
+      -82.952958,
+      39.715619
+     ],
+     [
+      -82.9441,
+      39.6305
+     ],
+     [
+      -82.940367,
+      39.620788
+     ],
+     [
+      -82.939402,
+      39.617641
+     ],
+     [
+      -82.93987,
+      39.615416
+     ],
+     [
+      -82.941595,
+      39.609429
+     ],
+     [
+      -82.943398,
+      39.605249
+     ],
+     [
+      -82.947156,
+      39.597858
+     ]
+    ]
+   },
+   "properties": {
+    "company": "Scioto Valley Traction",
+    "line": "Scioto Valley Traction: Chillicothe Division (Obetz Jct – Circleville)",
+    "id": "svt-chillicothe-division-obetz-circleville",
+    "color": "#33ADCC",
+    "mode": "interurban",
+    "avg_speed_kmh": 52,
+    "speed_source": "ESTIMATE, not sourced for this division: borrowed from the measured first Lancaster run (~52 km/h, 25 Jul 1904, OMLP1949). A 1906 Lancaster - Chillicothe record special did 64 mi in 92 min, which is not representative.",
+    "geometry_source": "OpenHistoricalMap way 201044647 (\"Scioto Valley Traction Railway\") south of Obetz Junction; OpenStreetMap way 742355764 (railway=abandoned, name=\"Scioto Valley Electric Railway\", Lockbourne - Duvall, 4.21 mi); straight lines elsewhere; OSM North Court Street in Circleville. The N&W Columbus District (ex-steam Scioto Valley Ry, a different company), the PRR and the C&O Northern Sub parallel this division and were NOT used.",
+    "geometry_quality": "19.68 mi drawn, Obetz Junction - Circleville (Court & Mill Sts), against 19.7 mi documented (FOWLER line 276: 7.0 -> 26.7). Drawn mileposts from Third & Rich against FOWLER: Lockbourne 12.1 (11.7), Ashville 18.8 (18.8), Circleville Court & Mill 27.1 (26.7). Traced on SVT-named ways 4.4 mi; on OSM streets 2.3 mi; STRAIGHT-LINE LEGS 13.1 mi: (1) Obetz Junction - Rees - near Lockbourne, 4.5 mi; (2) Duvall - Ashville, 2.6 mi; (3) Ashville - north end of North Court St, Circleville, 5.9 mi; (4) a 0.1 mi join onto Court St. North Court St is today's street; the SVT's exact entry into Circleville (station at Court & Mill from 1905, new station 4 Jan 1909) is not established.",
+    "segments": [
+     {
+      "start": 1904,
+      "end": 1904,
+      "headway_min": 120,
+      "note": "Opened 5 Aug 1904: 'two-hour service was established from South Parsons Avenue, Columbus to Circleville' (OMLP1949). Circleville was the terminus until the Kingston extension of 14 Aug 1905. Third rail on private right-of-way (Rees power house and car shops 1904-28, Lockbourne, Duvall, Ashville substation, Rhoads, Sheldon); street running in Circleville. An engine-hauled officials' flat-car trip ran to Circleville on 2 Aug 1904 - not drawn as separate service.",
+      "sources": [
+       "Segment-level: 5 Aug 1904 two-hourly service to Circleville from OMLP1949; mileposts FOWLER line 276. Research report research/branches/scioto_valley_traction_company.txt block [6].",
+       "https://www.railsandtrails.com/SVTC/OMLP_Highlights%201949%20ST-Bc300lgu.pdf",
+       "https://www.branchline.uk/jfpdf/ohiointerurbanrlys.pdf"
+      ]
+     },
+     {
+      "start": 1905,
+      "end": 1930,
+      "headway_min": 60,
+      "note": "Through service to Kingston (14 Aug 1905) and Chillicothe (26 Aug 1905) hourly (OMLP1949). Old Circleville station opened 15 Nov 1905, new station 4 Jan 1909; Circleville stops at Court & Mill and Washington St (FOWLER). Limited parlor cars 7 Jan 1927 - Apr 1930. The take-off near Lockbourne ('Midway', Franklin-Pickaway county line) for the freight-only Picway power-plant spur (1926) is not drawn; Obetz - Midway carried freight only after 1930 (Rule 1). Ends 1930: passenger service on the whole system was abandoned 30 Sep 1930 (stockholders voted 20 Jun 1930; last car No. 114 left Lancaster 7:05 p.m., last cars out of Chillicothe 7:30 and 11:30 p.m., per OMLP1949). Renamed The Scioto Valley Railway and Power Company 1 Jun 1923 - the same corporation running the same cars, so no Rule 4 split. headway_min is from single dated statements (hourly from 28 Jul 1904 on the Lancaster Division, hourly to Chillicothe from 26 Aug 1905, the 1 Dec 1907 timetable heading 'Trains Every Hour'); applying it to every year 1904-1930 is an ESTIMATE - service was 'reduced' March 1929 and no 1910-1928 headway is sourced year by year. ",
+      "sources": [
+       "Segment-level: hourly from Aug 1905 and end 30 Sep 1930 from OMLP1949; FOWLER line 276; RT. Research report research/branches/scioto_valley_traction_company.txt block [6].",
+       "https://www.railsandtrails.com/SVTC/OMLP_Highlights%201949%20ST-Bc300lgu.pdf",
+       "https://www.branchline.uk/jfpdf/ohiointerurbanrlys.pdf",
+       "https://www.railsandtrails.com/SVTC/index.html"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -82.947195,
+      39.597782
+     ],
+     [
+      -82.932679,
+      39.537007
+     ],
+     [
+      -82.910733,
+      39.473951
+     ],
+     [
+      -82.952679,
+      39.425896
+     ],
+     [
+      -82.972221,
+      39.378558
+     ],
+     [
+      -82.975619,
+      39.339856
+     ]
+    ]
+   },
+   "properties": {
+    "company": "Scioto Valley Traction",
+    "line": "Scioto Valley Traction: Chillicothe Division (Circleville – Chillicothe)",
+    "id": "svt-chillicothe-division-circleville-chillicothe",
+    "color": "#33ADCC",
+    "mode": "interurban",
+    "avg_speed_kmh": 52,
+    "speed_source": "ESTIMATE, not sourced for this division: borrowed from the measured first Lancaster run (~52 km/h, OMLP1949).",
+    "geometry_source": "Straight lines between waypoints only. OpenStreetMap and OpenHistoricalMap have no SVT trace south of Circleville (probed 2026-12-19); the parallel N&W (ex-steam Scioto Valley Ry), C&O and PRR were deliberately not used. Waypoints: Circleville Court & Mill (OSM street intersection), then Nominatim geocodes checked by type - Hayesville (hamlet), Kingston (village), Kinnikinnick (hamlet; SVT undercrossed the N&W there), Hopetown (hamlet) - and OSM Riverside St x Bridge St, Chillicothe.",
+    "geometry_quality": "18.9 mi drawn, Circleville (Court & Mill) - Chillicothe (Riverside St at Bridge St), against ~19.6 mi documented (FOWLER 26.7 -> 36.3 Kingston, 9.6 mi; Kingston -> Main & 2nd 47.0, 10.7 mi, Riverside St a little short of that). ENTIRELY STRAIGHT-LINE: Circleville - Hayesville 4.3 mi; Hayesville - Kingston 4.5 mi; Kingston - Kinnikinnick 4.0 mi; Kinnikinnick - Hopetown 3.4 mi; Hopetown - Chillicothe Riverside St 2.7 mi. Waypoints are town centres, not surveyed stations; the real alignment (beside the O&E Canal and the N&W) is only approximated. Scanned SVTC right-of-way maps (RT: Circleville - Kingston 1914, Kingston - Chillicothe 1917) or USGS 15' sheets would allow a real trace. Note: the report calls Riverside St the 'north bank'; OSM's Riverside Street lies on the town (south) side of the Scioto, consistent with SVT's own Scioto River bridge (7 Oct 1904 - 7 Aug 1905) being crossed before it - the drawn end follows OSM.",
+    "segments": [
+     {
+      "start": 1905,
+      "end": 1930,
+      "headway_min": 60,
+      "note": "Circleville - Cameron - Hayesville - Elmwood - Kingston opened with regular hourly service 14 Aug 1905 (special car 11 Aug; track laying from Kingston 3 Mar 1905). Kingston - Courtright - Kinnikinnick (N&W undercrossing) - Delano - Hopetown - Mancourt - Scioto River bridge - Riverside Street, Chillicothe: regular hourly service from Saturday 26 Aug 1905 (OMLP1949). Pershing's special car Columbus - Chillicothe 17 Dec 1919. Ends 1930: passenger service on the whole system was abandoned 30 Sep 1930 (stockholders voted 20 Jun 1930; last car No. 114 left Lancaster 7:05 p.m., last cars out of Chillicothe 7:30 and 11:30 p.m., per OMLP1949). Renamed The Scioto Valley Railway and Power Company 1 Jun 1923 - the same corporation running the same cars, so no Rule 4 split. headway_min is from single dated statements (hourly from 28 Jul 1904 on the Lancaster Division, hourly to Chillicothe from 26 Aug 1905, the 1 Dec 1907 timetable heading 'Trains Every Hour'); applying it to every year 1904-1930 is an ESTIMATE - service was 'reduced' March 1929 and no 1910-1928 headway is sourced year by year. ",
+      "sources": [
+       "Segment-level: 14 Aug 1905 (Kingston) and 26 Aug 1905 (Riverside St) openings and 30 Sep 1930 end from OMLP1949; mileposts FOWLER line 276; RT ROW maps. Research report research/branches/scioto_valley_traction_company.txt blocks [7]-[8].",
+       "https://www.railsandtrails.com/SVTC/OMLP_Highlights%201949%20ST-Bc300lgu.pdf",
+       "https://www.branchline.uk/jfpdf/ohiointerurbanrlys.pdf",
+       "https://www.railsandtrails.com/SVTC/index.html"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -82.975602,
+      39.339763
+     ],
+     [
+      -82.97439,
+      39.33449
+     ]
+    ]
+   },
+   "properties": {
+    "company": "Scioto Valley Traction",
+    "line": "Scioto Valley Traction: Chillicothe Division (Bridge St to Main St, Chillicothe)",
+    "id": "svt-chillicothe-bridge-street-main",
+    "color": "#33ADCC",
+    "mode": "interurban",
+    "avg_speed_kmh": 15,
+    "speed_source": "ESTIMATE, not sourced: about 15 km/h for overhead-wire street running in town. No running time for this street section alone was found.",
+    "geometry_source": "OpenStreetMap North Bridge Street, Chillicothe, Riverside St - Main St, routed on the named street.",
+    "geometry_quality": "0.37 mi drawn on today's Bridge St; documented only as 'well under 1 mi'. No straight-line legs. FOWLER's terminal 'Main & 2nd Sts' is not an intersection in today's grid (Main and Second run parallel), so the line is drawn to Main St at Bridge St per OMLP1949; whether the 1912 station required a further short extension is not established.",
+    "segments": [
+     {
+      "start": 1908,
+      "end": 1930,
+      "headway_min": 60,
+      "note": "'Track was extended to Main Street on Bridge Street in Chillicothe in 1908 and the first car ran to Main Street on October 15, 1908' (OMLP1949). New Chillicothe station opened for passengers 27 Jun 1912 (OMLP1949; GHMCHS 'depot built 1912'). Street running. Ends 1930: passenger service on the whole system was abandoned 30 Sep 1930 (stockholders voted 20 Jun 1930; last car No. 114 left Lancaster 7:05 p.m., last cars out of Chillicothe 7:30 and 11:30 p.m., per OMLP1949). Renamed The Scioto Valley Railway and Power Company 1 Jun 1923 - the same corporation running the same cars, so no Rule 4 split. headway_min is from single dated statements (hourly from 28 Jul 1904 on the Lancaster Division, hourly to Chillicothe from 26 Aug 1905, the 1 Dec 1907 timetable heading 'Trains Every Hour'); applying it to every year 1904-1930 is an ESTIMATE - service was 'reduced' March 1929 and no 1910-1928 headway is sourced year by year. ",
+      "sources": [
+       "Segment-level: 15 Oct 1908 start and 30 Sep 1930 end from OMLP1949; FOWLER line 276; GHMCHS. Research report research/branches/scioto_valley_traction_company.txt block [9].",
+       "https://www.railsandtrails.com/SVTC/OMLP_Highlights%201949%20ST-Bc300lgu.pdf",
+       "https://www.branchline.uk/jfpdf/ohiointerurbanrlys.pdf",
+       "https://www.ghmchs.org/scioto-valley-traction-depot"
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}
