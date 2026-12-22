@@ -1,0 +1,372 @@
+{
+ "type": "FeatureCollection",
+ "metadata": {
+  "note": "The Toledo and Indiana interurban (Toledo - Bryan, Ohio, 1903-1939), drawn as three features so each stretch shows only in its own years: the original Toledo (Vulcan) - Wauseon line 1903-1939, the Wauseon - Bryan extension 1905-1939, and the entry into downtown Toledo over the city company's Dorr Street track 1905 [OPEN] - 1934. One company, one colour: the Railway (1901), Traction Co. (1910) and Railroad (1911) are one enterprise under successive legal names. All mode interurban (Rule 7). Research report: research/branches/toledo_and_indiana_railroad.txt (researched 2026-12-22); built 2026-12-22.",
+  "colour_note": "#18A518 is new: no feature in data/ used it, and no company named Toledo and Indiana (in any spelling) existed before this layer, checked programmatically 2026-12-22.",
+  "omitted": "Never-built projections, per the report's drawable: NONE: [4] Bryan - Fort Wayne (Toledo, Fort Wayne & Western) and the Bryan - Waterloo branch; [5] Delta - Liberty Center - Napoleon / Defiance (Toledo, Defiance & Southwestern). Freight-only facilities (Rule 1): the Vulcan interchange with the Toledo Terminal and the Toledo, Angola & Western, the Wabash interchange east of Wauseon, factory sidings, the Stryker coal tracks, and the 15-25 Oct 1939 freight-only days. T&I buses (Toledo & Indiana Transportation Co., by 1926) are not rail.",
+  "geometry_note": "The T&I ran immediately beside the LS&MS Air Line (today's NS Chicago Line) from Holland to Bryan, so for about 45 mi it is drawn within a few tens of metres of the existing LS&MS / NYC features. It is never drawn on the NS track itself: 24.7 mi follow the OSM 'Toledo and Indiana Electric Railway' ways (tagged by name only), and the 18.2 mi gap Holland - Wauseon with no surviving ways is an NS-parallel approximation offset 15 m north, labelled in geometry_quality.",
+  "not_yet_sourced": [
+   "OPEN START: ti-toledo-downtown-vulcan begins at 1905, the first year SRJ states that T&I cars used the city tracks; whether they ran downtown from the 1903 opening is unsourced (the report's bracket is 1903-1934).",
+   "Toledo - Holland may have carried passengers in late 1902 (SRJ Jan 1903 counts it 'placed in operation during' 1902); unproven, not drawn.",
+   "Opening day conflicts (same year either way): Toledo - Wauseon 12 Feb 1903 (Peterson) vs stages to Oct 1903 (SRJ); Bryan 1 Jun 1905 (Village Reporter) vs 19 Jul 1905 (Peterson).",
+   "Every headway_min and avg_speed_kmh is an estimate or a derivation from one 1905/1906 figure.",
+   "Hilton & Due mileage not read (archive.org lending copy only); the often-quoted 57 mi (Toledo Blade, Wikipedia) differs from SRJ/Fowler's 55.8 mi.",
+   "Bryan end of track: High & Walnut (Village Reporter, first depot) vs High & Butler (Bryan Times, 1928 station); the location of the Lake Shore undercrossing and Beaver Creek bridge east of Bryan.",
+   "Downtown Toledo street routing between the east end of Dorr St and the Jackson & Superior terminal.",
+   "Doherty / Cities Service control: 1926 (ERJ 18 Sep 1926) vs 27 Jun 1911 (Peterson). Holding-company control only; no split either way.",
+   "Start date of the receivership preceding the 1909-1910 foreclosure sales."
+  ]
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Toledo and Indiana",
+    "line": "Toledo and Indiana: Downtown Toledo – Vulcan (Dorr Street)",
+    "id": "ti-toledo-downtown-vulcan",
+    "color": "#18A518",
+    "mode": "interurban",
+    "avg_speed_kmh": 18,
+    "speed_source": "ESTIMATE, not sourced: 18 km/h is a guess for interurban cars running over city streetcar track; the SRJ 1905 through times (see the other T&I features) include this leg but do not break it out.",
+    "geometry_source": "OpenStreetMap street centrelines (Overpass, mail.ru mirror, fetched 2026-12-22): shortest present-day street path from Jackson St at Superior St (the interurban terminal) via 16th St, Monroe St and 17th St to Dorr St, then Dorr St west to the Toledo Terminal crossing at Vulcan. OSM and OHM hold no track for this street railway.",
+    "geometry_quality": "STREET PROXY, not track. Drawn 4.3 mi Jackson & Superior - Vulcan against 4.3 mi documented (Fowler: Calvary Cemetery 3.8, Vulcan 4.3; SRJ 1905: terminal - Calvary 3.8 mi on the Toledo Railway & Light tracks). Dorr Street itself is sourced (Peterson; Fowler's 'Detroit Avenue' stop lies on it); the downtown link from the east end of Dorr St to the terminal (about 1 mi via 17th St, Monroe St and 16th St) is NOT sourced - it is the shortest street path, and the cars may have used other streets. LATER ALIGNMENT: today's street centrelines. Calvary - Vulcan (0.5 mi) was the T&I's own track and is included because after 1934 nothing ran east of Vulcan either. No straight-line legs.",
+    "segments": [
+     {
+      "start": 1905,
+      "end": 1934,
+      "headway_min": 120,
+      "note": "T&I interurban cars running into downtown Toledo over the city company's Dorr Street track (Toledo Railways & Light, later Community Traction) under a traffic arrangement; the T&I ran the cars, so the feature takes T&I colour (Rule 4). [OPEN] START: 1905 is the first year a source states the arrangement explicitly (SRJ 21 Oct 1905: 'From the Toledo interurban station to Calvary Cemetery, a distance of 3.8 miles, the company uses the tracks of the Toledo Railway & Light Company'). This is the first CONFIRMED year, not a known start: cars very probably ran downtown from the 1903 opening (SRJ Oct 1902 has the T&I building 'from Toledo city limits', and Peterson's 34-mile 1903 Toledo - Wauseon figure matches the distance from downtown), but no source says so. Do not move the start earlier without evidence. END 1934: Community Traction converted the Dorr Street line to motor bus from 3 May 1934 for a paving job, and 'the T&I lost its rail connection to downtown Toledo', thereafter running from the Peckham Loop in Vulcan (Peterson Part I); a public timetable of 1 Jun 1934 already shows departures from Peckham. The city company's own Dorr Street streetcar is a different operator and is not drawn here. headway_min 120 is an ESTIMATE derived from 'nine cars a day' Bryan - Toledo in Jan 1906 (Bryan Times, as quoted in the research report), spread over an operating day of roughly 18 hours. It is applied across the whole span as an approximation: service was certainly different in 1903-04 and thinner by the end (the final public timetable of 25 Sep 1938 included Wauseon - Vulcan short turns, Peterson Part II). No year-by-year frequency was sourced.",
+      "sources": [
+       "Segment-level: start 1905 [OPEN, first explicit source] (SRJ 21 Oct 1905) and end 3 May 1934 (Peterson Part I; 1 Jun 1934 timetable), as quoted in research/branches/toledo_and_indiana_railroad.txt block [3]; not re-read for this layer. headway_min is an estimate.",
+       "https://archive.org/details/streetrailwayjo261905newy",
+       "https://hickscarworks.blogspot.com/2026/11/t-final-years-part-i.html",
+       "https://www.branchline.uk/jfpdf/ohiointerurbanrlys.pdf"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -83.533658,
+      41.654357
+     ],
+     [
+      -83.541042,
+      41.657821
+     ],
+     [
+      -83.544234,
+      41.65776
+     ],
+     [
+      -83.544425,
+      41.657699
+     ],
+     [
+      -83.547712,
+      41.653838
+     ],
+     [
+      -83.548529,
+      41.65423
+     ],
+     [
+      -83.549333,
+      41.653259
+     ],
+     [
+      -83.54983,
+      41.652979
+     ],
+     [
+      -83.569159,
+      41.653053
+     ],
+     [
+      -83.569237,
+      41.653005
+     ],
+     [
+      -83.579089,
+      41.652988
+     ],
+     [
+      -83.582521,
+      41.652923
+     ],
+     [
+      -83.585094,
+      41.652759
+     ],
+     [
+      -83.588228,
+      41.652903
+     ],
+     [
+      -83.605361,
+      41.652883
+     ],
+     [
+      -83.60742,
+      41.652828
+     ],
+     [
+      -83.60752,
+      41.652829
+     ],
+     [
+      -83.607612,
+      41.652957
+     ],
+     [
+      -83.607796,
+      41.652956
+     ],
+     [
+      -83.607906,
+      41.652833
+     ],
+     [
+      -83.607996,
+      41.652955
+     ],
+     [
+      -83.608109,
+      41.652833
+     ],
+     [
+      -83.60834,
+      41.652953
+     ],
+     [
+      -83.60838,
+      41.652833
+     ],
+     [
+      -83.608998,
+      41.652832
+     ],
+     [
+      -83.609084,
+      41.652833
+     ],
+     [
+      -83.609956,
+      41.65286
+     ],
+     [
+      -83.610435,
+      41.653243
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Toledo and Indiana",
+    "line": "Toledo and Indiana: Toledo (Vulcan) – Wauseon",
+    "id": "ti-toledo-vulcan-wauseon",
+    "color": "#18A518",
+    "mode": "interurban",
+    "avg_speed_kmh": 37,
+    "speed_source": "Derived, not measured: SRJ 21 Oct 1905 (as quoted in research/branches/toledo_and_indiana_railroad.txt) gives Toledo - Bryan, 56 mi, in 2 h 15 min (about 40 km/h) and Toledo - Wauseon in 1 h 28 min (about 37 km/h), both from the downtown terminal and so including the city-street running. Applied to the whole 1903-1939 span as an approximation; no later running time was checked.",
+    "geometry_source": "Assembled from OpenStreetMap (Overpass, mail.ru mirror, fetched 2026-12-22) with opstrace.py: (a) FirstEnergy 138 kV transmission line ways 452474831 and 452474819 Vulcan - Holland; (b) NS Chicago Line ways 443529936, 281098150, 281098178 offset 15 m north, Holland - Wabash interchange; (c) railway=abandoned/disused ways named 'Toledo and Indiana Electric Railway' (266157568, 266157567, 846719607, 266162088, 266162092, plus the abandoned path 266157570) to Wauseon. No old_railway_operator tag for this road exists in OSM in any spelling (the T&I regex probe returned only DT&I ways, which were discarded); OpenHistoricalMap has nothing for it.",
+    "geometry_quality": "Traced 29.1 mi Vulcan (Dorr St at the Toledo Terminal crossing) - Wauseon (Fulton St) against 29.4 mi documented (Fowler mileposts 4.3 - 33.7; Peterson's 34 mi and SRJ's 32 mi are from downtown). Milepost check, measured from the downtown terminal through feature ti-toledo-downtown-vulcan: Vulcan 4.3 (Fowler 4.3), Holland 10.4 (10.7), Swanton 20.2 (20.1), Delta 26.2 (26.3), Wauseon 33.3 (33.7). Three legs of very different quality: (a) Vulcan - Holland, 6.2 mi (documented 6.4, Peterson 'about 6.7'): drawn on the OSM 138 kV power line, NOT a rail way. It runs west beside Dorr St to about Dorr St at -83.667, then angles SW along Dulton Dr and Clarion Ave into Holland. The Toledo Blade (2007, as quoted in the report) names the angled Clarion Ave, Dulton Dr and the high-tension line along them as remnants of the T&I; that the right of way also followed the power line beside Dorr St west of Vulcan is an inference from the power line's course and the length fit, not a source. Lateral error expected tens of metres. (b) APPROXIMATED, parallel leg, 18.2 mi, Holland - Wabash interchange 2.5 mi east of Wauseon: no T&I grade survives in OSM or OHM here, so the leg is the northern NS Chicago Line (ex-LS&MS Air Line) track offset 15 m north. The offset matches the 5-19 m by which the surviving mapped T&I grade west of the gap sits north of the NS, and SRJ 1905 says the T&I ran 'to the north of, and immediately adjoining' the Air Line with ditches in common. The in-town jogs onto the first parallel street north of the railroad at Swanton and Delta (SRJ 1905) are NOT drawn. Because the real line adjoined the railroad, this leg sits within a few tens of metres of the LS&MS / NYC Air Line features; that is geography, not the T&I being drawn on another company's track. LATER ALIGNMENT: it copies today's NS centreline; any Lake Shore realignment since 1903 is not checked. A 0.1 mi connector joins (a) and (b) at the NS crossing in Holland. (c) traced, 4.7 mi, Wabash interchange - Wauseon, on the OSM 'Toledo and Indiana Electric Railway' ways. No straight-line legs.",
+    "segments": [
+     {
+      "start": 1903,
+      "end": 1939,
+      "headway_min": 120,
+      "note": "Toledo & Indiana Railway (to 25 Mar 1910), Toledo & Indiana Traction Co. (to 27 Jun 1911) and Toledo & Indiana Railroad (to the end): one enterprise under three legal names after two foreclosure reorganisations, with S. C. Schenck president throughout, so not split (Rule 4; report RULE NOTES). Opened in stages during 1903: Toledo - Holland was 'just completed' in 1902 and had 'recently begun operations' by 3 Jan 1903 (SRJ); in operation to Delta 14 Mar 1903 and between Toledo and Wauseon by 17 Oct 1903 (SRJ). CONFLICT, not resolved: Peterson (Part I) has the whole 34 mi opening 12 Feb 1903. All sources put the whole stretch in service during 1903; possible late-1902 Holland service is unproven and not drawn. Last passenger car 15 Oct 1939 (Wikipedia, Bryan Times, Village Reporter); rail operation ended 25 Oct 1939 (Peterson Part II) - the ten days between were at most freight and fall in the same year. Ohio PUC granted abandonment 16 Jul 1939; track lifted c. Apr 1940. Until 3 May 1934 cars ran on into downtown Toledo (feature ti-toledo-downtown-vulcan); from then they terminated at the Peckham Loop, Vulcan. Electric from opening, first on temporary power from Delta (shops and offices there until the 1905 Stryker plant). headway_min 120 is an ESTIMATE derived from 'nine cars a day' Bryan - Toledo in Jan 1906 (Bryan Times, as quoted in the research report), spread over an operating day of roughly 18 hours. It is applied across the whole span as an approximation: service was certainly different in 1903-04 and thinner by the end (the final public timetable of 25 Sep 1938 included Wauseon - Vulcan short turns, Peterson Part II). No year-by-year frequency was sourced.",
+      "sources": [
+       "Segment-level: start 1903 (SRJ 3 Jan, 14 Mar and 17 Oct 1903; Peterson Part I, 12 Feb 1903) and end 15 Oct 1939 (Wikipedia; Bryan Times; Village Reporter; Peterson Part II for 25 Oct 1939), all as quoted in research/branches/toledo_and_indiana_railroad.txt block [1]; not re-read for this layer. headway_min is an estimate.",
+       "https://archive.org/details/streetrailwayjo201902newy",
+       "https://archive.org/details/streetrailwayjo211903newy",
+       "https://archive.org/details/streetrailwayjo221903newy",
+       "https://hickscarworks.blogspot.com/2026/11/t-final-years-part-i.html",
+       "https://hickscarworks.blogspot.com/2026/12/t-final-years-part-ii.html",
+       "https://en.wikipedia.org/wiki/Toledo_and_Indiana_Railway",
+       "https://www.bryantimes.com/bryan_times/toledo-and-indiana-railway/article_4ab78fd4-8380-5a3b-8fe2-9afcd813f3c2.html"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -83.610435,
+      41.653243
+     ],
+     [
+      -83.610427,
+      41.653046
+     ],
+     [
+      -83.619222,
+      41.653052
+     ],
+     [
+      -83.619631,
+      41.652772
+     ],
+     [
+      -83.645419,
+      41.652644
+     ],
+     [
+      -83.655556,
+      41.653066
+     ],
+     [
+      -83.656986,
+      41.653005
+     ],
+     [
+      -83.659327,
+      41.653127
+     ],
+     [
+      -83.660119,
+      41.653367
+     ],
+     [
+      -83.66542,
+      41.65349
+     ],
+     [
+      -83.666059,
+      41.653309
+     ],
+     [
+      -83.667041,
+      41.653325
+     ],
+     [
+      -83.68909,
+      41.638563
+     ],
+     [
+      -83.703085,
+      41.62501
+     ],
+     [
+      -83.707933,
+      41.621305
+     ],
+     [
+      -83.709271,
+      41.619317
+     ],
+     [
+      -83.713251,
+      41.617219
+     ],
+     [
+      -83.893838,
+      41.588222
+     ],
+     [
+      -84.06084,
+      41.561087
+     ],
+     [
+      -84.083941,
+      41.557221
+     ],
+     [
+      -84.1416,
+      41.547843
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Toledo and Indiana",
+    "line": "Toledo and Indiana: Wauseon – Bryan",
+    "id": "ti-wauseon-bryan",
+    "color": "#18A518",
+    "mode": "interurban",
+    "avg_speed_kmh": 40,
+    "speed_source": "Derived, not measured: SRJ 21 Oct 1905 (as quoted in research/branches/toledo_and_indiana_railroad.txt) gives Toledo - Bryan, 56 mi, in 2 h 15 min (about 40 km/h) and Toledo - Wauseon in 1 h 28 min (about 37 km/h), both from the downtown terminal and so including the city-street running. Applied to the whole 1903-1939 span as an approximation; no later running time was checked.",
+    "geometry_source": "OpenStreetMap (Overpass, mail.ru mirror, fetched 2026-12-22), routed with opstrace.py over railway=abandoned ways named 'Toledo and Indiana Electric Railway' (266162092, 266162093, 266147855): the router's mileage report put all 24.0 mi of the Wabash interchange - east-of-Bryan run on those ways, none on the NS. Bryan entry: OSM East High Street (ways 19311180, 178656532).",
+    "geometry_quality": "Traced 22.1 mi Wauseon (Fulton St) - Bryan (High St at Walnut St) against 22.4 mi documented (SRJ 21 Oct 1905; Fowler mileposts 33.7 - 55.8 give 22.1). Milepost check from downtown Toledo: Pettisville 37.9 (Fowler 38.2), Archbold 42.1 (42.3), Stryker 47.8 (48.1), Bryan 55.5 (55.8). Legs: 20.1 mi Wauseon - 1 mi east of Bryan traced on the mapped T&I grade, which OSM draws 5-19 m north of the NS Chicago Line (the 'immediately adjoining' alignment SRJ 1905 describes, so it sits close beside the LS&MS / NYC Air Line features). Bryan entry APPROXIMATED: SRJ 1905 says the line passed under the Lake Shore by an undergrade crossing a short distance from Bryan, with a Beaver Creek bridge beside it, and entered the city south of the railroad; the OSM T&I way instead stays north of the NS into Main St. The undercrossing is not located, so the drawn line leaves the mapped grade at -84.521 and takes a 0.5 mi straight leg (approximated) south under the NS to the east end of East High St, then 1.5 mi along East High St (a street proxy: which streets the cars used is not sourced) to Walnut St, in front of the library. End of track: the Village Reporter puts the first depot at High & Walnut and the track's end on 'West High Street'; the Bryan Times puts the end of track 'just east of the courthouse square, in front of the library', which is East High St by today's naming, and a 1928 station at High & Butler. Drawn to High & Walnut; the last few hundred feet are uncertain.",
+    "segments": [
+     {
+      "start": 1905,
+      "end": 1939,
+      "headway_min": 120,
+      "note": "Wauseon - Bryan extension, built and financed by the Patrick Hirsch Co., opened 1905: track laying 'practically completed' early 1905 (SRJ v.25), first car into Bryan 1 Jun 1905 (Village Reporter), regular service from 19 Jul 1905 (Peterson Part I) - CONFLICT on the day, not the year, not resolved - and 'recently opened' per SRJ 21 Oct 1905. The Stryker power house, car house and shops came with it, and Stryker was the operating hub to the end. Car 115 was the last car to leave Bryan for Toledo, 15 Oct 1939 (Bryan Times); rail operation ended 25 Oct 1939 (Peterson Part II). The line never went beyond High St in Bryan: the Toledo, Fort Wayne & Western to Fort Wayne and a Bryan - Waterloo branch were graded or projected but never built, and are not drawn. Operated by the same one enterprise as ti-toledo-vulcan-wauseon (Railway / Traction Co. / Railroad). headway_min 120 is an ESTIMATE derived from 'nine cars a day' Bryan - Toledo in Jan 1906 (Bryan Times, as quoted in the research report), spread over an operating day of roughly 18 hours. It is applied across the whole span as an approximation: service was certainly different in 1903-04 and thinner by the end (the final public timetable of 25 Sep 1938 included Wauseon - Vulcan short turns, Peterson Part II). No year-by-year frequency was sourced.",
+      "sources": [
+       "Segment-level: start 1905 (SRJ v.25 and 21 Oct 1905; Village Reporter, 1 Jun 1905; Peterson Part I, 19 Jul 1905) and end 15 Oct 1939 (Bryan Times; Village Reporter; Wikipedia), all as quoted in research/branches/toledo_and_indiana_railroad.txt block [2]; not re-read for this layer. headway_min is an estimate.",
+       "https://archive.org/details/streetrailwayjo261905newy",
+       "https://thevillagereporter.com/historic-reflection-first-interurban-car-bryan-ohio",
+       "https://hickscarworks.blogspot.com/2026/11/t-final-years-part-i.html",
+       "https://hickscarworks.blogspot.com/2026/12/t-final-years-part-ii.html",
+       "https://www.bryantimes.com/bryan_times/toledo-and-indiana-railway/article_4ab78fd4-8380-5a3b-8fe2-9afcd813f3c2.html",
+       "https://en.wikipedia.org/wiki/Toledo_and_Indiana_Railway"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -84.1416,
+      41.547843
+     ],
+     [
+      -84.316669,
+      41.519282
+     ],
+     [
+      -84.520822,
+      41.485492
+     ],
+     [
+      -84.521045,
+      41.478121
+     ],
+     [
+      -84.523221,
+      41.478107
+     ],
+     [
+      -84.525028,
+      41.477848
+     ],
+     [
+      -84.526264,
+      41.477464
+     ],
+     [
+      -84.53137,
+      41.4754
+     ],
+     [
+      -84.532544,
+      41.47505
+     ],
+     [
+      -84.534247,
+      41.474754
+     ],
+     [
+      -84.53527,
+      41.474664
+     ],
+     [
+      -84.5498,
+      41.474612
+     ]
+    ]
+   }
+  }
+ ]
+}
