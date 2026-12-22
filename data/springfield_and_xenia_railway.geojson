@@ -1,0 +1,237 @@
+{
+ "type": "FeatureCollection",
+ "metadata": {
+  "railroad": "Springfield and Xenia Railway: one line run by four same-named successor companies, the Springfield & Xenia Traction Co. (1902-1904), Springfield & Xenia Ry. (1904-1906), Springfield & Xenia Railway Co. (1906-1928/29) and Springfield & Xenia Railroad Co. (1928/29-1934)",
+  "research_report": "research/branches/springfield_and_xenia_railway.txt (2026-12-19), block [1]",
+  "traced": "2026-12-19",
+  "note": "Ohio interurban Springfield - Yellow Springs - Xenia, 20 mi, 1902-1934, along the Springfield-Xenia pike (US 68). Report block [2], the Springfield & Xenia Railroad Co. era from 1928/29, is deliberately NOT drawn as a separate feature. It has the same display name and therefore the same colour (Rule 4 normalizes successor name variants), and the sale is recorded in the segment note. NOT the Dayton, Springfield & Xenia Southern, a Dayton - Xenia / Spring Valley road that never reached Springfield and is a separate queue item. NOT the parallel PRR (Little Miami) Springfield - Xenia branch.",
+  "colour_note": "New company: no feature in data/ carries a company string containing 'Xenia'. Every colour in data/ (shared checkout and this worktree, 1,146 distinct) was pulled programmatically and #DC0048 chosen. No company uses it, it is more than 25 RGB units from every existing colour, and it is not the Ohio Electric, IC&E, C&LE (#EF6C00) or D&W (#00897B) colour.",
+  "omitted": "Report block [2] (Springfield & Xenia Railroad Co. era, drawable 1929-1933 [OPEN]) is not split out. Its years are inside the single 1902-1934 segment. No downtown street running in Springfield or Xenia is drawn (terminals unknown). The OHM 'Springfield & Xenia Traction Railway' stub on the South Plum Street line is not drawn. The replacement bus company (to 1954) is not rail and is not drawn.",
+  "not_yet_sourced": [
+   "Passenger end: drawn to 1934 from Hilton & Due's 'continued in operation until July 1934, when it was abandoned'. That is an abandonment date from one source. 1933 is the last year with positive evidence of operation (Hilton & Due's 1933 gross revenue). A 'last car' story in a July 1934 Springfield News-Sun or Xenia Gazette, or Electric Railway Journal / Transit Journal 1934, would settle it. Strict reading: 1902-1933 [OPEN] (report U1).",
+   "Opening: CFC 1904 'Completed Sept., 1902' and Hilton & Due '1902' against daytontrolleys.net 'opens ... in 1904' (taken to be the 1904 reorganization). The exact first-car day in 1902 has not been found (report U2).",
+   "Date of the sale to the Springfield & Xenia Railroad Co.: 1928 or 1929 (report U5).",
+   "Terminals in Springfield and Xenia, and the street used into Springfield: not sourced. OHM's unsourced stub hints at the South Plum Street line rather than S. Yellow Springs St (report U3).",
+   "Alignment: side-of-road on the pike vs private right-of-way, and the route through Yellow Springs, are not sourced. Drawn on the US 68 centreline (report U4).",
+   "Headway 'hourly' (Hilton & Due) is undated. avg_speed_kmh is an estimate with no running time found (report U6)."
+  ],
+  "references": [
+   "Commercial & Financial Chronicle, Street Railway Supplement / Electric Railway Section, 25 Jun 1904, 29 Jun 1907, 1 Oct 1910, 24 Apr 1920, 27 Oct 1923 (FRASER full text)",
+   "Hilton, G. W. & Due, J. F., The Electric Interurban Railways in America (Stanford, 1960), quoted at https://jjakucyk.com/transit/sx.html",
+   "J. Fowler, Ohio Interurban Railways - passenger stations & stops, table 280, https://www.branchline.uk/jfpdf/ohiointerurbanrlys.pdf",
+   "https://chicagorailfan.com/aatoh1.html",
+   "https://transphoto.org/city/1956"
+  ],
+  "geometry_method": "opstrace fetch_gap over 39.64-39.98 N, 83.72-84.00 W found in OSM only steam-road grades and rail-trails (PRR, NYC, B&O, Erie, DT&I). A probe for railway=abandoned named Electric/Traction found only the Columbus, London & Springfield. OHM had one 0.26 mi S&X stub (see geometry_quality). With nothing to trace, the US 68 road centreline was drawn, following research/notes/osm-eastern-indiana-western-ohio.md."
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Springfield and Xenia Railway",
+    "line": "Springfield and Xenia: Springfield – Xenia",
+    "id": "springfield-and-xenia-springfield-xenia",
+    "color": "#DC0048",
+    "mode": "interurban",
+    "avg_speed_kmh": 25,
+    "speed_source": "ESTIMATE, NOT SOURCED: 25 km/h is a typical figure for a small single-track roadside interurban; no S&X running time was found.",
+    "geometry_source": "OpenStreetMap road ways (Overpass, maps.mail.ru mirror, fetched 2026-12-19): ways 19007902, 21368996, 21371490, 21375793, 21375795, 21375797, 21375804, 21375828, 28620887, 36262380, 52327824, 82228008, 82228009, 184334675, 184334676, 184334677, 184334678, 732909320, 732909321, 736540597, 737325242, 749688411, 754450986, 754450987, 762997984, 763529861, 849372868, 897407891, 897407894, 897407896, 897420519, 1008262761, 1187709111, 1241442930, 1344692205, 1344692206, 1344692207, 1387856449, 1534116964, 1534116965. These are US 68, Springfield Xenia Road, South Yellow Springs Street, Xenia Avenue and North Detroit Street, chained by shortest path through Springfield - Yellow Springs - Goes - Oldtown - Xenia, then Douglas-Peucker simplified (8 m) and reversal-trimmed (opstrace). Waypoints are Nominatim geocodes, each checked: Springfield, Xenia and Yellow Springs are municipalities, and Goes Station and Oldtown are hamlets. No county or township answer was used.",
+    "geometry_quality": "ROAD CENTRELINE of US 68 standing in for the side-of-road interurban: traced 18.1 mi Springfield (north end of S. Yellow Springs St) - Xenia (Detroit St at Main St) against a documented 20 mi (CFC 1904-1923 '20 miles of track', Fowler table 280 20.0, Hilton & Due '20 miles'), about 9% short. CFC's figure is miles of track and may include sidings and street track, and the modern highway has been straightened in places, so a shortfall of this size is expected rather than a sign of the wrong corridor. Every mile is a road proxy: no S&X way exists in OSM (no old_railway_operator, no railway=abandoned with an Electric/Traction name in 39.64-39.98 N, 83.72-84.00 W). The route is US 68 / Springfield Xenia Road, S. Yellow Springs St in Springfield, Xenia Avenue through Yellow Springs and N. Detroit St into Xenia, past Hustead, Yellow Springs (Antioch College), Goes and Oldtown, and NOT via Clifton. No straight-line legs. The actual alignment (side of road vs private right-of-way, and the street used through Yellow Springs) is not sourced (report U4). The parallel PRR (Little Miami) Springfield branch through Yellow Springs and Goes was deliberately NOT used: it is another company's track. TERMINALS UNKNOWN (report U3): the Springfield end stops where S. Yellow Springs St meets the downtown grid, about 0.5 mi west of the city centre, and the Xenia end stops at Detroit and Main; where the cars actually terminated downtown in either city is not established, and no downtown street running is drawn. CONFLICTING HINT: OpenHistoricalMap has a 0.26 mi 'Springfield & Xenia Traction Railway' tram way (OHM way 201054270, start_date 1902, no source tag) about 400 m EAST of S. Yellow Springs St on the South Plum Street line in south Springfield. That suggests the cars may have entered Springfield on a different street from the one drawn. It was not used: it is isolated, unsourced and joins nothing. ALIGNMENT ERA: the drawing is today's highway, a later alignment than 1902-1934 wherever US 68 has since been rebuilt or straightened.",
+    "segments": [
+     {
+      "start": 1902,
+      "end": 1934,
+      "headway_min": 60,
+      "note": "Springfield - Emery - Hustead - Yellow Springs (Antioch College) - Goes - Oldtown - Xenia, about 20 mi. Fowler's stop list, north to south: Springfield, Clark Street, Emery, Hustead, White Hall, Park, Yellow Springs, Gravel Pit, Goes, Hamiltons, Oldtown, Xenia. Built as an electric line by the Springfield & Xenia Traction Co. (bonds dated 1901) and 'Completed Sept., 1902' (CFC 25 Jun 1904). The Traction Co. went into receivership on 29 Oct 1903 and was succeeded after foreclosure by the Springfield & Xenia Ry. (1904), then by the Springfield & Xenia Railway Co. (incorporated Aug 1906). From at least 1910 to 1923 The Warren Bicknell Co. of Cleveland managed it as 'Oper. Mgrs.' (a management contract, not a change of operator). In 1928 the Railway Co. got permission to abandon, on condition that the line was sold within 60 days to any buyer who would keep operating it. The locally formed Springfield & Xenia Railroad Co. bought it in 1928 or 1929 and ran it until it was abandoned in July 1934 (Hilton & Due). Every successor kept the same name and the same local service, so the line is drawn as one feature in one colour. It was never part of the Ohio Electric or the Indiana, Columbus & Eastern. Replacement buses (Springfield & Xenia Transportation Co.) followed. End 1934: July 1934 is Hilton & Due's ABANDONMENT date, echoed at year level by chicagorailfan's 1928-1934 company span. 1933 is the last year with positive evidence of operation (gross revenue $16,000, down from $106,000 in 1923). No 'last car' item was found, so the passenger end is not independently confirmed (see metadata not_yet_sourced). Headway 60 min is Hilton & Due's 'hourly', which is UNDATED. Treat it as an era-unspecific statement, not a figure for any particular year.",
+      "sources": [
+       "Segment-level: CFC 1904 (opened Sept 1902); Hilton & Due 1960 (abandoned July 1934)",
+       "https://jjakucyk.com/transit/sx.html",
+       "https://chicagorailfan.com/aatoh1.html"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -83.819487,
+      39.9239622
+     ],
+     [
+      -83.819801,
+      39.922941
+     ],
+     [
+      -83.827125,
+      39.908289
+     ],
+     [
+      -83.8327471,
+      39.8962765
+     ],
+     [
+      -83.83643,
+      39.889192
+     ],
+     [
+      -83.843091,
+      39.875375
+     ],
+     [
+      -83.8436168,
+      39.8746013
+     ],
+     [
+      -83.8444214,
+      39.8742037
+     ],
+     [
+      -83.844326,
+      39.873232
+     ],
+     [
+      -83.844548,
+      39.872432
+     ],
+     [
+      -83.848443,
+      39.864306
+     ],
+     [
+      -83.874032,
+      39.823339
+     ],
+     [
+      -83.881802,
+      39.811132
+     ],
+     [
+      -83.883103,
+      39.809906
+     ],
+     [
+      -83.888336,
+      39.806493
+     ],
+     [
+      -83.8942834,
+      39.7979695
+     ],
+     [
+      -83.899247,
+      39.790556
+     ],
+     [
+      -83.903639,
+      39.784676
+     ],
+     [
+      -83.910135,
+      39.774995
+     ],
+     [
+      -83.913583,
+      39.769603
+     ],
+     [
+      -83.924902,
+      39.756668
+     ],
+     [
+      -83.929669,
+      39.750574
+     ],
+     [
+      -83.930655,
+      39.748938
+     ],
+     [
+      -83.933768,
+      39.742557
+     ],
+     [
+      -83.9355046,
+      39.7395148
+     ],
+     [
+      -83.9356643,
+      39.738555
+     ],
+     [
+      -83.9359431,
+      39.7382498
+     ],
+     [
+      -83.9360791,
+      39.7374482
+     ],
+     [
+      -83.936073,
+      39.735217
+     ],
+     [
+      -83.936843,
+      39.72866
+     ],
+     [
+      -83.936717,
+      39.727311
+     ],
+     [
+      -83.935725,
+      39.722619
+     ],
+     [
+      -83.935694,
+      39.721735
+     ],
+     [
+      -83.935939,
+      39.720599
+     ],
+     [
+      -83.936832,
+      39.71849
+     ],
+     [
+      -83.936983,
+      39.716565
+     ],
+     [
+      -83.936309,
+      39.712772
+     ],
+     [
+      -83.93596,
+      39.711523
+     ],
+     [
+      -83.935405,
+      39.710135
+     ],
+     [
+      -83.934076,
+      39.7076125
+     ],
+     [
+      -83.933649,
+      39.706432
+     ],
+     [
+      -83.9324671,
+      39.6975021
+     ],
+     [
+      -83.930661,
+      39.691874
+     ],
+     [
+      -83.9293404,
+      39.6848704
+     ]
+    ]
+   }
+  }
+ ]
+}
