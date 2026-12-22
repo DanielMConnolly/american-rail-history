@@ -1,0 +1,828 @@
+{
+ "type": "FeatureCollection",
+ "metadata": {
+  "note": "Stark Electric Railroad, Ohio interurban Canton - Louisville - Alliance - Sebring - Beloit - Damascus - Salem (33.4 mi, Fowler). Drawn as the research report's three main-line blocks, each its own feature on its own drawable span: [1] Canton - Alliance 1903-1939, [2] Alliance - Beloit 1904-1939, [3] Beloit - Salem 1904-1939. One operator throughout (Stark Electric Railroad Co.; 1932-1939 receivership is not an operator change), so no Rule 4 split. Mode interurban (Rule 7): an electric line linking separate towns. Electric from opening - nothing to trim under Rule 5. Freight ran alongside passengers and was abandoned first (1931) - nothing to trim under Rule 1.",
+  "research_report": "research/branches/stark_electric_railroad.txt",
+  "rule_4": "New company colour #890628, chosen programmatically on 2026-12-19 as unused by any feature in data/ (min CIELAB dE about 9.6 from every existing colour, and over 30 from the connecting CA&MV #CC55FF and NOT&L #E39B0B). Every feature with company 'Stark Electric Railroad' uses it.",
+  "omitted": [
+   "[4] Alliance city lines under the Stark Electric (1903 - 1922 [OPEN]): NOT drawn - the report recommends omitting until the three routes' streets are sourced; only the through route is described.",
+   "[5] Alliance Street Railway / Alliance Electric Railway city lines (1897 [OPEN] - 1902): NOT drawn, same geometry caveat; a different operator (Rule 4) if ever drawn; 1888-c.1891 animal traction excluded (Rule 5).",
+   "[6] Alliance southern cut-off: drawable NONE - no confirmed passenger year (planned Jan 1905 for limiteds and freight).",
+   "[7] Inter-City Rapid Transit Co., Canton - Massillon (1931-1940, secondary sources only): NOT drawn until a primary source confirms rail operation under it; would need its own company string and colour (not NOT&L's #E39B0B)."
+  ],
+  "not_yet_sourced": [
+   "Headways: no public timetable found; every headway_min (60) is an assumption and avg_speed_kmh (40) an estimate from the 40-minute Canton - Alliance running time.",
+   "Canton - Alliance opening 1903 (Farm and Dairy, ASRI 1903, McGraw earnings) vs 1902 (Don's Depot, Salem News 1992 implication): 1903 drawn.",
+   "Alliance - Sebring may have opened in 1903 (secondary only); drawn from the confirmed Beloit 1904.",
+   "Exact closing day(s) in June-July 1939 and whether Lake Park - Salem closed a few weeks before Canton - Lake Park.",
+   "Canton approach re-routed 1911 (Fowler 'Former route until 1911'): neither era's route is traced; the drawn Canton entry is a modern-road/W&LE proxy of the 1905 description.",
+   "Alliance through-car routing after 1905 (street route vs the planned cut-off) and the Alliance city lines' end year.",
+   "Inter-City Rapid Transit (block [7]) takeover date and whether rail service ran under it."
+  ],
+  "geometry_sources": [
+   "USGS 1:62,500 Alliance OH 1909 (OH_Alliance_224727_1909_62500_geo.tif) - prints 'STARK ELECTRIC R.R.'",
+   "USGS 1:62,500 Lisbon OH 1909 (OH_Lisbon_225599_1909_62500_geo.tif) - prints 'STARK ELECTRIC R.R.'",
+   "USGS 1:62,500 Canton OH 1903 (OH_Canton_224311/224313_1903_62500) - checked, predates the line, not used for geometry",
+   "OSM 'Stark Electric Railway Trail' cycleway ways 1095283807, 1095283808",
+   "OSM streets, SR 153 and the W&LE Cleveland Subdivision track via maps.mail.ru Overpass (road/rail proxies)"
+  ],
+  "sources": [
+   "https://libraryarchives.metro.net/DPGTL/ERJ/srj-street-railway-journal/1905-srj-volume-25-no-01-january-07.pdf",
+   "https://libraryarchives.metro.net/DPGTL/ERJ/srj-street-railway-journal/1904-srj-volume-24-no-01-july-02.pdf",
+   "http://history.salem.lib.oh.us/SalemHistory/YesteryearsSearch/1992/Vol1No45Apr14op.pdf",
+   "https://www.farmanddairy.com/?p=834",
+   "https://www.branchline.uk/jfpdf/ohiointerurbanrlys.pdf",
+   "https://libraryarchives.metro.net/DPGTL/ERJ/erj-electric-railway-journal/1931-erj-volume-75-no-06-june.pdf",
+   "https://donsdepot.irm.org/dr1329.htm",
+   "https://archive.org/details/americanstreetr00unkngoog",
+   "https://archive.org/details/mcgrawelectricr00jourgoog",
+   "https://www.chicagorailfan.com/aatogzin.html",
+   "https://transphoto.org/city/1468/"
+  ]
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Stark Electric Railroad",
+    "line": "Stark Electric: Canton – Alliance",
+    "id": "se-canton-alliance",
+    "color": "#890628",
+    "mode": "interurban",
+    "avg_speed_kmh": 40,
+    "speed_source": "ESTIMATE, not a timetable figure: Canton - Alliance in 40 minutes (Farm and Dairy; Street Railway Journal 7 Jan 1905 fare table) over 18.4 mi (J. Fowler table 282) is about 44 km/h for that leg; 40 km/h is assumed for the whole line to allow for street running in Alliance, Sebring and Salem. No public timetable was found (research report UNRESOLVED 8).",
+    "geometry_source": "Assembled 2026-12-19 from (a) modern OSM ways (Canton - Louisville proxy, Alliance streets) via the maps.mail.ru Overpass mirror and (b) USGS 1:62,500 15-minute topographic sheets (TNM historical topo GeoTIFFs from the prd-tnm S3 bucket, georeferenced from their +proj=poly tags, NAD27 -> WGS84 via +towgs84=-8,160,176): Alliance OH 1909 (OH_Alliance_224727_1909_62500_geo.tif). Probed with opstrace.py 2026-12-19 (maps.mail.ru Overpass): no OSM way in lat 40.70-41.00, lon -81.45 to -80.80 carries an old_railway_operator for the Stark Electric or any traction company; a name probe (way[railway=abandoned/disused/razed][name~Stark|Electric|Traction|Interurban|Trolley], plus highways named Stark Electric|Trolley|Interurban) found only the 'Stark Electric Railway Trail' cycleway (OSM ways 1095283807, 1095283808, Hilcher Ave - Kirby Ave, Canton). fetch_gap over the same box: OSM abandoned ways are PRR/NKP/B&O/NYC/Erie only; OpenHistoricalMap has 48 railway ways, none for the Stark (its 'Akron Canton Electric Railroad' ways are a different company) - so no OHM geometry is used. Nominatim was not needed: every waypoint was read off the sheets or taken from OSM node positions.",
+    "geometry_quality": "Traced 18.6 mi, Canton Public Square - Alliance (Main St at Liberty Ave), against 18.4 mi documented (J. Fowler table 282; 19 mi in the 1905 SRJ fare table) = 101%. LEGS: (a) Canton Public Square (Market Ave / Tuscarawas St) - Louisville: 7.86 mi PROXY over modern OSM ways, NOT a trace of the Stark's own track - Tuscarawas St E (SR 172) to the W&LE crossing at about -81.3703, 40.7975, then along the present Wheeling & Lake Erie 'Cleveland Subdivision' track (OSM, standing in for the Stark's private right of way 'alongside the right of way of the Wheeling & Lake Erie' [SRJ05]) NE to its crossing of SR 153 (12th St NE), then Mahoning Rd NE (SR 153), the OSM 'Stark Electric Railway Trail' cycleway (ways 1095283807/1095283808, about 1.5 mi - the one stretch on the line's own grade), Louisville St NE and E/W Main St, Louisville (SR 153), and North Nickelplate St to the PRR crossing north of Louisville. The 1903 USGS Canton sheet (OH_Canton_224311/224313_1903_62500) was checked and predates the line (it shows the Louisville road and the PRR but no electric line), so there is no period map for this leg; the road proxy sits within roughly 50-150 m of where the private right of way ran beside SR 153 but the Canton street entry is not established. ERA (Rule 2): the Canton approach was re-routed in 1911 (Fowler: 'Former route until 1911'; content of the footnote lost). Neither era's Canton approach is traced: what is drawn is a modern-road/rail proxy that follows the 1905 DESCRIPTION (2 mi beside the W&LE to within five blocks of the court house, then a loop round the court house square) - i.e. it approximates the 1903-1910 approach, and the 1911-1939 approach differs in some way not established. (b) Louisville (PRR crossing) - Maximo - Mount Union (end of private right of way at State St): 8.46 mi traced by least-cost path over the black railway ink of USGS 1:62,500 Alliance OH 1909 (OH_Alliance_224727_1909_62500), which prints the line as 'STARK ELECTRIC R.R.'. Louisville - Maximo the Stark adjoins the PRR (Fort Wayne line) so closely that the trace follows the combined ink and may sit on the PRR's side by a few tens of metres; sheet georeferencing is good to roughly 50-150 m (it sits about 100 m off modern OSM at Louisville). (c) Alliance street running, State St - Arch Ave - Main St to Liberty Ave: 2.5 mi ROAD PROXY over modern OSM streets, following the street names in Fowler table 282 ('along State, Arch & Main Sts'; undated). Whether through cars later used the planned southern cut-off (report block [6]) is not established and the cut-off is not drawn. Modern street centre lines, a later alignment than the line's own era.",
+    "segments": [
+     {
+      "start": 1903,
+      "end": 1939,
+      "headway_min": 60,
+      "note": "Canton (court-house square loop) - Louisville - Maximo - Mount Union - Alliance, the first section opened: 'service opened May 1, 1903' (Farm and Dairy), consistent with the March 1903 directory ('is building ... will connect Canton', ASRI 1903) and passenger earnings of only $19,200 in the year to 30 Apr 1903 against $129,140 the next year (McGraw 1905). CONFLICT recorded: Don's Depot gives 'Service opened in 1902' and the Salem News 1992 history implies spring 1902; the 1903 trade-directory evidence is preferred (report UNRESOLVED 1). Ran throughout by the Stark Electric Railroad Co. (receivership Aug 1932 - 1939 under O. K. Ayers is not an operator change). Still 'operates between Canton, Alliance and Salem' in 1931 (Electric Railway Journal); freight was abandoned Jul/Aug 1931 while passenger cars continued - no freight-only years. End: car No. 42 made the last run Canton - Lake Park on 16 Jul 1939 (Salem News 1992; Farm and Dairy); Don's Depot and transphoto give 15 Jul 1939. Canton approach re-routed 1911 (Fowler) - see geometry_quality. Running time Canton - Alliance 40 min, fare 35 cents (Farm and Dairy; SRJ 1905). headway_min 60 is an ASSUMPTION - no headway for the interurban cars was found (report UNRESOLVED 8: 'Hourly headway is an ASSUMPTION'); only the Alliance local cars are documented (every 15 min, 1905). Do not cite it as sourced.",
+      "sources": [
+       "Segment-level: start 1903 and end 1939 from the sources named in this segment's note, as quoted in research/branches/stark_electric_railroad.txt block [1] (ASRI 1903, McGraw 1905, Farm and Dairy, Salem News 1992, SRJ 1905, Fowler, ERJ 1931; conflict Don's Depot 1902 recorded). Headway NOT SOURCED.",
+       "https://www.farmanddairy.com/?p=834",
+       "http://history.salem.lib.oh.us/SalemHistory/YesteryearsSearch/1992/Vol1No45Apr14op.pdf",
+       "https://archive.org/details/americanstreetr00unkngoog",
+       "https://archive.org/details/mcgrawelectricr00jourgoog",
+       "https://libraryarchives.metro.net/DPGTL/ERJ/srj-street-railway-journal/1905-srj-volume-25-no-01-january-07.pdf",
+       "https://www.branchline.uk/jfpdf/ohiointerurbanrlys.pdf",
+       "https://libraryarchives.metro.net/DPGTL/ERJ/erj-electric-railway-journal/1931-erj-volume-75-no-06-june.pdf",
+       "https://donsdepot.irm.org/dr1329.htm"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -81.374591,
+      40.798567
+     ],
+     [
+      -81.374589,
+      40.798415
+     ],
+     [
+      -81.370257,
+      40.797535
+     ],
+     [
+      -81.368878,
+      40.801434
+     ],
+     [
+      -81.368341,
+      40.802146
+     ],
+     [
+      -81.367507,
+      40.80288
+     ],
+     [
+      -81.364501,
+      40.805309
+     ],
+     [
+      -81.357247,
+      40.80877
+     ],
+     [
+      -81.35517,
+      40.80866
+     ],
+     [
+      -81.354618,
+      40.808748
+     ],
+     [
+      -81.354323,
+      40.808649
+     ],
+     [
+      -81.351825,
+      40.80856
+     ],
+     [
+      -81.350922,
+      40.808696
+     ],
+     [
+      -81.349902,
+      40.809148
+     ],
+     [
+      -81.349668,
+      40.809372
+     ],
+     [
+      -81.349104,
+      40.809432
+     ],
+     [
+      -81.33208,
+      40.816108
+     ],
+     [
+      -81.32845,
+      40.817738
+     ],
+     [
+      -81.328309,
+      40.817904
+     ],
+     [
+      -81.325108,
+      40.819255
+     ],
+     [
+      -81.323027,
+      40.820371
+     ],
+     [
+      -81.318369,
+      40.822354
+     ],
+     [
+      -81.318497,
+      40.822462
+     ],
+     [
+      -81.315381,
+      40.823887
+     ],
+     [
+      -81.310058,
+      40.825926
+     ],
+     [
+      -81.308549,
+      40.826303
+     ],
+     [
+      -81.303838,
+      40.826907
+     ],
+     [
+      -81.302984,
+      40.827262
+     ],
+     [
+      -81.300713,
+      40.828613
+     ],
+     [
+      -81.299901,
+      40.828931
+     ],
+     [
+      -81.283057,
+      40.834036
+     ],
+     [
+      -81.278463,
+      40.835142
+     ],
+     [
+      -81.270988,
+      40.836411
+     ],
+     [
+      -81.264241,
+      40.837044
+     ],
+     [
+      -81.262479,
+      40.837695
+     ],
+     [
+      -81.258064,
+      40.83757
+     ],
+     [
+      -81.250286,
+      40.83846
+     ],
+     [
+      -81.250137,
+      40.840578
+     ],
+     [
+      -81.249203,
+      40.842198
+     ],
+     [
+      -81.246928,
+      40.844351
+     ],
+     [
+      -81.246739,
+      40.844208
+     ],
+     [
+      -81.244418,
+      40.844639
+     ],
+     [
+      -81.243916,
+      40.844544
+     ],
+     [
+      -81.243226,
+      40.844688
+     ],
+     [
+      -81.243038,
+      40.844545
+     ],
+     [
+      -81.242536,
+      40.844546
+     ],
+     [
+      -81.241281,
+      40.844881
+     ],
+     [
+      -81.239085,
+      40.845073
+     ],
+     [
+      -81.226097,
+      40.845419
+     ],
+     [
+      -81.221517,
+      40.84609
+     ],
+     [
+      -81.22089,
+      40.846234
+     ],
+     [
+      -81.220639,
+      40.846424
+     ],
+     [
+      -81.217502,
+      40.846904
+     ],
+     [
+      -81.213927,
+      40.847621
+     ],
+     [
+      -81.21148,
+      40.848004
+     ],
+     [
+      -81.210852,
+      40.848005
+     ],
+     [
+      -81.210727,
+      40.8481
+     ],
+     [
+      -81.208343,
+      40.848245
+     ],
+     [
+      -81.207088,
+      40.848579
+     ],
+     [
+      -81.204453,
+      40.848867
+     ],
+     [
+      -81.201567,
+      40.849536
+     ],
+     [
+      -81.20094,
+      40.849775
+     ],
+     [
+      -81.199748,
+      40.850729
+     ],
+     [
+      -81.19887,
+      40.85111
+     ],
+     [
+      -81.197679,
+      40.851969
+     ],
+     [
+      -81.19586,
+      40.852875
+     ],
+     [
+      -81.194606,
+      40.853924
+     ],
+     [
+      -81.191095,
+      40.857834
+     ],
+     [
+      -81.190092,
+      40.858549
+     ],
+     [
+      -81.189904,
+      40.858835
+     ],
+     [
+      -81.187772,
+      40.860647
+     ],
+     [
+      -81.186016,
+      40.862554
+     ],
+     [
+      -81.185828,
+      40.863031
+     ],
+     [
+      -81.180749,
+      40.868465
+     ],
+     [
+      -81.180749,
+      40.868656
+     ],
+     [
+      -81.180498,
+      40.868751
+     ],
+     [
+      -81.178177,
+      40.871183
+     ],
+     [
+      -81.178115,
+      40.871469
+     ],
+     [
+      -81.177488,
+      40.872136
+     ],
+     [
+      -81.175857,
+      40.873519
+     ],
+     [
+      -81.171338,
+      40.875713
+     ],
+     [
+      -81.166694,
+      40.878144
+     ],
+     [
+      -81.161046,
+      40.881625
+     ],
+     [
+      -81.158535,
+      40.882531
+     ],
+     [
+      -81.158284,
+      40.882531
+     ],
+     [
+      -81.157845,
+      40.882769
+     ],
+     [
+      -81.157029,
+      40.882913
+     ],
+     [
+      -81.156715,
+      40.883151
+     ],
+     [
+      -81.155773,
+      40.88339
+     ],
+     [
+      -81.154204,
+      40.884105
+     ],
+     [
+      -81.142339,
+      40.891302
+     ],
+     [
+      -81.140832,
+      40.892256
+     ],
+     [
+      -81.14077,
+      40.892399
+     ],
+     [
+      -81.139012,
+      40.893352
+     ],
+     [
+      -81.134554,
+      40.895068
+     ],
+     [
+      -81.133235,
+      40.895687
+     ],
+     [
+      -81.132984,
+      40.895687
+     ],
+     [
+      -81.131602,
+      40.896211
+     ],
+     [
+      -81.13066,
+      40.896688
+     ],
+     [
+      -81.117466,
+      40.90179
+     ],
+     [
+      -81.101339,
+      40.901684
+     ],
+     [
+      -81.101322,
+      40.921779
+     ],
+     [
+      -81.096253,
+      40.921776
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Stark Electric Railroad",
+    "line": "Stark Electric: Alliance – Beloit",
+    "id": "se-alliance-beloit",
+    "color": "#890628",
+    "mode": "interurban",
+    "avg_speed_kmh": 40,
+    "speed_source": "ESTIMATE, not a timetable figure: Canton - Alliance in 40 minutes (Farm and Dairy; Street Railway Journal 7 Jan 1905 fare table) over 18.4 mi (J. Fowler table 282) is about 44 km/h for that leg; 40 km/h is assumed for the whole line to allow for street running in Alliance, Sebring and Salem. No public timetable was found (research report UNRESOLVED 8).",
+    "geometry_source": "Assembled 2026-12-19 from (a) modern OSM streets in Alliance via the maps.mail.ru Overpass mirror and (b) USGS 1:62,500 15-minute topographic sheets (TNM historical topo GeoTIFFs from the prd-tnm S3 bucket, georeferenced from their +proj=poly tags, NAD27 -> WGS84 via +towgs84=-8,160,176): Alliance OH 1909 (OH_Alliance_224727_1909_62500_geo.tif). Probed with opstrace.py 2026-12-19 (maps.mail.ru Overpass): no OSM way in lat 40.70-41.00, lon -81.45 to -80.80 carries an old_railway_operator for the Stark Electric or any traction company; a name probe (way[railway=abandoned/disused/razed][name~Stark|Electric|Traction|Interurban|Trolley], plus highways named Stark Electric|Trolley|Interurban) found only the 'Stark Electric Railway Trail' cycleway (OSM ways 1095283807, 1095283808, Hilcher Ave - Kirby Ave, Canton). fetch_gap over the same box: OSM abandoned ways are PRR/NKP/B&O/NYC/Erie only; OpenHistoricalMap has 48 railway ways, none for the Stark (its 'Akron Canton Electric Railroad' ways are a different company) - so no OHM geometry is used. Nominatim was not needed: every waypoint was read off the sheets or taken from OSM node positions.",
+    "geometry_quality": "Traced 5.72 mi, Alliance (Main St at Liberty Ave) - Beloit (west edge of the village), against 5.7 mi documented (Fowler: Alliance 18.4 - Beloit 24.1) = 100%. LEGS: (a) Alliance street running, Liberty Ave and Summit St to the east city edge: 0.95 mi ROAD PROXY over modern OSM streets, by the street names in Fowler table 282 ('along Liberty & Summit Sts'; undated). (b) east of Alliance - Lake Park (Mahoning River) - Sebring - Beloit: 4.74 mi traced by least-cost path over the black railway ink of USGS 1:62,500 Alliance OH 1909 (OH_Alliance_224727_1909_62500), labelled 'STARK ELECTRIC R.R.'. Through Sebring the Stark runs immediately beside the PRR and the trace follows the combined ink for about 1 mi. The feature ends at the Alliance sheet's east neatline (lon -81.000), about 0.5 km west of Beloit's centre, where it meets the Beloit - Salem feature. Sheet georeferencing good to roughly 50-150 m.",
+    "segments": [
+     {
+      "start": 1904,
+      "end": 1939,
+      "headway_min": 60,
+      "note": "Alliance - Lake Park - Sebring - Beloit. First car Alliance - Beloit 11 Jan 1904 (Farm and Dairy); Street Railway Journal 2 Jul 1904 names Sebring as a terminus. Sebring alone may have been reached in 1903 (Don's Depot; secondary only) - not drawn, the confirmed 1904 is used for the whole block (report UNRESOLVED 2). Closed with the rest of the line in June-July 1939: the last car left Salem in June 1939 and the last Canton - Lake Park run was 16 Jul 1939 (Salem News 1992). Lake Park was the company's power house, car barns and amusement park. Operator Stark Electric Railroad Co. throughout. headway_min 60 is an ASSUMPTION - no headway for the interurban cars was found (report UNRESOLVED 8: 'Hourly headway is an ASSUMPTION'); only the Alliance local cars are documented (every 15 min, 1905). Do not cite it as sourced.",
+      "sources": [
+       "Segment-level: start 1904 and end 1939 from the sources named in this segment's note, as quoted in research/branches/stark_electric_railroad.txt block [2] (Farm and Dairy, SRJ 1904, ASRI 1903, Salem News 1992; Don's Depot for the undrawn 1903). Headway NOT SOURCED.",
+       "https://www.farmanddairy.com/?p=834",
+       "https://libraryarchives.metro.net/DPGTL/ERJ/srj-street-railway-journal/1904-srj-volume-24-no-01-july-02.pdf",
+       "https://archive.org/details/americanstreetr00unkngoog",
+       "http://history.salem.lib.oh.us/SalemHistory/YesteryearsSearch/1992/Vol1No45Apr14op.pdf",
+       "https://donsdepot.irm.org/dr1329.htm"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -81.096253,
+      40.921776
+     ],
+     [
+      -81.096247,
+      40.915097
+     ],
+     [
+      -81.08681,
+      40.915086
+     ],
+     [
+      -81.087005,
+      40.915552
+     ],
+     [
+      -81.085686,
+      40.915456
+     ],
+     [
+      -81.080096,
+      40.915454
+     ],
+     [
+      -81.07997,
+      40.915549
+     ],
+     [
+      -81.079845,
+      40.915454
+     ],
+     [
+      -81.075762,
+      40.915404
+     ],
+     [
+      -81.070108,
+      40.915449
+     ],
+     [
+      -81.069983,
+      40.915545
+     ],
+     [
+      -81.064769,
+      40.915542
+     ],
+     [
+      -81.064581,
+      40.915399
+     ],
+     [
+      -81.043789,
+      40.915434
+     ],
+     [
+      -81.04272,
+      40.915862
+     ],
+     [
+      -81.042406,
+      40.915862
+     ],
+     [
+      -81.041275,
+      40.916766
+     ],
+     [
+      -81.041086,
+      40.916766
+     ],
+     [
+      -81.038257,
+      40.918765
+     ],
+     [
+      -81.035113,
+      40.920764
+     ],
+     [
+      -81.03417,
+      40.921049
+     ],
+     [
+      -81.030904,
+      40.921095
+     ],
+     [
+      -81.030715,
+      40.921237
+     ],
+     [
+      -81.030024,
+      40.921284
+     ],
+     [
+      -81.026129,
+      40.921091
+     ],
+     [
+      -81.022297,
+      40.921087
+     ],
+     [
+      -81.021168,
+      40.920276
+     ],
+     [
+      -81.020728,
+      40.920276
+     ],
+     [
+      -81.019975,
+      40.919846
+     ],
+     [
+      -81.01941,
+      40.919798
+     ],
+     [
+      -81.018469,
+      40.919082
+     ],
+     [
+      -81.017715,
+      40.918796
+     ],
+     [
+      -81.016082,
+      40.918604
+     ],
+     [
+      -81.000503,
+      40.918588
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Stark Electric Railroad",
+    "line": "Stark Electric: Beloit – Salem",
+    "id": "se-beloit-salem",
+    "color": "#890628",
+    "mode": "interurban",
+    "avg_speed_kmh": 40,
+    "speed_source": "ESTIMATE, not a timetable figure: Canton - Alliance in 40 minutes (Farm and Dairy; Street Railway Journal 7 Jan 1905 fare table) over 18.4 mi (J. Fowler table 282) is about 44 km/h for that leg; 40 km/h is assumed for the whole line to allow for street running in Alliance, Sebring and Salem. No public timetable was found (research report UNRESOLVED 8).",
+    "geometry_source": "Assembled 2026-12-19 from (a) USGS 1:62,500 15-minute topographic sheets (TNM historical topo GeoTIFFs from the prd-tnm S3 bucket, georeferenced from their +proj=poly tags, NAD27 -> WGS84 via +towgs84=-8,160,176): Lisbon OH 1909 (OH_Lisbon_225599_1909_62500_geo.tif), and (b) modern OSM streets in Salem via the maps.mail.ru Overpass mirror. Probed with opstrace.py 2026-12-19 (maps.mail.ru Overpass): no OSM way in lat 40.70-41.00, lon -81.45 to -80.80 carries an old_railway_operator for the Stark Electric or any traction company; a name probe (way[railway=abandoned/disused/razed][name~Stark|Electric|Traction|Interurban|Trolley], plus highways named Stark Electric|Trolley|Interurban) found only the 'Stark Electric Railway Trail' cycleway (OSM ways 1095283807, 1095283808, Hilcher Ave - Kirby Ave, Canton). fetch_gap over the same box: OSM abandoned ways are PRR/NKP/B&O/NYC/Erie only; OpenHistoricalMap has 48 railway ways, none for the Stark (its 'Akron Canton Electric Railroad' ways are a different company) - so no OHM geometry is used. Nominatim was not needed: every waypoint was read off the sheets or taken from OSM node positions.",
+    "geometry_quality": "Traced 8.39 mi, Beloit - Salem, against 9.3 mi documented (Fowler: Beloit 24.1 - Salem 33.4; 8 mi in the 1905 SRJ fare table) = 90%. LEGS: (a) Beloit - Naylor - Garfield curve - Damascus - along the State Road (US 62) - PRR crossing west of Salem: 7.83 mi traced by least-cost path over the black railway ink of USGS 1:62,500 Lisbon OH 1909 (OH_Lisbon_225599_1909_62500), labelled 'STARK ELECTRIC R.R.'; Damascus - Salem the line runs on the north side of the State Road, so the trace follows the combined road/rail ink. (b) PRR crossing - Salem terminal near City Hall: 0.49 mi ROAD PROXY over modern OSM streets (W State St, W 2nd St); the actual private right of way 'adjoining an alley at the rear of Main Street' to within 200 ft of City Hall [SRJ05] is not traced. The 8-10% shortfall against Fowler's 9.3 mi is unexplained (the trestle approach and Blackburn Hill cut near Salem may have been longer than the roadside line drawn here). Sheet georeferencing good to roughly 50-150 m.",
+    "segments": [
+     {
+      "start": 1904,
+      "end": 1939,
+      "headway_min": 60,
+      "note": "Beloit - Garfield - Damascus - Salem. First car into Salem 9 a.m. 19 Aug 1904, regular schedule from Sunday 21 Aug 1904 (Salem News 'Yesteryears' 14 Apr 1992; Farm and Dairy 19 Aug 1904). 'The last Stark Electric trolley left Salem in June of 1939' (Salem News 1992); Farm and Dairy has the last Canton - Salem trip on 16 Jul 1939 - the exact day is unresolved but the year is secure (report UNRESOLVED 3). Damascus - Salem adjoined the old Pittsburgh - Cleveland stage pike (US 62) (SRJ 1905). Operator Stark Electric Railroad Co. throughout. headway_min 60 is an ASSUMPTION - no headway for the interurban cars was found (report UNRESOLVED 8: 'Hourly headway is an ASSUMPTION'); only the Alliance local cars are documented (every 15 min, 1905). Do not cite it as sourced.",
+      "sources": [
+       "Segment-level: start 1904 and end 1939 from the sources named in this segment's note, as quoted in research/branches/stark_electric_railroad.txt block [3] (Salem News 1992, Farm and Dairy, SRJ 1905, Fowler, Chronicling America). Headway NOT SOURCED.",
+       "http://history.salem.lib.oh.us/SalemHistory/YesteryearsSearch/1992/Vol1No45Apr14op.pdf",
+       "https://www.farmanddairy.com/?p=834",
+       "https://libraryarchives.metro.net/DPGTL/ERJ/srj-street-railway-journal/1905-srj-volume-25-no-01-january-07.pdf",
+       "https://www.branchline.uk/jfpdf/ohiointerurbanrlys.pdf"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -81.000503,
+      40.918588
+     ],
+     [
+      -80.999477,
+      40.918534
+     ],
+     [
+      -80.964236,
+      40.91828
+     ],
+     [
+      -80.962289,
+      40.918091
+     ],
+     [
+      -80.960969,
+      40.917806
+     ],
+     [
+      -80.959209,
+      40.917093
+     ],
+     [
+      -80.957386,
+      40.915712
+     ],
+     [
+      -80.957386,
+      40.915522
+     ],
+     [
+      -80.957134,
+      40.915522
+     ],
+     [
+      -80.956883,
+      40.915332
+     ],
+     [
+      -80.955939,
+      40.914236
+     ],
+     [
+      -80.955932,
+      40.908042
+     ],
+     [
+      -80.955806,
+      40.907756
+     ],
+     [
+      -80.953102,
+      40.905232
+     ],
+     [
+      -80.952976,
+      40.904756
+     ],
+     [
+      -80.952725,
+      40.904804
+     ],
+     [
+      -80.952536,
+      40.904661
+     ],
+     [
+      -80.951342,
+      40.903423
+     ],
+     [
+      -80.949204,
+      40.901804
+     ],
+     [
+      -80.948702,
+      40.901709
+     ],
+     [
+      -80.930238,
+      40.901576
+     ],
+     [
+      -80.93005,
+      40.901767
+     ],
+     [
+      -80.929924,
+      40.901624
+     ],
+     [
+      -80.87246,
+      40.901399
+     ],
+     [
+      -80.870827,
+      40.90159
+     ],
+     [
+      -80.864484,
+      40.901684
+     ],
+     [
+      -80.864498,
+      40.902022
+     ],
+     [
+      -80.86251,
+      40.901979
+     ],
+     [
+      -80.861655,
+      40.902152
+     ],
+     [
+      -80.861025,
+      40.902142
+     ],
+     [
+      -80.861062,
+      40.900989
+     ],
+     [
+      -80.856709,
+      40.900972
+     ]
+    ]
+   }
+  }
+ ]
+}
