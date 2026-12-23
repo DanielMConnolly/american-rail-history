@@ -1,0 +1,2332 @@
+{
+ "type": "FeatureCollection",
+ "metadata": {
+  "railroad": "Chicago, South Shore and South Bend Railroad (passenger operator 1925-1989) and its passenger successor, the Northern Indiana Commuter Transportation District (NICTD, 'South Shore Line', 1990-)",
+  "research_report": "research/branches/chicago_south_shore_and_south_bend_railroad.txt",
+  "note": "Electric interurban Chicago (Randolph St, over the Illinois Central) - Kensington - Hammond - East Chicago - Gary - Michigan City - South Bend, split by operator (CSS&SB to 1989, NICTD from 1990; Rule 4 features share geometry) and by alignment era (East Chicago street running to 1956, bypass from 1956; South Bend downtown street running to 1970, Washington St station 1970-1992, airport from 1992; Michigan City street running to Feb 2022, 11th St double track from Oct 2023; Monon Corridor from 31 Mar 2026). The predecessor Chicago, Lake Shore & South Bend Railway (1908-1925) is its own layer (dataset PR #423).",
+  "not_drawn": [
+   "Kensington - Randolph St through trailers in Illinois Central steam suburban trains, 1925-26 (from 1912): IC-operated on IC track, already drawn in metra.geojson (report block [10], drawable NONE).",
+   "Michigan City - Grand Beach - Benton Harbor/St. Joseph: CSS&SB motor coach, not rail, though printed inside the train table (report block [21], drawable NONE).",
+   "The freight-only CSS&SB of 1990 on (Anacostia & Pacific / Anacostia Rail Holdings), the ex-NKP Michigan City - La Porte line it bought in 2001, and the pre-1992 freight years of the Bendix Ave spur (Rule 1).",
+   "Tolleston Branch (Gary): discontinued 1910 under the CLS&SB; no passenger evidence and not in this era."
+  ],
+  "conflicts": [
+   "NICTD handover day: 29 Dec 1989 (Wikipedia South Shore Line) vs 30 Dec 1989 (vLex law-journal article 'South Shore: little train that could') vs 'December 1989' (american-rails) vs '1990' (Wikipedia CSS&SB, conflating it with the 1990 asset purchase). Drawn: CSS&SB to 1989, NICTD from 1990.",
+   "East Chicago bypass opening: 15 Sep 1956 (chicagorailfan) vs 16 Sep 1956 (Wikipedia). Year firm.",
+   "South Bend cutback: 1 Jul 1970 (Wikipedia South Shore Line, american-rails) vs new station opening 7 Jul 1970 (Wikipedia South Bend station). Year firm.",
+   "South Bend Airport opening: 20 Nov 1992 (Wikipedia airport station) vs 21 Nov 1992 (Wikipedia South Shore Line, american-rails). Year firm.",
+   "Kensington & Eastern purchase in 1996: by the freight CSS&SB (Wikipedia CSS&SB, american-rails) vs by NICTD (the CLS&SB report). Does not affect passenger colour."
+  ],
+  "not_yet_sourced": [
+   "[OPEN] ends: every NICTD feature drawn to 2026 (Millennium Station - Kensington, Kensington - Gary Metro Center, Gary Metro Center - Dune Park, Dune Park - Carroll Avenue (11th Street double track), Carroll Avenue - South Bend Airport, Monon Corridor) ends at the last confirmed year, not a known end.",
+   "All headways except the Dec 1951 Official Guide train counts are estimates; the 1951 counts themselves are applied as estimates across whole spans. A current GTFS count would give NICTD's figure.",
+   "Average speeds are estimates.",
+   "Indiana Harbor street car: exact 1926 discontinuance day; which street it turned north on.",
+   "South Bend pre-1970 approach: exact streets beyond 'Orange Street and LaSalle Avenue'.",
+   "East Chicago 1956 relocation: exact divergence/rejoin points (taken from OSM's CSS&SB-tagged ways).",
+   "Gary: no source for any CSS&SB-era realignment.",
+   "Monon Corridor: whether any trains run through to Chicago."
+  ],
+  "color_note": "#EC5024 (CSS&SB, South Shore orange) and #98102C (NICTD maroon) chosen new on 2026-12-23; a scripted check found no other company in data/ using either, and both are distinct from the predecessor CLS&SB's #B03A6F (PR #423).",
+  "mode_note": "CSS&SB features are interurban (Rule 7: an electric line linking separate cities); NICTD features are commuter_rail, as NICTD is an FRA commuter railroad - the report would have accepted interurban for both; the tracer's instructions chose commuter_rail for NICTD. The Indiana Harbor Branch is streetcar."
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Chicago, South Shore and South Bend Railroad",
+    "line": "Chicago South Shore and South Bend: Randolph Street – Kensington",
+    "id": "csssb-randolph-kensington",
+    "color": "#EC5024",
+    "mode": "interurban",
+    "avg_speed_kmh": 45,
+    "speed_source": "Estimate, not a published average: IC suburban speed limits over this section; not checked against a timetable.",
+    "geometry_source": "OpenStreetMap (ODbL) via Overpass, routed with opstrace.py over ways tagged old_railway_operator=IC / operator=Metra.",
+    "geometry_quality": "ANOTHER COMPANY'S TRACK: this is the Illinois Central suburban main line (Metra Electric from 1987), over which South Shore trains run by trackage rights; it is also drawn by metra.geojson ('Metra: Electric District (Main Line)'). Traced 14.4 mi Millennium/Randolph St - the NICTD junction about 0.3 km south of Kensington (115th St) station, all on OSM ways tagged old_railway_operator=IC / operator=Metra, no straight-line legs. Documented: about 14.5-15 mi ('Randolph Street to Pullman, a distance of 15 miles', ERJ-1909 via the CLS&SB report). LATER ALIGNMENT: drawn on today's Metra Electric tracks and today's Millennium Station (the rebuilt Randolph Street terminal, same site); the IC's lakefront trackage and its Randolph St and Roosevelt Rd (Central Station) stations were rebuilt over the decades, so 1926-1989 sees the present-day track layout, within the same corridor.",
+    "segments": [
+     {
+      "start": 1926,
+      "end": 1989,
+      "headway_min": 30,
+      "note": "South Shore's own electric trains ran through from South Bend to Randolph Street from 29 Aug 1926 (CERA-1939 dates list; WP-SSL; american-rails), after the Illinois Central electrified its suburban line (July 1926) and the CSS&SB converted from 6,600 V AC to 1,500 V DC (28 Jul 1926). Before that, from 1912, South Shore trailers rode in IC steam suburban trains Kensington - Randolph St with crews changed at Kensington - an IC-operated service on IC track, not drawn as South Shore. Stops in the Dec 1951 timetable include Randolph St, Van Buren St, Roosevelt Rd (Central Station), 53rd St, 63rd St and Kensington. The Dec 1951 Official Guide advertises 'Sixty-six trains a day between downtown Chicago, Hammond and East Chicago; 65 daily to and from Gary; 39 limited trains daily between Chicago and South Bend' (direction split not stated). Headway 30 min is an ESTIMATE derived from that 1951 count and applied to the whole span; other years are not sourced. Not ownership splits (same operating company throughout): 1933-1938 bankruptcy and reorganization; C&O stock purchase 3 Jan 1967; NICTD subsidies from 1977; Venango River Corp. purchase Sept 1984. NICTD took over operation of the passenger trains in the last days of Dec 1989 - 29 Dec per Wikipedia 'South Shore Line', 30 Dec per a law-journal article (vLex, 'South Shore: little train that could'), 'December 1989' per american-rails; Wikipedia 'Chicago South Shore and South Bend Railroad' gives only '1990'. The CSS&SB ran all but 2-3 days of 1989, so its features end 1989 and NICTD's start 1990. From 1990 the CSS&SB name survives only as a FREIGHT railroad (Anacostia & Pacific) and is not drawn after 1989 (Rule 1).",
+      "sources": [
+       "Segment-level: CERA-1939 for 29 Aug 1926; WP-SSL; american-rails; OG-1952 (Dec 1951 table with times and the train counts); end year from the NICTD handover. (as read and reconciled by the research report research/branches/chicago_south_shore_and_south_bend_railroad.txt, 2026-12-23; not re-checked by the tracer)",
+       "https://www.cera-chicago.org/Resources/Documents/B04%20South%20Shore%20Line.pdf",
+       "https://en.wikipedia.org/wiki/South_Shore_Line",
+       "https://www.american-rails.com/csssb.html",
+       "Official Guide of the Railways, Feb 1952, CSS&SB table dated 3 Dec 1951 (research/sources/official_guide_1952.txt)"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -87.623648,
+      41.884317
+     ],
+     [
+      -87.623299,
+      41.883297
+     ],
+     [
+      -87.623037,
+      41.88106
+     ],
+     [
+      -87.622823,
+      41.875145
+     ],
+     [
+      -87.622486,
+      41.871188
+     ],
+     [
+      -87.619912,
+      41.865038
+     ],
+     [
+      -87.618475,
+      41.861117
+     ],
+     [
+      -87.618064,
+      41.858501
+     ],
+     [
+      -87.617056,
+      41.855736
+     ],
+     [
+      -87.617245,
+      41.853551
+     ],
+     [
+      -87.614035,
+      41.845717
+     ],
+     [
+      -87.608494,
+      41.833152
+     ],
+     [
+      -87.598297,
+      41.81972
+     ],
+     [
+      -87.58883,
+      41.80611
+     ],
+     [
+      -87.588026,
+      41.804465
+     ],
+     [
+      -87.587373,
+      41.802284
+     ],
+     [
+      -87.586822,
+      41.798823
+     ],
+     [
+      -87.586838,
+      41.797142
+     ],
+     [
+      -87.587093,
+      41.795317
+     ],
+     [
+      -87.612226,
+      41.685785
+     ],
+     [
+      -87.612392,
+      41.684478
+     ],
+     [
+      -87.612331,
+      41.683666
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Chicago, South Shore and South Bend Railroad",
+    "line": "Chicago South Shore and South Bend: Kensington – Hammond",
+    "id": "csssb-kensington-hammond",
+    "color": "#EC5024",
+    "mode": "interurban",
+    "avg_speed_kmh": 55,
+    "speed_source": "Estimate, not a published average: about 90 mi Randolph St - South Bend in roughly 2-2.5 h for 1951-era limiteds; locals slower. Not checked against a timetable run time.",
+    "geometry_source": "OpenStreetMap (ODbL) and OpenHistoricalMap via Overpass, routed with opstrace.py (operator CSS&SB / South Shore on historic tags, NICTD on operator=; the ex-NKP freight track tagged operator=CSS&SB was deliberately not matched). Street-running legs reuse the street-centreline and OSM old_railway_operator=CSS&SB geometry traced for the predecessor CLS&SB layer (dataset PR #423, chicago_lake_shore_and_south_bend_railway.geojson), where the alignment is the same.",
+    "geometry_quality": "Traced 6.66 mi Kensington (junction with the IC) - Hammond (Hohman Ave area, -87.5173), on today's NICTD track (the former Kensington & Eastern), no straight-line legs. Documented about 8 mi to Pullman/Kensington (ERJ-1909 chart via the CLS&SB report) and about 7.4 mi by the ICC valuation of the K&E; the trace stops at the junction with the IC (the last few hundred metres to Kensington station are in the Randolph St - Kensington feature). LATER ALIGNMENT: today's track; Hegewisch's 130th St bridge was replaced 2011-2015 on the same alignment (WP-SSL); no CSS&SB-era realignment is known, but this stretch was not researched for one.",
+    "segments": [
+     {
+      "start": 1925,
+      "end": 1989,
+      "headway_min": 30,
+      "note": "Kensington & Eastern line Kensington - Burnham - Hegewisch - State Line - Calumet River - Hammond, open since 4 Apr 1909 under the CLS&SB. Track in Illinois owned by the IC's subsidiary Kensington & Eastern (CSS&SB ran the passenger trains); the K&E was bought in 1996 by the then freight-only CSS&SB per WP-CSS&SB/american-rails, by NICTD per the CLS&SB report (unresolved; track ownership does not change the passenger colour). 1925 is a COMPANY start, not a service start: the line ran from 1908-1909 under the Chicago, Lake Shore & South Bend Railway (its own layer, dataset PR #423, drawn to 1925 in #B03A6F), sold at foreclosure 29 Jun 1925; the CSS&SB (incorporated 23 Jun 1925, Insull's Midland Utilities in control about mid-July 1925) ran the trains on without a break. Both layers draw the boundary year 1925. The Dec 1951 Official Guide advertises 'Sixty-six trains a day between downtown Chicago, Hammond and East Chicago; 65 daily to and from Gary; 39 limited trains daily between Chicago and South Bend' (direction split not stated). Headway 30 min is an ESTIMATE from that count. Not ownership splits (same operating company throughout): 1933-1938 bankruptcy and reorganization; C&O stock purchase 3 Jan 1967; NICTD subsidies from 1977; Venango River Corp. purchase Sept 1984. NICTD took over operation of the passenger trains in the last days of Dec 1989 - 29 Dec per Wikipedia 'South Shore Line', 30 Dec per a law-journal article (vLex, 'South Shore: little train that could'), 'December 1989' per american-rails; Wikipedia 'Chicago South Shore and South Bend Railroad' gives only '1990'. The CSS&SB ran all but 2-3 days of 1989, so its features end 1989 and NICTD's start 1990. From 1990 the CSS&SB name survives only as a FREIGHT railroad (Anacostia & Pacific) and is not drawn after 1989 (Rule 1).",
+      "sources": [
+       "Segment-level: CERA-1939; WP-SSL; WP-CSS&SB; american-rails; OG-1952 (Kensington, Hegewisch, Hammond times present). (as read and reconciled by the research report research/branches/chicago_south_shore_and_south_bend_railroad.txt, 2026-12-23; not re-checked by the tracer)",
+       "https://www.cera-chicago.org/Resources/Documents/B04%20South%20Shore%20Line.pdf",
+       "https://en.wikipedia.org/wiki/South_Shore_Line",
+       "https://en.wikipedia.org/wiki/Chicago_South_Shore_and_South_Bend_Railroad",
+       "https://www.american-rails.com/csssb.html",
+       "Official Guide of the Railways, Feb 1952, CSS&SB table dated 3 Dec 1951 (research/sources/official_guide_1952.txt)"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -87.612331,
+      41.683666
+     ],
+     [
+      -87.612194,
+      41.683096
+     ],
+     [
+      -87.610282,
+      41.678809
+     ],
+     [
+      -87.609373,
+      41.677365
+     ],
+     [
+      -87.594774,
+      41.660582
+     ],
+     [
+      -87.593925,
+      41.659766
+     ],
+     [
+      -87.592689,
+      41.658976
+     ],
+     [
+      -87.590858,
+      41.658317
+     ],
+     [
+      -87.588632,
+      41.658069
+     ],
+     [
+      -87.570424,
+      41.658072
+     ],
+     [
+      -87.561231,
+      41.658275
+     ],
+     [
+      -87.559836,
+      41.657981
+     ],
+     [
+      -87.558084,
+      41.657394
+     ],
+     [
+      -87.557065,
+      41.656841
+     ],
+     [
+      -87.550811,
+      41.651821
+     ],
+     [
+      -87.540597,
+      41.643915
+     ],
+     [
+      -87.53836,
+      41.642306
+     ],
+     [
+      -87.534093,
+      41.639749
+     ],
+     [
+      -87.524153,
+      41.631936
+     ],
+     [
+      -87.523303,
+      41.631679
+     ],
+     [
+      -87.517881,
+      41.631028
+     ],
+     [
+      -87.517279,
+      41.631017
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Chicago, South Shore and South Bend Railroad",
+    "line": "Chicago South Shore and South Bend: Hammond – East Chicago (street)",
+    "id": "csssb-east-chicago-street-running",
+    "color": "#EC5024",
+    "mode": "interurban",
+    "avg_speed_kmh": 55,
+    "speed_source": "Estimate, not a published average: about 90 mi Randolph St - South Bend in roughly 2-2.5 h for 1951-era limiteds; locals slower. Not checked against a timetable run time.",
+    "geometry_source": "OpenStreetMap (ODbL) and OpenHistoricalMap via Overpass, routed with opstrace.py (operator CSS&SB / South Shore on historic tags, NICTD on operator=; the ex-NKP freight track tagged operator=CSS&SB was deliberately not matched). Street-running legs reuse the street-centreline and OSM old_railway_operator=CSS&SB geometry traced for the predecessor CLS&SB layer (dataset PR #423, chicago_lake_shore_and_south_bend_railway.geojson), where the alignment is the same.",
+    "geometry_quality": "Traced 6.57 mi Hammond (-87.5173) - the point east of East Chicago (-87.4021, 41.6060) where the pre-1956 line rejoins today's track. Geometry reused from the CLS&SB layer (PR #423): OSM ways tagged old_railway_operator=CSS&SB (railway=abandoned, largely the W/E Chicago Avenue street ways themselves, then the abandoned 'South Shore Line' SE to the rejoin) plus APPROXIMATED legs: about 0.55 mi of Chicago Street centreline in Hammond (untagged in OSM; drawn on today's street layout) with a 0.16-mi straight join to the CSS&SB-tagged way. Documented mileage: about 4-5 mi (the report's estimate, unsourced); this is the PRE-1956 street-running alignment, NOT the Toll Road bypass that today's track follows.",
+    "segments": [
+     {
+      "start": 1925,
+      "end": 1956,
+      "headway_min": 30,
+      "note": "Street running on Chicago Street (Hammond) and Chicago Avenue (East Chicago), with trains stopping in downtown East Chicago on Chicago Ave; the 1951 timetable stops at Hammond and East Chicago. Ended 16 Sep 1956 when the East Chicago bypass beside the Indiana Toll Road opened (WP-SSL; american-rails 'a bypass was in service by September 1956'); day CONFLICT 15 Sep (chicagorailfan, crossing eliminations) vs 16 Sep (WP-SSL, Wikipedia East Chicago station), year firm. The boundary year 1956 is drawn on both this feature and the bypass. 1925 is a COMPANY start, not a service start: the line ran from 1908-1909 under the Chicago, Lake Shore & South Bend Railway (its own layer, dataset PR #423, drawn to 1925 in #B03A6F), sold at foreclosure 29 Jun 1925; the CSS&SB (incorporated 23 Jun 1925, Insull's Midland Utilities in control about mid-July 1925) ran the trains on without a break. Both layers draw the boundary year 1925. The Dec 1951 Official Guide advertises 'Sixty-six trains a day between downtown Chicago, Hammond and East Chicago; 65 daily to and from Gary; 39 limited trains daily between Chicago and South Bend' (direction split not stated). Headway 30 min is an ESTIMATE from that count.",
+      "sources": [
+       "Segment-level: WP-SSL (16 Sep 1956); american-rails; CERA-1939 (street running in East Chicago); OG-1952; chicagorailfan towercss (15 Sep 1956). (as read and reconciled by the research report research/branches/chicago_south_shore_and_south_bend_railroad.txt, 2026-12-23; not re-checked by the tracer)",
+       "https://en.wikipedia.org/wiki/South_Shore_Line",
+       "https://www.american-rails.com/csssb.html",
+       "https://www.cera-chicago.org/Resources/Documents/B04%20South%20Shore%20Line.pdf",
+       "Official Guide of the Railways, Feb 1952, CSS&SB table dated 3 Dec 1951 (research/sources/official_guide_1952.txt)",
+       "https://chicagorailfan.com/towercss.html"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -87.517276,
+      41.631094
+     ],
+     [
+      -87.50878,
+      41.630911
+     ],
+     [
+      -87.503654,
+      41.631019
+     ],
+     [
+      -87.502029,
+      41.630903
+     ],
+     [
+      -87.501251,
+      41.63061
+     ],
+     [
+      -87.501228,
+      41.630418
+     ],
+     [
+      -87.49937,
+      41.62896
+     ],
+     [
+      -87.470921,
+      41.629359
+     ],
+     [
+      -87.458039,
+      41.629195
+     ],
+     [
+      -87.457236,
+      41.628942
+     ],
+     [
+      -87.454892,
+      41.627759
+     ],
+     [
+      -87.440788,
+      41.620304
+     ],
+     [
+      -87.440086,
+      41.619835
+     ],
+     [
+      -87.438348,
+      41.618235
+     ],
+     [
+      -87.433565,
+      41.612206
+     ],
+     [
+      -87.432297,
+      41.611333
+     ],
+     [
+      -87.430795,
+      41.610908
+     ],
+     [
+      -87.402126,
+      41.605964
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Chicago, South Shore and South Bend Railroad",
+    "line": "Chicago South Shore and South Bend: East Chicago Bypass",
+    "id": "csssb-east-chicago-bypass",
+    "color": "#EC5024",
+    "mode": "interurban",
+    "avg_speed_kmh": 55,
+    "speed_source": "Estimate, not a published average: about 90 mi Randolph St - South Bend in roughly 2-2.5 h for 1951-era limiteds; locals slower. Not checked against a timetable run time.",
+    "geometry_source": "OpenStreetMap (ODbL) and OpenHistoricalMap via Overpass, routed with opstrace.py (operator CSS&SB / South Shore on historic tags, NICTD on operator=; the ex-NKP freight track tagged operator=CSS&SB was deliberately not matched). Street-running legs reuse the street-centreline and OSM old_railway_operator=CSS&SB geometry traced for the predecessor CLS&SB layer (dataset PR #423, chicago_lake_shore_and_south_bend_railway.geojson), where the alignment is the same.",
+    "geometry_quality": "Traced 6.67 mi Hammond (-87.5173) - rejoin east of East Chicago (-87.4021), on today's NICTD track beside the Indiana Toll Road through the 1956 East Chicago station; no straight-line legs. Documented length not established (the report gives 'roughly the same 4-5 mi' as an estimate); the trace equals the old street alignment it replaced within 0.1 mi. Divergence/rejoin points are taken from where OSM's old_railway_operator=CSS&SB ways leave and meet today's track; the sources only fix the bypass as spanning at least the Hammond Canal - Shearson crossings (chicagorailfan). Hammond Gateway (2024) is a station on this same track.",
+    "segments": [
+     {
+      "start": 1956,
+      "end": 1989,
+      "headway_min": 30,
+      "note": "East Chicago bypass on an elevated roadbed beside the Indiana Toll Road with a new East Chicago station, in service 16 Sep 1956 (WP-SSL; Wikipedia East Chicago station; 15 Sep per chicagorailfan - year firm), replacing the Chicago Avenue street running. Headway 30 min is an ESTIMATE carried from the Dec 1951 count (66 trains a day Chicago - Hammond/East Chicago); no later count checked. Not ownership splits (same operating company throughout): 1933-1938 bankruptcy and reorganization; C&O stock purchase 3 Jan 1967; NICTD subsidies from 1977; Venango River Corp. purchase Sept 1984. NICTD took over operation of the passenger trains in the last days of Dec 1989 - 29 Dec per Wikipedia 'South Shore Line', 30 Dec per a law-journal article (vLex, 'South Shore: little train that could'), 'December 1989' per american-rails; Wikipedia 'Chicago South Shore and South Bend Railroad' gives only '1990'. The CSS&SB ran all but 2-3 days of 1989, so its features end 1989 and NICTD's start 1990. From 1990 the CSS&SB name survives only as a FREIGHT railroad (Anacostia & Pacific) and is not drawn after 1989 (Rule 1).",
+      "sources": [
+       "Segment-level: WP-SSL; american-rails; Wikipedia 'East Chicago station'; chicagorailfan towercss. (as read and reconciled by the research report research/branches/chicago_south_shore_and_south_bend_railroad.txt, 2026-12-23; not re-checked by the tracer)",
+       "https://en.wikipedia.org/wiki/South_Shore_Line",
+       "https://www.american-rails.com/csssb.html",
+       "https://en.wikipedia.org/wiki/East_Chicago_station",
+       "https://chicagorailfan.com/towercss.html"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -87.517279,
+      41.631017
+     ],
+     [
+      -87.50891,
+      41.630861
+     ],
+     [
+      -87.503654,
+      41.630891
+     ],
+     [
+      -87.501569,
+      41.630519
+     ],
+     [
+      -87.499547,
+      41.629695
+     ],
+     [
+      -87.494315,
+      41.62658
+     ],
+     [
+      -87.492604,
+      41.625161
+     ],
+     [
+      -87.491912,
+      41.624206
+     ],
+     [
+      -87.491531,
+      41.623396
+     ],
+     [
+      -87.4902,
+      41.61854
+     ],
+     [
+      -87.489401,
+      41.617301
+     ],
+     [
+      -87.488532,
+      41.616447
+     ],
+     [
+      -87.487942,
+      41.615989
+     ],
+     [
+      -87.486424,
+      41.615159
+     ],
+     [
+      -87.478803,
+      41.611508
+     ],
+     [
+      -87.477307,
+      41.610945
+     ],
+     [
+      -87.475487,
+      41.610708
+     ],
+     [
+      -87.4451,
+      41.610515
+     ],
+     [
+      -87.433911,
+      41.61019
+     ],
+     [
+      -87.426636,
+      41.609746
+     ],
+     [
+      -87.4246,
+      41.609525
+     ],
+     [
+      -87.402858,
+      41.606063
+     ],
+     [
+      -87.402121,
+      41.605992
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Chicago, South Shore and South Bend Railroad",
+    "line": "Chicago South Shore and South Bend: East Chicago – South Bend",
+    "id": "csssb-east-chicago-south-bend",
+    "color": "#EC5024",
+    "mode": "interurban",
+    "avg_speed_kmh": 55,
+    "speed_source": "Estimate, not a published average: about 90 mi Randolph St - South Bend in roughly 2-2.5 h for 1951-era limiteds; locals slower. Not checked against a timetable run time.",
+    "geometry_source": "OpenStreetMap (ODbL) and OpenHistoricalMap via Overpass, routed with opstrace.py (operator CSS&SB / South Shore on historic tags, NICTD on operator=; the ex-NKP freight track tagged operator=CSS&SB was deliberately not matched). Street-running legs reuse the street-centreline and OSM old_railway_operator=CSS&SB geometry traced for the predecessor CLS&SB layer (dataset PR #423, chicago_lake_shore_and_south_bend_railway.geojson), where the alignment is the same.",
+    "geometry_quality": "Traced 60.1 mi from the rejoin east of East Chicago (-87.4021) to the 1970 South Bend station site (2702 W Washington St), made of: today's NICTD track to Gary Metro Center (3.31 mi), on to Dune Park (15.19 mi) and to the west edge of Michigan City (7.44 mi); Michigan City street running (2.45 mi, APPROXIMATED - see below); today's track to Carroll Ave (1.41 mi) and on to the junction west of South Bend (29.08 mi); and the 1970 station track (1.25 mi). No straight-line legs except the ~0.06-mi hop between W 11th St and W 10th St in Michigan City. Documented: Michigan City 34 mi and Hammond 69 mi from South Bend (ERJ-1909 chart); this feature plus the Hammond - East Chicago street running (6.57 mi) and the South Bend downtown approach (1.95 mi) gives 68.6 mi Hammond - South Bend downtown against 69. Carroll Ave - 1970 station traces 30.3 mi against OHM way 199373267's 30.5 mi grade; the OHM grade lies within 15 m of the drawn track. APPROXIMATED: Michigan City 10th/11th St street running is drawn on OSM street centrelines (E/W 11th St, then W 10th St; the two are not joined in OSM and are snapped about 100 m), reused from the CLS&SB layer; the 2021-23 double track beside 11th St, 10-40 m away, is NOT used for these years. LATER ALIGNMENT: outside the street sections the line is drawn on today's track, double-tracked 2021-2024 on the existing right of way (Gary - Michigan City; new Portage/Ogden Dunes and Dune Park platforms); the sources found no CSS&SB-era realignment at Gary, and the only other alignment OSM shows there is a 0.5-mi abandoned 'South Shore Line' at Miller within 50 m of the drawn line.",
+    "segments": [
+     {
+      "start": 1925,
+      "end": 1989,
+      "headway_min": 60,
+      "note": "Main line east of East Chicago through Gary (station at the head of Broadway), Miller, Ogden Dunes, Wilson, Dune Acres, Tremont, Beverly Shores, Michigan City (street running on W 10th / 11th St; 11th Street station built May 1927), Carroll Ave, Lake Park, Hudson Lake, New Carlisle, Chain O'Lakes and Bendix Drive (all with times in the Dec 1951 timetable) to South Bend. Bendix Drive was a STOP, not a terminal. West of downtown South Bend the line passes the site of the station built by the CSS&SB and opened in July 1970 (1 Jul cutback per WP-SSL/american-rails vs 7 Jul station opening per Wikipedia South Bend station); from 1970 it ended there, and the street running beyond it is a separate feature ending 1970. 1925 is a COMPANY start, not a service start: the line ran from 1908-1909 under the Chicago, Lake Shore & South Bend Railway (its own layer, dataset PR #423, drawn to 1925 in #B03A6F), sold at foreclosure 29 Jun 1925; the CSS&SB (incorporated 23 Jun 1925, Insull's Midland Utilities in control about mid-July 1925) ran the trains on without a break. Both layers draw the boundary year 1925. The Dec 1951 Official Guide advertises 'Sixty-six trains a day between downtown Chicago, Hammond and East Chicago; 65 daily to and from Gary; 39 limited trains daily between Chicago and South Bend' (direction split not stated). Headway 60 min is an ESTIMATE from the 39 limited trains a day Chicago - South Bend (Gary had about 65 a day, so the western half was more frequent). Not ownership splits (same operating company throughout): 1933-1938 bankruptcy and reorganization; C&O stock purchase 3 Jan 1967; NICTD subsidies from 1977; Venango River Corp. purchase Sept 1984. NICTD took over operation of the passenger trains in the last days of Dec 1989 - 29 Dec per Wikipedia 'South Shore Line', 30 Dec per a law-journal article (vLex, 'South Shore: little train that could'), 'December 1989' per american-rails; Wikipedia 'Chicago South Shore and South Bend Railroad' gives only '1990'. The CSS&SB ran all but 2-3 days of 1989, so its features end 1989 and NICTD's start 1990. From 1990 the CSS&SB name survives only as a FREIGHT railroad (Anacostia & Pacific) and is not drawn after 1989 (Rule 1).",
+      "sources": [
+       "Segment-level: CERA-1939; OG-1952 (Dec 1951 times for Gary, Ogden Dunes, Tremont, Michigan City, Lake Park, Hudson Lake, New Carlisle, Chain O'Lakes, Bendix Drive, South Bend); WP-SSL; Wikipedia South Bend station (1970 station); ERJ-1909 chart via the CLS&SB report for mileages. (as read and reconciled by the research report research/branches/chicago_south_shore_and_south_bend_railroad.txt, 2026-12-23; not re-checked by the tracer)",
+       "https://www.cera-chicago.org/Resources/Documents/B04%20South%20Shore%20Line.pdf",
+       "Official Guide of the Railways, Feb 1952, CSS&SB table dated 3 Dec 1951 (research/sources/official_guide_1952.txt)",
+       "https://en.wikipedia.org/wiki/South_Shore_Line",
+       "https://www.american-rails.com/csssb.html",
+       "https://en.wikipedia.org/wiki/South_Bend_station"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -87.402121,
+      41.605992
+     ],
+     [
+      -87.3974,
+      41.605537
+     ],
+     [
+      -87.394525,
+      41.605478
+     ],
+     [
+      -87.34863,
+      41.605762
+     ],
+     [
+      -87.342575,
+      41.605695
+     ],
+     [
+      -87.339447,
+      41.605026
+     ],
+     [
+      -87.338284,
+      41.604863
+     ],
+     [
+      -87.333263,
+      41.604156
+     ],
+     [
+      -87.329767,
+      41.603461
+     ],
+     [
+      -87.294294,
+      41.5956
+     ],
+     [
+      -87.291328,
+      41.595128
+     ],
+     [
+      -87.288729,
+      41.594962
+     ],
+     [
+      -87.286837,
+      41.594994
+     ],
+     [
+      -87.284181,
+      41.595274
+     ],
+     [
+      -87.274123,
+      41.597548
+     ],
+     [
+      -87.264646,
+      41.597635
+     ],
+     [
+      -87.263469,
+      41.597776
+     ],
+     [
+      -87.262122,
+      41.598292
+     ],
+     [
+      -87.257049,
+      41.601325
+     ],
+     [
+      -87.254576,
+      41.602245
+     ],
+     [
+      -87.202988,
+      41.614702
+     ],
+     [
+      -87.19768,
+      41.615742
+     ],
+     [
+      -87.173838,
+      41.619201
+     ],
+     [
+      -87.170857,
+      41.619471
+     ],
+     [
+      -87.15573,
+      41.619885
+     ],
+     [
+      -87.13449,
+      41.618254
+     ],
+     [
+      -87.132276,
+      41.618317
+     ],
+     [
+      -87.129884,
+      41.61879
+     ],
+     [
+      -87.127857,
+      41.61959
+     ],
+     [
+      -87.11128,
+      41.628583
+     ],
+     [
+      -87.10884,
+      41.629693
+     ],
+     [
+      -87.070096,
+      41.641663
+     ],
+     [
+      -87.060623,
+      41.645036
+     ],
+     [
+      -87.019941,
+      41.65952
+     ],
+     [
+      -86.99535,
+      41.668851
+     ],
+     [
+      -86.955999,
+      41.686104
+     ],
+     [
+      -86.938556,
+      41.694276
+     ],
+     [
+      -86.936291,
+      41.695643
+     ],
+     [
+      -86.934649,
+      41.696898
+     ],
+     [
+      -86.934649,
+      41.696898
+     ],
+     [
+      -86.93461,
+      41.696874
+     ],
+     [
+      -86.93461,
+      41.696874
+     ],
+     [
+      -86.926618,
+      41.705121
+     ],
+     [
+      -86.925741,
+      41.705716
+     ],
+     [
+      -86.924802,
+      41.706071
+     ],
+     [
+      -86.913618,
+      41.708072
+     ],
+     [
+      -86.910015,
+      41.709068
+     ],
+     [
+      -86.908941,
+      41.708601
+     ],
+     [
+      -86.894784,
+      41.712536
+     ],
+     [
+      -86.894839,
+      41.712644
+     ],
+     [
+      -86.894272,
+      41.712805
+     ],
+     [
+      -86.893151,
+      41.713009
+     ],
+     [
+      -86.885794,
+      41.712987
+     ],
+     [
+      -86.884029,
+      41.713241
+     ],
+     [
+      -86.881354,
+      41.71333
+     ],
+     [
+      -86.874753,
+      41.713245
+     ],
+     [
+      -86.86764,
+      41.713352
+     ],
+     [
+      -86.867596,
+      41.71335
+     ],
+     [
+      -86.863454,
+      41.713146
+     ],
+     [
+      -86.845379,
+      41.711543
+     ],
+     [
+      -86.843126,
+      41.711459
+     ],
+     [
+      -86.841495,
+      41.711523
+     ],
+     [
+      -86.838416,
+      41.711895
+     ],
+     [
+      -86.835787,
+      41.712456
+     ],
+     [
+      -86.813761,
+      41.717854
+     ],
+     [
+      -86.810542,
+      41.718318
+     ],
+     [
+      -86.807953,
+      41.718397
+     ],
+     [
+      -86.58469,
+      41.716612
+     ],
+     [
+      -86.583257,
+      41.716466
+     ],
+     [
+      -86.581152,
+      41.715975
+     ],
+     [
+      -86.576914,
+      41.714278
+     ],
+     [
+      -86.574689,
+      41.713638
+     ],
+     [
+      -86.572584,
+      41.713249
+     ],
+     [
+      -86.556411,
+      41.7121
+     ],
+     [
+      -86.536612,
+      41.709391
+     ],
+     [
+      -86.520942,
+      41.709159
+     ],
+     [
+      -86.515507,
+      41.709682
+     ],
+     [
+      -86.513664,
+      41.709616
+     ],
+     [
+      -86.498496,
+      41.706379
+     ],
+     [
+      -86.496252,
+      41.706016
+     ],
+     [
+      -86.481065,
+      41.704255
+     ],
+     [
+      -86.475903,
+      41.703936
+     ],
+     [
+      -86.470871,
+      41.703067
+     ],
+     [
+      -86.468412,
+      41.70276
+     ],
+     [
+      -86.390815,
+      41.693701
+     ],
+     [
+      -86.382349,
+      41.692966
+     ],
+     [
+      -86.377435,
+      41.692155
+     ],
+     [
+      -86.360937,
+      41.690139
+     ],
+     [
+      -86.309934,
+      41.683463
+     ],
+     [
+      -86.304251,
+      41.68275
+     ],
+     [
+      -86.301397,
+      41.682366
+     ],
+     [
+      -86.296784,
+      41.681324
+     ],
+     [
+      -86.287063,
+      41.678007
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Chicago, South Shore and South Bend Railroad",
+    "line": "Chicago South Shore and South Bend: South Bend downtown (LaSalle Ave)",
+    "id": "csssb-south-bend-downtown",
+    "color": "#EC5024",
+    "mode": "interurban",
+    "avg_speed_kmh": 55,
+    "speed_source": "Estimate, not a published average: about 90 mi Randolph St - South Bend in roughly 2-2.5 h for 1951-era limiteds; locals slower. Not checked against a timetable run time.",
+    "geometry_source": "OpenStreetMap (ODbL) and OpenHistoricalMap via Overpass, routed with opstrace.py (operator CSS&SB / South Shore on historic tags, NICTD on operator=; the ex-NKP freight track tagged operator=CSS&SB was deliberately not matched). Street-running legs reuse the street-centreline and OSM old_railway_operator=CSS&SB geometry traced for the predecessor CLS&SB layer (dataset PR #423, chicago_lake_shore_and_south_bend_railway.geojson), where the alignment is the same.",
+    "geometry_quality": "APPROXIMATED - street centrelines, 1.95 mi from the 1970 station site east to LaSalle Ave at Michigan St (the downtown terminal of 3 Aug 1921, remodelled 1928): Orange St, a 0.35-mi link along W Colfax Ave where today's street pattern breaks, then LaSalle Ave. Reused from the CLS&SB layer (PR #423). The streets are those american-rails names ('Orange Street and LaSalle Avenue'); the exact track route and the junction with the private right of way are not sourced. Documented length: about 2-3 mi (estimate).",
+    "segments": [
+     {
+      "start": 1925,
+      "end": 1970,
+      "headway_min": 60,
+      "note": "Street running into downtown South Bend along Orange Street and LaSalle Avenue (american-rails) to the terminal at LaSalle Ave and Michigan St, open since 3 Aug 1921 and remodelled 1928 (Wikipedia South Bend station (South Shore Line)). Cut back 1 Jul 1970 to the new station on W Washington St (WP-SSL 'the line is truncated west of downtown South Bend'; american-rails; the downtown station closed 1970 'when the South Shore Line eliminated street running in South Bend'). 1925 is a COMPANY start, not a service start: the line ran from 1908-1909 under the Chicago, Lake Shore & South Bend Railway (its own layer, dataset PR #423, drawn to 1925 in #B03A6F), sold at foreclosure 29 Jun 1925; the CSS&SB (incorporated 23 Jun 1925, Insull's Midland Utilities in control about mid-July 1925) ran the trains on without a break. Both layers draw the boundary year 1925. Headway 60 min is an ESTIMATE from the Dec 1951 count of 39 limited trains a day Chicago - South Bend.",
+      "sources": [
+       "Segment-level: WP-SSL (1 Jul 1970); american-rails; Wikipedia 'South Bend station (South Shore Line)'. (as read and reconciled by the research report research/branches/chicago_south_shore_and_south_bend_railroad.txt, 2026-12-23; not re-checked by the tracer)",
+       "https://en.wikipedia.org/wiki/South_Shore_Line",
+       "https://www.american-rails.com/csssb.html",
+       "https://en.wikipedia.org/wiki/South_Bend_station_(South_Shore_Line)"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -86.287063,
+      41.678007
+     ],
+     [
+      -86.287063,
+      41.678007
+     ],
+     [
+      -86.273726,
+      41.678168
+     ],
+     [
+      -86.273288,
+      41.678071
+     ],
+     [
+      -86.272209,
+      41.677498
+     ],
+     [
+      -86.266686,
+      41.677558
+     ],
+     [
+      -86.266692,
+      41.677866
+     ],
+     [
+      -86.266393,
+      41.678133
+     ],
+     [
+      -86.265301,
+      41.678797
+     ],
+     [
+      -86.264772,
+      41.678951
+     ],
+     [
+      -86.250431,
+      41.679098
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Chicago, South Shore and South Bend Railroad",
+    "line": "Chicago South Shore and South Bend: Indiana Harbor Branch",
+    "id": "csssb-indiana-harbor-branch",
+    "color": "#EC5024",
+    "mode": "streetcar",
+    "avg_speed_kmh": 15,
+    "speed_source": "Estimated, unsourced: a typical city street-car speed; no timetable for this branch was found.",
+    "geometry_source": "OpenStreetMap (ODbL) street centrelines, reused from the CLS&SB layer (dataset PR #423). Nothing of the track survives or is mapped.",
+    "geometry_quality": "ENTIRELY APPROXIMATED - street centrelines, 1.96 mi, reused from the CLS&SB layer (PR #423): Kennedy Ave north from Chicago Ave, then Michigan Ave north-east into Indiana Harbor. Nothing of the track is mapped in OSM or OHM. Route evidence is only CERA-1939 ('ran on Chicago Avenue to a point East of Calumet, then North to Indiana Harbor'); WHICH STREET IT TURNED NORTH ON IS NOT SOURCED and Kennedy Ave / Michigan Ave are a guess. Documented 3.4 mi (american-rails) includes the Chicago Avenue street running from East Chicago, which is drawn by the Hammond - East Chicago feature, so this feature starts at the junction on Chicago Ave.",
+    "segments": [
+     {
+      "start": 1925,
+      "end": 1926,
+      "headway_min": 30,
+      "note": "Electric street car East Chicago (junction on Chicago Ave) - Indiana Harbor, 3.4 mi (american-rails), the one-year tail under the CSS&SB of the CLS&SB's Indiana Harbor Branch. CERA-1939: 'This line was purchased and operated as a street car line until 1926'; WP-SSL: 'That same year [1926] the original line between East Chicago and Indiana Harbor was abandoned.' Exact 1926 day not established (the CERA-1939 dates list OCR scrambles the pairing). Electric in this era (car 160, CERA-1939; 700 V trolley feed, ERJ-1909), so Rule 5 does not apply. Mode streetcar: two districts of one city. 1925 is a COMPANY start, not a service start: the line ran from 1908-1909 under the Chicago, Lake Shore & South Bend Railway (its own layer, dataset PR #423, drawn to 1925 in #B03A6F), sold at foreclosure 29 Jun 1925; the CSS&SB (incorporated 23 Jun 1925, Insull's Midland Utilities in control about mid-July 1925) ran the trains on without a break. Both layers draw the boundary year 1925. Headway 30 min is an ESTIMATE, unsourced.",
+      "sources": [
+       "Segment-level: CERA-1939 (branch, route description, 1926 end); WP-SSL (1926); american-rails (3.4 mi). (as read and reconciled by the research report research/branches/chicago_south_shore_and_south_bend_railroad.txt, 2026-12-23; not re-checked by the tracer)",
+       "https://www.cera-chicago.org/Resources/Documents/B04%20South%20Shore%20Line.pdf",
+       "https://en.wikipedia.org/wiki/South_Shore_Line",
+       "https://www.american-rails.com/csssb.html"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -87.461677,
+      41.629241
+     ],
+     [
+      -87.461747,
+      41.641784
+     ],
+     [
+      -87.461609,
+      41.642323
+     ],
+     [
+      -87.459516,
+      41.643903
+     ],
+     [
+      -87.446897,
+      41.652888
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Northern Indiana Commuter Transportation District",
+    "line": "South Shore Line (NICTD): Millennium Station – Kensington",
+    "id": "nictd-millennium-kensington",
+    "color": "#98102C",
+    "mode": "commuter_rail",
+    "avg_speed_kmh": 45,
+    "speed_source": "Estimate, not a published average: suburban speeds over the Metra Electric; not checked against a timetable.",
+    "geometry_source": "OpenStreetMap (ODbL) via Overpass, routed with opstrace.py over ways tagged operator=NICTD / Northern Indiana Commuter Transportation District.",
+    "geometry_quality": "ANOTHER COMPANY'S TRACK: this is the Illinois Central suburban main line (Metra Electric from 1987), over which South Shore trains run by trackage rights; it is also drawn by metra.geojson ('Metra: Electric District (Main Line)'). Traced 14.4 mi Millennium/Randolph St - the NICTD junction about 0.3 km south of Kensington (115th St) station, all on OSM ways tagged old_railway_operator=IC / operator=Metra, no straight-line legs. Documented: about 14.5-15 mi ('Randolph Street to Pullman, a distance of 15 miles', ERJ-1909 via the CLS&SB report). LATER ALIGNMENT: drawn on today's Metra Electric tracks and today's Millennium Station (the rebuilt Randolph Street terminal, same site); the IC's lakefront trackage and its Randolph St and Roosevelt Rd (Central Station) stations were rebuilt over the decades, so 1990-2026 sees the present-day track layout, within the same corridor.",
+    "segments": [
+     {
+      "start": 1990,
+      "end": 2026,
+      "headway_min": 60,
+      "note": "NICTD South Shore Line trains over Metra Electric (ex-IC; Metra from 1987) track to Millennium Station (the rebuilt Randolph St terminal), calling at Van Buren St, Museum Campus/11th St, 57th St and 63rd St; McCormick Place, 51st/53rd St and 115th St/Kensington are listed as former South Shore stops (WP-SSL). NICTD-era start: NICTD took over operation of the passenger trains in the last days of Dec 1989 - 29 Dec per Wikipedia 'South Shore Line', 30 Dec per a law-journal article (vLex, 'South Shore: little train that could'), 'December 1989' per american-rails; Wikipedia 'Chicago South Shore and South Bend Railroad' gives only '1990'. the CSS&SB ran all but 2-3 days of 1989, so its features end 1989 and NICTD's start 1990. NICTD bought the passenger assets and the track in 1990. Headway 60 min is an ESTIMATE (no current timetable count checked). [OPEN] 2026 is the last CONFIRMED year (service running when researched, 2026-12-23), not a known end. Do not read it as a closure.",
+      "sources": [
+       "Segment-level: WP-SSL; american-rails (Dec 1989 handover). (as read and reconciled by the research report research/branches/chicago_south_shore_and_south_bend_railroad.txt, 2026-12-23; not re-checked by the tracer)",
+       "https://en.wikipedia.org/wiki/South_Shore_Line",
+       "https://www.american-rails.com/csssb.html"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -87.623648,
+      41.884317
+     ],
+     [
+      -87.623299,
+      41.883297
+     ],
+     [
+      -87.623037,
+      41.88106
+     ],
+     [
+      -87.622823,
+      41.875145
+     ],
+     [
+      -87.622486,
+      41.871188
+     ],
+     [
+      -87.619912,
+      41.865038
+     ],
+     [
+      -87.618475,
+      41.861117
+     ],
+     [
+      -87.618064,
+      41.858501
+     ],
+     [
+      -87.617056,
+      41.855736
+     ],
+     [
+      -87.617245,
+      41.853551
+     ],
+     [
+      -87.614035,
+      41.845717
+     ],
+     [
+      -87.608494,
+      41.833152
+     ],
+     [
+      -87.598297,
+      41.81972
+     ],
+     [
+      -87.58883,
+      41.80611
+     ],
+     [
+      -87.588026,
+      41.804465
+     ],
+     [
+      -87.587373,
+      41.802284
+     ],
+     [
+      -87.586822,
+      41.798823
+     ],
+     [
+      -87.586838,
+      41.797142
+     ],
+     [
+      -87.587093,
+      41.795317
+     ],
+     [
+      -87.612226,
+      41.685785
+     ],
+     [
+      -87.612392,
+      41.684478
+     ],
+     [
+      -87.612331,
+      41.683666
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Northern Indiana Commuter Transportation District",
+    "line": "South Shore Line (NICTD): Kensington – Gary Metro Center",
+    "id": "nictd-kensington-gary",
+    "color": "#98102C",
+    "mode": "commuter_rail",
+    "avg_speed_kmh": 55,
+    "speed_source": "Estimate, not a published average: about 90 mi Millennium Station - South Bend Airport in roughly 2-2.5 h. Not checked against a current timetable.",
+    "geometry_source": "OpenStreetMap (ODbL) via Overpass, routed with opstrace.py over ways tagged operator=NICTD / Northern Indiana Commuter Transportation District.",
+    "geometry_quality": "Traced 16.6 mi Kensington (IC junction) - Hammond - East Chicago (1956 bypass) - Gary Metro Center on today's NICTD track, no straight-line legs: Kensington - Hammond 6.66 mi, the East Chicago bypass 6.67 mi, on to Gary Metro Center 3.31 mi. The report's rough, unsourced estimate was about 22 mi; the sourced check is the whole line - Hammond - South Bend sums to 68.6 mi against ERJ-1909's 69 (see the CSS&SB East Chicago - South Bend feature). Same geometry as the CSS&SB Kensington - Hammond, East Chicago Bypass and (part of) East Chicago - South Bend features. Drawn on today's track, which is the alignment of this whole era (1990-2026): the East Chicago bypass dates from 1956; Hammond Gateway (opened 18 Oct 2024) replaced the Hohman Ave station about 0.1-0.15 mi away on the same line; Hegewisch's 130th St bridge was rebuilt 2011-2015 on the same alignment.",
+    "segments": [
+     {
+      "start": 1990,
+      "end": 2026,
+      "headway_min": 60,
+      "note": "Kensington - Hegewisch - Hammond (Hohman Ave station until 18 Oct 2024, then Hammond Gateway) - East Chicago - Gary/Chicago Airport - Gary Metro Center. No rail gap here during the 2022-2024 Double Track project (busing covered only Gary Metro Center - Carroll Ave). NICTD-era start: NICTD took over operation of the passenger trains in the last days of Dec 1989 - 29 Dec per Wikipedia 'South Shore Line', 30 Dec per a law-journal article (vLex, 'South Shore: little train that could'), 'December 1989' per american-rails; Wikipedia 'Chicago South Shore and South Bend Railroad' gives only '1990'. the CSS&SB ran all but 2-3 days of 1989, so its features end 1989 and NICTD's start 1990. NICTD bought the passenger assets and the track in 1990. Headway 60 min is an ESTIMATE (no current timetable count checked). [OPEN] 2026 is the last CONFIRMED year (service running when researched, 2026-12-23), not a known end. Do not read it as a closure.",
+      "sources": [
+       "Segment-level: WP-SSL; Hammond Gateway (Wikipedia; South Shore Line press release); Double Track busing notices. (as read and reconciled by the research report research/branches/chicago_south_shore_and_south_bend_railroad.txt, 2026-12-23; not re-checked by the tracer)",
+       "https://en.wikipedia.org/wiki/South_Shore_Line",
+       "https://en.wikipedia.org/wiki/Hammond_Gateway_station",
+       "https://mysouthshoreline.com/long-term-busing-between-carroll-ave-dune-park-stations-effective-feb-28-2022/",
+       "https://www.lakeshorepublicmedia.org/2022-02-25/south-shore-line-announces-busing-plan-for-double-track-project"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -87.612331,
+      41.683666
+     ],
+     [
+      -87.612194,
+      41.683096
+     ],
+     [
+      -87.610282,
+      41.678809
+     ],
+     [
+      -87.609373,
+      41.677365
+     ],
+     [
+      -87.594774,
+      41.660582
+     ],
+     [
+      -87.593925,
+      41.659766
+     ],
+     [
+      -87.592689,
+      41.658976
+     ],
+     [
+      -87.590858,
+      41.658317
+     ],
+     [
+      -87.588632,
+      41.658069
+     ],
+     [
+      -87.570424,
+      41.658072
+     ],
+     [
+      -87.561231,
+      41.658275
+     ],
+     [
+      -87.559836,
+      41.657981
+     ],
+     [
+      -87.558084,
+      41.657394
+     ],
+     [
+      -87.557065,
+      41.656841
+     ],
+     [
+      -87.550811,
+      41.651821
+     ],
+     [
+      -87.540597,
+      41.643915
+     ],
+     [
+      -87.53836,
+      41.642306
+     ],
+     [
+      -87.534093,
+      41.639749
+     ],
+     [
+      -87.524153,
+      41.631936
+     ],
+     [
+      -87.523303,
+      41.631679
+     ],
+     [
+      -87.517881,
+      41.631028
+     ],
+     [
+      -87.517279,
+      41.631017
+     ],
+     [
+      -87.50891,
+      41.630861
+     ],
+     [
+      -87.503654,
+      41.630891
+     ],
+     [
+      -87.501569,
+      41.630519
+     ],
+     [
+      -87.499547,
+      41.629695
+     ],
+     [
+      -87.494315,
+      41.62658
+     ],
+     [
+      -87.492604,
+      41.625161
+     ],
+     [
+      -87.491912,
+      41.624206
+     ],
+     [
+      -87.491531,
+      41.623396
+     ],
+     [
+      -87.4902,
+      41.61854
+     ],
+     [
+      -87.489401,
+      41.617301
+     ],
+     [
+      -87.488532,
+      41.616447
+     ],
+     [
+      -87.487942,
+      41.615989
+     ],
+     [
+      -87.486424,
+      41.615159
+     ],
+     [
+      -87.478803,
+      41.611508
+     ],
+     [
+      -87.477307,
+      41.610945
+     ],
+     [
+      -87.475487,
+      41.610708
+     ],
+     [
+      -87.4451,
+      41.610515
+     ],
+     [
+      -87.433911,
+      41.61019
+     ],
+     [
+      -87.426636,
+      41.609746
+     ],
+     [
+      -87.4246,
+      41.609525
+     ],
+     [
+      -87.402858,
+      41.606063
+     ],
+     [
+      -87.402121,
+      41.605992
+     ],
+     [
+      -87.3974,
+      41.605537
+     ],
+     [
+      -87.394525,
+      41.605478
+     ],
+     [
+      -87.34863,
+      41.605762
+     ],
+     [
+      -87.342575,
+      41.605695
+     ],
+     [
+      -87.339447,
+      41.605026
+     ],
+     [
+      -87.338284,
+      41.604863
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Northern Indiana Commuter Transportation District",
+    "line": "South Shore Line (NICTD): Gary Metro Center – Dune Park",
+    "id": "nictd-gary-dune-park",
+    "color": "#98102C",
+    "mode": "commuter_rail",
+    "avg_speed_kmh": 55,
+    "speed_source": "Estimate, not a published average: about 90 mi Millennium Station - South Bend Airport in roughly 2-2.5 h. Not checked against a current timetable.",
+    "geometry_source": "OpenStreetMap (ODbL) via Overpass, routed with opstrace.py over ways tagged operator=NICTD / Northern Indiana Commuter Transportation District.",
+    "geometry_quality": "Traced 15.2 mi Gary Metro Center - Miller - Portage/Ogden Dunes - Dune Park on today's NICTD track, no straight-line legs. Documented about 10 mi was the report's rough, unsourced estimate; the trace is longer, but it is the same track the CSS&SB feature uses, whose Hammond - South Bend total (68.6 mi) matches ERJ-1909's 69 mi. Drawn on today's double track (2022-2024 rebuild on the existing right of way, with new Portage/Ogden Dunes and Dune Park platforms) for all years; no realignment here is established.",
+    "segments": [
+     {
+      "start": 1990,
+      "end": 2022,
+      "headway_min": 60,
+      "note": "NICTD trains Gary Metro Center - Dune Park until 6 Aug 2022, when shuttle buses replaced trains on this section for the Double Track project (Streetsblog 2022-09-07 via the report). 2022 is a part year with rail (Jan - Aug). NICTD-era start: NICTD took over operation of the passenger trains in the last days of Dec 1989 - 29 Dec per Wikipedia 'South Shore Line', 30 Dec per a law-journal article (vLex, 'South Shore: little train that could'), 'December 1989' per american-rails; Wikipedia 'Chicago South Shore and South Bend Railroad' gives only '1990'. the CSS&SB ran all but 2-3 days of 1989, so its features end 1989 and NICTD's start 1990. NICTD bought the passenger assets and the track in 1990. Headway 60 min is an ESTIMATE (no current timetable count checked).",
+      "sources": [
+       "Segment-level: Double Track reports (Lakeshore Public Media; Streetsblog); WP-SSL. (as read and reconciled by the research report research/branches/chicago_south_shore_and_south_bend_railroad.txt, 2026-12-23; not re-checked by the tracer)",
+       "https://www.lakeshorepublicmedia.org/2022-02-25/south-shore-line-announces-busing-plan-for-double-track-project",
+       "https://www.lakeshorepublicmedia.org/local-news/2024-03-25/south-shore-line-trains-to-resume-running-between-gary-and-dune-park-in-april",
+       "https://en.wikipedia.org/wiki/South_Shore_Line"
+      ]
+     },
+     {
+      "start": 2024,
+      "end": 2026,
+      "headway_min": 60,
+      "note": "Trains resumed Gary Metro Center - Dune Park on 9 Apr 2024 (Lakeshore Public Media 2024-03-25; Streetsblog 2024-04-10; WP-SSL); new double-track timetable 14 May 2024. NO SEGMENT FOR 2023: all of calendar 2023 was buses only on this section, and a bus is not rail (Rule 1). Headway 60 min is an ESTIMATE (no current timetable count checked). [OPEN] 2026 is the last CONFIRMED year (service running when researched, 2026-12-23), not a known end. Do not read it as a closure.",
+      "sources": [
+       "Segment-level: Lakeshore Public Media 2024-03-25; Streetsblog 2024-04-10; WP-SSL (9 Apr 2024). (as read and reconciled by the research report research/branches/chicago_south_shore_and_south_bend_railroad.txt, 2026-12-23; not re-checked by the tracer)",
+       "https://www.lakeshorepublicmedia.org/local-news/2024-03-25/south-shore-line-trains-to-resume-running-between-gary-and-dune-park-in-april",
+       "https://chi.streetsblog.org/2024/04/10/south-shore-line-double-tracking-concludes-new-schedule-to-be-unveiled-in-may",
+       "https://en.wikipedia.org/wiki/South_Shore_Line"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -87.338284,
+      41.604863
+     ],
+     [
+      -87.333263,
+      41.604156
+     ],
+     [
+      -87.329767,
+      41.603461
+     ],
+     [
+      -87.294294,
+      41.5956
+     ],
+     [
+      -87.291328,
+      41.595128
+     ],
+     [
+      -87.288729,
+      41.594962
+     ],
+     [
+      -87.286837,
+      41.594994
+     ],
+     [
+      -87.284181,
+      41.595274
+     ],
+     [
+      -87.274123,
+      41.597548
+     ],
+     [
+      -87.264646,
+      41.597635
+     ],
+     [
+      -87.263469,
+      41.597776
+     ],
+     [
+      -87.262122,
+      41.598292
+     ],
+     [
+      -87.257049,
+      41.601325
+     ],
+     [
+      -87.254576,
+      41.602245
+     ],
+     [
+      -87.202988,
+      41.614702
+     ],
+     [
+      -87.19768,
+      41.615742
+     ],
+     [
+      -87.173838,
+      41.619201
+     ],
+     [
+      -87.170857,
+      41.619471
+     ],
+     [
+      -87.15573,
+      41.619885
+     ],
+     [
+      -87.13449,
+      41.618254
+     ],
+     [
+      -87.132276,
+      41.618317
+     ],
+     [
+      -87.129884,
+      41.61879
+     ],
+     [
+      -87.127857,
+      41.61959
+     ],
+     [
+      -87.11128,
+      41.628583
+     ],
+     [
+      -87.10884,
+      41.629693
+     ],
+     [
+      -87.070096,
+      41.641663
+     ],
+     [
+      -87.060623,
+      41.645036
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Northern Indiana Commuter Transportation District",
+    "line": "South Shore Line (NICTD): Dune Park – Carroll Avenue (street running)",
+    "id": "nictd-dune-park-carroll-street",
+    "color": "#98102C",
+    "mode": "commuter_rail",
+    "avg_speed_kmh": 55,
+    "speed_source": "Estimate, not a published average: about 90 mi Millennium Station - South Bend Airport in roughly 2-2.5 h. Not checked against a current timetable.",
+    "geometry_source": "OpenStreetMap (ODbL) via Overpass, routed with opstrace.py over ways tagged operator=NICTD / Northern Indiana Commuter Transportation District.",
+    "geometry_quality": "Traced 11.3 mi Dune Park - Beverly Shores - Michigan City - Carroll Ave: today's track to the west edge of Michigan City (7.44 mi) and from the east end of the street section to Carroll Ave (1.41 mi); the 11th / 10th St street running (2.45 mi) is APPROXIMATED on OSM street centrelines (E/W 11th St, then W 10th St; not joined in OSM, snapped about 100 m), reused from the CLS&SB layer - the 2021-23 double track beside 11th St, 10-40 m away, is NOT used for these years. Documented about 12 mi (the report's estimate). Outside the street section the line is drawn on today's (2021-2023 double-tracked) alignment on the same right of way.",
+    "segments": [
+     {
+      "start": 1990,
+      "end": 2022,
+      "headway_min": 60,
+      "note": "NICTD trains through the streets of Michigan City (11th Street station in the street) until 27 Feb 2022; buses Carroll Ave - Dune Park from 28 Feb 2022 for the Double Track project (mysouthshoreline busing notice 'Effective Feb. 28, 2022'; Streetsblog and WP-SSL: street running ended 27 Feb 2022 - consistent). 2022 is a part year (Jan - Feb). Rail returned on the new alignment, which is a separate feature. NICTD-era start: NICTD took over operation of the passenger trains in the last days of Dec 1989 - 29 Dec per Wikipedia 'South Shore Line', 30 Dec per a law-journal article (vLex, 'South Shore: little train that could'), 'December 1989' per american-rails; Wikipedia 'Chicago South Shore and South Bend Railroad' gives only '1990'. the CSS&SB ran all but 2-3 days of 1989, so its features end 1989 and NICTD's start 1990. NICTD bought the passenger assets and the track in 1990. Headway 60 min is an ESTIMATE (no current timetable count checked).",
+      "sources": [
+       "Segment-level: mysouthshoreline.com busing notice; Lakeshore Public Media 2022-02-25; Streetsblog 2023-10-30; WP-SSL. (as read and reconciled by the research report research/branches/chicago_south_shore_and_south_bend_railroad.txt, 2026-12-23; not re-checked by the tracer)",
+       "https://mysouthshoreline.com/long-term-busing-between-carroll-ave-dune-park-stations-effective-feb-28-2022/",
+       "https://www.lakeshorepublicmedia.org/2022-02-25/south-shore-line-announces-busing-plan-for-double-track-project",
+       "https://chi.streetsblog.org/2023/10/30/south-shore-line-reopens-michigan-city-beverly-shores-stations",
+       "https://en.wikipedia.org/wiki/South_Shore_Line"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -87.060623,
+      41.645036
+     ],
+     [
+      -87.019941,
+      41.65952
+     ],
+     [
+      -86.99535,
+      41.668851
+     ],
+     [
+      -86.955999,
+      41.686104
+     ],
+     [
+      -86.938556,
+      41.694276
+     ],
+     [
+      -86.936291,
+      41.695643
+     ],
+     [
+      -86.934649,
+      41.696898
+     ],
+     [
+      -86.934649,
+      41.696898
+     ],
+     [
+      -86.93461,
+      41.696874
+     ],
+     [
+      -86.93461,
+      41.696874
+     ],
+     [
+      -86.926618,
+      41.705121
+     ],
+     [
+      -86.925741,
+      41.705716
+     ],
+     [
+      -86.924802,
+      41.706071
+     ],
+     [
+      -86.913618,
+      41.708072
+     ],
+     [
+      -86.910015,
+      41.709068
+     ],
+     [
+      -86.908941,
+      41.708601
+     ],
+     [
+      -86.894784,
+      41.712536
+     ],
+     [
+      -86.894839,
+      41.712644
+     ],
+     [
+      -86.894272,
+      41.712805
+     ],
+     [
+      -86.893151,
+      41.713009
+     ],
+     [
+      -86.885794,
+      41.712987
+     ],
+     [
+      -86.884029,
+      41.713241
+     ],
+     [
+      -86.881354,
+      41.71333
+     ],
+     [
+      -86.874753,
+      41.713245
+     ],
+     [
+      -86.86764,
+      41.713352
+     ],
+     [
+      -86.867596,
+      41.71335
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Northern Indiana Commuter Transportation District",
+    "line": "South Shore Line (NICTD): Dune Park – Carroll Avenue (double track)",
+    "id": "nictd-dune-park-carroll-double-track",
+    "color": "#98102C",
+    "mode": "commuter_rail",
+    "avg_speed_kmh": 55,
+    "speed_source": "Estimate, not a published average: about 90 mi Millennium Station - South Bend Airport in roughly 2-2.5 h. Not checked against a current timetable.",
+    "geometry_source": "OpenStreetMap (ODbL) via Overpass, routed with opstrace.py over ways tagged operator=NICTD / Northern Indiana Commuter Transportation District.",
+    "geometry_quality": "Traced 11.3 mi Dune Park - Beverly Shores - Michigan City 11th Street - Carroll Ave on today's NICTD double track, no straight-line legs; the new alignment beside 11th St (2.44 mi) replaces the street running. Documented about 12 mi (the report's estimate). This is the alignment of its own era (2023-).",
+    "segments": [
+     {
+      "start": 2023,
+      "end": 2026,
+      "headway_min": 60,
+      "note": "Service between Dune Park and Carroll Avenue resumed 25 Oct 2023 on the new double-track alignment with a new 11th Street station (WP-SSL; Streetsblog 2023-10-30). Until 9 Apr 2024 trains ran South Bend - Dune Park with buses on to Gary; through running resumed 9 Apr 2024. Headway 60 min is an ESTIMATE (no current timetable count checked). [OPEN] 2026 is the last CONFIRMED year (service running when researched, 2026-12-23), not a known end. Do not read it as a closure.",
+      "sources": [
+       "Segment-level: WP-SSL (25 Oct 2023); Streetsblog 2023-10-30. (as read and reconciled by the research report research/branches/chicago_south_shore_and_south_bend_railroad.txt, 2026-12-23; not re-checked by the tracer)",
+       "https://en.wikipedia.org/wiki/South_Shore_Line",
+       "https://chi.streetsblog.org/2023/10/30/south-shore-line-reopens-michigan-city-beverly-shores-stations"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -87.060623,
+      41.645036
+     ],
+     [
+      -87.019941,
+      41.65952
+     ],
+     [
+      -86.99535,
+      41.668851
+     ],
+     [
+      -86.955999,
+      41.686104
+     ],
+     [
+      -86.938556,
+      41.694276
+     ],
+     [
+      -86.936291,
+      41.695643
+     ],
+     [
+      -86.934649,
+      41.696898
+     ],
+     [
+      -86.934649,
+      41.696898
+     ],
+     [
+      -86.926614,
+      41.705211
+     ],
+     [
+      -86.92561,
+      41.705844
+     ],
+     [
+      -86.924208,
+      41.706238
+     ],
+     [
+      -86.920194,
+      41.706769
+     ],
+     [
+      -86.913473,
+      41.707942
+     ],
+     [
+      -86.910085,
+      41.708828
+     ],
+     [
+      -86.906671,
+      41.709283
+     ],
+     [
+      -86.894839,
+      41.712644
+     ],
+     [
+      -86.894272,
+      41.712805
+     ],
+     [
+      -86.893151,
+      41.713009
+     ],
+     [
+      -86.885794,
+      41.712987
+     ],
+     [
+      -86.884029,
+      41.713241
+     ],
+     [
+      -86.881354,
+      41.71333
+     ],
+     [
+      -86.874753,
+      41.713245
+     ],
+     [
+      -86.86764,
+      41.713352
+     ],
+     [
+      -86.867596,
+      41.71335
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Northern Indiana Commuter Transportation District",
+    "line": "South Shore Line (NICTD): Carroll Avenue – South Bend (Washington St)",
+    "id": "nictd-carroll-south-bend-washington",
+    "color": "#98102C",
+    "mode": "commuter_rail",
+    "avg_speed_kmh": 55,
+    "speed_source": "Estimate, not a published average: about 90 mi Millennium Station - South Bend Airport in roughly 2-2.5 h. Not checked against a current timetable.",
+    "geometry_source": "OpenStreetMap (ODbL) via Overpass, routed with opstrace.py over ways tagged operator=NICTD / Northern Indiana Commuter Transportation District.",
+    "geometry_quality": "Traced 30.3 mi Carroll Ave - Hudson Lake - New Carlisle - Bendix Drive area - the 1970 South Bend station (2702 W Washington St), on today's NICTD track (29.08 mi to the airport junction) and the NICTD-tagged station spur (1.25 mi), no straight-line legs. Documented: OHM way 199373267's 30.5-mi grade Carroll Ave - 1970 station; the OHM grade lies within 15 m of the drawn line.",
+    "segments": [
+     {
+      "start": 1990,
+      "end": 1992,
+      "headway_min": 60,
+      "note": "NICTD trains to the South Bend station on W Washington St (built by the CSS&SB, opened July 1970, shared with Amtrak from 1971) until the terminus moved to the airport on 20/21 Nov 1992 (20 Nov per Wikipedia South Bend Airport station; 21 Nov per WP-SSL and american-rails). The boundary year 1992 is drawn on both this feature and the airport feature. NICTD-era start: NICTD took over operation of the passenger trains in the last days of Dec 1989 - 29 Dec per Wikipedia 'South Shore Line', 30 Dec per a law-journal article (vLex, 'South Shore: little train that could'), 'December 1989' per american-rails; Wikipedia 'Chicago South Shore and South Bend Railroad' gives only '1990'. the CSS&SB ran all but 2-3 days of 1989, so its features end 1989 and NICTD's start 1990. NICTD bought the passenger assets and the track in 1990. Headway 60 min is an ESTIMATE (no current timetable count checked).",
+      "sources": [
+       "Segment-level: WP-SSL; american-rails; Wikipedia 'South Bend station'; Wikipedia 'South Bend Airport station'. (as read and reconciled by the research report research/branches/chicago_south_shore_and_south_bend_railroad.txt, 2026-12-23; not re-checked by the tracer)",
+       "https://en.wikipedia.org/wiki/South_Shore_Line",
+       "https://www.american-rails.com/csssb.html",
+       "https://en.wikipedia.org/wiki/South_Bend_station",
+       "https://en.wikipedia.org/wiki/South_Bend_Airport_station"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -86.867596,
+      41.71335
+     ],
+     [
+      -86.863454,
+      41.713146
+     ],
+     [
+      -86.845379,
+      41.711543
+     ],
+     [
+      -86.843126,
+      41.711459
+     ],
+     [
+      -86.841495,
+      41.711523
+     ],
+     [
+      -86.838416,
+      41.711895
+     ],
+     [
+      -86.835787,
+      41.712456
+     ],
+     [
+      -86.813761,
+      41.717854
+     ],
+     [
+      -86.810542,
+      41.718318
+     ],
+     [
+      -86.807953,
+      41.718397
+     ],
+     [
+      -86.58469,
+      41.716612
+     ],
+     [
+      -86.583257,
+      41.716466
+     ],
+     [
+      -86.581152,
+      41.715975
+     ],
+     [
+      -86.576914,
+      41.714278
+     ],
+     [
+      -86.574689,
+      41.713638
+     ],
+     [
+      -86.572584,
+      41.713249
+     ],
+     [
+      -86.556411,
+      41.7121
+     ],
+     [
+      -86.536612,
+      41.709391
+     ],
+     [
+      -86.520942,
+      41.709159
+     ],
+     [
+      -86.515507,
+      41.709682
+     ],
+     [
+      -86.513664,
+      41.709616
+     ],
+     [
+      -86.498496,
+      41.706379
+     ],
+     [
+      -86.496252,
+      41.706016
+     ],
+     [
+      -86.481065,
+      41.704255
+     ],
+     [
+      -86.475903,
+      41.703936
+     ],
+     [
+      -86.470871,
+      41.703067
+     ],
+     [
+      -86.468412,
+      41.70276
+     ],
+     [
+      -86.390815,
+      41.693701
+     ],
+     [
+      -86.382349,
+      41.692966
+     ],
+     [
+      -86.377435,
+      41.692155
+     ],
+     [
+      -86.360937,
+      41.690139
+     ],
+     [
+      -86.309934,
+      41.683463
+     ],
+     [
+      -86.304251,
+      41.68275
+     ],
+     [
+      -86.301397,
+      41.682366
+     ],
+     [
+      -86.296784,
+      41.681324
+     ],
+     [
+      -86.287063,
+      41.678007
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Northern Indiana Commuter Transportation District",
+    "line": "South Shore Line (NICTD): Carroll Avenue – South Bend Airport",
+    "id": "nictd-carroll-south-bend-airport",
+    "color": "#98102C",
+    "mode": "commuter_rail",
+    "avg_speed_kmh": 55,
+    "speed_source": "Estimate, not a published average: about 90 mi Millennium Station - South Bend Airport in roughly 2-2.5 h. Not checked against a current timetable.",
+    "geometry_source": "OpenStreetMap (ODbL) via Overpass, routed with opstrace.py over ways tagged operator=NICTD / Northern Indiana Commuter Transportation District.",
+    "geometry_quality": "Traced 32.1 mi Carroll Ave - Hudson Lake - South Bend International Airport on today's NICTD track, no straight-line legs: 29.08 mi to the junction west of South Bend, then the airport extension (3.05 mi) east beside Bendix Ave, north and back west to the airport terminal. Documented: about 30.5 mi Carroll Ave - South Bend (OHM grade) plus an airport extension of about 2-3 mi (the report's unsourced estimate; the traced loop is 3.1 mi). A replacement airport station is planned (WP-SSL), not built.",
+    "segments": [
+     {
+      "start": 1992,
+      "end": 2026,
+      "headway_min": 60,
+      "note": "South Bend terminus moved from the Washington St station to the airport on 20/21 Nov 1992 (WP-SSL and american-rails 21 Nov; Wikipedia South Bend Airport station 20 Nov). The extension largely runs on a former freight spur along Bendix Ave, whose pre-1992 freight-only years are not drawn (Rule 1). West of the junction this feature repeats the Carroll Ave - South Bend line, which carried NICTD trains from 1990 (drawn by the Washington St feature to 1992). Six flag stops (Ambridge, Kemil Road, Willard Avenue, LaLumiere, Rolling Prairie, New Carlisle) closed 5 Jul 1994 - station-level, not line-level. During Feb 2022 - Oct 2023 trains still ran South Bend - Carroll Ave (buses only west of Carroll Ave). Headway 60 min is an ESTIMATE (no current timetable count checked). [OPEN] 2026 is the last CONFIRMED year (service running when researched, 2026-12-23), not a known end. Do not read it as a closure.",
+      "sources": [
+       "Segment-level: WP-SSL; american-rails; Wikipedia 'South Bend Airport station'. (as read and reconciled by the research report research/branches/chicago_south_shore_and_south_bend_railroad.txt, 2026-12-23; not re-checked by the tracer)",
+       "https://en.wikipedia.org/wiki/South_Shore_Line",
+       "https://www.american-rails.com/csssb.html",
+       "https://en.wikipedia.org/wiki/South_Bend_Airport_station"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -86.867596,
+      41.71335
+     ],
+     [
+      -86.863454,
+      41.713146
+     ],
+     [
+      -86.845379,
+      41.711543
+     ],
+     [
+      -86.843126,
+      41.711459
+     ],
+     [
+      -86.841495,
+      41.711523
+     ],
+     [
+      -86.838416,
+      41.711895
+     ],
+     [
+      -86.835787,
+      41.712456
+     ],
+     [
+      -86.813761,
+      41.717854
+     ],
+     [
+      -86.810542,
+      41.718318
+     ],
+     [
+      -86.807953,
+      41.718397
+     ],
+     [
+      -86.58469,
+      41.716612
+     ],
+     [
+      -86.583257,
+      41.716466
+     ],
+     [
+      -86.581152,
+      41.715975
+     ],
+     [
+      -86.576914,
+      41.714278
+     ],
+     [
+      -86.574689,
+      41.713638
+     ],
+     [
+      -86.572584,
+      41.713249
+     ],
+     [
+      -86.556411,
+      41.7121
+     ],
+     [
+      -86.536612,
+      41.709391
+     ],
+     [
+      -86.520942,
+      41.709159
+     ],
+     [
+      -86.515507,
+      41.709682
+     ],
+     [
+      -86.513664,
+      41.709616
+     ],
+     [
+      -86.498496,
+      41.706379
+     ],
+     [
+      -86.496252,
+      41.706016
+     ],
+     [
+      -86.481065,
+      41.704255
+     ],
+     [
+      -86.475903,
+      41.703936
+     ],
+     [
+      -86.470871,
+      41.703067
+     ],
+     [
+      -86.468412,
+      41.70276
+     ],
+     [
+      -86.390815,
+      41.693701
+     ],
+     [
+      -86.382349,
+      41.692966
+     ],
+     [
+      -86.377435,
+      41.692155
+     ],
+     [
+      -86.360937,
+      41.690139
+     ],
+     [
+      -86.309934,
+      41.683463
+     ],
+     [
+      -86.308909,
+      41.683521
+     ],
+     [
+      -86.307455,
+      41.684316
+     ],
+     [
+      -86.306473,
+      41.68454
+     ],
+     [
+      -86.294794,
+      41.684733
+     ],
+     [
+      -86.294155,
+      41.684866
+     ],
+     [
+      -86.293694,
+      41.685145
+     ],
+     [
+      -86.293295,
+      41.68567
+     ],
+     [
+      -86.293218,
+      41.686068
+     ],
+     [
+      -86.293443,
+      41.701819
+     ],
+     [
+      -86.293751,
+      41.702539
+     ],
+     [
+      -86.294206,
+      41.702932
+     ],
+     [
+      -86.294797,
+      41.703213
+     ],
+     [
+      -86.295812,
+      41.703311
+     ],
+     [
+      -86.298969,
+      41.702807
+     ],
+     [
+      -86.303234,
+      41.702635
+     ],
+     [
+      -86.303951,
+      41.702338
+     ],
+     [
+      -86.305268,
+      41.70136
+     ],
+     [
+      -86.306302,
+      41.70103
+     ],
+     [
+      -86.311379,
+      41.700792
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Northern Indiana Commuter Transportation District",
+    "line": "South Shore Line (NICTD): Monon Corridor",
+    "id": "nictd-monon-corridor",
+    "color": "#98102C",
+    "mode": "commuter_rail",
+    "avg_speed_kmh": 55,
+    "speed_source": "Estimate, not a published average: about 90 mi Millennium Station - South Bend Airport in roughly 2-2.5 h. Not checked against a current timetable.",
+    "geometry_source": "OpenStreetMap (ODbL) via Overpass, routed with opstrace.py over ways tagged operator=NICTD / Northern Indiana Commuter Transportation District.",
+    "geometry_quality": "Traced 7.4 mi Hammond Gateway - South Hammond - Munster Ridge - Munster/Dyer on OSM ways named 'NICTD Monon Corridor' (operator Northern Indiana Commuter Transportation District), no straight-line legs; the trace ends at the north end of the Munster/Dyer platform, about 0.17 km short of the station node. Documented 'an approximately 8-mile branch' (South Shore Line). Built largely on the former Monon Railroad right of way; this is the alignment of its own era. Electrified, same fleet as the main line; mode commuter_rail like the rest of NICTD.",
+    "segments": [
+     {
+      "start": 2026,
+      "end": 2026,
+      "headway_min": 60,
+      "note": "Monon Corridor (West Lake Corridor), the South Shore Line's first branch, opened 31 Mar 2026 (South Shore Line announcement, new schedule effective Tue 31 Mar 2026; WP-SSL). Opening slipped from May 2025 (CSX underpass at the south end). Whether any trains run through to Chicago or all are shuttles to Hammond Gateway is NOT established. The old Monon Railroad's own passenger service on this corridor is a different company and era, not this feature. Headway 60 min is an ESTIMATE (no current timetable count checked). [OPEN] 2026 is the last CONFIRMED year (service running when researched, 2026-12-23), not a known end. Do not read it as a closure.",
+      "sources": [
+       "Segment-level: mysouthshoreline.com Monon Corridor page; trains.com delay reports; WP-SSL (31 Mar 2026); Hammond Gateway layout. (as read and reconciled by the research report research/branches/chicago_south_shore_and_south_bend_railroad.txt, 2026-12-23; not re-checked by the tracer)",
+       "https://mysouthshoreline.com/?p=26482",
+       "https://www.trains.com/?p=230995",
+       "https://en.wikipedia.org/wiki/South_Shore_Line",
+       "https://en.wikipedia.org/wiki/Hammond_Gateway_station"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -87.52168,
+      41.631326
+     ],
+     [
+      -87.520146,
+      41.631064
+     ],
+     [
+      -87.51952,
+      41.630808
+     ],
+     [
+      -87.518955,
+      41.630268
+     ],
+     [
+      -87.518742,
+      41.62964
+     ],
+     [
+      -87.519089,
+      41.622127
+     ],
+     [
+      -87.519915,
+      41.620011
+     ],
+     [
+      -87.520055,
+      41.61923
+     ],
+     [
+      -87.518867,
+      41.61408
+     ],
+     [
+      -87.518615,
+      41.612161
+     ],
+     [
+      -87.518452,
+      41.578348
+     ],
+     [
+      -87.518561,
+      41.553554
+     ],
+     [
+      -87.518101,
+      41.550146
+     ],
+     [
+      -87.517902,
+      41.543866
+     ],
+     [
+      -87.517898,
+      41.525266
+     ]
+    ]
+   }
+  }
+ ]
+}
