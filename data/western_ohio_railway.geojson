@@ -1,0 +1,1261 @@
+{
+ "type": "FeatureCollection",
+ "metadata": {
+  "railroad": "Western Ohio Railway (Western Ohio Railway Co. 1900-1910 and 1915-1928; Western Ohio Railroad Co. lessee 1910-1915; Western Ohio Railway & Power Corp. 1928-1932), with the Lima, Findlay & Toledo (owned Lima - Findlay, WO-operated) and the Fostoria & Fremont Railway (1911-1930, then WO).",
+  "research_report": "research/branches/western_ohio_railway.txt (2026-12-22)",
+  "traced": "2026-12-22",
+  "note": "Ohio electric interurban Piqua - Sidney - Wapakoneta - Lima - Bluffton - Findlay (79.5 mi by Fowler's mileposts) with branches Wapakoneta - St. Marys - Celina and St. Marys - New Bremen - Minster: the \"Lima Route\" Dayton - Toledo/Cleveland in partnership with the Dayton & Troy (Piqua), the Toledo, Fostoria & Findlay and Fostoria & Fremont (east of Findlay) and the Lake Shore Electric (Fremont). First car 10 Mar 1902, last cars 16 Jan 1932. All features are mode interurban (Rule 7). Fostoria - Findlay under the WO (1930-1932) is already drawn in toledo_fostoria_and_findlay_railway.geojson (id western-ohio-fostoria-findlay) and is not duplicated here.",
+  "colour_note": "Western Ohio colour #BEEB3C pulled programmatically from feature western-ohio-fostoria-findlay in toledo_fostoria_and_findlay_railway.geojson (company string \"Western Ohio Railway\", reused verbatim). Fostoria and Fremont Railway is new to the dataset: every colour in data/ was pulled programmatically and #61F2E4 chosen, used by no company and >45 RGB distance from every existing colour (and well clear of the WO lime).",
+  "ownership_note": "Rule 4: no split of the WO's own lines. 1 Jul 1910 - 30 Jun 1915 the Western Ohio RAILROAD Co. leased and operated the whole property, then the lease was abrogated (RRB memo); the lessee was a same-name shell that \"owned no railway property\", the display name is \"Western Ohio\" either way, and a split would produce identical labels and colours - recorded so a reviewer can disagree (research UNRESOLVED 7: a strict \"a lease counts\" reading could demand three features per line). The 1 Jun 1928 WOR&P acquisition is a reorganisation of the same enterprise. Lima - Findlay was owned by the Lima, Findlay & Toledo but always operated by the WO - colour follows the operator. Splits that DO apply: Fostoria - Fremont, Fostoria & Fremont 1911-1930 -> Western Ohio 1930-1932 (this file); Fostoria - Findlay, TF&F -> WO 1930 (TF&F file).",
+  "freight_only_audit": "Nothing excluded and nothing drawn past passenger service: the RRB memo's ICC revenue table shows passenger revenue every year 1908 - 16 Jan 1932; freight tariffs ran to 6 Jul 1932 and are not drawn. The unrelated modern freight-only \"Western Ohio Railroad\" (St. Henry - Celina 1976-80, ex-Cincinnati Northern) and Western Ohio Rail Authority (St. Marys - Minster, ex-LE&W/NKP) get no features.",
+  "horsecar_audit": "Not applicable: electric from opening (1902).",
+  "omitted": "Research block [7] Minster - Fort Loramie (\"Minster & Loramie Railway\"?): drawable NONE - no passenger year or operator sourced. Block [8] Fostoria - Findlay WO era 1930-1932: already drawn in toledo_fostoria_and_findlay_railway.geojson, not duplicated. Lima city streetcars, Ohio Electric, Fort Wayne Van Wert & Lima, Dayton & Troy, TBG&S: other companies, not drawn here.",
+  "not_yet_sourced": [
+   "Wapakoneta - St. Marys end is [OPEN]: drawn to 1928 (carried from the Celina marker); latest primary touchdown 1915. Whether cars ran to Jan 1932 is not established.",
+   "St. Marys - New Bremen - Minster end is [OPEN]: drawn to 1915 (Celina Democrat timetable); continuation to 1928-1932 likely but unsourced.",
+   "St. Marys - Celina end 1928 rests on the Celina historical marker read only as a search-engine summary (hmdb 193116); latest primary touchdown Sep 1917. Read the full inscription; the marker also calls the road the \"Western Ohio Railroad\" and gives an impossible 1901 start.",
+   "Branch ends generally (research UNRESOLVED 1): passenger cars fell from 21 (1922) to 12 (1923) and revenue roughly halved by 1928 - cuts somewhere, location unknown. Best sources: Scott D. Trostel, The Western Ohio Railway; Hilton & Due; PUCO abandonment orders; Sidney Daily News / Wapakoneta Daily News / Evening Leader / New Bremen Sun 1923-1932.",
+   "Minster - Fort Loramie (UNRESOLVED 2): not drawn; a Minster & Loramie Railway Co. appears in Trostel's title and an Interurban Archives record; Fowler shows Loramie at MP 24.",
+   "Lima - Findlay opening (UNRESOLVED 3): 10 Jan 1906 \"through Bluffton\"; Findlay reached the same day not stated outright.",
+   "First car (UNRESOLVED 4): NBH 10 Mar 1902 vs McGraw \"since Mar. 1, 1902\" - nine days, same year.",
+   "Which sections opened in 1902 vs 1903 (UNRESOLVED 5): Celina and Minster drawn from 1903; mileage arithmetic suggests 1902 but is inference.",
+   "Fostoria & Fremont (UNRESOLVED 6): opened 1910 (chicagorailfan) or 1911 (fostoriamuseum) - drawn 1911; WO purchase 1930 rests on American-Rails alone; who ran the cars 1911-1930 not established; the F&F route itself is not mapped anywhere - drawn on the LE&W grade as a proxy.",
+   "1910-1915 lease (UNRESOLVED 7): not split; see ownership_note.",
+   "Headways (UNRESOLVED 9): sourced only for 1902 (hourly, Lima - St. Marys, NBH) and 1915 (Celina locals and limiteds each ~2-hourly, Celina Democrat). All other headway_min values and every avg_speed_kmh are ESTIMATES."
+  ],
+  "geometry_method": "opstrace (Graph + trace, Douglas-Peucker 8 m, trim_reversals) with a custom operator weighting: the Western Ohio's own OSM grade (railway=abandoned name=\"Western Ohio Electric Railway\", which opstrace's owns() does not catch - copied into the graph as owned, per research/notes/osm-ohio-interurbans-name-only-tags.md) and OHM \"Western Ohio Electric Railway\" tram ways 1x; declared proxies (named roads, the LE&W/NKP centreline, the OHM Lake Erie & Louisville) 1x; other roads 1.6x; all other rail 6x so no steam road is picked up silently. Where neither OSM nor OHM has anything, the line was hand-digitised from the USGS sheets and fed to opstrace as a way. Probes: OSM old_railway_operator~\"Western Ohio|Lima Route|Fostoria (and|&) Fremont\" in 40.1-41.4 N, 84.7-83.0 W (0 ways); railway=abandoned name~\"Electric|Traction|Western Ohio|Interurban\" (5 WO ways Lima - Wapakoneta, plus the Lima & Toledo); fetch_gap over Piqua - Wapakoneta, Lima - Findlay, St. Marys and Fostoria - Fremont (OSM abandoned/trails: only steam roads; OHM: 5 WO tram ways at Lima, the Lake Erie & Louisville). USGS 15-minute (1:62,500) historical sheets, georeferenced from their GeoTIFF tags (polyconic, NAD27): Lima 1906 (GeoTIFF id 225590), Columbus Grove 1906 (224512), Bluffton 1907 (474381), Spencerville 1911 (227002), Loramie 1911 (225645), Sidney 1913 (227109), Troy 1914 (226828), Celina 1914 (224347). Every sheet was checked against OSM overlays (CH&D, LE&W, roads): registration within ~50-100 m. No Nominatim geocodes were used (waypoints are OSM place nodes - each checked to be a village/town/hamlet/city - sheet pixels and the end points of the existing TF&F, Dayton & Troy and Lake Shore Electric layers), so no pin() was needed."
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Western Ohio Railway",
+    "line": "Western Ohio: Lima \u2013 Wapakoneta",
+    "id": "western-ohio-lima-wapakoneta",
+    "color": "#BEEB3C",
+    "mode": "interurban",
+    "avg_speed_kmh": 35,
+    "speed_source": "ESTIMATE, NOT SOURCED: 35 km/h is a typical figure for a single-track Ohio interurban on private right of way with street running in the towns; no Western Ohio running time was read (research report UNRESOLVED 9).",
+    "geometry_source": "opstrace over OpenStreetMap: the Western Ohio's own lifted grade, mapped in OSM only as railway=abandoned with name=\"Western Ohio Electric Railway\" (ways 270004125, 1117970788, 497683784, 270007075; no old_railway_operator), Lima - McBeth Park - Hoover - Cridersville - north edge of Wapakoneta; the last ~1.3 mi into Wapakoneta hand-digitised from the 1906 USGS Lima sheet, which prints \"WESTERN OHIO ELECTRIC R.R.\" on exactly the OSM line (checked by overlay) and shows it continuing beside the CH&D into the town; Lima streets routed over OSM roads.",
+    "geometry_quality": "Traced 14.95 mi Lima (Main St at Market St) - Wapakoneta (Auglaize St at Blackhoof St) against 14.6 mi by Fowler's mileposts (Wapakoneta 32.2 - Lima 46.8). By source: OSM grade (railway=abandoned, name=Western Ohio Electric Railway) 11.7 mi; USGS Lima 1906 sheet, digitised (beside the CH&D) 1.3 mi; (untagged) 0.5 mi; street proxy (town streets) 1.4 mi. The OSM grade matches the 1906 sheet within ~30-60 m. STREET-PROXY legs: Lima, ~1.5 mi from the gap between OSM ways near the cemetery north of McBeth Park to the town centre (the 1906 sheet shows the line turning north then east into the grid; the street route and the Lima terminal are NOT established - drawn to Main St at Market St, where the OSM grade ends); ~0.5 mi of that rides an untagged OSM rail way in Lima. No straight-line legs. ALIGNMENT ERA: the OSM grade is the WO's own right of way (1901-1932), no later alignment.",
+    "segments": [
+     {
+      "start": 1902,
+      "end": 1932,
+      "headway_min": 60,
+      "note": "Western Ohio main line, the first section: Lima - McBeth (McBeth Park, leased by the WO) - Hoover - Cridersville - Long - Wapakoneta. Built by Aug 1901, but no passenger car ran before March 1902: the first car (#15) left St. Marys for Lima via Wapakoneta on Mon 10 Mar 1902 (New Bremen Historic Association); McGraw's Mar 1903 manual says 47 mi \"in operation since Mar. 1, 1902\" - a nine-day conflict, same year. headway_min 60: hourly cars from that first week of March 1902 (NBH) - a 1902 statement only, applied to the whole span as an ESTIMATE. Through \"Lima Route\" cars Dayton - Piqua - Lima - Findlay used this section. End 1932: the Western Ohio ran its last cars 16 Jan 1932 and the line was abandoned and dismantled (1944 RRB memo L-44-86; transportationhistory.org quoting the Sidney Daily News); Cincinnati & Lake Erie Motor Coach buses replaced it from 17 Jan 1932. Freight tariffs were cancelled 6 Jul 1932 - not drawn (Rule 1). Operators: Western Ohio Railway Co. 1902 - 30 Jun 1910; Western Ohio Railroad Co. (same-name lessee) 1 Jul 1910 - 30 Jun 1915; Western Ohio Railway Co. again 1 Jul 1915 - 31 May 1928; Western Ohio Railway & Power Corp. 1 Jun 1928 - 16 Jan 1932 (RRB memo). Not split under Rule 4 - see metadata ownership_note.",
+      "sources": [
+       "Segment-level: 1902 start from New Bremen Historic Association \"The Electric Mule\" and McGraw American Street Railway Investments Mar 1903; 1915 service from the Celina Democrat timetable; 1932 end from the 1944 RRB memo and transportationhistory.org; mileposts Fowler, Ohio Interurban Railways table 292. Headway: 1902 only (NBH); otherwise an estimate.",
+       "https://newbremenhistory.org/en/content/75-the-interurban",
+       "https://archive.org/details/americanstreetr00unkngoog",
+       "https://www.loc.gov/resource/sn88077067/1915-07-30/ed-1/?sp=4",
+       "https://www.govinfo.gov/content/pkg/GOVPUB-RR-28803956211db7e9a20ba375dbffba69/pdf/GOVPUB-RR-28803956211db7e9a20ba375dbffba69.pdf",
+       "https://transportationhistory.org/2025/01/16/1932-the-last-hurrah-for-a-major-interurban-transit-line-in-ohio"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -84.105004,
+      40.739989
+     ],
+     [
+      -84.116602,
+      40.740007
+     ],
+     [
+      -84.11661,
+      40.737339
+     ],
+     [
+      -84.124503,
+      40.737248
+     ],
+     [
+      -84.124481,
+      40.735565
+     ],
+     [
+      -84.126005,
+      40.735534
+     ],
+     [
+      -84.126038,
+      40.733876
+     ],
+     [
+      -84.130865,
+      40.733853
+     ],
+     [
+      -84.130854,
+      40.730385
+     ],
+     [
+      -84.14009,
+      40.73042
+     ],
+     [
+      -84.140241,
+      40.726313
+     ],
+     [
+      -84.140778,
+      40.725785
+     ],
+     [
+      -84.145316,
+      40.723695
+     ],
+     [
+      -84.146934,
+      40.723217
+     ],
+     [
+      -84.147542,
+      40.723067
+     ],
+     [
+      -84.15181,
+      40.722903
+     ],
+     [
+      -84.151792,
+      40.719402
+     ],
+     [
+      -84.151569,
+      40.715581
+     ],
+     [
+      -84.151014,
+      40.654204
+     ],
+     [
+      -84.15086,
+      40.654094
+     ],
+     [
+      -84.146882,
+      40.65418
+     ],
+     [
+      -84.146882,
+      40.653191
+     ],
+     [
+      -84.146067,
+      40.653193
+     ],
+     [
+      -84.145997,
+      40.652217
+     ],
+     [
+      -84.145392,
+      40.652174
+     ],
+     [
+      -84.183045,
+      40.585781
+     ],
+     [
+      -84.184493,
+      40.584703
+     ],
+     [
+      -84.18855,
+      40.578506
+     ],
+     [
+      -84.19167,
+      40.574215
+     ],
+     [
+      -84.194167,
+      40.571355
+     ],
+     [
+      -84.196165,
+      40.569352
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Western Ohio Railway",
+    "line": "Western Ohio: Wapakoneta \u2013 Piqua",
+    "id": "western-ohio-wapakoneta-piqua",
+    "color": "#BEEB3C",
+    "mode": "interurban",
+    "avg_speed_kmh": 35,
+    "speed_source": "ESTIMATE, NOT SOURCED: 35 km/h is a typical figure for a single-track Ohio interurban on private right of way with street running in the towns; no Western Ohio running time was read (research report UNRESOLVED 9).",
+    "geometry_source": "Road proxy over OpenStreetMap, routed with opstrace (named roads weighted as the line, other roads 1.6x, all rail 6x so the CH&D/B&O Toledo line is never used): Wapakoneta - Botkins - Anna - Sidney on the CR 25A / SR 219 corridor (old Dixie Highway, the \"Wapakoneta Road\" of the sheets); Sidney - Lockington on Fair Road (CR 8) and Miami Conservancy Road; Lockington - Piqua on the Piqua - Lockington Road. No OSM or OHM way carries the WO here (railway=abandoned name~Electric|Traction|Western Ohio, old_railway_operator and OHM all probed). The 1906 Lima, 1913 Sidney and 1914 Troy USGS sheets print the electric line on or immediately beside each of these roads (Sidney sheet: \"W. O. EL. R.R.\" beside the Infirmary Road, today Fair Road; Troy sheet: \"ELECTRIC\" on the diagonal Fair Road still follows, then south through Lockington on the line Miami Conservancy Road and the Piqua - Lockington Road now occupy).",
+    "geometry_quality": "Traced 31.73 mi Wapakoneta (Blackhoof St at Auglaize St) - Piqua (junction with the Dayton & Troy layer, N. Main St) against 32.2 mi by Fowler's mileposts (Piqua 0.0 - Lockington 5.0 - Sidney 12.2 - Anna 19.9 - Botkins 25.0 - Wapakoneta 32.2). By source: road proxy (on the 1914 Troy / 1913 Sidney sheets the WO ran on this alignment): Fair Road 5.5 mi; road proxy (1906 Lima / 1913 Sidney sheets: WO beside the Wapakoneta-Sidney road): Sidney-Wapakoneta Road 4.8 mi; road proxy (1906 Lima / 1913 Sidney sheets: WO beside the Wapakoneta-Sidney road): Dixie Highway 3.3 mi; road proxy (1906 Lima / 1913 Sidney sheets: WO beside the Wapakoneta-Sidney road): County Road 25A South 3.2 mi; road proxy (on the 1914 Troy / 1913 Sidney sheets the WO ran on this alignment): North Piqua\u2013Lockington Road 2.6 mi; road proxy (on the 1914 Troy / 1913 Sidney sheets the WO ran on this alignment): Miami Conservancy Road 1.8 mi; street proxy (town streets) 6.4 mi; road proxy (1906 Lima / 1913 Sidney sheets: WO beside the Wapakoneta-Sidney road): Wapakoneta Avenue 1.3 mi; road proxy (on the 1914 Troy / 1913 Sidney sheets the WO ran on this alignment): Piqua Lockington Road 0.8 mi; road proxy (1906 Lima / 1913 Sidney sheets: WO beside the Wapakoneta-Sidney road): County Highway 25A 0.7 mi; road proxy (1906 Lima / 1913 Sidney sheets: WO beside the Wapakoneta-Sidney road): Willipie Street 0.7 mi; road proxy (1906 Lima / 1913 Sidney sheets: WO beside the Wapakoneta-Sidney road): South Main Street 0.7 mi; road proxy (1906 Lima / 1913 Sidney sheets: WO beside the Wapakoneta-Sidney road): South Pike Street 0.5 mi; road proxy (1906 Lima / 1913 Sidney sheets: WO beside the Wapakoneta-Sidney road): North Pike Street 0.3 mi. ROAD PROXY throughout: the sheets put the electric line on the road's own side, so the drawn centreline is ~20-80 m from the real track on the CR 25A and Fair Road stretches (sheet symbol width and georeferencing error, ~50-80 m, are of the same order); between Lockington and Piqua the modern roads appear to occupy the old grade. Wapakoneta and Sidney street running (~3 mi of town streets) is a street proxy - the route through Sidney and both terminals are NOT established. No straight-line legs. ALIGNMENT ERA: today's roads, which may have been straightened since 1932 (CR 25A/I-75 Business near Wapakoneta); not the CH&D steam line beside it.",
+    "segments": [
+     {
+      "start": 1903,
+      "end": 1932,
+      "headway_min": 60,
+      "note": "Western Ohio main line south, Wapakoneta - Botkins - Anna - Sidney - Lockington - Piqua, connecting at Piqua with the Dayton & Troy for Troy and Dayton (the \"Lima Route\" Dayton - Toledo). Start 1903: daytontrolleys.net - the WO \"connected to Dayton and Troy on June 6, 1903 -- completes line between Piqua and Lima\"; McGraw May 1905 lists Sidney and Piqua among towns served. Parts may have run in 1902 (McGraw Mar 1903: 47 mi in operation since 1 Mar 1902, more than Lima - Wapakoneta - St. Marys alone) but which section is not established - not drawn before 1903. The Celina Democrat's 1915 timetable shows cars connecting at Wapakoneta \"for Piqua\". headway_min 60 is an ESTIMATE (NOT SOURCED for this section). End 1932: the Western Ohio ran its last cars 16 Jan 1932 and the line was abandoned and dismantled (1944 RRB memo L-44-86; transportationhistory.org quoting the Sidney Daily News); Cincinnati & Lake Erie Motor Coach buses replaced it from 17 Jan 1932. Freight tariffs were cancelled 6 Jul 1932 - not drawn (Rule 1). The D&T, deprived of this traffic, went into receivership March 1932. Operators: Western Ohio Railway Co. 1902 - 30 Jun 1910; Western Ohio Railroad Co. (same-name lessee) 1 Jul 1910 - 30 Jun 1915; Western Ohio Railway Co. again 1 Jul 1915 - 31 May 1928; Western Ohio Railway & Power Corp. 1 Jun 1928 - 16 Jan 1932 (RRB memo). Not split under Rule 4 - see metadata ownership_note.",
+      "sources": [
+       "Segment-level: 1903 start from daytontrolleys.net (1903 page) with McGraw Mar 1903 and May 1905; 1915 service from the Celina Democrat timetable; 1932 end from the 1944 RRB memo and transportationhistory.org (Sidney Daily News on the last trip); mileposts Fowler table 292. Headway NOT SOURCED.",
+       "https://archive.org/details/americanstreetr00unkngoog",
+       "https://archive.org/details/mcgrawelectricr00jourgoog",
+       "https://www.loc.gov/resource/sn88077067/1915-07-30/ed-1/?sp=4",
+       "https://www.govinfo.gov/content/pkg/GOVPUB-RR-28803956211db7e9a20ba375dbffba69/pdf/GOVPUB-RR-28803956211db7e9a20ba375dbffba69.pdf",
+       "https://transportationhistory.org/2025/01/16/1932-the-last-hurrah-for-a-major-interurban-transit-line-in-ohio"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -84.19635,
+      40.566971
+     ],
+     [
+      -84.196354,
+      40.566896
+     ],
+     [
+      -84.194971,
+      40.566856
+     ],
+     [
+      -84.195043,
+      40.565837
+     ],
+     [
+      -84.194256,
+      40.565797
+     ],
+     [
+      -84.194432,
+      40.562387
+     ],
+     [
+      -84.193894,
+      40.558306
+     ],
+     [
+      -84.190157,
+      40.531709
+     ],
+     [
+      -84.182335,
+      40.469578
+     ],
+     [
+      -84.183359,
+      40.46957
+     ],
+     [
+      -84.183317,
+      40.46779
+     ],
+     [
+      -84.182103,
+      40.467788
+     ],
+     [
+      -84.182008,
+      40.467187
+     ],
+     [
+      -84.175758,
+      40.416927
+     ],
+     [
+      -84.173484,
+      40.397963
+     ],
+     [
+      -84.173187,
+      40.393981
+     ],
+     [
+      -84.167991,
+      40.353408
+     ],
+     [
+      -84.16793,
+      40.346446
+     ],
+     [
+      -84.163566,
+      40.32698
+     ],
+     [
+      -84.161423,
+      40.316294
+     ],
+     [
+      -84.159645,
+      40.307247
+     ],
+     [
+      -84.158158,
+      40.297673
+     ],
+     [
+      -84.157424,
+      40.295768
+     ],
+     [
+      -84.156762,
+      40.294829
+     ],
+     [
+      -84.156685,
+      40.286875
+     ],
+     [
+      -84.158185,
+      40.286849
+     ],
+     [
+      -84.158174,
+      40.285619
+     ],
+     [
+      -84.159387,
+      40.285616
+     ],
+     [
+      -84.159324,
+      40.281948
+     ],
+     [
+      -84.160107,
+      40.281936
+     ],
+     [
+      -84.16555,
+      40.277187
+     ],
+     [
+      -84.171722,
+      40.272808
+     ],
+     [
+      -84.173751,
+      40.271408
+     ],
+     [
+      -84.177848,
+      40.269123
+     ],
+     [
+      -84.178872,
+      40.268816
+     ],
+     [
+      -84.181483,
+      40.268386
+     ],
+     [
+      -84.188926,
+      40.265838
+     ],
+     [
+      -84.189711,
+      40.265423
+     ],
+     [
+      -84.191627,
+      40.263839
+     ],
+     [
+      -84.195916,
+      40.25538
+     ],
+     [
+      -84.196471,
+      40.254686
+     ],
+     [
+      -84.206527,
+      40.247886
+     ],
+     [
+      -84.207847,
+      40.247299
+     ],
+     [
+      -84.212059,
+      40.244258
+     ],
+     [
+      -84.228164,
+      40.233489
+     ],
+     [
+      -84.233665,
+      40.228752
+     ],
+     [
+      -84.233535,
+      40.227378
+     ],
+     [
+      -84.233657,
+      40.21606
+     ],
+     [
+      -84.233596,
+      40.212902
+     ],
+     [
+      -84.233406,
+      40.211853
+     ],
+     [
+      -84.233444,
+      40.210151
+     ],
+     [
+      -84.233599,
+      40.207863
+     ],
+     [
+      -84.234786,
+      40.207842
+     ],
+     [
+      -84.234751,
+      40.206195
+     ],
+     [
+      -84.233546,
+      40.206192
+     ],
+     [
+      -84.233451,
+      40.199642
+     ],
+     [
+      -84.236023,
+      40.195424
+     ],
+     [
+      -84.236231,
+      40.194695
+     ],
+     [
+      -84.235939,
+      40.192781
+     ],
+     [
+      -84.235721,
+      40.192217
+     ],
+     [
+      -84.235041,
+      40.191561
+     ],
+     [
+      -84.233663,
+      40.190965
+     ],
+     [
+      -84.233191,
+      40.190506
+     ],
+     [
+      -84.232923,
+      40.189752
+     ],
+     [
+      -84.233132,
+      40.189313
+     ],
+     [
+      -84.233926,
+      40.188805
+     ],
+     [
+      -84.236667,
+      40.187837
+     ],
+     [
+      -84.242666,
+      40.184492
+     ],
+     [
+      -84.243451,
+      40.183728
+     ],
+     [
+      -84.243709,
+      40.183001
+     ],
+     [
+      -84.243855,
+      40.1805
+     ],
+     [
+      -84.244019,
+      40.173555
+     ],
+     [
+      -84.244698,
+      40.171421
+     ],
+     [
+      -84.244273,
+      40.164074
+     ],
+     [
+      -84.244128,
+      40.1634
+     ],
+     [
+      -84.243158,
+      40.160929
+     ],
+     [
+      -84.242218,
+      40.159432
+     ],
+     [
+      -84.240639,
+      40.157192
+     ],
+     [
+      -84.239786,
+      40.156857
+     ],
+     [
+      -84.239606,
+      40.149748
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Western Ohio Railway",
+    "line": "Western Ohio: Lima \u2013 Findlay",
+    "id": "western-ohio-lima-findlay",
+    "color": "#BEEB3C",
+    "mode": "interurban",
+    "avg_speed_kmh": 35,
+    "speed_source": "ESTIMATE, NOT SOURCED: 35 km/h is a typical figure for a single-track Ohio interurban on private right of way with street running in the towns; no Western Ohio running time was read (research report UNRESOLVED 9).",
+    "geometry_source": "opstrace over OpenStreetMap and OpenHistoricalMap: Lima N. Main St (OSM road) to OHM's \"Western Ohio Electric Railway\" railway=tram ways (201999392, 202001887) out of Lima to the Lake Erie & Western; then, as a PROXY, the OSM centreline of the Lake Erie & Western (old_railway_operator=NKP, today's NS Lima District and abandoned NKP grade) through Beaverdam, Bluffton, Mount Cory and Rawson to Findlay; Findlay streets to the junction with the Toledo, Fostoria & Findlay layer. The 1906 Columbus Grove and 1907 Bluffton USGS sheets print the electric line (\"LIMA AND FINDLAY\", \"WESTERN OHIO ELECTRIC\") as a separate track immediately beside the LE&W from the Lima city edge to Rawson; no OSM or OHM way carries the WO's own track east of Lima.",
+    "geometry_quality": "Traced 32.19 mi Lima (Main St at Market St) - Findlay (Main St at Main Cross St) against 32.7 mi by Fowler's mileposts (Lima 46.8 - Beaver Dam 56.7 - Bluffton 62.8 - Mount Cory 67.3 - Rawson 70.2 - Findlay 79.5; McGraw 1905 \"32 miles\"). By source: PROXY: Lake Erie & Western (NKP) centreline - WO ran beside it 27.8 mi; OHM: Western Ohio Electric Railway (tram) 2.7 mi; street proxy: North Main St, Lima (OHM maps WO track on its north end) 1.3 mi; street proxy (town streets) 0.4 mi. DRAWN ON ANOTHER RAILROAD'S TRACK: 27.8 mi is the Lake Erie & Western centreline standing in for the WO track beside it - the sheets show the two side by side (tens of metres apart) from Lima to Rawson; through the villages (Bluffton, Beaverdam) the WO may have used streets instead, not established. Rawson - Findlay (~6 mi) is checked against NO in-era sheet (the Findlay sheet is 1903, before the line) - adjacency there is assumed. STREET-PROXY: Lima Main St ~1.3 mi (OHM maps WO track on its north end), Findlay ~0.4 mi; both terminals NOT established. No straight-line legs. ALIGNMENT ERA: the LE&W alignment is older than the WO and unchanged.",
+    "segments": [
+     {
+      "start": 1906,
+      "end": 1932,
+      "headway_min": 60,
+      "note": "Lima - Lewis - Beaver Dam - Bluffton - Mount Cory - Rawson - Findlay, the northern half of the Lima Route. Track owned by the affiliated Lima, Findlay & Toledo Railway Co. and always operated by the Western Ohio (RRB memo; McGraw May 1905: \"now being built by an affiliated company\") - owner is not operator, so the feature is the WO's, not split. Start 1906: the Bluffton Icon (\"Bluffton story part 9\", 2019) - \"The Western Ohio Interurban Line opened through Bluffton on January 10, 1906\". That cars reached FINDLAY the same day is not stated outright (research UNRESOLVED 3); 1906 is safe for Lima - Bluffton and very likely for Bluffton - Findlay. The Celina Democrat's 1915 timetable: \"Local cars go through to Findlay without change\". From 1911 Lima Route limiteds continued over the TF&F to Fostoria and the Fostoria & Fremont to Fremont; connection at Findlay with the Toledo, Bowling Green & Southern for Toledo. headway_min 60 is an ESTIMATE (the 1915 Celina timetable implies locals and limiteds each about two-hourly through Wapakoneta; no Lima - Findlay timetable read). End 1932: the Western Ohio ran its last cars 16 Jan 1932 and the line was abandoned and dismantled (1944 RRB memo L-44-86; transportationhistory.org quoting the Sidney Daily News); Cincinnati & Lake Erie Motor Coach buses replaced it from 17 Jan 1932. Freight tariffs were cancelled 6 Jul 1932 - not drawn (Rule 1). Operators: Western Ohio Railway Co. 1902 - 30 Jun 1910; Western Ohio Railroad Co. (same-name lessee) 1 Jul 1910 - 30 Jun 1915; Western Ohio Railway Co. again 1 Jul 1915 - 31 May 1928; Western Ohio Railway & Power Corp. 1 Jun 1928 - 16 Jan 1932 (RRB memo). Not split under Rule 4 - see metadata ownership_note.",
+      "sources": [
+       "Segment-level: 1906 start from the Bluffton Icon (Bluffton story part 9) and McGraw May 1905; 1915 through-cars from the Celina Democrat timetable; 1932 end from the 1944 RRB memo, transportationhistory.org and the Bluffton Icon; mileposts Fowler table 292. Headway NOT SOURCED (estimate).",
+       "https://archive.org/details/mcgrawelectricr00jourgoog",
+       "https://www.loc.gov/resource/sn88077067/1915-07-30/ed-1/?sp=4",
+       "https://www.govinfo.gov/content/pkg/GOVPUB-RR-28803956211db7e9a20ba375dbffba69/pdf/GOVPUB-RR-28803956211db7e9a20ba375dbffba69.pdf",
+       "https://transportationhistory.org/2025/01/16/1932-the-last-hurrah-for-a-major-interurban-transit-line-in-ohio"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -84.105004,
+      40.739989
+     ],
+     [
+      -84.105005,
+      40.759133
+     ],
+     [
+      -84.094828,
+      40.759366
+     ],
+     [
+      -84.09378,
+      40.759576
+     ],
+     [
+      -84.085622,
+      40.762792
+     ],
+     [
+      -84.078326,
+      40.766562
+     ],
+     [
+      -84.061065,
+      40.777599
+     ],
+     [
+      -83.999762,
+      40.817951
+     ],
+     [
+      -83.885494,
+      40.892814
+     ],
+     [
+      -83.769439,
+      40.967343
+     ],
+     [
+      -83.661608,
+      41.036279
+     ],
+     [
+      -83.659746,
+      41.037494
+     ],
+     [
+      -83.657058,
+      41.039572
+     ],
+     [
+      -83.65394,
+      41.039191
+     ],
+     [
+      -83.650243,
+      41.039144
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Western Ohio Railway",
+    "line": "Western Ohio: Wapakoneta \u2013 St. Marys",
+    "id": "western-ohio-wapakoneta-st-marys",
+    "color": "#BEEB3C",
+    "mode": "interurban",
+    "avg_speed_kmh": 35,
+    "speed_source": "ESTIMATE, NOT SOURCED: 35 km/h is a typical figure for a single-track Ohio interurban on private right of way with street running in the towns; no Western Ohio running time was read (research report UNRESOLVED 9).",
+    "geometry_source": "Hand-digitised from the USGS 1906 Lima and 1911 Spencerville sheets (\"WESTERN OHIO ELECTRIC R.R.\" printed west from Wapakoneta beside a road, then via Moulton and Bay north of and across the Toledo & Ohio Central, into St. Marys), traced with opstrace over the digitised way. No OSM or OHM way carries this line (probed: name~Electric|Traction|Western Ohio on railway=abandoned, old_railway_operator, OHM railway ways). The T&OC St. Marys branch and the LE&W are NOT used.",
+    "geometry_quality": "Traced 10.4 mi Wapakoneta (Auglaize St at Blackhoof St) - St. Marys (Spring St / Main St) against 9.7 mi by Fowler (table 293, Wapakoneta 0.0 - Moulton 5.5 - St. Marys 9.7). Entirely HAND-DIGITISED from the sheets, vertices every ~0.1-1 mi along a mostly tangent line: expect ~50-100 m position error (sheet line weight plus georeferencing; the OSM overlay on these sheets sits within ~50-80 m). The ~0.4 mi through Wapakoneta along Auglaize St and ~0.3 mi into St. Marys are approximated through the street grid (town terminals not established). No straight-line legs beyond the digitising itself. ALIGNMENT ERA: 1906/1911 sheets, inside the line's own years.",
+    "segments": [
+     {
+      "start": 1902,
+      "end": 1928,
+      "headway_min": 60,
+      "note": "Wapakoneta - Kohler - Rader - Bay - Moulton - Town Line - St. Marys, the trunk of the Celina and Minster branches. Start 1902: the first car (#15) left the St. Marys car barn for Lima on Mon 10 Mar 1902, hourly cars by that Wednesday, first car 5:45 a.m., last 11:22 p.m. (New Bremen Historic Association); McGraw Mar 1903 has 47 mi running since 1 Mar 1902. headway_min 60 = that 1902 hourly service, applied as an ESTIMATE to later years. [OPEN] END: 1928 is the last CONFIRMED year for this branch, NOT a known end. It is carried at 1928 because every Celina car used this section and the Celina historical marker dates the Celina line to 1928; the latest PRIMARY touchdown is the Celina Democrat's 1915 timetable. The system ran to 16 Jan 1932 and the RRB memo lists Wapakoneta - Celina as WO property, so service very probably continued later - but no source dates when cars actually stopped on this branch. This is a withheld unknown: do not extend without evidence. Company power station at St. Marys (McGraw 1903, 1905); the St. Marys stop moved from the Grand Opera House building across the river in the 1920s (NBH), implying cars into the 1920s. Operators: Western Ohio Railway Co. 1902 - 30 Jun 1910; Western Ohio Railroad Co. (same-name lessee) 1 Jul 1910 - 30 Jun 1915; Western Ohio Railway Co. again 1 Jul 1915 - 31 May 1928; Western Ohio Railway & Power Corp. 1 Jun 1928 - 16 Jan 1932 (RRB memo). Not split under Rule 4 - see metadata ownership_note.",
+      "sources": [
+       "Segment-level: 1902 start and hourly headway from New Bremen Historic Association and McGraw Mar 1903; McGraw May 1905; 1915 service from the Celina Democrat timetable; 1928 last-confirmed year carried from the Celina historical marker (hmdb 193116, read only as a search summary); RRB memo for property; mileage Fowler table 293. End [OPEN].",
+       "https://newbremenhistory.org/en/content/75-the-interurban",
+       "https://archive.org/details/americanstreetr00unkngoog",
+       "https://archive.org/details/mcgrawelectricr00jourgoog",
+       "https://www.loc.gov/resource/sn88077067/1915-07-30/ed-1/?sp=4",
+       "https://www.hmdb.org/m.asp?m=193116",
+       "https://www.govinfo.gov/content/pkg/GOVPUB-RR-28803956211db7e9a20ba375dbffba69/pdf/GOVPUB-RR-28803956211db7e9a20ba375dbffba69.pdf"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -84.196165,
+      40.569352
+     ],
+     [
+      -84.200413,
+      40.56873
+     ],
+     [
+      -84.216656,
+      40.564906
+     ],
+     [
+      -84.224155,
+      40.565948
+     ],
+     [
+      -84.231653,
+      40.565369
+     ],
+     [
+      -84.244148,
+      40.563928
+     ],
+     [
+      -84.251848,
+      40.5626
+     ],
+     [
+      -84.295592,
+      40.557825
+     ],
+     [
+      -84.301841,
+      40.556638
+     ],
+     [
+      -84.30934,
+      40.555451
+     ],
+     [
+      -84.342455,
+      40.551415
+     ],
+     [
+      -84.373692,
+      40.54713
+     ],
+     [
+      -84.381188,
+      40.546415
+     ],
+     [
+      -84.385561,
+      40.545224
+     ],
+     [
+      -84.389308,
+      40.542317
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Western Ohio Railway",
+    "line": "Western Ohio: St. Marys \u2013 Celina",
+    "id": "western-ohio-st-marys-celina",
+    "color": "#BEEB3C",
+    "mode": "interurban",
+    "avg_speed_kmh": 35,
+    "speed_source": "ESTIMATE, NOT SOURCED: 35 km/h is a typical figure for a single-track Ohio interurban on private right of way with street running in the towns; no Western Ohio running time was read (research report UNRESOLVED 9).",
+    "geometry_source": "Hand-digitised from the USGS 1911 Spencerville and 1914 Celina sheets (printed \"WESTERN OHIO ELECTRIC\" beside the \"CELINA TURNPIKE\" along the north shore of Grand Lake St. Marys, and \"ST. MARYS ELECTRIC ROAD\" into Celina), traced with opstrace over the digitised way. No OSM or OHM way carries this line. The Lake Erie & Western (St. Marys - Celina) and the Cincinnati Northern are NOT used.",
+    "geometry_quality": "Traced 9.64 mi St. Marys (Spring St / Main St) - Celina (Main St area) against 10.5 mi by Fowler (table 294, St. Marys 9.7 - Celina 20.2). Entirely HAND-DIGITISED from the sheets: expect ~50-100 m position error; the line runs beside the lakeshore road (Idlewild, Sandy Beach, Edgewater Park stops), today partly realigned. St. Marys and Celina street running (~0.5 mi each) approximated through the grid - the Celina station (Market & Cherry Sts from 1911) is NOT placed exactly. No straight-line legs. ALIGNMENT ERA: 1911/1914 sheets, inside the line's own years.",
+    "segments": [
+     {
+      "start": 1903,
+      "end": 1928,
+      "headway_min": 60,
+      "note": "St. Marys - Reservoir - Sand Beach - Idlewild - Russell - Garland - Neely - Green - Celina, along the north shore of Grand Lake St. Marys. Start: between 1902 and Dec 1903 - McGraw May 1905 names Celina among the towns served and says all sections were complete about 1 Dec 1903; drawn from 1903, the latest end of the bracket (McGraw's 1902 mileage arithmetic suggests 1902 but is inference). The Celina marker's \"1901\" is not a passenger date - no WO car ran before March 1902. End 1928: the only DATED end is the Celina historical marker (\"from 1901 to 1928\"), read only as a search-engine summary - LOW CONFIDENCE, reviewer's call; the latest PRIMARY touchdown is Sep 1917 (Celina Democrat: a W.O. traction car at the Edgewater Park crossing). A strict primary-only reading would end at 1917 [OPEN]. 1928 is also the year of the WOR&P reorganization (inference only). No source puts cars at Celina after 1928. headway_min 60: the Celina Democrat's 1915 printed timetable from Celina has locals about every two hours (6:55, 9:25, 11:25 a.m. ... 10:30 p.m., running \"through to Findlay without change\") interleaved with limiteds about every two hours (8:22, 10:22 a.m. ... 8:22 p.m., connecting at Wapakoneta for Toledo and Dayton) - roughly hourly combined, 1915 only; other years are an ESTIMATE. Operators: Western Ohio Railway Co. 1902 - 30 Jun 1910; Western Ohio Railroad Co. (same-name lessee) 1 Jul 1910 - 30 Jun 1915; Western Ohio Railway Co. again 1 Jul 1915 - 31 May 1928; Western Ohio Railway & Power Corp. 1 Jun 1928 - 16 Jan 1932 (RRB memo). Not split under Rule 4 - see metadata ownership_note.",
+      "sources": [
+       "Segment-level: start bracket from McGraw Mar 1903 / May 1905; 1910-1917 service and the 1915 timetable from the Celina Democrat (Chronicling America); 1928 end from the Celina historical marker (hmdb 193116, summary only); RRB memo for property; mileage Fowler table 294. Headway sourced for 1915 only.",
+       "https://archive.org/details/americanstreetr00unkngoog",
+       "https://archive.org/details/mcgrawelectricr00jourgoog",
+       "https://www.loc.gov/resource/sn88077067/1915-07-30/ed-1/?sp=4",
+       "https://www.loc.gov/resource/sn88077067/1917-09-07/ed-1/?sp=1",
+       "https://www.hmdb.org/m.asp?m=193116",
+       "https://www.govinfo.gov/content/pkg/GOVPUB-RR-28803956211db7e9a20ba375dbffba69/pdf/GOVPUB-RR-28803956211db7e9a20ba375dbffba69.pdf"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -84.389308,
+      40.542317
+     ],
+     [
+      -84.395555,
+      40.543555
+     ],
+     [
+      -84.401802,
+      40.544983
+     ],
+     [
+      -84.408049,
+      40.545124
+     ],
+     [
+      -84.414296,
+      40.544741
+     ],
+     [
+      -84.420543,
+      40.545454
+     ],
+     [
+      -84.426791,
+      40.546642
+     ],
+     [
+      -84.439288,
+      40.549972
+     ],
+     [
+      -84.445536,
+      40.551159
+     ],
+     [
+      -84.44866,
+      40.551491
+     ],
+     [
+      -84.464279,
+      40.551623
+     ],
+     [
+      -84.470525,
+      40.551142
+     ],
+     [
+      -84.495514,
+      40.550546
+     ],
+     [
+      -84.501799,
+      40.550503
+     ],
+     [
+      -84.503924,
+      40.550029
+     ],
+     [
+      -84.53204,
+      40.547196
+     ],
+     [
+      -84.535164,
+      40.547056
+     ],
+     [
+      -84.54141,
+      40.54768
+     ],
+     [
+      -84.555775,
+      40.550548
+     ],
+     [
+      -84.560148,
+      40.550646
+     ],
+     [
+      -84.566396,
+      40.550459
+     ],
+     [
+      -84.570144,
+      40.55008
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Western Ohio Railway",
+    "line": "Western Ohio: St. Marys \u2013 Minster",
+    "id": "western-ohio-st-marys-minster",
+    "color": "#BEEB3C",
+    "mode": "interurban",
+    "avg_speed_kmh": 35,
+    "speed_source": "ESTIMATE, NOT SOURCED: 35 km/h is a typical figure for a single-track Ohio interurban on private right of way with street running in the towns; no Western Ohio running time was read (research report UNRESOLVED 9).",
+    "geometry_source": "Hand-digitised from the USGS 1911 Spencerville and 1911 Loramie sheets, traced with opstrace over the digitised way: south from St. Marys beside the turnpike (printed \"WESTERN OHIO ELECTRIC\"), crossing to the west side of the Lake Erie & Western Minster branch, then on its own line beside today's CR 66A, diagonally SE into New Bremen, and from New Bremen to Minster on the line printed beside the road that is now SR 66 (Washington St / Main St). No OSM or OHM way carries this line. The LE&W/NKP Minster branch (today the Western Ohio Rail Authority freight line) is NOT used.",
+    "geometry_quality": "Traced 10.46 mi St. Marys (Spring St / Main St) - Minster (Main St) against ~11.3 mi by Fowler (table 293, St. Marys 9.7 - New Bremen 18 - Minster 21). Entirely HAND-DIGITISED: expect ~50-100 m position error. CANAL CAVEAT: the New Bremen Historic Association records a 1900 application to lease the Miami & Erie Canal berm bank; the 1911 sheet shows the New Bremen - Minster line along the SR 66 road corridor, ~150 m east of the canal, and that is what is drawn - if the cars used the berm for part of the way, this stretch is off by up to ~150 m. The ~0.4 mi through New Bremen is approximated (street route not established); St. Marys and Minster terminals not established. No straight-line legs. ALIGNMENT ERA: 1911 sheets, inside the line's own years.",
+    "segments": [
+     {
+      "start": 1903,
+      "end": 1915,
+      "headway_min": 120,
+      "note": "St. Marys - Koop - Huenke - Lock Two - New Bremen - Wohrmeyer - Minster (\"The Electric Mule\" in New Bremen's history). Start: between 1902 and Dec 1903 - McGraw May 1905 names New Bremen and Minster, all sections complete about 1 Dec 1903; drawn from 1903. [OPEN] END: 1915 is the last CONFIRMED year, NOT a known end - the Celina Democrat's timetable printed Jul-Dec 1915 says cars \"connect ... at St. Marys with cars for Minster and New Bremen\". Service very likely continued later (the line was still WO property in the 1928-32 Moody's description quoted by the RRB memo, and transportationhistory.org lists New Bremen and Minster among places served), but no later year is confirmed for this branch and no source dates its last car. This is a withheld unknown: do not extend without evidence. Fowler's passenger-tariff stops (Koop, Huenke, Lock Two, Wohrmeyer) prove passenger stops existed but are undated. headway_min 120 is an ESTIMATE (NOT SOURCED). Minster - Fort Loramie (research block [7]) is NOT drawn: no passenger year or operator sourced. Operators: Western Ohio Railway Co. 1902 - 30 Jun 1910; Western Ohio Railroad Co. (same-name lessee) 1 Jul 1910 - 30 Jun 1915; Western Ohio Railway Co. again 1 Jul 1915 - 31 May 1928; Western Ohio Railway & Power Corp. 1 Jun 1928 - 16 Jan 1932 (RRB memo). Not split under Rule 4 - see metadata ownership_note.",
+      "sources": [
+       "Segment-level: start bracket from McGraw May 1905; 1915 last-confirmed year from the Celina Democrat 1915-07-30 timetable; New Bremen Historic Association; RRB memo and transportationhistory.org for later property/places (undated); mileage Fowler table 293. End [OPEN]. Headway NOT SOURCED.",
+       "https://archive.org/details/mcgrawelectricr00jourgoog",
+       "https://www.loc.gov/resource/sn88077067/1915-07-30/ed-1/?sp=4",
+       "https://newbremenhistory.org/en/content/75-the-interurban",
+       "https://www.govinfo.gov/content/pkg/GOVPUB-RR-28803956211db7e9a20ba375dbffba69/pdf/GOVPUB-RR-28803956211db7e9a20ba375dbffba69.pdf",
+       "https://transportationhistory.org/2025/01/16/1932-the-last-hurrah-for-a-major-interurban-transit-line-in-ohio"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -84.389308,
+      40.542317
+     ],
+     [
+      -84.389932,
+      40.538075
+     ],
+     [
+      -84.390243,
+      40.531404
+     ],
+     [
+      -84.389617,
+      40.527592
+     ],
+     [
+      -84.388991,
+      40.520682
+     ],
+     [
+      -84.388367,
+      40.519491
+     ],
+     [
+      -84.39055,
+      40.50996
+     ],
+     [
+      -84.391798,
+      40.50567
+     ],
+     [
+      -84.393046,
+      40.502811
+     ],
+     [
+      -84.39523,
+      40.500094
+     ],
+     [
+      -84.395722,
+      40.499021
+     ],
+     [
+      -84.396344,
+      40.49092
+     ],
+     [
+      -84.396653,
+      40.481389
+     ],
+     [
+      -84.396339,
+      40.474241
+     ],
+     [
+      -84.395712,
+      40.467093
+     ],
+     [
+      -84.393837,
+      40.452797
+     ],
+     [
+      -84.391652,
+      40.448985
+     ],
+     [
+      -84.389468,
+      40.44565
+     ],
+     [
+      -84.387285,
+      40.443267
+     ],
+     [
+      -84.383854,
+      40.440408
+     ],
+     [
+      -84.381047,
+      40.438502
+     ],
+     [
+      -84.380111,
+      40.43612
+     ],
+     [
+      -84.379674,
+      40.431354
+     ],
+     [
+      -84.378988,
+      40.426589
+     ],
+     [
+      -84.377928,
+      40.421823
+     ],
+     [
+      -84.377304,
+      40.417058
+     ],
+     [
+      -84.376681,
+      40.413722
+     ],
+     [
+      -84.37668,
+      40.395613
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Fostoria and Fremont Railway",
+    "line": "Fostoria and Fremont: Fostoria \u2013 Fremont",
+    "id": "fostoria-and-fremont-fostoria-fremont",
+    "color": "#61F2E4",
+    "mode": "interurban",
+    "avg_speed_kmh": 35,
+    "speed_source": "ESTIMATE, NOT SOURCED: 35 km/h is a typical figure for a single-track Ohio interurban on private right of way with street running in the towns; no Western Ohio running time was read (research report UNRESOLVED 9).",
+    "geometry_source": "PROXY over OpenHistoricalMap: the OHM \"Lake Erie & Louisville Railroad\" ways (the Lake Erie & Western's Fostoria - Fremont predecessor; a coarse OHM sketch, ~15 vertices in 20 mi), routed with opstrace, plus Fostoria and Fremont streets from OSM to the junctions with the Toledo, Fostoria & Findlay layer (Fostoria, S. Main St at Center St) and the Lake Shore Electric layer (Fremont). Chosen because Fowler's F&F stops Amsden, Kansas, Burgoon and Havens all lie within ~0.1-0.4 km of that grade (checked against OSM place nodes). No OSM or OHM way carries the Fostoria & Fremont itself; no USGS sheet shows it (the Fostoria and Fremont 15-minute sheets are 1901/1903, before the line; checked the existing lake_shore_electric_railway.geojson and TF&F layer for the end points).",
+    "geometry_quality": "Traced 21.34 mi Fostoria - Fremont against 21 mi by Fowler (table 238: Morris, Jackson, Amsden, Rock, Kansas, Burgoon, Havens, Tucker, Ballville). DRAWN ON ANOTHER RAILROAD'S GRADE AS A PROXY: 20.5 mi on the OHM Lake Erie & Louisville / LE&W line, whose OHM geometry is itself a coarse sketch - the F&F's own route is NOT established; it ran somewhere in this corridor, past these stops, but may have been tens of metres to ~1 km off the steam line (Ballville, an F&F stop, is ~1.5 km from it - the Fremont approach via Ballville is not drawn). STRAIGHT-LINE legs - the OHM sketch is in effect a chain of chords, so this feature is a straight-line approximation along the LE&W corridor: Fostoria NE edge - near Rehoboth 2.4 mi; - W of Amsden 1.4 mi; - Amsden 1.1 mi; - W of Kansas 2.5 mi; - Burgoon - Winters Station 4.3 mi; - Havens 2.6 mi; - E of Havens 0.8 mi; - Fremont W edge 4.2 mi (19.3 mi of chords in all). STREET-PROXY: Fostoria ~0.2 mi (S. Main St / Sandusky St) and Fremont ~0.2 mi (State St), joined to the OHM line by straight links of 0.4 mi (Fostoria) and 0.3 + 0.3 mi (Fremont). ALIGNMENT ERA: the 1870s steam alignment, older than the F&F.",
+    "segments": [
+     {
+      "start": 1911,
+      "end": 1930,
+      "headway_min": 60,
+      "note": "Fostoria & Fremont Railway, Fostoria - Morris - Jackson - Amsden - Rock - Kansas - Burgoon - Havens - Tucker - Ballville - Fremont, the link between the Western Ohio's \"Lima Route\" (via the TF&F to Findlay) and the Lake Shore Electric at Fremont for Cleveland. Jointly owned by the Lake Shore Electric and the Western Ohio (fostoriamuseum: \"joint LSE and WO operation\"; Korach, read only via search summary); management in Fostoria; it had its own cars (F&F 150, donsdepot). Joint ownership by two parents does not make it either parent's - its own colour under Rule 4. Start 1911: fostoriamuseum \"opened in 1911\", consistent with the LSE research file's \"Lima Route limiteds from 1911\". CONFLICT: chicagorailfan gives 1910 - drawn from 1911. End 1930 = the Western Ohio's purchase of the F&F (American-Rails; single secondary source, month unknown) - see the western-ohio-fostoria-fremont feature. Whether the F&F or its parents ran the through cars 1911-1930 is not established (research UNRESOLVED 6). headway_min 60 is an ESTIMATE (NOT SOURCED) - no F&F timetable was read.",
+      "sources": [
+       "Segment-level: 1911 opening from fostoriamuseum ?p=93 (chicagorailfan says 1910 - conflict recorded); joint LSE/WO ownership from fostoriamuseum and Korach (search summary); own cars from donsdepot dr1018; 1930 operator change from American-Rails only; stops from Fowler table 238. Headway NOT SOURCED.",
+       "https://fostoriamuseum.org/?p=93",
+       "https://chicagorailfan.com/aatocain.html",
+       "https://www.american-rails.com/ohintehst.html",
+       "https://donsdepot.irm.org/dr1018.htm"
+      ]
+     }
+    ],
+    "ownership_note": "Rule 4 split of Fostoria - Fremont at the 1930 Western Ohio purchase; identical geometry to western-ohio-fostoria-fremont."
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -83.414071,
+      41.157562
+     ],
+     [
+      -83.414066,
+      41.158986
+     ],
+     [
+      -83.413224,
+      41.159405
+     ],
+     [
+      -83.412109,
+      41.159408
+     ],
+     [
+      -83.410144,
+      41.161157
+     ],
+     [
+      -83.403693,
+      41.16487
+     ],
+     [
+      -83.368956,
+      41.188313
+     ],
+     [
+      -83.348841,
+      41.201593
+     ],
+     [
+      -83.333071,
+      41.212236
+     ],
+     [
+      -83.297686,
+      41.235802
+     ],
+     [
+      -83.235268,
+      41.277203
+     ],
+     [
+      -83.197955,
+      41.30175
+     ],
+     [
+      -83.186508,
+      41.309487
+     ],
+     [
+      -83.125628,
+      41.349776
+     ],
+     [
+      -83.124473,
+      41.350374
+     ],
+     [
+      -83.123181,
+      41.350817
+     ],
+     [
+      -83.119046,
+      41.351595
+     ],
+     [
+      -83.116525,
+      41.351784
+     ],
+     [
+      -83.110553,
+      41.351735
+     ],
+     [
+      -83.111191,
+      41.347627
+     ],
+     [
+      -83.111164,
+      41.346826
+     ],
+     [
+      -83.112907,
+      41.347041
+     ],
+     [
+      -83.113405,
+      41.347198
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Western Ohio Railway",
+    "line": "Western Ohio: Fostoria \u2013 Fremont",
+    "id": "western-ohio-fostoria-fremont",
+    "color": "#BEEB3C",
+    "mode": "interurban",
+    "avg_speed_kmh": 35,
+    "speed_source": "ESTIMATE, NOT SOURCED: 35 km/h is a typical figure for a single-track Ohio interurban on private right of way with street running in the towns; no Western Ohio running time was read (research report UNRESOLVED 9).",
+    "geometry_source": "PROXY over OpenHistoricalMap: the OHM \"Lake Erie & Louisville Railroad\" ways (the Lake Erie & Western's Fostoria - Fremont predecessor; a coarse OHM sketch, ~15 vertices in 20 mi), routed with opstrace, plus Fostoria and Fremont streets from OSM to the junctions with the Toledo, Fostoria & Findlay layer (Fostoria, S. Main St at Center St) and the Lake Shore Electric layer (Fremont). Chosen because Fowler's F&F stops Amsden, Kansas, Burgoon and Havens all lie within ~0.1-0.4 km of that grade (checked against OSM place nodes). No OSM or OHM way carries the Fostoria & Fremont itself; no USGS sheet shows it (the Fostoria and Fremont 15-minute sheets are 1901/1903, before the line; checked the existing lake_shore_electric_railway.geojson and TF&F layer for the end points).",
+    "geometry_quality": "Traced 21.34 mi Fostoria - Fremont against 21 mi by Fowler (table 238: Morris, Jackson, Amsden, Rock, Kansas, Burgoon, Havens, Tucker, Ballville). DRAWN ON ANOTHER RAILROAD'S GRADE AS A PROXY: 20.5 mi on the OHM Lake Erie & Louisville / LE&W line, whose OHM geometry is itself a coarse sketch - the F&F's own route is NOT established; it ran somewhere in this corridor, past these stops, but may have been tens of metres to ~1 km off the steam line (Ballville, an F&F stop, is ~1.5 km from it - the Fremont approach via Ballville is not drawn). STRAIGHT-LINE legs - the OHM sketch is in effect a chain of chords, so this feature is a straight-line approximation along the LE&W corridor: Fostoria NE edge - near Rehoboth 2.4 mi; - W of Amsden 1.4 mi; - Amsden 1.1 mi; - W of Kansas 2.5 mi; - Burgoon - Winters Station 4.3 mi; - Havens 2.6 mi; - E of Havens 0.8 mi; - Fremont W edge 4.2 mi (19.3 mi of chords in all). STREET-PROXY: Fostoria ~0.2 mi (S. Main St / Sandusky St) and Fremont ~0.2 mi (State St), joined to the OHM line by straight links of 0.4 mi (Fostoria) and 0.3 + 0.3 mi (Fremont). ALIGNMENT ERA: the 1870s steam alignment, older than the F&F.",
+    "segments": [
+     {
+      "start": 1930,
+      "end": 1932,
+      "headway_min": 60,
+      "note": "Western Ohio Railway & Power era of Fostoria - Fremont, after the WO bought the Fostoria & Fremont in 1930 (American-Rails - a SINGLE secondary source, possibly derived from chicagorailfan; month unknown; low confidence on the operator change, not on the years). If the 1930 purchase is not confirmed, merge back into fostoria-and-fremont-fostoria-fremont as 1911-1932 - the drawn years do not change, only the colour. End 1932: Lima Route via the F&F until Jan 1932 (LSE research file), fostoriamuseum \"until about 1932\", an F&F car sold to Ohio Power Co. in 1932 (donsdepot); the WO system ran its last cars 16 Jan 1932 (RRB memo; transportationhistory.org). CAUTION: the 1944 RRB memo's list of WO property does not include Fostoria - Fremont. headway_min 60 is an ESTIMATE (NOT SOURCED).",
+      "sources": [
+       "Segment-level: 1930 purchase from American-Rails only; 1932 end from fostoriamuseum ?p=93, donsdepot dr1018, the LSE research file, the 1944 RRB memo and transportationhistory.org (WO system end, inferred to cover this segment); stops from Fowler table 238. Headway NOT SOURCED.",
+       "https://www.american-rails.com/ohintehst.html",
+       "https://fostoriamuseum.org/?p=93",
+       "https://donsdepot.irm.org/dr1018.htm",
+       "https://chicagorailfan.com/aatocain.html",
+       "https://www.govinfo.gov/content/pkg/GOVPUB-RR-28803956211db7e9a20ba375dbffba69/pdf/GOVPUB-RR-28803956211db7e9a20ba375dbffba69.pdf",
+       "https://transportationhistory.org/2025/01/16/1932-the-last-hurrah-for-a-major-interurban-transit-line-in-ohio"
+      ]
+     }
+    ],
+    "ownership_note": "Rule 4 split of Fostoria - Fremont at the 1930 Western Ohio purchase; identical geometry to fostoria-and-fremont-fostoria-fremont."
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -83.414071,
+      41.157562
+     ],
+     [
+      -83.414066,
+      41.158986
+     ],
+     [
+      -83.413224,
+      41.159405
+     ],
+     [
+      -83.412109,
+      41.159408
+     ],
+     [
+      -83.410144,
+      41.161157
+     ],
+     [
+      -83.403693,
+      41.16487
+     ],
+     [
+      -83.368956,
+      41.188313
+     ],
+     [
+      -83.348841,
+      41.201593
+     ],
+     [
+      -83.333071,
+      41.212236
+     ],
+     [
+      -83.297686,
+      41.235802
+     ],
+     [
+      -83.235268,
+      41.277203
+     ],
+     [
+      -83.197955,
+      41.30175
+     ],
+     [
+      -83.186508,
+      41.309487
+     ],
+     [
+      -83.125628,
+      41.349776
+     ],
+     [
+      -83.124473,
+      41.350374
+     ],
+     [
+      -83.123181,
+      41.350817
+     ],
+     [
+      -83.119046,
+      41.351595
+     ],
+     [
+      -83.116525,
+      41.351784
+     ],
+     [
+      -83.110553,
+      41.351735
+     ],
+     [
+      -83.111191,
+      41.347627
+     ],
+     [
+      -83.111164,
+      41.346826
+     ],
+     [
+      -83.112907,
+      41.347041
+     ],
+     [
+      -83.113405,
+      41.347198
+     ]
+    ]
+   }
+  }
+ ]
+}
