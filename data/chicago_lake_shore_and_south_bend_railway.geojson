@@ -1,0 +1,678 @@
+{
+ "type": "FeatureCollection",
+ "metadata": {
+  "railroad": "Chicago, Lake Shore and South Bend Railway (1904-1925; incorporated 1901 as the Chicago & Indiana Air Line Railway, renamed 30 Jul 1904; marketed as the 'South Shore Line' from Dec 1908)",
+  "research_report": "research/branches/chicago_lake_shore_and_south_bend_railway.txt",
+  "note": "Electric interurban South Bend - Michigan City - Gary - Hammond, opened in 1908, extended over the Illinois Central's Kensington & Eastern to Kensington (Pullman, Chicago) in 1909, with an Indiana Harbor street-car branch. Drawn 1908/1909 - 1925; the successor Chicago, South Shore & South Bend Railroad (Insull, 1925 on) is a separate company and gets its own features and colour. Not drawn: (a) CLS&SB trailers hauled Kensington - Randolph St in IC steam suburban trains, 1912-1925 - an IC operation on IC track already drawn in metra.geojson; (b) the Chicago & Indiana Air Line's 1903 East Chicago - Indiana Harbor street car before 1909 - traction (Rule 5) and continuity unsourced; (c) the Tolleston Branch in Gary, discontinued 25 Nov 1910 - no evidence it carried passengers.",
+  "not_yet_sourced": [
+   "Indiana Harbor Branch: start of CLS&SB service (1909 is the first confirmed year); whether the 1903 Air Line cars were electric and whether they ran continuously 1903-1908; which street the branch turned north on ('east of Calumet', CERA-1939 OCR).",
+   "Exact day in mid-July 1925 the CSS&SB took over operation (ERJ vol.66 no.3, 18 Jul 1925, p.109 would settle it). The year 1925 is safe.",
+   "South Bend: dates and street routing of the 1908-1921 terminal(s) (Oliver Hotel on Main St; Sheridan Hotel site); whether 1908 street running already used Orange St / LaSalle Ave. Michigan City: whether 1908 street running used 10th/11th St. Gary: no source found for any relocation.",
+   "All headways and the average speeds are estimates; the 1909 headway pattern is from ERJ-1909 and nothing later was checked.",
+   "Tolleston Branch: opening date and whether it carried passengers (omitted)."
+  ],
+  "color_note": "#B03A6F chosen new for the CLS&SB; no other company in data/ used it when this layer was written."
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Chicago, Lake Shore and South Bend Railway",
+    "line": "Chicago, Lake Shore and South Bend: South Bend – Hammond",
+    "id": "clssb-south-bend-hammond",
+    "color": "#B03A6F",
+    "mode": "interurban",
+    "avg_speed_kmh": 45,
+    "speed_source": "Estimated from ERJ-1909 run times (limiteds South Bend - Pullman, 77 mi, in 2 h 15 min, about 55 km/h; locals 2 h 55 min, about 42 km/h); a blended figure, not a published average.",
+    "geometry_source": "OpenStreetMap (ODbL) and OpenHistoricalMap via Overpass, routed with opstrace.py: the OHM way 'South Shore Line' (start_date 1908-07-01) South Bend (Bendix/Washington St area) - Michigan City; current NICTD South Shore Line track Michigan City - Gary - East Chicago (east end); OSM ways tagged old_railway_operator=CSS&SB (railway=abandoned, partly on the Chicago Avenue street ways) through East Chicago; NICTD track into Hammond; OSM street centrelines in South Bend, Michigan City and Hammond.",
+    "geometry_quality": "Traced 68.7 mi South Bend (LaSalle Ave at Michigan St) - Hammond (Hohman Ave) against ERJ-1909's tariff chart: South Bend - Michigan City 34 mi (traced 33.7 to the 11th Street station), Michigan City - Hammond 35 mi (traced 35.0), South Bend - Hammond 69 mi (traced 68.7). No straight-line leg over 0.2 mi; two short straight joins: 0.17 mi at the east end of Michigan City street running (NICTD track to 11th St centreline) and 0.16 mi in Hammond (Chicago Street centreline to the OSM CSS&SB abandoned way). STREET-CENTRELINE LEGS (approximated, drawn on today's street layout, not a traced track): South Bend 1.9 mi - LaSalle Ave west from Michigan St, a 0.35-mi link along W Colfax Ave where today's street pattern breaks, then Orange St west to the OHM grade; Michigan City 1.9 mi - E/W 11th St, then a ~0.06-mi hop to W 10th St where W 11th St ends, then W 10th St west; Hammond/East Chicago 0.55 mi of Chicago Street centreline joining the two OSM CSS&SB-tagged pieces (the rest of the 2.3-mi Chicago Avenue street running is OSM's own CSS&SB-tagged ways, which are themselves the street). ERA ALIGNMENT, Rule 2: East Chicago is drawn on the pre-1956 Chicago Avenue street running (OSM 'South Shore Line'/'West Chicago Avenue'/'East Chicago Avenue', old_railway_operator=CSS&SB), NOT the September 1956 Toll Road bypass that today's NICTD uses. South Bend is drawn on the pre-1970 street approach (Orange St / LaSalle Ave, per american-rails, describing the line as it was until 1970) and NOT the 1992 airport approach; whether the 1908 routing already used Orange St and LaSalle Ave is not established. LATER ALIGNMENT, stated: the line ends at LaSalle Ave & Michigan St, the terminal from 3 Aug 1921; the 1908-1921 terminal(s) - Main St in front of the Oliver Hotel (ERJ-1909) and at some point the Sheridan Hotel site - lay roughly 0.2 mi away and are not drawn separately, so 1908-1921 shows the 1921 terminal approach. Michigan City uses the 10th/11th St street line (CERA-1939 places the line in West 10th Street); whether the 1908 line used those streets is unverified, and today's 2021-23 double track beside 11th St lies 10-40 m off the centreline drawn. Michigan City - Gary - East Chicago (east end) is today's NICTD track (about 27 mi); no source found for any Gary relocation, and the only other alignment OSM shows there is a 0.5-mi abandoned 'South Shore Line' at Miller lying within 50 m of the drawn line. Between South Bend and Michigan City the drawn OHM grade is the CLS&SB/CSS&SB line as OHM records it from 1908.",
+    "segments": [
+     {
+      "start": 1908,
+      "end": 1925,
+      "headway_min": 60,
+      "note": "South Bend - Michigan City opened for regular service 1 Jul 1908 (ERJ-1909; CERA-1939; WP-SSL; AR; IUSB); Michigan City - Hammond followed 6 Sep 1908 (AR; WP-CSS&SB; CERA-1939 'Fall of 1908'). Hammond was the western terminal until 4 Apr 1909, when trains ran on over the Kensington & Eastern to Kensington (separate feature). Electric interurban, single-phase 6,600 V AC on private right of way, 700 V in the streets of South Bend, Michigan City and East Chicago (ERJ-1909). Headway 60 min is an ESTIMATE from ERJ-1909's 1909 pattern (a local every two hours each way with limiteds in between) and is not sourced for later years. Second track Gary - Hammond Nov 1910 (CERA-1939). From 1912 CLS&SB trail cars ran on from Kensington to Randolph St in Illinois Central steam suburban trains (agreement 25 May 1912 per WP-CSS&SB; 2 Jun 1912 per WP-SSL; 'Fall of 1912' per CERA-1939) - an IC operation over IC track, not drawn as a CLS&SB feature (the IC suburban line is drawn in metra.geojson). South Bend terminal: Main St at the Oliver Hotel in 1909 (ERJ-1909); LaSalle Ave at Michigan St from 3 Aug 1921 (South Bend News-Times, cited by Wikipedia). 1925 is a COMPANY end, not a service end: the CLS&SB went into receivership 28 Feb 1925, was sold at foreclosure 29 Jun 1925 (Commercial & Financial Chronicle, 11 Jul 1925) and the Insull/Midland Utilities successor, the Chicago, South Shore & South Bend Railroad, took actual control about mid-July 1925 (IUSB 15 Jul 1925; ERJ 18 Jul 1925). Trains ran on without a break under the CSS&SB, which belongs to its own feature, not this one.",
+      "sources": [
+       "Segment-level: ERJ-1909 (Electric Railway Journal 10 Apr 1909, history, stations, mileage chart, run times, Oliver Hotel terminal); CERA Bulletin B-04 (1939) dates list; Wikipedia South Shore Line and CSS&SB articles; american-rails.com; IUSB Undergraduate Research Journal article; Wikipedia South Bend station (South Shore Line) citing the South Bend News-Times 3 Aug 1921; Commercial & Financial Chronicle 11 Jul 1925 for the 1925 sale.",
+       "https://libraryarchives.metro.net/DPGTL/ERJ/erj-electric-railway-journal/1909-erj-volume-33-no-15-april-10.pdf",
+       "https://www.cera-chicago.org/Resources/Documents/B04%20South%20Shore%20Line.pdf",
+       "https://en.wikipedia.org/wiki/South_Shore_Line",
+       "https://en.wikipedia.org/wiki/Chicago_South_Shore_and_South_Bend_Railroad",
+       "https://www.american-rails.com/csssb.html",
+       "https://scholarworks.iu.edu/journals/index.php/iusburjh/article/download/36149/39118",
+       "https://en.wikipedia.org/wiki/South_Bend_station_(South_Shore_Line)",
+       "https://fraser.stlouisfed.org/title/commercial-financial-chronicle-1339/july-11-1925-518320/fulltext"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -86.250431,
+      41.679098
+     ],
+     [
+      -86.264772,
+      41.678951
+     ],
+     [
+      -86.265301,
+      41.678797
+     ],
+     [
+      -86.266393,
+      41.678133
+     ],
+     [
+      -86.266692,
+      41.677866
+     ],
+     [
+      -86.266686,
+      41.677558
+     ],
+     [
+      -86.272209,
+      41.677498
+     ],
+     [
+      -86.273288,
+      41.678071
+     ],
+     [
+      -86.273726,
+      41.678168
+     ],
+     [
+      -86.287063,
+      41.678007
+     ],
+     [
+      -86.296784,
+      41.681324
+     ],
+     [
+      -86.301397,
+      41.682366
+     ],
+     [
+      -86.357681,
+      41.689753
+     ],
+     [
+      -86.377314,
+      41.692157
+     ],
+     [
+      -86.380812,
+      41.692782
+     ],
+     [
+      -86.385297,
+      41.693278
+     ],
+     [
+      -86.388944,
+      41.693503
+     ],
+     [
+      -86.470269,
+      41.702955
+     ],
+     [
+      -86.474389,
+      41.703756
+     ],
+     [
+      -86.476277,
+      41.703981
+     ],
+     [
+      -86.48177,
+      41.704317
+     ],
+     [
+      -86.496598,
+      41.706063
+     ],
+     [
+      -86.500889,
+      41.706864
+     ],
+     [
+      -86.512348,
+      41.709411
+     ],
+     [
+      -86.514343,
+      41.7097
+     ],
+     [
+      -86.515094,
+      41.709732
+     ],
+     [
+      -86.520244,
+      41.709139
+     ],
+     [
+      -86.521295,
+      41.709123
+     ],
+     [
+      -86.536638,
+      41.709395
+     ],
+     [
+      -86.557137,
+      41.712201
+     ],
+     [
+      -86.571857,
+      41.713178
+     ],
+     [
+      -86.574174,
+      41.713547
+     ],
+     [
+      -86.576384,
+      41.714107
+     ],
+     [
+      -86.581556,
+      41.716045
+     ],
+     [
+      -86.582736,
+      41.716382
+     ],
+     [
+      -86.584581,
+      41.716622
+     ],
+     [
+      -86.80935,
+      41.7184
+     ],
+     [
+      -86.810659,
+      41.718336
+     ],
+     [
+      -86.813341,
+      41.717967
+     ],
+     [
+      -86.838082,
+      41.711961
+     ],
+     [
+      -86.840164,
+      41.711624
+     ],
+     [
+      -86.843747,
+      41.711448
+     ],
+     [
+      -86.865848,
+      41.713322
+     ],
+     [
+      -86.867265,
+      41.713467
+     ],
+     [
+      -86.868296,
+      41.713302
+     ],
+     [
+      -86.874658,
+      41.713239
+     ],
+     [
+      -86.881321,
+      41.713327
+     ],
+     [
+      -86.886452,
+      41.712948
+     ],
+     [
+      -86.892318,
+      41.712947
+     ],
+     [
+      -86.893583,
+      41.712843
+     ],
+     [
+      -86.894784,
+      41.712536
+     ],
+     [
+      -86.908941,
+      41.708601
+     ],
+     [
+      -86.910015,
+      41.709068
+     ],
+     [
+      -86.913618,
+      41.708072
+     ],
+     [
+      -86.924802,
+      41.706071
+     ],
+     [
+      -86.925741,
+      41.705716
+     ],
+     [
+      -86.926618,
+      41.705121
+     ],
+     [
+      -86.93461,
+      41.696874
+     ],
+     [
+      -86.936256,
+      41.695615
+     ],
+     [
+      -86.938527,
+      41.694242
+     ],
+     [
+      -86.955973,
+      41.686071
+     ],
+     [
+      -86.99535,
+      41.668851
+     ],
+     [
+      -87.019941,
+      41.65952
+     ],
+     [
+      -87.070096,
+      41.641663
+     ],
+     [
+      -87.10884,
+      41.629693
+     ],
+     [
+      -87.11128,
+      41.628583
+     ],
+     [
+      -87.127422,
+      41.619817
+     ],
+     [
+      -87.129388,
+      41.618947
+     ],
+     [
+      -87.131689,
+      41.61839
+     ],
+     [
+      -87.1342,
+      41.618244
+     ],
+     [
+      -87.155122,
+      41.619817
+     ],
+     [
+      -87.170857,
+      41.619471
+     ],
+     [
+      -87.173838,
+      41.619201
+     ],
+     [
+      -87.198874,
+      41.615555
+     ],
+     [
+      -87.202988,
+      41.614702
+     ],
+     [
+      -87.254576,
+      41.602245
+     ],
+     [
+      -87.256282,
+      41.601683
+     ],
+     [
+      -87.257355,
+      41.601166
+     ],
+     [
+      -87.262403,
+      41.598145
+     ],
+     [
+      -87.263967,
+      41.597685
+     ],
+     [
+      -87.274123,
+      41.597548
+     ],
+     [
+      -87.284181,
+      41.595274
+     ],
+     [
+      -87.286837,
+      41.594994
+     ],
+     [
+      -87.290037,
+      41.59502
+     ],
+     [
+      -87.292058,
+      41.595214
+     ],
+     [
+      -87.294294,
+      41.5956
+     ],
+     [
+      -87.332671,
+      41.60406
+     ],
+     [
+      -87.339447,
+      41.605026
+     ],
+     [
+      -87.342575,
+      41.605695
+     ],
+     [
+      -87.34863,
+      41.605762
+     ],
+     [
+      -87.39496,
+      41.605478
+     ],
+     [
+      -87.398463,
+      41.605597
+     ],
+     [
+      -87.402126,
+      41.605964
+     ],
+     [
+      -87.430795,
+      41.610908
+     ],
+     [
+      -87.432297,
+      41.611333
+     ],
+     [
+      -87.433565,
+      41.612206
+     ],
+     [
+      -87.438348,
+      41.618235
+     ],
+     [
+      -87.440086,
+      41.619835
+     ],
+     [
+      -87.440788,
+      41.620304
+     ],
+     [
+      -87.454892,
+      41.627759
+     ],
+     [
+      -87.457236,
+      41.628942
+     ],
+     [
+      -87.458039,
+      41.629195
+     ],
+     [
+      -87.470921,
+      41.629359
+     ],
+     [
+      -87.49937,
+      41.62896
+     ],
+     [
+      -87.501228,
+      41.630418
+     ],
+     [
+      -87.501251,
+      41.63061
+     ],
+     [
+      -87.502029,
+      41.630903
+     ],
+     [
+      -87.503654,
+      41.631019
+     ],
+     [
+      -87.50878,
+      41.630911
+     ],
+     [
+      -87.517276,
+      41.631094
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Chicago, Lake Shore and South Bend Railway",
+    "line": "Chicago, Lake Shore and South Bend: Hammond – Kensington",
+    "id": "clssb-hammond-kensington",
+    "color": "#B03A6F",
+    "mode": "interurban",
+    "avg_speed_kmh": 45,
+    "speed_source": "Estimated from ERJ-1909 run times (limiteds South Bend - Pullman, 77 mi, in 2 h 15 min, about 55 km/h; locals 2 h 55 min, about 42 km/h); a blended figure, not a published average.",
+    "geometry_source": "OpenStreetMap (ODbL) via Overpass: current NICTD South Shore Line track Hammond (Hohman Ave) - Hegewisch - Kensington, i.e. the Kensington & Eastern Railroad, which NICTD bought from the IC in 1996.",
+    "geometry_quality": "Traced 6.7 mi Hammond (Hohman Ave) - Kensington, no straight-line legs. Documented: ERJ-1909 chart Hammond 69 / Pullman 77 = about 8 mi to its 'Pullman' (Kensington) terminal; ICC valuation gives the K&E as 6.973 mi of first main track Kensington - state line, plus roughly 0.4 mi state line - Hohman Ave, about 7.4 mi. The trace is about 10% under that: it stops where the NICTD track meets the Illinois Central, about 0.3 km south of the Kensington (115th St) station platform, and does not follow the IC in to the station. Drawn on today's track. OSM has short abandoned/razed 'South Shore Line' pieces at Hegewisch (well under 0.2 mi, within 25 m of the drawn line), probably from the Hegewisch station rebuild; no evidence of an era-different alignment, but the Hegewisch - Hammond stretch was not researched for realignments.",
+    "segments": [
+     {
+      "start": 1909,
+      "end": 1925,
+      "headway_min": 60,
+      "note": "North (CLS&SB) track of the Kensington & Eastern ready for use under the lease 4 Apr 1909 (ICC-K&E; WP-SSL; AR; CERA-1939 'Spring of 1909'); south track opened 1 Sep 1909 (ICC-K&E). The K&E was an Illinois Central subsidiary (incorporated 10 Oct 1904) that did not operate its property; the CLS&SB ran the passenger trains as lessee with exclusive use of the track (ERJ-1909), so the feature carries CLS&SB colour; the IC ran only freight, and only Kensington - 125th St. At Kensington passengers changed by footbridge to IC suburban steam trains to Randolph St and Van Buren St (ERJ-1909); from 1912 CLS&SB trailers ran through in IC steam trains (IC operation, not drawn). Headway 60 min is an ESTIMATE carried over from the 1909 main-line pattern; ERJ-1909 mentions a more frequent Gary - Pullman local whose headway the OCR loses. 1925 is a COMPANY end, not a service end: the CLS&SB went into receivership 28 Feb 1925, was sold at foreclosure 29 Jun 1925 (Commercial & Financial Chronicle, 11 Jul 1925) and the Insull/Midland Utilities successor, the Chicago, South Shore & South Bend Railroad, took actual control about mid-July 1925 (IUSB 15 Jul 1925; ERJ 18 Jul 1925). Trains ran on without a break under the CSS&SB, which belongs to its own feature, not this one.",
+      "sources": [
+       "Segment-level: ICC Valuation Reports vol.46, Kensington & Eastern (Wikipedia transcription) for the 4 Apr 1909 and 1 Sep 1909 dates and ownership; ERJ-1909 for the lease terms, stations and Kensington transfer; CERA Bulletin B-04 (1939); Wikipedia South Shore Line; american-rails.com; Commercial & Financial Chronicle 11 Jul 1925 for the 1925 sale.",
+       "https://en.wikipedia.org/wiki/Wikipedia:WikiProject_Trains/ICC_valuations/Kensington_and_Eastern_Railroad",
+       "https://libraryarchives.metro.net/DPGTL/ERJ/erj-electric-railway-journal/1909-erj-volume-33-no-15-april-10.pdf",
+       "https://www.cera-chicago.org/Resources/Documents/B04%20South%20Shore%20Line.pdf",
+       "https://en.wikipedia.org/wiki/South_Shore_Line",
+       "https://www.american-rails.com/csssb.html",
+       "https://fraser.stlouisfed.org/title/commercial-financial-chronicle-1339/july-11-1925-518320/fulltext"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -87.517276,
+      41.631094
+     ],
+     [
+      -87.523505,
+      41.63179
+     ],
+     [
+      -87.524467,
+      41.632186
+     ],
+     [
+      -87.526978,
+      41.634242
+     ],
+     [
+      -87.529366,
+      41.635793
+     ],
+     [
+      -87.534928,
+      41.640108
+     ],
+     [
+      -87.538722,
+      41.642547
+     ],
+     [
+      -87.540597,
+      41.643915
+     ],
+     [
+      -87.550811,
+      41.651821
+     ],
+     [
+      -87.557065,
+      41.656841
+     ],
+     [
+      -87.558505,
+      41.657554
+     ],
+     [
+      -87.560278,
+      41.658102
+     ],
+     [
+      -87.561605,
+      41.658282
+     ],
+     [
+      -87.570424,
+      41.658072
+     ],
+     [
+      -87.58927,
+      41.658089
+     ],
+     [
+      -87.591177,
+      41.658399
+     ],
+     [
+      -87.592968,
+      41.659126
+     ],
+     [
+      -87.593925,
+      41.659766
+     ],
+     [
+      -87.594774,
+      41.660582
+     ],
+     [
+      -87.609495,
+      41.677519
+     ],
+     [
+      -87.610282,
+      41.678809
+     ],
+     [
+      -87.612194,
+      41.683096
+     ],
+     [
+      -87.612331,
+      41.683666
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Chicago, Lake Shore and South Bend Railway",
+    "line": "Chicago, Lake Shore and South Bend: Indiana Harbor Branch",
+    "id": "clssb-indiana-harbor-branch",
+    "color": "#B03A6F",
+    "mode": "streetcar",
+    "avg_speed_kmh": 15,
+    "speed_source": "Estimated, unsourced: a typical city street-car speed; no timetable for this branch was found.",
+    "geometry_source": "OpenStreetMap (ODbL) street centrelines only: Kennedy Avenue north from Chicago Avenue, then Michigan Avenue north-east into Indiana Harbor. Nothing of the track survives or is mapped in OSM or OHM.",
+    "geometry_quality": "ENTIRELY APPROXIMATED - street centrelines, 1.96 mi: Kennedy Ave 0.9 mi from Chicago Ave north to Michigan Ave, then Michigan Ave about 1.0 mi north-east to near Main St, Indiana Harbor. The only route evidence is CERA-1939: the car line 'ran on Chicago Avenue to a point East of Calumet [OCR damaged; probably the Grand Calumet River branch of the Indiana Harbor Canal, which crosses Chicago Ave about 0.5 mi west of Kennedy Ave], then North to Indiana Harbor'. WHICH STREET IT TURNED NORTH ON IS NOT SOURCED: Kennedy Ave and Michigan Ave were chosen as the first through street east of the canal and Indiana Harbor's main street, and are a guess. Documented length 3.4 mi (american-rails, for the 1903 East Chicago - Indiana Harbor line); the difference is the Chicago Avenue street running from East Chicago, which is shared with, and already drawn by, the South Bend - Hammond feature, so this feature starts at the junction on Chicago Ave.",
+    "segments": [
+     {
+      "start": 1909,
+      "end": 1925,
+      "headway_min": 30,
+      "note": "Street car branch, East Chicago (junction on Chicago Ave) - Indiana Harbor, the Chicago & Indiana Air Line's original 1903 street railway, acquired with the right of way through East Chicago and operated 'as a street car line until 1926' (CERA-1939, which also prints a photo of CLS&SB car 160 'used on Indiana Harbor Branch'). START IS THE EARLIEST CONFIRMED YEAR, NOT A KNOWN START: 1909 is the first year CLS&SB operation is confirmed (ERJ-1909 lists Indiana Harbor among the places served and 700 V trolley feed in Indiana Harbor). The line ran from Sept 1903 under the Air Line, but what powered the 1903 cars (Rule 5) and whether cars ran continuously 1904-1908 are not sourced. Do not extend earlier without evidence. Headway 30 min is an ESTIMATE, unsourced. The branch was discontinued in 1926 under the CSS&SB (CERA-1939; WP-SSL). 1925 is a COMPANY end, not a service end: the CLS&SB went into receivership 28 Feb 1925, was sold at foreclosure 29 Jun 1925 (Commercial & Financial Chronicle, 11 Jul 1925) and the Insull/Midland Utilities successor, the Chicago, South Shore & South Bend Railroad, took actual control about mid-July 1925 (IUSB 15 Jul 1925; ERJ 18 Jul 1925). Trains ran on without a break under the CSS&SB, which belongs to its own feature, not this one.",
+      "sources": [
+       "Segment-level: CERA Bulletin B-04 (1939) for the branch, its route description, car 160 and the 1926 discontinuance; ERJ-1909 for Indiana Harbor served and 700 V trolley there in 1909; american-rails.com for the 3.4 mi 1903 line; Wikipedia South Shore Line for the 1926 abandonment. No source dates the start of CLS&SB service on the branch.",
+       "https://www.cera-chicago.org/Resources/Documents/B04%20South%20Shore%20Line.pdf",
+       "https://libraryarchives.metro.net/DPGTL/ERJ/erj-electric-railway-journal/1909-erj-volume-33-no-15-april-10.pdf",
+       "https://www.american-rails.com/csssb.html",
+       "https://en.wikipedia.org/wiki/South_Shore_Line"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -87.461677,
+      41.629241
+     ],
+     [
+      -87.461747,
+      41.641784
+     ],
+     [
+      -87.461609,
+      41.642323
+     ],
+     [
+      -87.459516,
+      41.643903
+     ],
+     [
+      -87.446897,
+      41.652888
+     ]
+    ]
+   }
+  }
+ ]
+}
