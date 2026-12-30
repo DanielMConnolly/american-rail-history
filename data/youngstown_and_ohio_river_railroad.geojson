@@ -1,0 +1,1106 @@
+{
+ "type": "FeatureCollection",
+ "metadata": {
+  "note": "Youngstown and Ohio River Railroad, an Ohio interurban Salem - Washingtonville - Leetonia - Lisbon - West Point - East Liverpool (36.0 mi, Fowler), Columbiana County only, electric 1907-1931; plus the two steam-era operators of its Salem - Washingtonville piece. Five features, one per drawable span x operator from the research report: [1] Y&OR Leetonia - Lisbon 1907-1931, [2] Y&OR Salem - Leetonia 1908-1931, [3] Y&OR Lisbon - East Liverpool 1909-1931, [4] Salem Railroad (municipal steam) Salem - Washingtonville 1892-1902, [5] Pittsburgh, Lisbon & Western Salem - Washingtonville 1903 [ANCHOR]. [4] and [5] share identical geometry with the Salem - Washingtonville part of [2] (Rule 4 split by operator). Y&OR features are mode interurban (Rule 7); the steam predecessors are intercity_rail (no better mode value fits a steam short line between two towns). No freight-only piece drawn (mine spurs in the West Point field and at Salem Mine omitted, Rule 1); no animal power anywhere (Rule 5).",
+  "research_report": "research/branches/youngstown_and_ohio_river_railroad.txt",
+  "rule_4": "Three new company colours chosen programmatically on 2026-12-23 as unused by any feature in data/ (maximised CIELAB distance from all ~1,150 existing colours, min dE about 13.5-15.9): Youngstown and Ohio River Railroad #FE4F6B, Salem Railroad, Ohio #99967D, Pittsburgh, Lisbon and Western Railroad #9691B0. The W&LE (#8c2d5a), which later owned the Salem branch, is NOT used: the W&LE never ran passenger trains on it (the Y&OR did). Not splits: the 1910 Warren Bicknell Co. management contract, the 1930-31 receivership, and the Feb-Apr 1931 Briggs & Turvis trial operation (sub-year, inside the closing year).",
+  "not_yet_sourced": [
+   "[ANCHOR] plw-salem-washingtonville: only 1903 is confirmed for PL&W passenger service; Nov 1902 - 1907 is likely but unproven.",
+   "salem-rr-ohio-salem-washingtonville: passenger service 1892-1900 rests only on a 1903 retrospective; direct evidence is 1901-1902.",
+   "Closing day: 23 Apr 1931 [ELR31c] vs 9 Mar 1931 [SAL92][WP] - year agreed.",
+   "Salem - Leetonia opening: first car 12 Dec 1907 [SAL92] vs first confirmed regular service Jan 1908 - drawn from 1908.",
+   "Whether Y&OR cars ran through to Youngstown over the Youngstown & Southern (not drawn either way - Y&S track).",
+   "Partial service south of Lisbon in 1908 (to the McDonald farm, possibly West Point) - undated, not drawn.",
+   "East Liverpool approach (California Hollow / Dresden Ave vs Lisbon St / Pleasant Heights) and the terminal at the Diamond; the Salem street running to Main St / Broadway.",
+   "headway_min is sourced only for 1907-1909 and 1929; every avg_speed_kmh is an estimate.",
+   "Not consulted directly: Hilton & Due pp. 270-271; CERA 'Electric Railways of Northeastern Ohio' pp. 204-209; Ohio PUCO reports."
+  ],
+  "omitted": [
+   "Leetonia - Youngstown: Youngstown & Southern track, a different company - not drawn under the Y&OR name (the Y&S itself is not yet in the dataset).",
+   "Mine spurs in the West Point coal field and the Salem Mine / Delmore Coal sidings: freight only (Rule 1).",
+   "Salem street running from the station yard to Main St / Broadway: route not sourced."
+  ],
+  "freight_only_audit": "New layer 2026-12-23: nothing freight-only drawn; freight and passenger service on the Y&OR began and ended together.",
+  "horsecar_audit": "New layer 2026-12-23: no animal traction on this corridor (steam 1892-1907, electric 1907-1931)."
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Youngstown and Ohio River Railroad",
+    "line": "Youngstown and Ohio River: Leetonia – Lisbon",
+    "id": "yor-leetonia-lisbon",
+    "color": "#FE4F6B",
+    "mode": "interurban",
+    "avg_speed_kmh": 29,
+    "speed_source": "ESTIMATE from one timing: Lisbon - Leetonia, 7.4 mi (Fowler) in 25 min [SN07b, 1907] is about 29 km/h; applied to the whole line, which had heavy grades and curvature south of Lisbon [ERJ08] and street running at both ends, so the true average may be lower. Not a timetable average.",
+    "geometry_source": "Assembled 2026-12-23 by script from (a) OSM ways tagged old_railway_operator=Y&OR (railway=abandoned ways 1149807699-1149807713 and 19015902; the 'Y and O Road' highway way 19017576, which carries abandoned:railway=yes) and one untagged railway=abandoned way (685734298) plus an abandoned Salem siding (913352155), fetched with opstrace.py (fetch_operator_ways / fetch_gap, maps.mail.ru Overpass mirror); (b) hand-read legs from USGS 1:62,500 15' sheets georeferenced from their +proj=poly GeoTIFF tags (NAD27 -> WGS84 via +towgs84=-8,160,176): Lisbon OH 1909 (OH_Lisbon_225602_1909_62500_geo.tif) and Columbiana OH 1909 (OH_Columbiana_224505_1909_62500_geo.tif), both of which print 'Y AND O.R. ELECTRIC R.R.'; Wellsville OH 1937 (OH_Wellsville_226540_1937_62500_geo.tif, postdates the 1931 abandonment) and USGS 1:24,000 East Liverpool North 1960 (OH_East Liverpool North_224963_1960_24000_geo.tif) used only to place road-following approximations. OpenHistoricalMap has no Y&OR, Salem Railroad or PL&W ways in the corridor (its untagged ways here are the PRR and Erie). The OSM-tagged ways sit 30-80 m from the 1909 sheets' line, within the sheets' georeferencing error. Simplified with opstrace douglas_peucker (8 m) then trim_reversals; no out-and-back spurs.",
+    "geometry_quality": "Traced 7.61 mi Leetonia (east side of the village, Y&OR car barn/office area, about -80.7498, 40.8798) - Lisbon (downtown, about -80.7613, 40.7771) against 7.4 mi documented (Fowler table 295: Leetonia 9.3 -> Lisbon 16.7) = 103%. About 6.0 mi on OSM Y&OR-tagged abandoned grade, which overlays the line printed on the 1909 Lisbon and Columbiana sheets. APPROXIMATED legs: (a) 0.44 mi straight N-S joins south of Leetonia between Y&OR ways 1149807700 and 1149807701 (the 1909 Columbiana sheet shows the line straight here along -80.750); (b) about 0.7 mi of straight joins between Y&OR ways north of Lisbon (40.8170-40.8118 and 40.7989-40.7961), where the sheet shows a straight tangent; (c) 0.41 mi hand-read from the 1909 Lisbon sheet into Lisbon (the OSM grade ends at 40.7826). The Lisbon terminal's exact street location is not sourced. Same alignment throughout its era - no later-alignment issue known.",
+    "segments": [
+     {
+      "start": 1907,
+      "end": 1931,
+      "headway_min": 60,
+      "note": "Leetonia - Lisbon, the first Y&OR section opened: trial trip Wed 16 Oct 1907 [SN07a]; regular hourly cars by 25 Oct 1907, 25 minutes each way, 20 cents, meeting Youngstown & Southern cars at Leetonia, flag stops Fair Grounds, Brinker Road, Township Line [SN07b]. In late 1907 power came from a temporary plant shared with the Y&S [ERJ08]; nothing found says the Y&S worked the Lisbon cars, so this is drawn as Y&OR throughout. Hourly in 1908 [ERJ08], 1909 [SN09c] and 1929 [ELR29]; about two-hourly by Mar 1931 [ELRads in the report]. headway_min 60 is SOURCED for 1907, 1908, 1909 and 1929 and an ESTIMATE for the other years. Through running to Youngstown over the Y&S is unresolved and not drawn (Y&S track). Ends 1931: receiver J. D. Dewees from 22 May 1930; sold at auction at Lisbon 24 Feb 1931 to Briggs & Turvis (Turavis), Chicago, who ran it on a trial and abandoned the whole line at midnight 23 Apr 1931 [ELR31c]; [SAL92] and [WP] give 9 Mar 1931 - a CONFLICT on the day, not the year (probably the court's confirmation of the sale). Briggs & Turvis's ~7 weeks of ownership fall inside the closing year and are not split out (Rule 4 note in the report). Freight and passengers ended together - no freight afterlife to trim (Rule 1).",
+      "sources": [
+       "Segment-level: start year from the Salem News Oct 1907 Lisbon dispatches [SN07a][SN07b]; end year from the East Liverpool Review 23 Apr 1931 [ELR31c], with [SAL92]/[WP] agreeing on 1931; headway from [SN07b][ERJ08][SN09c][ELR29]. archive.org item ids follow the report's naming (salem-news-YYYY-MM-DD / east-liverpool-review-YYYY-MM-DD); the report read their djvu.txt OCR.",
+       "[SN07a] https://archive.org/details/salem-news-1907-10-17",
+       "[SN07b] https://archive.org/details/salem-news-1907-10-25",
+       "[ERJ08] https://libraryarchives.metro.net/DPGTL/ERJ/erj-electric-railway-journal/1908-erj-volume-32-no-02-june-13.pdf",
+       "[SN09c] https://archive.org/details/salem-news-1909-06-26",
+       "[ELR29] https://archive.org/details/east-liverpool-review-1929-12-19",
+       "[ELR31c] https://archive.org/details/east-liverpool-review-1931-04-23",
+       "[SAL92] http://history.salem.lib.oh.us/SalemHistory/YesteryearsSearch/1992/Vol1No45Apr14op.pdf",
+       "[WP] https://en.wikipedia.org/wiki/Youngstown_and_Ohio_River_Railroad"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -80.749779,
+      40.879772
+     ],
+     [
+      -80.749572,
+      40.878204
+     ],
+     [
+      -80.75,
+      40.8745
+     ],
+     [
+      -80.749835,
+      40.871402
+     ],
+     [
+      -80.748436,
+      40.867393
+     ],
+     [
+      -80.747721,
+      40.863162
+     ],
+     [
+      -80.747922,
+      40.861531
+     ],
+     [
+      -80.74845,
+      40.859723
+     ],
+     [
+      -80.748998,
+      40.855778
+     ],
+     [
+      -80.749398,
+      40.854664
+     ],
+     [
+      -80.753642,
+      40.848146
+     ],
+     [
+      -80.756127,
+      40.845611
+     ],
+     [
+      -80.763683,
+      40.841373
+     ],
+     [
+      -80.765457,
+      40.83995
+     ],
+     [
+      -80.766849,
+      40.838583
+     ],
+     [
+      -80.767628,
+      40.837605
+     ],
+     [
+      -80.768277,
+      40.836319
+     ],
+     [
+      -80.769131,
+      40.833684
+     ],
+     [
+      -80.77156,
+      40.830327
+     ],
+     [
+      -80.771997,
+      40.828855
+     ],
+     [
+      -80.77234,
+      40.824212
+     ],
+     [
+      -80.77209,
+      40.822072
+     ],
+     [
+      -80.764705,
+      40.799979
+     ],
+     [
+      -80.764464,
+      40.798906
+     ],
+     [
+      -80.764302,
+      40.795431
+     ],
+     [
+      -80.764399,
+      40.784411
+     ],
+     [
+      -80.764191,
+      40.783063
+     ],
+     [
+      -80.7631,
+      40.7814
+     ],
+     [
+      -80.7613,
+      40.7771
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Youngstown and Ohio River Railroad",
+    "line": "Youngstown and Ohio River: Salem – Leetonia",
+    "id": "yor-salem-leetonia",
+    "color": "#FE4F6B",
+    "mode": "interurban",
+    "avg_speed_kmh": 29,
+    "speed_source": "ESTIMATE from one timing: Lisbon - Leetonia, 7.4 mi (Fowler) in 25 min [SN07b, 1907] is about 29 km/h; applied to the whole line, which had heavy grades and curvature south of Lisbon [ERJ08] and street running at both ends, so the true average may be lower. Not a timetable average.",
+    "geometry_source": "Assembled 2026-12-23 by script from (a) OSM ways tagged old_railway_operator=Y&OR (railway=abandoned ways 1149807699-1149807713 and 19015902; the 'Y and O Road' highway way 19017576, which carries abandoned:railway=yes) and one untagged railway=abandoned way (685734298) plus an abandoned Salem siding (913352155), fetched with opstrace.py (fetch_operator_ways / fetch_gap, maps.mail.ru Overpass mirror); (b) hand-read legs from USGS 1:62,500 15' sheets georeferenced from their +proj=poly GeoTIFF tags (NAD27 -> WGS84 via +towgs84=-8,160,176): Lisbon OH 1909 (OH_Lisbon_225602_1909_62500_geo.tif) and Columbiana OH 1909 (OH_Columbiana_224505_1909_62500_geo.tif), both of which print 'Y AND O.R. ELECTRIC R.R.'; Wellsville OH 1937 (OH_Wellsville_226540_1937_62500_geo.tif, postdates the 1931 abandonment) and USGS 1:24,000 East Liverpool North 1960 (OH_East Liverpool North_224963_1960_24000_geo.tif) used only to place road-following approximations. OpenHistoricalMap has no Y&OR, Salem Railroad or PL&W ways in the corridor (its untagged ways here are the PRR and Erie). The OSM-tagged ways sit 30-80 m from the 1909 sheets' line, within the sheets' georeferencing error. Simplified with opstrace douglas_peucker (8 m) then trim_reversals; no out-and-back spurs.",
+    "geometry_quality": "Traced 8.29 mi Salem (Pennsylvania station yard, about -80.858, 40.896) - Washingtonville (6.87 mi) - Leetonia, against 9.3 mi documented (Fowler table 295; Salem - Washingtonville 7.4 mi Fowler, 6.766 mi PL&W valuation, 'about 8' ERJ08) = 89%. The shortfall is mostly at Salem: the drawn line starts at the station yard opposite the Pennsylvania station, while the Y&OR's cars evidently ran on into town across Main St and Broadway [SN08a] - that street leg is not sourced and NOT drawn. OSM: 0.37 mi of abandoned Salem yard siding (913352155), 3.1 mi of untagged abandoned grade (way 685734298, matching the line printed on the 1909 Lisbon sheet), 2.5 mi of Y&OR-tagged grade (1149807699) Washingtonville - Leetonia and 0.23 mi more at Leetonia. APPROXIMATED legs: (a) 0.48 mi straight along the PRR from the Salem yard to the start of way 685734298 (the Salem Railroad ran beside the PRR here; the 1909 sheet cannot separate the two tracks at this scale); (b) 1.22 mi hand-read from the 1909 Lisbon sheet round the curve at the Mahoning/Columbiana county line (40.893-40.901 N); (c) 0.28 mi straight join at Leetonia. ERA: Salem - Washingtonville is the 1892 Salem Railroad steam grade, which the Y&OR leased and electrified; the same alignment serves all three eras. Washingtonville - Leetonia is Y&OR construction.",
+    "segments": [
+     {
+      "start": 1908,
+      "end": 1931,
+      "headway_min": 60,
+      "note": "Salem - Washingtonville was NOT Y&OR-owned: it was the former municipal Salem Railroad (steam, 1892), absorbed by the Pittsburgh, Lisbon & Western in Nov 1902 and later W&LE property, leased to the Y&OR (a 90-year lease per [SAL92]), wired, and worked by Y&OR electric passenger cars [SAL92][ERJ08][DD]; freight on it was still steam-hauled in 1908 [ERJ08]. Washingtonville - Leetonia was new Y&OR construction with two overhead crossings [SAL92]. Drawn from 1908: the first Y&O car reached Salem 12 Dec 1907 [SAL92] but is not shown to be a public run; regular service is confirmed by 22 Jan 1908 (complaints about 'the recent installation of the Y. & O. R. service in Salem' [SN08a]) and hourly Salem - Lisbon by June 1908 [ERJ08]. Cars from Salem in Dec 1908 [SN08d] and Dec 1929 [ELR29]; a 30 Jun 1927 company proposal to stop running west of Washingtonville [SAL92] has no evidence of being carried out, and the line closed as 'between East Liverpool and Salem' [ELR31b][ELR31c]. Connections at Salem with the Stark Electric (Canton, Alliance) and PRR trains. headway_min 60 SOURCED for 1908, 1909 and 1929 [ERJ08][SN09c][ELR29], an ESTIMATE otherwise. Ends 1931: receiver J. D. Dewees from 22 May 1930; sold at auction at Lisbon 24 Feb 1931 to Briggs & Turvis (Turavis), Chicago, who ran it on a trial and abandoned the whole line at midnight 23 Apr 1931 [ELR31c]; [SAL92] and [WP] give 9 Mar 1931 - a CONFLICT on the day, not the year (probably the court's confirmation of the sale). Briggs & Turvis's ~7 weeks of ownership fall inside the closing year and are not split out (Rule 4 note in the report). Freight and passengers ended together - no freight afterlife to trim (Rule 1).",
+      "sources": [
+       "Segment-level: start year from the Salem News 22 Jan 1908 [SN08a] and ERJ 13 Jun 1908 [ERJ08] (12 Dec 1907 first car [SAL92] not counted); end year from [ELR31b][ELR31c]; lease and steam predecessor from [SAL92][ERJ08][DD]; Fowler 1921 tariff stops [JF]. archive.org item ids follow the report's naming (salem-news-YYYY-MM-DD / east-liverpool-review-YYYY-MM-DD); the report read their djvu.txt OCR.",
+       "[SAL92] http://history.salem.lib.oh.us/SalemHistory/YesteryearsSearch/1992/Vol1No45Apr14op.pdf",
+       "[SN08a] https://archive.org/details/salem-news-1908-01-22",
+       "[ERJ08] https://libraryarchives.metro.net/DPGTL/ERJ/erj-electric-railway-journal/1908-erj-volume-32-no-02-june-13.pdf",
+       "[SN08d] https://archive.org/details/salem-news-1908-12-22",
+       "[SN09c] https://archive.org/details/salem-news-1909-06-26",
+       "[ELR29] https://archive.org/details/east-liverpool-review-1929-12-19",
+       "[ELR31b] https://archive.org/details/east-liverpool-review-1931-04-10",
+       "[ELR31c] https://archive.org/details/east-liverpool-review-1931-04-23",
+       "[JF] https://www.branchline.uk/jfpdf/ohiointerurbanrlys.pdf",
+       "[DD] https://donsdepot.irm.org/dr169.htm"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -80.858,
+      40.896
+     ],
+     [
+      -80.854762,
+      40.890421
+     ],
+     [
+      -80.85348,
+      40.889299
+     ],
+     [
+      -80.852677,
+      40.888772
+     ],
+     [
+      -80.849,
+      40.8869
+     ],
+     [
+      -80.843195,
+      40.88426
+     ],
+     [
+      -80.841974,
+      40.883288
+     ],
+     [
+      -80.840222,
+      40.880501
+     ],
+     [
+      -80.839018,
+      40.879401
+     ],
+     [
+      -80.836309,
+      40.877921
+     ],
+     [
+      -80.833256,
+      40.875181
+     ],
+     [
+      -80.831207,
+      40.873779
+     ],
+     [
+      -80.82835,
+      40.872283
+     ],
+     [
+      -80.827405,
+      40.872047
+     ],
+     [
+      -80.826774,
+      40.872044
+     ],
+     [
+      -80.826299,
+      40.872106
+     ],
+     [
+      -80.825334,
+      40.872526
+     ],
+     [
+      -80.813543,
+      40.88185
+     ],
+     [
+      -80.807166,
+      40.891024
+     ],
+     [
+      -80.805,
+      40.893
+     ],
+     [
+      -80.803,
+      40.8959
+     ],
+     [
+      -80.801,
+      40.8993
+     ],
+     [
+      -80.7995,
+      40.901
+     ],
+     [
+      -80.7975,
+      40.9011
+     ],
+     [
+      -80.795,
+      40.9007
+     ],
+     [
+      -80.7925,
+      40.8996
+     ],
+     [
+      -80.791157,
+      40.898634
+     ],
+     [
+      -80.788481,
+      40.897567
+     ],
+     [
+      -80.787789,
+      40.897519
+     ],
+     [
+      -80.773954,
+      40.898101
+     ],
+     [
+      -80.767425,
+      40.896847
+     ],
+     [
+      -80.764466,
+      40.895875
+     ],
+     [
+      -80.762591,
+      40.895394
+     ],
+     [
+      -80.762083,
+      40.895092
+     ],
+     [
+      -80.759432,
+      40.893302
+     ],
+     [
+      -80.755945,
+      40.891211
+     ],
+     [
+      -80.754397,
+      40.88986
+     ],
+     [
+      -80.753417,
+      40.888496
+     ],
+     [
+      -80.752502,
+      40.886699
+     ],
+     [
+      -80.75,
+      40.881
+     ],
+     [
+      -80.749779,
+      40.879772
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Youngstown and Ohio River Railroad",
+    "line": "Youngstown and Ohio River: Lisbon – East Liverpool",
+    "id": "yor-lisbon-east-liverpool",
+    "color": "#FE4F6B",
+    "mode": "interurban",
+    "avg_speed_kmh": 29,
+    "speed_source": "ESTIMATE from one timing: Lisbon - Leetonia, 7.4 mi (Fowler) in 25 min [SN07b, 1907] is about 29 km/h; applied to the whole line, which had heavy grades and curvature south of Lisbon [ERJ08] and street running at both ends, so the true average may be lower. Not a timetable average.",
+    "geometry_source": "Assembled 2026-12-23 by script from (a) OSM ways tagged old_railway_operator=Y&OR (railway=abandoned ways 1149807699-1149807713 and 19015902; the 'Y and O Road' highway way 19017576, which carries abandoned:railway=yes) and one untagged railway=abandoned way (685734298) plus an abandoned Salem siding (913352155), fetched with opstrace.py (fetch_operator_ways / fetch_gap, maps.mail.ru Overpass mirror); (b) hand-read legs from USGS 1:62,500 15' sheets georeferenced from their +proj=poly GeoTIFF tags (NAD27 -> WGS84 via +towgs84=-8,160,176): Lisbon OH 1909 (OH_Lisbon_225602_1909_62500_geo.tif) and Columbiana OH 1909 (OH_Columbiana_224505_1909_62500_geo.tif), both of which print 'Y AND O.R. ELECTRIC R.R.'; Wellsville OH 1937 (OH_Wellsville_226540_1937_62500_geo.tif, postdates the 1931 abandonment) and USGS 1:24,000 East Liverpool North 1960 (OH_East Liverpool North_224963_1960_24000_geo.tif) used only to place road-following approximations. OpenHistoricalMap has no Y&OR, Salem Railroad or PL&W ways in the corridor (its untagged ways here are the PRR and Erie). The OSM-tagged ways sit 30-80 m from the 1909 sheets' line, within the sheets' georeferencing error. Simplified with opstrace douglas_peucker (8 m) then trim_reversals; no out-and-back spurs.",
+    "geometry_quality": "Traced 18.48 mi Lisbon - West Point - East Liverpool (the Diamond, -80.5794, 40.6201) against 19.3 mi documented (Fowler table 295: Lisbon 16.7 -> East Liverpool 36.0) = 96%. About 10.1 mi on OSM Y&OR-tagged grade (abandoned ways 1149807708-1149807713 and the 'Y and O Road' highway 19017576, roughly McCurdy/Rock Camp - Annesley Road), which overlays the line printed on the 1909 Columbiana sheet south of Lisbon. APPROXIMATED legs: (a) 1.28 mi hand-read from the 1909 Lisbon and Columbiana sheets through and out of Lisbon (40.777-40.766 N); (b) 1.30 mi down the Patterson Run valley (40.740-40.722 N) and (c) 1.43 mi through West Point (-80.713 to -80.688), both hand-placed along the valley floor from the 1937 Wellsville sheet, which postdates abandonment and shows no line - no contemporary map covers south of 40.75 N (the 1904 Wellsville sheet predates the line and was not available as a GeoTIFF); the valley constrains these to within a few hundred metres; (d) about 0.75 mi of short straight joins between OSM fragments; (e) 3.61 mi East Liverpool approach, a ROAD-FOLLOWING APPROXIMATION from the end of Y and O Road down California Hollow / Carpenter Run and Dresden Ave to the Diamond, placed on the 1960 East Liverpool North 1:24,000 sheet. That route is inferred from the 1930 routing dispute naming Dresden Ave [report FTS hits] and is NOT confirmed: the 1909 news has the Liverpool end of the line at Pleasant Heights [SN09a], and Lisbon Street (SR 267) along the ridge through La Croft and Pleasant Heights is the other candidate - either way the drawn leg is within about 0.5 mi of the real line. Whether the Y&OR's own track or East Liverpool Traction & Light street track reached the Diamond is not established.",
+    "segments": [
+     {
+      "start": 1909,
+      "end": 1931,
+      "headway_min": 60,
+      "note": "Lisbon - West Point - East Liverpool, the last section opened: in Dec 1908 - Jan 1909 the line was open only to the McDonald farm south of Lisbon with a gap to Pleasant Heights [SN08b][SN09a]; temporary Salem - East Liverpool service was inaugurated by 18 Mar 1909 [SN09b], the first car a borrowed Stark Electric car [SN09a]; hourly from June 1909 [SN09c]. Partial service south of Lisbon in 1908 is likely but undated and not drawn. Very heavy construction - four summits, about 47% on curves, over 12,000 ft of trestle [ERJ08]. Hourly from the East Liverpool Diamond 6:30 a.m. - 11:30 p.m. in Dec 1929 [ELR29]; by Mar 1931 about two-hourly with short workings 'To Rock Camp' (the OSM hamlet Rock Camp, 40.694 N 80.663 W, sits at the west end of Y and O Road - a location, not a separate line). headway_min 60 SOURCED for 1909 and 1929, an ESTIMATE otherwise. In early Mar 1931 abandoning only the part south of Lisbon was considered, with no action [ELR31a]; the whole line closed together. Ends 1931: receiver J. D. Dewees from 22 May 1930; sold at auction at Lisbon 24 Feb 1931 to Briggs & Turvis (Turavis), Chicago, who ran it on a trial and abandoned the whole line at midnight 23 Apr 1931 [ELR31c]; [SAL92] and [WP] give 9 Mar 1931 - a CONFLICT on the day, not the year (probably the court's confirmation of the sale). Briggs & Turvis's ~7 weeks of ownership fall inside the closing year and are not split out (Rule 4 note in the report). Freight and passengers ended together - no freight afterlife to trim (Rule 1).",
+      "sources": [
+       "Segment-level: start year from the Salem News 18 Mar 1909 and 26 Jun 1909 [SN09b][SN09c] (and the Dec 1908 - Jan 1909 items showing it NOT yet open [SN08b][SN09a]); end year from [ELR31a][ELR31c]; mileposts [JF]. archive.org item ids follow the report's naming (salem-news-YYYY-MM-DD / east-liverpool-review-YYYY-MM-DD); the report read their djvu.txt OCR.",
+       "[SN08b] https://archive.org/details/salem-news-1908-12-15",
+       "[SN09a] https://archive.org/details/salem-news-1909-01-14",
+       "[SN09b] https://archive.org/details/salem-news-1909-03-18",
+       "[SN09c] https://archive.org/details/salem-news-1909-06-26",
+       "[ERJ08] https://libraryarchives.metro.net/DPGTL/ERJ/erj-electric-railway-journal/1908-erj-volume-32-no-02-june-13.pdf",
+       "[ELR29] https://archive.org/details/east-liverpool-review-1929-12-19",
+       "[ELR31a] https://archive.org/details/east-liverpool-review-1931-03-07",
+       "[ELR31c] https://archive.org/details/east-liverpool-review-1931-04-23",
+       "[JF] https://www.branchline.uk/jfpdf/ohiointerurbanrlys.pdf"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -80.7613,
+      40.7771
+     ],
+     [
+      -80.75,
+      40.7702
+     ],
+     [
+      -80.7453,
+      40.7688
+     ],
+     [
+      -80.7428,
+      40.7672
+     ],
+     [
+      -80.742439,
+      40.766009
+     ],
+     [
+      -80.742068,
+      40.765489
+     ],
+     [
+      -80.740295,
+      40.764018
+     ],
+     [
+      -80.739616,
+      40.763621
+     ],
+     [
+      -80.738927,
+      40.763322
+     ],
+     [
+      -80.737772,
+      40.763034
+     ],
+     [
+      -80.727498,
+      40.761986
+     ],
+     [
+      -80.724911,
+      40.761581
+     ],
+     [
+      -80.724566,
+      40.761446
+     ],
+     [
+      -80.723047,
+      40.760323
+     ],
+     [
+      -80.722355,
+      40.759341
+     ],
+     [
+      -80.722039,
+      40.756982
+     ],
+     [
+      -80.719966,
+      40.752217
+     ],
+     [
+      -80.719986,
+      40.751359
+     ],
+     [
+      -80.720552,
+      40.750281
+     ],
+     [
+      -80.721704,
+      40.74913
+     ],
+     [
+      -80.722155,
+      40.748272
+     ],
+     [
+      -80.722599,
+      40.745209
+     ],
+     [
+      -80.722935,
+      40.743994
+     ],
+     [
+      -80.723698,
+      40.743505
+     ],
+     [
+      -80.724922,
+      40.743131
+     ],
+     [
+      -80.725526,
+      40.742823
+     ],
+     [
+      -80.726849,
+      40.741991
+     ],
+     [
+      -80.729086,
+      40.739686
+     ],
+     [
+      -80.727,
+      40.733
+     ],
+     [
+      -80.722681,
+      40.721486
+     ],
+     [
+      -80.720853,
+      40.720206
+     ],
+     [
+      -80.714245,
+      40.716367
+     ],
+     [
+      -80.713059,
+      40.715496
+     ],
+     [
+      -80.704,
+      40.711
+     ],
+     [
+      -80.695,
+      40.7103
+     ],
+     [
+      -80.687545,
+      40.710009
+     ],
+     [
+      -80.683159,
+      40.710955
+     ],
+     [
+      -80.681762,
+      40.710758
+     ],
+     [
+      -80.68082,
+      40.710479
+     ],
+     [
+      -80.678805,
+      40.709556
+     ],
+     [
+      -80.670403,
+      40.705143
+     ],
+     [
+      -80.664599,
+      40.698329
+     ],
+     [
+      -80.664618,
+      40.692914
+     ],
+     [
+      -80.664768,
+      40.691093
+     ],
+     [
+      -80.665573,
+      40.689155
+     ],
+     [
+      -80.667308,
+      40.686727
+     ],
+     [
+      -80.66792,
+      40.684317
+     ],
+     [
+      -80.66954,
+      40.681969
+     ],
+     [
+      -80.669719,
+      40.681284
+     ],
+     [
+      -80.669628,
+      40.680523
+     ],
+     [
+      -80.669355,
+      40.680061
+     ],
+     [
+      -80.668639,
+      40.679415
+     ],
+     [
+      -80.660908,
+      40.674677
+     ],
+     [
+      -80.659358,
+      40.673566
+     ],
+     [
+      -80.654184,
+      40.668399
+     ],
+     [
+      -80.650802,
+      40.665833
+     ],
+     [
+      -80.64875,
+      40.662847
+     ],
+     [
+      -80.647827,
+      40.66207
+     ],
+     [
+      -80.646398,
+      40.661471
+     ],
+     [
+      -80.645014,
+      40.661327
+     ],
+     [
+      -80.643627,
+      40.661473
+     ],
+     [
+      -80.638549,
+      40.662405
+     ],
+     [
+      -80.637439,
+      40.662462
+     ],
+     [
+      -80.63661,
+      40.662328
+     ],
+     [
+      -80.633032,
+      40.661123
+     ],
+     [
+      -80.631482,
+      40.661097
+     ],
+     [
+      -80.630581,
+      40.661341
+     ],
+     [
+      -80.625908,
+      40.663362
+     ],
+     [
+      -80.62431,
+      40.663909
+     ],
+     [
+      -80.615453,
+      40.665245
+     ],
+     [
+      -80.61416,
+      40.665577
+     ],
+     [
+      -80.613173,
+      40.665994
+     ],
+     [
+      -80.612376,
+      40.666489
+     ],
+     [
+      -80.608461,
+      40.669457
+     ],
+     [
+      -80.607495,
+      40.669884
+     ],
+     [
+      -80.606382,
+      40.670059
+     ],
+     [
+      -80.604794,
+      40.669805
+     ],
+     [
+      -80.600237,
+      40.667848
+     ],
+     [
+      -80.598911,
+      40.667493
+     ],
+     [
+      -80.5941,
+      40.6656
+     ],
+     [
+      -80.5899,
+      40.6634
+     ],
+     [
+      -80.5883,
+      40.6586
+     ],
+     [
+      -80.5882,
+      40.655
+     ],
+     [
+      -80.5885,
+      40.6499
+     ],
+     [
+      -80.5874,
+      40.6436
+     ],
+     [
+      -80.5861,
+      40.6388
+     ],
+     [
+      -80.5842,
+      40.6348
+     ],
+     [
+      -80.5826,
+      40.6297
+     ],
+     [
+      -80.5813,
+      40.6246
+     ],
+     [
+      -80.5794,
+      40.6201
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Salem Railroad, Ohio",
+    "line": "Salem Railroad: Salem – Washingtonville",
+    "id": "salem-rr-ohio-salem-washingtonville",
+    "color": "#99967D",
+    "mode": "intercity_rail",
+    "avg_speed_kmh": 25,
+    "speed_source": "ESTIMATE only - no timetable or running time found for the steam Salem Railroad; 25 km/h assumed for a 7-mile coal-and-passenger steam branch.",
+    "geometry_source": "Assembled 2026-12-23 by script from (a) OSM ways tagged old_railway_operator=Y&OR (railway=abandoned ways 1149807699-1149807713 and 19015902; the 'Y and O Road' highway way 19017576, which carries abandoned:railway=yes) and one untagged railway=abandoned way (685734298) plus an abandoned Salem siding (913352155), fetched with opstrace.py (fetch_operator_ways / fetch_gap, maps.mail.ru Overpass mirror); (b) hand-read legs from USGS 1:62,500 15' sheets georeferenced from their +proj=poly GeoTIFF tags (NAD27 -> WGS84 via +towgs84=-8,160,176): Lisbon OH 1909 (OH_Lisbon_225602_1909_62500_geo.tif) and Columbiana OH 1909 (OH_Columbiana_224505_1909_62500_geo.tif), both of which print 'Y AND O.R. ELECTRIC R.R.' (the steam road's grade, electrified by 1909); Wellsville OH 1937 (OH_Wellsville_226540_1937_62500_geo.tif, postdates the 1931 abandonment) and USGS 1:24,000 East Liverpool North 1960 (OH_East Liverpool North_224963_1960_24000_geo.tif) used only to place road-following approximations. OpenHistoricalMap has no Y&OR, Salem Railroad or PL&W ways in the corridor (its untagged ways here are the PRR and Erie). The OSM-tagged ways sit 30-80 m from the 1909 sheets' line, within the sheets' georeferencing error. Simplified with opstrace douglas_peucker (8 m) then trim_reversals; no out-and-back spurs.",
+    "geometry_quality": "Traced 6.87 mi Salem (station yard opposite the Pennsylvania station) - Washingtonville (Erie crossing) against about 7 mi documented (6.766 mi PL&W valuation summary; 7.4 mi Fowler; 'about 8' ERJ08) = 98-101% of the 6.8-7.0 figures. Identical geometry to the Salem - Washingtonville part of yor-salem-leetonia (see that feature for the leg list): APPROXIMATED legs are 0.48 mi straight beside the PRR out of the Salem yard and 1.22 mi hand-read from the 1909 USGS Lisbon sheet round the county-line curve; the rest is OSM abandoned grade (ways 913352155, 685734298, 1149807699). ERA (Rule 2): the alignment is read from the 1909 sheet, i.e. as the Y&OR used it after electrification; the steam road is assumed to have run on the same grade (the Y&OR leased and wired the existing track rather than rebuilding it [SAL92][ERJ08]) - no earlier map was checked. The Salem Railroad's own Salem station was a frame building at the foot of Depot St [SDN03]; the drawn start is the station yard, not that exact building.",
+    "segments": [
+     {
+      "start": 1892,
+      "end": 1902,
+      "headway_min": 360,
+      "note": "The municipal Salem Railroad, a steam short line built by the City of Salem 1891-92 and put in operation in September 1892 [SDN03], mainly a coal road serving mines along the line [ERJ08], connecting with the Erie at Washingtonville. Ends 1902 as THIS operator's span: circulars announced the transfer to the Pittsburgh, Lisbon & Western, which operated it from 15 Nov 1902 [SDN02]. MEDIUM-LOW CONFIDENCE on the start: that passengers rode from 1892 rests on a 1903 retrospective that the frame station, with a passenger waiting room, had 'served the traveling public which used this line' since construction [SDN03]; direct proof of passengers exists only for Nov 1901 - Nov 1902 (a conductor 'for over a year past' on 'the morning run' [SDN02]) and 1901 (a passenger tariff naming Pople's Crossing, Glenview and Riverside [JF]). The research report sets drawable 1892-1902 and notes the strictest reading would be 1901-1902. headway_min 360 is an ESTIMATE (a few trains a day is assumed; only a 'morning run' is named). Company string carries ', Ohio' to keep it distinct from the unrelated Salem Railroad of New Jersey already in the dataset.",
+      "sources": [
+       "Segment-level: opening Sept 1892 and passenger station from the Salem Daily News 18 Dec 1903 retrospective [SDN03]; transfer to the PL&W after 15 Nov 1902 and the conductor item from the Salem Daily News 17 and 20 Nov 1902 [SDN02]; 1901 passenger tariff from Fowler table 295 [JF]. 1892-1900 passenger service is inferred from the 1903 retrospective only. archive.org item ids follow the report's naming (salem-news-YYYY-MM-DD / east-liverpool-review-YYYY-MM-DD); the report read their djvu.txt OCR.",
+       "[SDN03] https://archive.org/details/salem-news-1903-12-18",
+       "[SDN02] https://archive.org/details/salem-news-1902-11-17",
+       "[JF] https://www.branchline.uk/jfpdf/ohiointerurbanrlys.pdf"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -80.858,
+      40.896
+     ],
+     [
+      -80.854762,
+      40.890421
+     ],
+     [
+      -80.85348,
+      40.889299
+     ],
+     [
+      -80.852677,
+      40.888772
+     ],
+     [
+      -80.849,
+      40.8869
+     ],
+     [
+      -80.843195,
+      40.88426
+     ],
+     [
+      -80.841974,
+      40.883288
+     ],
+     [
+      -80.840222,
+      40.880501
+     ],
+     [
+      -80.839018,
+      40.879401
+     ],
+     [
+      -80.836309,
+      40.877921
+     ],
+     [
+      -80.833256,
+      40.875181
+     ],
+     [
+      -80.831207,
+      40.873779
+     ],
+     [
+      -80.82835,
+      40.872283
+     ],
+     [
+      -80.827405,
+      40.872047
+     ],
+     [
+      -80.826774,
+      40.872044
+     ],
+     [
+      -80.826299,
+      40.872106
+     ],
+     [
+      -80.825334,
+      40.872526
+     ],
+     [
+      -80.813543,
+      40.88185
+     ],
+     [
+      -80.807166,
+      40.891024
+     ],
+     [
+      -80.805,
+      40.893
+     ],
+     [
+      -80.803,
+      40.8959
+     ],
+     [
+      -80.801,
+      40.8993
+     ],
+     [
+      -80.7995,
+      40.901
+     ],
+     [
+      -80.7975,
+      40.9011
+     ],
+     [
+      -80.795,
+      40.9007
+     ],
+     [
+      -80.7925,
+      40.8996
+     ],
+     [
+      -80.791157,
+      40.898634
+     ],
+     [
+      -80.788481,
+      40.897567
+     ],
+     [
+      -80.787789,
+      40.897519
+     ],
+     [
+      -80.773954,
+      40.898101
+     ],
+     [
+      -80.767425,
+      40.896847
+     ],
+     [
+      -80.764466,
+      40.895875
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Pittsburgh, Lisbon and Western Railroad",
+    "line": "Pittsburgh, Lisbon and Western: Salem – Washingtonville",
+    "id": "plw-salem-washingtonville",
+    "color": "#9691B0",
+    "mode": "intercity_rail",
+    "avg_speed_kmh": 25,
+    "speed_source": "ESTIMATE only - no timetable or running time found for PL&W trains on the Salem branch; 25 km/h assumed.",
+    "geometry_source": "Assembled 2026-12-23 by script from (a) OSM ways tagged old_railway_operator=Y&OR (railway=abandoned ways 1149807699-1149807713 and 19015902; the 'Y and O Road' highway way 19017576, which carries abandoned:railway=yes) and one untagged railway=abandoned way (685734298) plus an abandoned Salem siding (913352155), fetched with opstrace.py (fetch_operator_ways / fetch_gap, maps.mail.ru Overpass mirror); (b) hand-read legs from USGS 1:62,500 15' sheets georeferenced from their +proj=poly GeoTIFF tags (NAD27 -> WGS84 via +towgs84=-8,160,176): Lisbon OH 1909 (OH_Lisbon_225602_1909_62500_geo.tif) and Columbiana OH 1909 (OH_Columbiana_224505_1909_62500_geo.tif), both of which print 'Y AND O.R. ELECTRIC R.R.' (the steam road's grade, electrified by 1909); Wellsville OH 1937 (OH_Wellsville_226540_1937_62500_geo.tif, postdates the 1931 abandonment) and USGS 1:24,000 East Liverpool North 1960 (OH_East Liverpool North_224963_1960_24000_geo.tif) used only to place road-following approximations. OpenHistoricalMap has no Y&OR, Salem Railroad or PL&W ways in the corridor (its untagged ways here are the PRR and Erie). The OSM-tagged ways sit 30-80 m from the 1909 sheets' line, within the sheets' georeferencing error. Simplified with opstrace douglas_peucker (8 m) then trim_reversals; no out-and-back spurs.",
+    "geometry_quality": "Traced 6.87 mi Salem (station yard opposite the Pennsylvania station) - Washingtonville (Erie crossing) against about 7 mi documented (6.766 mi PL&W valuation summary; 7.4 mi Fowler; 'about 8' ERJ08) = 98-101% of the 6.8-7.0 figures. Identical geometry to the Salem - Washingtonville part of yor-salem-leetonia (see that feature for the leg list): APPROXIMATED legs are 0.48 mi straight beside the PRR out of the Salem yard and 1.22 mi hand-read from the 1909 USGS Lisbon sheet round the county-line curve; the rest is OSM abandoned grade (ways 913352155, 685734298, 1149807699). ERA (Rule 2): the alignment is read from the 1909 sheet, i.e. as the Y&OR used it after electrification; the steam road is assumed to have run on the same grade (the Y&OR leased and wired the existing track rather than rebuilding it [SAL92][ERJ08]) - no earlier map was checked. The Salem Railroad's own Salem station was a frame building at the foot of Depot St [SDN03]; the drawn start is the station yard, not that exact building.",
+    "segments": [
+     {
+      "start": 1903,
+      "end": 1903,
+      "headway_min": 360,
+      "note": "[ANCHOR] One confirmed year only. The Pittsburgh, Lisbon & Western took over the Salem Railroad after 15 Nov 1902 [SDN02]; the only direct evidence of passengers under it is Dec 1903 - 'the constantly increasing business of the road in passenger and freight departments' and plans for a new Salem station with a passenger waiting room [SDN03]. Service almost certainly ran wider both ways - from Nov 1902, and possibly until the Y&OR's electric cars took over (Dec 1907 / Jan 1908) - but no other year is confirmed, so only 1903 is drawn. Do not widen without a source. When (or whether) PL&W steam passenger trains stopped before the Y&OR lease, and when the W&LE acquired the branch, are unknown. headway_min 360 is an ESTIMATE. The PL&W's own main line is a separate road and is not drawn here.",
+      "sources": [
+       "Segment-level: PL&W operation from 15 Nov 1902 [SDN02]; passenger business in Dec 1903 [SDN03]. NOT SOURCED for any year after 1903.",
+       "[SDN02] https://archive.org/details/salem-news-1902-11-17",
+       "[SDN03] https://archive.org/details/salem-news-1903-12-18"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -80.858,
+      40.896
+     ],
+     [
+      -80.854762,
+      40.890421
+     ],
+     [
+      -80.85348,
+      40.889299
+     ],
+     [
+      -80.852677,
+      40.888772
+     ],
+     [
+      -80.849,
+      40.8869
+     ],
+     [
+      -80.843195,
+      40.88426
+     ],
+     [
+      -80.841974,
+      40.883288
+     ],
+     [
+      -80.840222,
+      40.880501
+     ],
+     [
+      -80.839018,
+      40.879401
+     ],
+     [
+      -80.836309,
+      40.877921
+     ],
+     [
+      -80.833256,
+      40.875181
+     ],
+     [
+      -80.831207,
+      40.873779
+     ],
+     [
+      -80.82835,
+      40.872283
+     ],
+     [
+      -80.827405,
+      40.872047
+     ],
+     [
+      -80.826774,
+      40.872044
+     ],
+     [
+      -80.826299,
+      40.872106
+     ],
+     [
+      -80.825334,
+      40.872526
+     ],
+     [
+      -80.813543,
+      40.88185
+     ],
+     [
+      -80.807166,
+      40.891024
+     ],
+     [
+      -80.805,
+      40.893
+     ],
+     [
+      -80.803,
+      40.8959
+     ],
+     [
+      -80.801,
+      40.8993
+     ],
+     [
+      -80.7995,
+      40.901
+     ],
+     [
+      -80.7975,
+      40.9011
+     ],
+     [
+      -80.795,
+      40.9007
+     ],
+     [
+      -80.7925,
+      40.8996
+     ],
+     [
+      -80.791157,
+      40.898634
+     ],
+     [
+      -80.788481,
+      40.897567
+     ],
+     [
+      -80.787789,
+      40.897519
+     ],
+     [
+      -80.773954,
+      40.898101
+     ],
+     [
+      -80.767425,
+      40.896847
+     ],
+     [
+      -80.764466,
+      40.895875
+     ]
+    ]
+   }
+  }
+ ]
+}
