@@ -1,0 +1,2565 @@
+{
+ "type": "FeatureCollection",
+ "metadata": {
+  "note": "The Toledo & Chicago Interurban 'Y' of north-east Indiana (1906-1937): Fort Wayne - Garrett, with branches Garrett - Kendallville (via Altona, Avilla, Lisbon) and Garrett - Auburn - Waterloo. One railway run in turn by four operators, so each leg is split by operator era (Rule 4) into features that share geometry: Toledo and Chicago Interurban 1906-1913 (Garrett - Auburn and Auburn - Waterloo kept apart because they opened in 1906 and 1907), Fort Wayne and Northwestern 1913-1924, Indiana Service Corporation 1924-1930, Indiana Railroad 1930-1937. All mode interurban (Rule 7). Research report: research/branches/fort_wayne_and_northwestern_railway.txt (researched 2026-12-28); built 2026-12-28.",
+  "colour_note": "Indiana Railroad reuses #311B92, pulled programmatically from its existing features (columbus_indiana_rail.geojson, richmond_indiana_rail.geojson). Toledo and Chicago Interurban #C46A1B, Fort Wayne and Northwestern #1E7B6F and Indiana Service Corporation #9C3D74 are new: no feature in data/ had any of these companies or used these colours, checked programmatically 2026-12-28. Any later Indiana Service Corporation layer (e.g. its Fort Wayne - Lafayette / Bluffton lines) must reuse #9C3D74.",
+  "omitted": "Freight only (Rule 1): Fort Wayne - Vandalia Crossing, ISC coal haul 1937-10 May 1945; ISC / Indiana & Michigan Electric Fort Wayne coal trackage to 1952. Never built (report drawable: NONE): Kendallville - Ligonier - Goshen (- Syracuse); Brimfield - Albion and Rome City spurs; FW&NW's 1913 Huntertown - Churubusco, Kendallville - Rome City and Waterloo - Bryan projects; Waterloo - Butler - state line and Waterloo - Hamilton; a direct Waterloo - Kendallville line; the St. Joseph Valley's Butler - Robison Park scheme. The Garrett, Auburn & Northern never ran trains in its own name and has no feature. No horsecar years (electric from the first car).",
+  "geometry_note": "Neither OSM nor OHM tags any way with this road's name or operator (probed old_railway_operator for T&CI, Toledo and Chicago, FW&NW, Fort Wayne and Northwestern, ISC, Indiana Service, IR, Indiana Railroad, and name~Electric|Traction|Interurban; none). Fort Wayne - Garrett (20.27 mi vs 20.40) is street proxy plus one unnamed OHM lidar grade; the two branches (11.71 mi vs 11.22-11.6; 9.86 mi vs 9.75-10) are 20 m offsets beside the B&O, the PRR GR&I and the LS&MS/NYC through the same stations, so on the map the dashed interurban runs alongside those steam roads. A c.1906-1930 USGS 15' sheet (Garrett, Auburn, Kendallville) or a county atlas would improve all three; research/notes/osm-ohio-interurbans-name-only-tags.md records no such sheets found east of Fort Wayne.",
+  "not_yet_sourced": [
+   "Opening days: Garrett - Auburn 21 Jan (FWS) vs 22 Feb 1906 (WP); Fort Wayne - Garrett by mid-1906 (BATES's 10 May 1906 plausible); Garrett - Kendallville between 7 Sep and Oct 1906; MARL's 18 Sep 1907 for all three legs contradicted. Years firm.",
+   "Closing day: 15 Feb 1937 (MARL) vs 15 Mar 1937 (BATES). Year firm.",
+   "FW&NW takeover: sale 12 Apr (MARL, BATES) vs 14 Apr 1913 (ERJ13); the day the new company took over the cars (Apr-Nov 1913) is not pinned. CERA's 1912 contradicted.",
+   "ISC takeover day: 1 Oct (MARL), 20 Sep or 24 Oct 1924 (BATES).",
+   "Headways by year outside Sep 1906, Oct-Nov 1907, 1908, Aug 1909 and Sep 1930; every FW&NW and ISC headway_min is an estimate, and every avg_speed_kmh after 1913 is carried over from TT09.",
+   "Geometry: the St. Vincent's Villa detour and private right of way north of Fort Wayne; whether OHM way 199389403 is this interurban; the alignments of both branches, and the street running in Garrett, Auburn and Waterloo; terminal locations in Kendallville, Auburn (Cedar & 12th, 1913) and Waterloo."
+  ]
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Toledo and Chicago Interurban",
+    "line": "Toledo and Chicago Interurban: Fort Wayne – Garrett",
+    "id": "tci-fort-wayne-garrett",
+    "color": "#C46A1B",
+    "mode": "interurban",
+    "avg_speed_kmh": 38,
+    "speed_source": "TT09 (Aug 1909 card): Fort Wayne - Garrett 20.40 mi in 52 min = 38 km/h; Garrett - Kendallville and Garrett - Waterloo about 25 min each for 9.75-11.2 mi = about 36-43 km/h, rounded down to 36 for stops. One timetable applied to the whole span - an ESTIMATE elsewhere. BATES's 'average speed of 45 miles per hour' is contradicted by TT09 and not used.",
+    "geometry_source": "OpenStreetMap street centrelines (Overpass, maps.mail.ru mirror, fetched 2026-12-28) for Fort Wayne streets, Wells St, Lima Road and CR/SR 327; OpenHistoricalMap way 199389403 (CC0) for Huntertown - Garrett. opstrace probes of old_railway_operator for T&CI / FW&NW / ISC / IR spellings and of name~Electric|Traction|Interurban found nothing for this road.",
+    "geometry_quality": "PARTLY ROAD PROXY. Drawn 20.27 mi Fort Wayne (Pearl St at Webster St, the 1912 interurban terminal block) - Garrett (Randolph St at the B&O) against 20.40 mi documented (TT09, MARL). Station check along the drawn line: Wells Street 1.21 mi (TT09 1.22), Huntertown 11.50 mi (TT09 11.20). Legs: (1) Fort Wayne streets 0.6 mi, Pearl - Harrison - Columbia - Calhoun - Superior, today's centrelines on the route BATES describes; the pre-1 Apr 1912 terminal at Pearl & Harrison lies on the drawn path one block east of its start, so the 1906-1912 years overdraw by about 0.1 mi. (2) Wells Street 2.5 mi, road proxy: BATES puts the cars on Wells St to just north of 6th St, then 'east and north around the property of St. Vincents Villa' onto a private right of way; that detour and the 2 mi city-limits private right of way (ERR06b) are NOT traced - drawn instead on Wells St to its junction with Lima Road. (3) Lima Road 8.4 mi, ROAD PROXY on today's centreline (old Lima Road through Huntertown, not the SR 3 bypass); BATES puts the line on the east side of State Road 3, so the true grade lay a few metres to tens of metres east. (4) Huntertown - CR 327 south of Garrett 5.1 mi on OpenHistoricalMap way 199389403, a grade its mapper identified from USGS topo and 3DEP lidar but did not name ('not entirely sure what this grade is'); identifying it as this interurban is MY INFERENCE - it leaves old Lima Road at Huntertown and runs to Garrett where no steam road ran. Its OHM dates (1900-1901) are not used. (5) CR 327 / SR 327 (Randolph St) into Garrett 3.7 mi, ROAD PROXY; the Vandalia (Eel River, later PRR) crossing falls on it at about 18.1 mi vs TT09 18.84. Garrett street running (ERR06b) not located; the line ends at Randolph St & the B&O. LATER ALIGNMENT: legs 1-3 and 5 are present-day street centrelines. No straight-line legs.",
+    "segments": [
+     {
+      "start": 1906,
+      "end": 1913,
+      "headway_min": 60,
+      "note": "Toledo & Chicago Interurban Railway, single-phase AC from the first car (no animal or steam passenger years). START 1906: ERR06a (Aug 1906) lists 'the Toledo & Chicago ... from Garrett to Ft. Wayne' among Indiana lines opened since 1 Jan 1906, and a public card 'In effect Sept. 7, 1906' runs Fort Wayne - Huntertown - Garrett - Auburn every two hours (FWS 27 Sep 1906); BATES's 10 May 1906 opening plausibly belongs to this leg. The mid-January 1906 car to Huntertown was a trial (FWS 17 Jan 1906). MARL's 18 Sep 1907 opening date is contradicted by all of these and not followed. END 1913: operator change only - the road was sold at foreclosure 12 Apr 1913 (MARL, BATES) or 14 Apr 1913 (ERJ13) to the Fort Wayne & Northwestern; the Feb/Mar 1908 - 1913 receivership ran under the same name and is not a split. headway_min 60 is from TT09 (Aug 1909: hourly cars out of Fort Wayne, alternately to Waterloo and Kendallville) and MARL (hourly in 1908); it OVERSTATES 1906 (every 2 h, FWS 27 Sep 1906) and Nov 1907 (2 h again from 1 Nov 1907 after 90-min service from July, FWS 22 Oct 1907). One figure for the whole span is an approximation.",
+      "sources": [
+       "Segment-level: start 1906 (ERR06a; FWS 27 Sep 1906), end Apr 1913 (MARL, BATES; ERJ13), headway TT09/FWS. As quoted in research/branches/fort_wayne_and_northwestern_railway.txt; not re-read for this layer.",
+       "https://archive.org/details/electricrailwayr162amer",
+       "https://archive.org/details/fort-wayne-sentinel-1906-09-27",
+       "https://archive.org/details/fort-wayne-sentinel-1907-10-22",
+       "https://archive.org/details/interurbanrailwa00bate",
+       "https://archive.org/details/electricrailroad00marl",
+       "https://archive.org/details/transit-journal-1932_1913-04-19_41_16"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -85.143742,
+      41.080307
+     ],
+     [
+      -85.141598,
+      41.080638
+     ],
+     [
+      -85.141733,
+      41.08109
+     ],
+     [
+      -85.140175,
+      41.08133
+     ],
+     [
+      -85.140453,
+      41.082351
+     ],
+     [
+      -85.145482,
+      41.081555
+     ],
+     [
+      -85.146141,
+      41.081353
+     ],
+     [
+      -85.146401,
+      41.081368
+     ],
+     [
+      -85.14651,
+      41.081666
+     ],
+     [
+      -85.146475,
+      41.082486
+     ],
+     [
+      -85.145788,
+      41.083716
+     ],
+     [
+      -85.145574,
+      41.084499
+     ],
+     [
+      -85.14579,
+      41.092603
+     ],
+     [
+      -85.147158,
+      41.099752
+     ],
+     [
+      -85.147845,
+      41.110479
+     ],
+     [
+      -85.148532,
+      41.116109
+     ],
+     [
+      -85.148416,
+      41.116459
+     ],
+     [
+      -85.148129,
+      41.116517
+     ],
+     [
+      -85.155231,
+      41.125158
+     ],
+     [
+      -85.158625,
+      41.129669
+     ],
+     [
+      -85.160669,
+      41.132773
+     ],
+     [
+      -85.161076,
+      41.133769
+     ],
+     [
+      -85.162363,
+      41.139561
+     ],
+     [
+      -85.165182,
+      41.149095
+     ],
+     [
+      -85.165409,
+      41.151049
+     ],
+     [
+      -85.166466,
+      41.187704
+     ],
+     [
+      -85.166703,
+      41.189252
+     ],
+     [
+      -85.167372,
+      41.191817
+     ],
+     [
+      -85.170273,
+      41.199515
+     ],
+     [
+      -85.171108,
+      41.202555
+     ],
+     [
+      -85.17123,
+      41.20397
+     ],
+     [
+      -85.171003,
+      41.208491
+     ],
+     [
+      -85.171063,
+      41.210396
+     ],
+     [
+      -85.171473,
+      41.213912
+     ],
+     [
+      -85.171423,
+      41.214864
+     ],
+     [
+      -85.171139,
+      41.215985
+     ],
+     [
+      -85.171628,
+      41.216376
+     ],
+     [
+      -85.1719,
+      41.217857
+     ],
+     [
+      -85.172193,
+      41.229168
+     ],
+     [
+      -85.171971,
+      41.233228
+     ],
+     [
+      -85.172127,
+      41.234256
+     ],
+     [
+      -85.171483,
+      41.235434
+     ],
+     [
+      -85.164488,
+      41.242663
+     ],
+     [
+      -85.162986,
+      41.243986
+     ],
+     [
+      -85.162192,
+      41.244373
+     ],
+     [
+      -85.15009,
+      41.248083
+     ],
+     [
+      -85.149618,
+      41.248455
+     ],
+     [
+      -85.14921,
+      41.249519
+     ],
+     [
+      -85.149296,
+      41.25281
+     ],
+     [
+      -85.148974,
+      41.25865
+     ],
+     [
+      -85.14906,
+      41.262198
+     ],
+     [
+      -85.148266,
+      41.264731
+     ],
+     [
+      -85.147773,
+      41.26565
+     ],
+     [
+      -85.140799,
+      41.275956
+     ],
+     [
+      -85.140585,
+      41.276456
+     ],
+     [
+      -85.140434,
+      41.277585
+     ],
+     [
+      -85.140391,
+      41.280181
+     ],
+     [
+      -85.140091,
+      41.281954
+     ],
+     [
+      -85.139276,
+      41.284486
+     ],
+     [
+      -85.138439,
+      41.285905
+     ],
+     [
+      -85.136615,
+      41.287662
+     ],
+     [
+      -85.136186,
+      41.288291
+     ],
+     [
+      -85.135735,
+      41.289581
+     ],
+     [
+      -85.135987,
+      41.296829
+     ],
+     [
+      -85.136439,
+      41.306599
+     ],
+     [
+      -85.136192,
+      41.30765
+     ],
+     [
+      -85.134511,
+      41.311248
+     ],
+     [
+      -85.134328,
+      41.312433
+     ],
+     [
+      -85.134764,
+      41.336578
+     ],
+     [
+      -85.135394,
+      41.338642
+     ],
+     [
+      -85.135552,
+      41.339733
+     ],
+     [
+      -85.135644,
+      41.350409
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Toledo and Chicago Interurban",
+    "line": "Toledo and Chicago Interurban: Garrett – Kendallville",
+    "id": "tci-garrett-kendallville",
+    "color": "#C46A1B",
+    "mode": "interurban",
+    "avg_speed_kmh": 36,
+    "speed_source": "TT09 (Aug 1909 card): Fort Wayne - Garrett 20.40 mi in 52 min = 38 km/h; Garrett - Kendallville and Garrett - Waterloo about 25 min each for 9.75-11.2 mi = about 36-43 km/h, rounded down to 36 for stops. One timetable applied to the whole span - an ESTIMATE elsewhere. BATES's 'average speed of 45 miles per hour' is contradicted by TT09 and not used.",
+    "geometry_source": "OpenStreetMap railway ways (railtrace degree tiles, opstrace graph, fetched 2026-12-28) plus OpenHistoricalMap ways, routed through the TT09 stations, simplified (Douglas-Peucker 8 m, trim_reversals) and offset 20 m to one side so the interurban is not drawn on the steam road.",
+    "geometry_quality": "RAILWAY-PARALLEL APPROXIMATION, not the interurban's own grade. Drawn 11.71 mi Garrett - Kendallville against 11.22 mi (TT09) / 11.6 mi (MARL). OSM and OHM hold nothing identifiable as this line. Drawn 20 m beside steam roads through the same stations in the same order: Randolph St connector at Garrett 0.1 mi; Garrett - Altona - Avilla 5.3 mi beside the B&O (CSX Garrett Sub and the OSM 'Old B&O alignment' way 355549324 through Avilla); Avilla - Lisbon - Kendallville 6.26 mi beside the PRR Grand Rapids & Indiana (OSM abandoned PRR grade / OHM way 198823058), including a 0.4 mi connector at the Avilla crossing of the two. No source says the T&CI ran beside either road - ERR06b only says it was on its own fenced right of way except in Garrett and Waterloo. The drawn line passes 0.2 km from Lisbon's geocode and ends 0.3 km from Kendallville's. Kendallville terminal and Garrett street running not located. No straight-line legs beyond the 0.4 mi Avilla connector.",
+    "segments": [
+     {
+      "start": 1906,
+      "end": 1913,
+      "headway_min": 60,
+      "note": "Toledo & Chicago Interurban, Garrett - Altona - Avilla - Lisbon - Kendallville (TT09). START 1906: opened between 7 Sep and October 1906 - the 7 Sep 1906 card serves only Fort Wayne - Garrett - Auburn (FWS 27 Sep 1906), ERR06b (Oct 1906) describes lines 'which now connect Ft. Wayne, Auburn and Kendallville', merchants from Avilla rode in on specials (FWS 23 Oct 1906), and the Dec 1906 card lists Avilla and Kendallville (FWS 18 Dec 1906). Day not found. END 1913: operator change only (Fort Wayne & Northwestern, Apr 1913). headway_min 60 from TT09 (Aug 1909: Garrett - Kendallville hourly in 25 min, through cars from Fort Wayne every other hour plus Kendallville - Waterloo cars through Garrett); applied across the span as an approximation - autumn 1906 service is not documented. The Kendallville - Goshen extension surveyed in 1907 (ERR07a) was never built and is not drawn.",
+      "sources": [
+       "Segment-level: start 1906 (ERR06b; FWS 27 Sep, 23 Oct, 18 Dec 1906), end Apr 1913 (MARL), headway TT09. As quoted in research/branches/fort_wayne_and_northwestern_railway.txt; not re-read for this layer.",
+       "https://archive.org/details/electricrailwayr162amer",
+       "https://archive.org/details/fort-wayne-sentinel-1906-09-27",
+       "https://archive.org/details/fort-wayne-sentinel-1906-12-18",
+       "https://archive.org/details/electricrailroad00marl"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -85.135644,
+      41.350409
+     ],
+     [
+      -85.135658,
+      41.351412
+     ],
+     [
+      -85.135668,
+      41.351705
+     ],
+     [
+      -85.135672,
+      41.352353
+     ],
+     [
+      -85.135237,
+      41.352208
+     ],
+     [
+      -85.136973,
+      41.352353
+     ],
+     [
+      -85.160623,
+      41.352224
+     ],
+     [
+      -85.162887,
+      41.35232
+     ],
+     [
+      -85.166556,
+      41.352865
+     ],
+     [
+      -85.197317,
+      41.358581
+     ],
+     [
+      -85.203345,
+      41.359837
+     ],
+     [
+      -85.207,
+      41.360382
+     ],
+     [
+      -85.210508,
+      41.360814
+     ],
+     [
+      -85.228036,
+      41.361072
+     ],
+     [
+      -85.235864,
+      41.361468
+     ],
+     [
+      -85.236933,
+      41.367399
+     ],
+     [
+      -85.236877,
+      41.369687
+     ],
+     [
+      -85.235844,
+      41.383537
+     ],
+     [
+      -85.236053,
+      41.385317
+     ],
+     [
+      -85.236493,
+      41.38647
+     ],
+     [
+      -85.237483,
+      41.38804
+     ],
+     [
+      -85.238375,
+      41.388965
+     ],
+     [
+      -85.244053,
+      41.392789
+     ],
+     [
+      -85.244847,
+      41.393693
+     ],
+     [
+      -85.245318,
+      41.394542
+     ],
+     [
+      -85.247042,
+      41.398847
+     ],
+     [
+      -85.24814,
+      41.400354
+     ],
+     [
+      -85.253024,
+      41.406237
+     ],
+     [
+      -85.256726,
+      41.41095
+     ],
+     [
+      -85.259387,
+      41.415232
+     ],
+     [
+      -85.261996,
+      41.422141
+     ],
+     [
+      -85.26817,
+      41.437153
+     ],
+     [
+      -85.269464,
+      41.442321
+     ],
+     [
+      -85.269951,
+      41.445727
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Toledo and Chicago Interurban",
+    "line": "Toledo and Chicago Interurban: Garrett – Auburn",
+    "id": "tci-garrett-auburn",
+    "color": "#C46A1B",
+    "mode": "interurban",
+    "avg_speed_kmh": 36,
+    "speed_source": "TT09 (Aug 1909 card): Fort Wayne - Garrett 20.40 mi in 52 min = 38 km/h; Garrett - Kendallville and Garrett - Waterloo about 25 min each for 9.75-11.2 mi = about 36-43 km/h, rounded down to 36 for stops. One timetable applied to the whole span - an ESTIMATE elsewhere. BATES's 'average speed of 45 miles per hour' is contradicted by TT09 and not used.",
+    "geometry_source": "OpenStreetMap railway ways (railtrace degree tiles, opstrace graph, fetched 2026-12-28) plus OpenHistoricalMap ways, routed through the TT09 stations, simplified (Douglas-Peucker 8 m, trim_reversals) and offset 20 m to one side so the interurban is not drawn on the steam road.",
+    "geometry_quality": "RAILWAY-PARALLEL APPROXIMATION, not the interurban's own grade. Drawn 4.74 mi Garrett - Auburn (part of the Garrett - Waterloo drawing) against 'east five miles to Auburn' (ERR06b) / 6.37 mi (TT09 column difference). OSM and OHM hold nothing identifiable as this line. Garrett - Waterloo is drawn 20 m beside the steam roads through the same stations in order: Randolph St connector at Garrett 0.1 mi, then beside the B&O east to Auburn Junction (the B&O / LS&MS Fort Wayne branch crossing), 3.2 mi, then beside the LS&MS / NYC (ex Fort Wayne, Jackson & Saginaw, now partly the Pufferbelly Trail grade) through Auburn to Waterloo, 6.54 mi. That the T&CI ran beside these roads is NOT sourced; the stop name 'Auburn Junction' (TT09) suggests it passed that crossing. Auburn is cut at the point 0.43 km west of the town's geocode, where the NYC passes downtown; the 1913 depot at Cedar & Twelfth Sts (ERJ13) was not located. Waterloo street running (ERR06b) not located; the line ends 0.4 km from Waterloo's geocode. No straight-line legs.",
+    "segments": [
+     {
+      "start": 1906,
+      "end": 1913,
+      "headway_min": 60,
+      "note": "Toledo & Chicago Interurban, Garrett - Auburn Junction - Auburn: the first regular service on the system. START 1906: 'inaugurated regular electric car service between Auburn and Garrett Sunday' (FWS 24 Jan 1906, i.e. 21 Jan 1906); WP, citing the Garrett Clipper of 1 Mar 1906, gives 22 Feb 1906 - same year either way. Built as the Garrett, Auburn & Northern's 1901 project but never run under that name (WP). Drawn separately from Auburn - Waterloo only because that stretch opened a year later; from 1913 the two are one feature. END 1913: operator change only. headway_min 60 from TT09 (Aug 1909, Garrett - Waterloo hourly); 1906 frequency not sourced.",
+      "sources": [
+       "Segment-level: start Jan/Feb 1906 (FWS 24 Jan 1906; WP), end Apr 1913 (MARL), headway TT09. As quoted in research/branches/fort_wayne_and_northwestern_railway.txt; not re-read for this layer.",
+       "https://archive.org/details/fort-wayne-sentinel-1906-01-24",
+       "https://en.wikipedia.org/wiki/Garrett,_Auburn_and_Northern_Electric_Railroad",
+       "https://archive.org/details/electricrailwayr162amer",
+       "https://archive.org/details/electricrailroad00marl"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -85.135644,
+      41.350409
+     ],
+     [
+      -85.135658,
+      41.351412
+     ],
+     [
+      -85.135668,
+      41.351705
+     ],
+     [
+      -85.135672,
+      41.352353
+     ],
+     [
+      -85.135179,
+      41.352208
+     ],
+     [
+      -85.134382,
+      41.352292
+     ],
+     [
+      -85.116783,
+      41.352419
+     ],
+     [
+      -85.111091,
+      41.352621
+     ],
+     [
+      -85.084667,
+      41.352884
+     ],
+     [
+      -85.080414,
+      41.352779
+     ],
+     [
+      -85.075408,
+      41.352008
+     ],
+     [
+      -85.074427,
+      41.35215
+     ],
+     [
+      -85.073805,
+      41.352505
+     ],
+     [
+      -85.06782,
+      41.359565
+     ],
+     [
+      -85.066788,
+      41.361112
+     ],
+     [
+      -85.061811,
+      41.370198
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Toledo and Chicago Interurban",
+    "line": "Toledo and Chicago Interurban: Auburn – Waterloo",
+    "id": "tci-auburn-waterloo",
+    "color": "#C46A1B",
+    "mode": "interurban",
+    "avg_speed_kmh": 36,
+    "speed_source": "TT09 (Aug 1909 card): Fort Wayne - Garrett 20.40 mi in 52 min = 38 km/h; Garrett - Kendallville and Garrett - Waterloo about 25 min each for 9.75-11.2 mi = about 36-43 km/h, rounded down to 36 for stops. One timetable applied to the whole span - an ESTIMATE elsewhere. BATES's 'average speed of 45 miles per hour' is contradicted by TT09 and not used.",
+    "geometry_source": "OpenStreetMap railway ways (railtrace degree tiles, opstrace graph, fetched 2026-12-28) plus OpenHistoricalMap ways, routed through the TT09 stations, simplified (Douglas-Peucker 8 m, trim_reversals) and offset 20 m to one side so the interurban is not drawn on the steam road.",
+    "geometry_quality": "RAILWAY-PARALLEL APPROXIMATION, not the interurban's own grade. Drawn 5.12 mi Auburn - Waterloo (part of the Garrett - Waterloo drawing) against 'five miles farther to Waterloo' (ERR06b); TT09 Garrett - Waterloo 9.75 mi in all. OSM and OHM hold nothing identifiable as this line. Garrett - Waterloo is drawn 20 m beside the steam roads through the same stations in order: Randolph St connector at Garrett 0.1 mi, then beside the B&O east to Auburn Junction (the B&O / LS&MS Fort Wayne branch crossing), 3.2 mi, then beside the LS&MS / NYC (ex Fort Wayne, Jackson & Saginaw, now partly the Pufferbelly Trail grade) through Auburn to Waterloo, 6.54 mi. That the T&CI ran beside these roads is NOT sourced; the stop name 'Auburn Junction' (TT09) suggests it passed that crossing. Auburn is cut at the point 0.43 km west of the town's geocode, where the NYC passes downtown; the 1913 depot at Cedar & Twelfth Sts (ERJ13) was not located. Waterloo street running (ERR06b) not located; the line ends 0.4 km from Waterloo's geocode. No straight-line legs.",
+    "segments": [
+     {
+      "start": 1907,
+      "end": 1913,
+      "headway_min": 60,
+      "note": "Toledo & Chicago Interurban extension Auburn - Waterloo. START 1907: still under construction through 1907 (ERR07a; ERR07b 28 Sep 1907; FWS 3 Oct 1907); first car Auburn - Waterloo Friday 18 Oct 1907 (FWS 21 Oct 1907) and regular service from 1 Nov 1907 (FWS 22 Oct 1907; card 'EFFECTIVE NOVEMBER 1, 1907', FWS 7 and 9 Nov 1907). BATES's May 1906 for Waterloo is wrong by 18 months. END 1913: operator change only. headway_min 60 from TT09 (Aug 1909); applies to the whole span as an approximation. The planned Waterloo - Butler - state-line extension (ERR07a) was never built.",
+      "sources": [
+       "Segment-level: start 1 Nov 1907 (FWS 22 Oct, 7 Nov 1907), end Apr 1913 (MARL), headway TT09. As quoted in research/branches/fort_wayne_and_northwestern_railway.txt; not re-read for this layer.",
+       "https://archive.org/details/electricrailwayr17amer",
+       "https://archive.org/details/electricrailwayr18amer",
+       "https://archive.org/details/fort-wayne-sentinel-1907-10-22",
+       "https://archive.org/details/fort-wayne-sentinel-1907-11-07",
+       "https://archive.org/details/electricrailroad00marl"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -85.061811,
+      41.370198
+     ],
+     [
+      -85.057824,
+      41.377013
+     ],
+     [
+      -85.057289,
+      41.378395
+     ],
+     [
+      -85.056938,
+      41.380705
+     ],
+     [
+      -85.057227,
+      41.389751
+     ],
+     [
+      -85.057112,
+      41.392902
+     ],
+     [
+      -85.056834,
+      41.393836
+     ],
+     [
+      -85.056248,
+      41.394928
+     ],
+     [
+      -85.046104,
+      41.407697
+     ],
+     [
+      -85.022718,
+      41.436439
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Fort Wayne and Northwestern",
+    "line": "Fort Wayne and Northwestern: Fort Wayne – Garrett",
+    "id": "fwnw-fort-wayne-garrett",
+    "color": "#1E7B6F",
+    "mode": "interurban",
+    "avg_speed_kmh": 38,
+    "speed_source": "ESTIMATE, not sourced for this era: carried over from the Aug 1909 Toledo & Chicago timetable (TT09: Fort Wayne - Garrett 52 min for 20.4 mi).",
+    "geometry_source": "OpenStreetMap street centrelines (Overpass, maps.mail.ru mirror, fetched 2026-12-28) for Fort Wayne streets, Wells St, Lima Road and CR/SR 327; OpenHistoricalMap way 199389403 (CC0) for Huntertown - Garrett. opstrace probes of old_railway_operator for T&CI / FW&NW / ISC / IR spellings and of name~Electric|Traction|Interurban found nothing for this road.",
+    "geometry_quality": "PARTLY ROAD PROXY. Drawn 20.27 mi Fort Wayne (Pearl St at Webster St, the 1912 interurban terminal block) - Garrett (Randolph St at the B&O) against 20.40 mi documented (TT09, MARL). Station check along the drawn line: Wells Street 1.21 mi (TT09 1.22), Huntertown 11.50 mi (TT09 11.20). Legs: (1) Fort Wayne streets 0.6 mi, Pearl - Harrison - Columbia - Calhoun - Superior, today's centrelines on the route BATES describes; the pre-1 Apr 1912 terminal at Pearl & Harrison lies on the drawn path one block east of its start, so the 1906-1912 years overdraw by about 0.1 mi. (2) Wells Street 2.5 mi, road proxy: BATES puts the cars on Wells St to just north of 6th St, then 'east and north around the property of St. Vincents Villa' onto a private right of way; that detour and the 2 mi city-limits private right of way (ERR06b) are NOT traced - drawn instead on Wells St to its junction with Lima Road. (3) Lima Road 8.4 mi, ROAD PROXY on today's centreline (old Lima Road through Huntertown, not the SR 3 bypass); BATES puts the line on the east side of State Road 3, so the true grade lay a few metres to tens of metres east. (4) Huntertown - CR 327 south of Garrett 5.1 mi on OpenHistoricalMap way 199389403, a grade its mapper identified from USGS topo and 3DEP lidar but did not name ('not entirely sure what this grade is'); identifying it as this interurban is MY INFERENCE - it leaves old Lima Road at Huntertown and runs to Garrett where no steam road ran. Its OHM dates (1900-1901) are not used. (5) CR 327 / SR 327 (Randolph St) into Garrett 3.7 mi, ROAD PROXY; the Vandalia (Eel River, later PRR) crossing falls on it at about 18.1 mi vs TT09 18.84. Garrett street running (ERR06b) not located; the line ends at Randolph St & the B&O. LATER ALIGNMENT: legs 1-3 and 5 are present-day street centrelines. No straight-line legs.",
+    "segments": [
+     {
+      "start": 1913,
+      "end": 1924,
+      "headway_min": 60,
+      "note": "START 1913: the Fort Wayne & Northwestern Railway bought the Toledo & Chicago at foreclosure (12 Apr 1913 MARL/BATES, 14 Apr ERJ13; incorporated 13 Apr 1913, ERJ13) and is named as operator 'formerly the Toledo & Chicago' by 31 May 1913 (ERJ13); the receiver was discharged 11 Nov 1913, so the exact handover day is not pinned. CERA's 'reorganized in 1912' is contradicted by ERJ13. Re-electrified from AC to 600 v DC in Nov 1913 (ERJ13; CERA) - not a split. END 1924: operator change only - the Indiana Service Corporation bought 95% of the stock with PSC approval in Aug 1924 and took over active operation that autumn (ERJ24; 1 Oct 1924 MARL; 20 Sep or 24 Oct 1924 BATES). headway_min 60 is an ESTIMATE from BATES's undated 'about 15 trains each way ... daily in and out of Ft. Wayne' within the FW&NW years (roughly hourly); exact headway by year NOT SOURCED.",
+      "sources": [
+       "Segment-level: start Apr 1913 (ERJ13; MARL; BATES), end autumn 1924 (ERJ24; MARL); headway an estimate from BATES. As quoted in research/branches/fort_wayne_and_northwestern_railway.txt; not re-read for this layer.",
+       "https://archive.org/details/transit-journal-1932_1913-04-19_41_16",
+       "https://archive.org/details/transit-journal-1932_1913-11-29_42_22",
+       "https://archive.org/details/transit-journal-1932_1924-08_64_8",
+       "https://archive.org/details/interurbanrailwa00bate",
+       "https://archive.org/details/electricrailroad00marl"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -85.143742,
+      41.080307
+     ],
+     [
+      -85.141598,
+      41.080638
+     ],
+     [
+      -85.141733,
+      41.08109
+     ],
+     [
+      -85.140175,
+      41.08133
+     ],
+     [
+      -85.140453,
+      41.082351
+     ],
+     [
+      -85.145482,
+      41.081555
+     ],
+     [
+      -85.146141,
+      41.081353
+     ],
+     [
+      -85.146401,
+      41.081368
+     ],
+     [
+      -85.14651,
+      41.081666
+     ],
+     [
+      -85.146475,
+      41.082486
+     ],
+     [
+      -85.145788,
+      41.083716
+     ],
+     [
+      -85.145574,
+      41.084499
+     ],
+     [
+      -85.14579,
+      41.092603
+     ],
+     [
+      -85.147158,
+      41.099752
+     ],
+     [
+      -85.147845,
+      41.110479
+     ],
+     [
+      -85.148532,
+      41.116109
+     ],
+     [
+      -85.148416,
+      41.116459
+     ],
+     [
+      -85.148129,
+      41.116517
+     ],
+     [
+      -85.155231,
+      41.125158
+     ],
+     [
+      -85.158625,
+      41.129669
+     ],
+     [
+      -85.160669,
+      41.132773
+     ],
+     [
+      -85.161076,
+      41.133769
+     ],
+     [
+      -85.162363,
+      41.139561
+     ],
+     [
+      -85.165182,
+      41.149095
+     ],
+     [
+      -85.165409,
+      41.151049
+     ],
+     [
+      -85.166466,
+      41.187704
+     ],
+     [
+      -85.166703,
+      41.189252
+     ],
+     [
+      -85.167372,
+      41.191817
+     ],
+     [
+      -85.170273,
+      41.199515
+     ],
+     [
+      -85.171108,
+      41.202555
+     ],
+     [
+      -85.17123,
+      41.20397
+     ],
+     [
+      -85.171003,
+      41.208491
+     ],
+     [
+      -85.171063,
+      41.210396
+     ],
+     [
+      -85.171473,
+      41.213912
+     ],
+     [
+      -85.171423,
+      41.214864
+     ],
+     [
+      -85.171139,
+      41.215985
+     ],
+     [
+      -85.171628,
+      41.216376
+     ],
+     [
+      -85.1719,
+      41.217857
+     ],
+     [
+      -85.172193,
+      41.229168
+     ],
+     [
+      -85.171971,
+      41.233228
+     ],
+     [
+      -85.172127,
+      41.234256
+     ],
+     [
+      -85.171483,
+      41.235434
+     ],
+     [
+      -85.164488,
+      41.242663
+     ],
+     [
+      -85.162986,
+      41.243986
+     ],
+     [
+      -85.162192,
+      41.244373
+     ],
+     [
+      -85.15009,
+      41.248083
+     ],
+     [
+      -85.149618,
+      41.248455
+     ],
+     [
+      -85.14921,
+      41.249519
+     ],
+     [
+      -85.149296,
+      41.25281
+     ],
+     [
+      -85.148974,
+      41.25865
+     ],
+     [
+      -85.14906,
+      41.262198
+     ],
+     [
+      -85.148266,
+      41.264731
+     ],
+     [
+      -85.147773,
+      41.26565
+     ],
+     [
+      -85.140799,
+      41.275956
+     ],
+     [
+      -85.140585,
+      41.276456
+     ],
+     [
+      -85.140434,
+      41.277585
+     ],
+     [
+      -85.140391,
+      41.280181
+     ],
+     [
+      -85.140091,
+      41.281954
+     ],
+     [
+      -85.139276,
+      41.284486
+     ],
+     [
+      -85.138439,
+      41.285905
+     ],
+     [
+      -85.136615,
+      41.287662
+     ],
+     [
+      -85.136186,
+      41.288291
+     ],
+     [
+      -85.135735,
+      41.289581
+     ],
+     [
+      -85.135987,
+      41.296829
+     ],
+     [
+      -85.136439,
+      41.306599
+     ],
+     [
+      -85.136192,
+      41.30765
+     ],
+     [
+      -85.134511,
+      41.311248
+     ],
+     [
+      -85.134328,
+      41.312433
+     ],
+     [
+      -85.134764,
+      41.336578
+     ],
+     [
+      -85.135394,
+      41.338642
+     ],
+     [
+      -85.135552,
+      41.339733
+     ],
+     [
+      -85.135644,
+      41.350409
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Fort Wayne and Northwestern",
+    "line": "Fort Wayne and Northwestern: Garrett – Kendallville",
+    "id": "fwnw-garrett-kendallville",
+    "color": "#1E7B6F",
+    "mode": "interurban",
+    "avg_speed_kmh": 36,
+    "speed_source": "ESTIMATE, not sourced for this era: carried over from the Aug 1909 Toledo & Chicago timetable (TT09: Fort Wayne - Garrett 52 min for 20.4 mi).",
+    "geometry_source": "OpenStreetMap railway ways (railtrace degree tiles, opstrace graph, fetched 2026-12-28) plus OpenHistoricalMap ways, routed through the TT09 stations, simplified (Douglas-Peucker 8 m, trim_reversals) and offset 20 m to one side so the interurban is not drawn on the steam road.",
+    "geometry_quality": "RAILWAY-PARALLEL APPROXIMATION, not the interurban's own grade. Drawn 11.71 mi Garrett - Kendallville against 11.22 mi (TT09) / 11.6 mi (MARL). OSM and OHM hold nothing identifiable as this line. Drawn 20 m beside steam roads through the same stations in the same order: Randolph St connector at Garrett 0.1 mi; Garrett - Altona - Avilla 5.3 mi beside the B&O (CSX Garrett Sub and the OSM 'Old B&O alignment' way 355549324 through Avilla); Avilla - Lisbon - Kendallville 6.26 mi beside the PRR Grand Rapids & Indiana (OSM abandoned PRR grade / OHM way 198823058), including a 0.4 mi connector at the Avilla crossing of the two. No source says the T&CI ran beside either road - ERR06b only says it was on its own fenced right of way except in Garrett and Waterloo. The drawn line passes 0.2 km from Lisbon's geocode and ends 0.3 km from Kendallville's. Kendallville terminal and Garrett street running not located. No straight-line legs beyond the 0.4 mi Avilla connector.",
+    "segments": [
+     {
+      "start": 1913,
+      "end": 1924,
+      "headway_min": 70,
+      "note": "START 1913: the Fort Wayne & Northwestern Railway bought the Toledo & Chicago at foreclosure (12 Apr 1913 MARL/BATES, 14 Apr ERJ13; incorporated 13 Apr 1913, ERJ13) and is named as operator 'formerly the Toledo & Chicago' by 31 May 1913 (ERJ13); the receiver was discharged 11 Nov 1913, so the exact handover day is not pinned. CERA's 'reorganized in 1912' is contradicted by ERJ13. Re-electrified from AC to 600 v DC in Nov 1913 (ERJ13; CERA) - not a split. END 1924: operator change only - the Indiana Service Corporation bought 95% of the stock with PSC approval in Aug 1924 and took over active operation that autumn (ERJ24; 1 Oct 1924 MARL; 20 Sep or 24 Oct 1924 BATES). TTFWNW (CERA p.85, undated) prints the Kendallville - Lisbon - Avilla - Altona - Garrett table with through trains to and from Fort Wayne and Waterloo. headway_min 70 is an ESTIMATE: BATES gives 15 each way out of Fort Wayne alternating between the branches plus seven each way Kendallville - Waterloo, i.e. roughly 15 cars a day on each branch; not sourced by year.",
+      "sources": [
+       "Segment-level: start Apr 1913 (ERJ13; MARL), end autumn 1924 (ERJ24; MARL); headway an estimate from BATES. As quoted in research/branches/fort_wayne_and_northwestern_railway.txt; not re-read for this layer.",
+       "https://archive.org/details/transit-journal-1932_1913-04-19_41_16",
+       "https://archive.org/details/transit-journal-1932_1924-08_64_8",
+       "https://archive.org/details/interurbanrailwa00bate",
+       "https://archive.org/details/electricrailroad00marl",
+       "https://archive.org/details/electricrailways00cent_1"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -85.135644,
+      41.350409
+     ],
+     [
+      -85.135658,
+      41.351412
+     ],
+     [
+      -85.135668,
+      41.351705
+     ],
+     [
+      -85.135672,
+      41.352353
+     ],
+     [
+      -85.135237,
+      41.352208
+     ],
+     [
+      -85.136973,
+      41.352353
+     ],
+     [
+      -85.160623,
+      41.352224
+     ],
+     [
+      -85.162887,
+      41.35232
+     ],
+     [
+      -85.166556,
+      41.352865
+     ],
+     [
+      -85.197317,
+      41.358581
+     ],
+     [
+      -85.203345,
+      41.359837
+     ],
+     [
+      -85.207,
+      41.360382
+     ],
+     [
+      -85.210508,
+      41.360814
+     ],
+     [
+      -85.228036,
+      41.361072
+     ],
+     [
+      -85.235864,
+      41.361468
+     ],
+     [
+      -85.236933,
+      41.367399
+     ],
+     [
+      -85.236877,
+      41.369687
+     ],
+     [
+      -85.235844,
+      41.383537
+     ],
+     [
+      -85.236053,
+      41.385317
+     ],
+     [
+      -85.236493,
+      41.38647
+     ],
+     [
+      -85.237483,
+      41.38804
+     ],
+     [
+      -85.238375,
+      41.388965
+     ],
+     [
+      -85.244053,
+      41.392789
+     ],
+     [
+      -85.244847,
+      41.393693
+     ],
+     [
+      -85.245318,
+      41.394542
+     ],
+     [
+      -85.247042,
+      41.398847
+     ],
+     [
+      -85.24814,
+      41.400354
+     ],
+     [
+      -85.253024,
+      41.406237
+     ],
+     [
+      -85.256726,
+      41.41095
+     ],
+     [
+      -85.259387,
+      41.415232
+     ],
+     [
+      -85.261996,
+      41.422141
+     ],
+     [
+      -85.26817,
+      41.437153
+     ],
+     [
+      -85.269464,
+      41.442321
+     ],
+     [
+      -85.269951,
+      41.445727
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Fort Wayne and Northwestern",
+    "line": "Fort Wayne and Northwestern: Garrett – Waterloo",
+    "id": "fwnw-garrett-waterloo",
+    "color": "#1E7B6F",
+    "mode": "interurban",
+    "avg_speed_kmh": 36,
+    "speed_source": "ESTIMATE, not sourced for this era: carried over from the Aug 1909 Toledo & Chicago timetable (TT09: Fort Wayne - Garrett 52 min for 20.4 mi).",
+    "geometry_source": "OpenStreetMap railway ways (railtrace degree tiles, opstrace graph, fetched 2026-12-28) plus OpenHistoricalMap ways, routed through the TT09 stations, simplified (Douglas-Peucker 8 m, trim_reversals) and offset 20 m to one side so the interurban is not drawn on the steam road.",
+    "geometry_quality": "RAILWAY-PARALLEL APPROXIMATION, not the interurban's own grade. Drawn 9.86 mi Garrett - Auburn - Waterloo against 9.75 mi (TT09) / 9.8 mi (MARL) / 10 mi (MARL, ISC record). OSM and OHM hold nothing identifiable as this line. Garrett - Waterloo is drawn 20 m beside the steam roads through the same stations in order: Randolph St connector at Garrett 0.1 mi, then beside the B&O east to Auburn Junction (the B&O / LS&MS Fort Wayne branch crossing), 3.2 mi, then beside the LS&MS / NYC (ex Fort Wayne, Jackson & Saginaw, now partly the Pufferbelly Trail grade) through Auburn to Waterloo, 6.54 mi. That the T&CI ran beside these roads is NOT sourced; the stop name 'Auburn Junction' (TT09) suggests it passed that crossing. Auburn is cut at the point 0.43 km west of the town's geocode, where the NYC passes downtown; the 1913 depot at Cedar & Twelfth Sts (ERJ13) was not located. Waterloo street running (ERR06b) not located; the line ends 0.4 km from Waterloo's geocode. No straight-line legs.",
+    "segments": [
+     {
+      "start": 1913,
+      "end": 1924,
+      "headway_min": 70,
+      "note": "START 1913: the Fort Wayne & Northwestern Railway bought the Toledo & Chicago at foreclosure (12 Apr 1913 MARL/BATES, 14 Apr ERJ13; incorporated 13 Apr 1913, ERJ13) and is named as operator 'formerly the Toledo & Chicago' by 31 May 1913 (ERJ13); the receiver was discharged 11 Nov 1913, so the exact handover day is not pinned. CERA's 'reorganized in 1912' is contradicted by ERJ13. Re-electrified from AC to 600 v DC in Nov 1913 (ERJ13; CERA) - not a split. END 1924: operator change only - the Indiana Service Corporation bought 95% of the stock with PSC approval in Aug 1924 and took over active operation that autumn (ERJ24; 1 Oct 1924 MARL; 20 Sep or 24 Oct 1924 BATES). TTNP heads its card 'Fort Wayne & Northwestern Ry. Co. / Garrett, Waterloo and Kendallville'; seven trains each way Kendallville - Waterloo (BATES); new Auburn depot at Cedar & Twelfth Sts planned June 1913 (ERJ13). headway_min 70 is an ESTIMATE (as the Kendallville branch); not sourced by year.",
+      "sources": [
+       "Segment-level: start Apr 1913 (ERJ13; MARL), end autumn 1924 (ERJ24; MARL); headway an estimate from BATES. As quoted in research/branches/fort_wayne_and_northwestern_railway.txt; not re-read for this layer.",
+       "https://archive.org/details/transit-journal-1932_1913-04-19_41_16",
+       "https://archive.org/details/transit-journal-1932_1924-08_64_8",
+       "https://archive.org/details/interurbanrailwa00bate",
+       "https://archive.org/details/electricrailroad00marl",
+       "https://archive.org/details/electricrailways00cent_1"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -85.135644,
+      41.350409
+     ],
+     [
+      -85.135658,
+      41.351412
+     ],
+     [
+      -85.135668,
+      41.351705
+     ],
+     [
+      -85.135672,
+      41.352353
+     ],
+     [
+      -85.135179,
+      41.352208
+     ],
+     [
+      -85.134382,
+      41.352292
+     ],
+     [
+      -85.116783,
+      41.352419
+     ],
+     [
+      -85.111091,
+      41.352621
+     ],
+     [
+      -85.084667,
+      41.352884
+     ],
+     [
+      -85.080414,
+      41.352779
+     ],
+     [
+      -85.075408,
+      41.352008
+     ],
+     [
+      -85.074427,
+      41.35215
+     ],
+     [
+      -85.073805,
+      41.352505
+     ],
+     [
+      -85.06782,
+      41.359565
+     ],
+     [
+      -85.066788,
+      41.361112
+     ],
+     [
+      -85.061811,
+      41.370198
+     ],
+     [
+      -85.057824,
+      41.377013
+     ],
+     [
+      -85.057289,
+      41.378395
+     ],
+     [
+      -85.056938,
+      41.380705
+     ],
+     [
+      -85.057227,
+      41.389751
+     ],
+     [
+      -85.057112,
+      41.392902
+     ],
+     [
+      -85.056834,
+      41.393836
+     ],
+     [
+      -85.056248,
+      41.394928
+     ],
+     [
+      -85.046104,
+      41.407697
+     ],
+     [
+      -85.022718,
+      41.436439
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Indiana Service Corporation",
+    "line": "Indiana Service Corporation: Fort Wayne – Garrett",
+    "id": "isc-fort-wayne-garrett",
+    "color": "#9C3D74",
+    "mode": "interurban",
+    "avg_speed_kmh": 38,
+    "speed_source": "ESTIMATE, not sourced for this era: carried over from the Aug 1909 Toledo & Chicago timetable (TT09: Fort Wayne - Garrett 52 min for 20.4 mi).",
+    "geometry_source": "OpenStreetMap street centrelines (Overpass, maps.mail.ru mirror, fetched 2026-12-28) for Fort Wayne streets, Wells St, Lima Road and CR/SR 327; OpenHistoricalMap way 199389403 (CC0) for Huntertown - Garrett. opstrace probes of old_railway_operator for T&CI / FW&NW / ISC / IR spellings and of name~Electric|Traction|Interurban found nothing for this road.",
+    "geometry_quality": "PARTLY ROAD PROXY. Drawn 20.27 mi Fort Wayne (Pearl St at Webster St, the 1912 interurban terminal block) - Garrett (Randolph St at the B&O) against 20.40 mi documented (TT09, MARL). Station check along the drawn line: Wells Street 1.21 mi (TT09 1.22), Huntertown 11.50 mi (TT09 11.20). Legs: (1) Fort Wayne streets 0.6 mi, Pearl - Harrison - Columbia - Calhoun - Superior, today's centrelines on the route BATES describes; the pre-1 Apr 1912 terminal at Pearl & Harrison lies on the drawn path one block east of its start, so the 1906-1912 years overdraw by about 0.1 mi. (2) Wells Street 2.5 mi, road proxy: BATES puts the cars on Wells St to just north of 6th St, then 'east and north around the property of St. Vincents Villa' onto a private right of way; that detour and the 2 mi city-limits private right of way (ERR06b) are NOT traced - drawn instead on Wells St to its junction with Lima Road. (3) Lima Road 8.4 mi, ROAD PROXY on today's centreline (old Lima Road through Huntertown, not the SR 3 bypass); BATES puts the line on the east side of State Road 3, so the true grade lay a few metres to tens of metres east. (4) Huntertown - CR 327 south of Garrett 5.1 mi on OpenHistoricalMap way 199389403, a grade its mapper identified from USGS topo and 3DEP lidar but did not name ('not entirely sure what this grade is'); identifying it as this interurban is MY INFERENCE - it leaves old Lima Road at Huntertown and runs to Garrett where no steam road ran. Its OHM dates (1900-1901) are not used. (5) CR 327 / SR 327 (Randolph St) into Garrett 3.7 mi, ROAD PROXY; the Vandalia (Eel River, later PRR) crossing falls on it at about 18.1 mi vs TT09 18.84. Garrett street running (ERR06b) not located; the line ends at Randolph St & the B&O. LATER ALIGNMENT: legs 1-3 and 5 are present-day street centrelines. No straight-line legs.",
+    "segments": [
+     {
+      "start": 1924,
+      "end": 1930,
+      "headway_min": 60,
+      "note": "Indiana Service Corporation, Fort Wayne - Garrett. START 1924: ISC took over active operation (ERJ24 23 Aug 1924, 'will assume active operation ... merger ... within sixty days'); day disputed - 1 Oct 1924 (MARL), 20 Sep or 24 Oct 1924 (BATES). Run as its Northern Division (TTISC, employee Time Table No. 52, undated). END 1930: operator change only - the Indiana Railroad took over operation of all ISC interurbans on 1 Aug 1930 (CERA, MARL, BATES); ISC stayed owner. Four St. Louis lightweights, Nos. 323-326, ran 'exclusively on the Ft. Wayne-Kendallville-Waterloo service' from 1924 (BATES; CERA); one-man operation from 3 Aug 1928 (CERA). headway_min 60 is an ESTIMATE carried between the FW&NW figure (BATES) and the Sep 1930 Indiana Railroad card (MARL); ISC-era frequency NOT SOURCED (TTISC times not recoverable).",
+      "sources": [
+       "Segment-level: start autumn 1924 (ERJ24; MARL; BATES), end 1 Aug 1930 (CERA; MARL; BATES); headway NOT SOURCED, an estimate. As quoted in research/branches/fort_wayne_and_northwestern_railway.txt; not re-read for this layer.",
+       "https://archive.org/details/transit-journal-1932_1924-08_64_7",
+       "https://archive.org/details/transit-journal-1932_1924-08_64_8",
+       "https://archive.org/details/electricrailroad00marl",
+       "https://archive.org/details/interurbanrailwa00bate",
+       "https://archive.org/details/electricrailways00cent_1"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -85.143742,
+      41.080307
+     ],
+     [
+      -85.141598,
+      41.080638
+     ],
+     [
+      -85.141733,
+      41.08109
+     ],
+     [
+      -85.140175,
+      41.08133
+     ],
+     [
+      -85.140453,
+      41.082351
+     ],
+     [
+      -85.145482,
+      41.081555
+     ],
+     [
+      -85.146141,
+      41.081353
+     ],
+     [
+      -85.146401,
+      41.081368
+     ],
+     [
+      -85.14651,
+      41.081666
+     ],
+     [
+      -85.146475,
+      41.082486
+     ],
+     [
+      -85.145788,
+      41.083716
+     ],
+     [
+      -85.145574,
+      41.084499
+     ],
+     [
+      -85.14579,
+      41.092603
+     ],
+     [
+      -85.147158,
+      41.099752
+     ],
+     [
+      -85.147845,
+      41.110479
+     ],
+     [
+      -85.148532,
+      41.116109
+     ],
+     [
+      -85.148416,
+      41.116459
+     ],
+     [
+      -85.148129,
+      41.116517
+     ],
+     [
+      -85.155231,
+      41.125158
+     ],
+     [
+      -85.158625,
+      41.129669
+     ],
+     [
+      -85.160669,
+      41.132773
+     ],
+     [
+      -85.161076,
+      41.133769
+     ],
+     [
+      -85.162363,
+      41.139561
+     ],
+     [
+      -85.165182,
+      41.149095
+     ],
+     [
+      -85.165409,
+      41.151049
+     ],
+     [
+      -85.166466,
+      41.187704
+     ],
+     [
+      -85.166703,
+      41.189252
+     ],
+     [
+      -85.167372,
+      41.191817
+     ],
+     [
+      -85.170273,
+      41.199515
+     ],
+     [
+      -85.171108,
+      41.202555
+     ],
+     [
+      -85.17123,
+      41.20397
+     ],
+     [
+      -85.171003,
+      41.208491
+     ],
+     [
+      -85.171063,
+      41.210396
+     ],
+     [
+      -85.171473,
+      41.213912
+     ],
+     [
+      -85.171423,
+      41.214864
+     ],
+     [
+      -85.171139,
+      41.215985
+     ],
+     [
+      -85.171628,
+      41.216376
+     ],
+     [
+      -85.1719,
+      41.217857
+     ],
+     [
+      -85.172193,
+      41.229168
+     ],
+     [
+      -85.171971,
+      41.233228
+     ],
+     [
+      -85.172127,
+      41.234256
+     ],
+     [
+      -85.171483,
+      41.235434
+     ],
+     [
+      -85.164488,
+      41.242663
+     ],
+     [
+      -85.162986,
+      41.243986
+     ],
+     [
+      -85.162192,
+      41.244373
+     ],
+     [
+      -85.15009,
+      41.248083
+     ],
+     [
+      -85.149618,
+      41.248455
+     ],
+     [
+      -85.14921,
+      41.249519
+     ],
+     [
+      -85.149296,
+      41.25281
+     ],
+     [
+      -85.148974,
+      41.25865
+     ],
+     [
+      -85.14906,
+      41.262198
+     ],
+     [
+      -85.148266,
+      41.264731
+     ],
+     [
+      -85.147773,
+      41.26565
+     ],
+     [
+      -85.140799,
+      41.275956
+     ],
+     [
+      -85.140585,
+      41.276456
+     ],
+     [
+      -85.140434,
+      41.277585
+     ],
+     [
+      -85.140391,
+      41.280181
+     ],
+     [
+      -85.140091,
+      41.281954
+     ],
+     [
+      -85.139276,
+      41.284486
+     ],
+     [
+      -85.138439,
+      41.285905
+     ],
+     [
+      -85.136615,
+      41.287662
+     ],
+     [
+      -85.136186,
+      41.288291
+     ],
+     [
+      -85.135735,
+      41.289581
+     ],
+     [
+      -85.135987,
+      41.296829
+     ],
+     [
+      -85.136439,
+      41.306599
+     ],
+     [
+      -85.136192,
+      41.30765
+     ],
+     [
+      -85.134511,
+      41.311248
+     ],
+     [
+      -85.134328,
+      41.312433
+     ],
+     [
+      -85.134764,
+      41.336578
+     ],
+     [
+      -85.135394,
+      41.338642
+     ],
+     [
+      -85.135552,
+      41.339733
+     ],
+     [
+      -85.135644,
+      41.350409
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Indiana Service Corporation",
+    "line": "Indiana Service Corporation: Garrett – Kendallville",
+    "id": "isc-garrett-kendallville",
+    "color": "#9C3D74",
+    "mode": "interurban",
+    "avg_speed_kmh": 36,
+    "speed_source": "ESTIMATE, not sourced for this era: carried over from the Aug 1909 Toledo & Chicago timetable (TT09: Fort Wayne - Garrett 52 min for 20.4 mi).",
+    "geometry_source": "OpenStreetMap railway ways (railtrace degree tiles, opstrace graph, fetched 2026-12-28) plus OpenHistoricalMap ways, routed through the TT09 stations, simplified (Douglas-Peucker 8 m, trim_reversals) and offset 20 m to one side so the interurban is not drawn on the steam road.",
+    "geometry_quality": "RAILWAY-PARALLEL APPROXIMATION, not the interurban's own grade. Drawn 11.71 mi Garrett - Kendallville against 11.22 mi (TT09) / 11.6 mi (MARL). OSM and OHM hold nothing identifiable as this line. Drawn 20 m beside steam roads through the same stations in the same order: Randolph St connector at Garrett 0.1 mi; Garrett - Altona - Avilla 5.3 mi beside the B&O (CSX Garrett Sub and the OSM 'Old B&O alignment' way 355549324 through Avilla); Avilla - Lisbon - Kendallville 6.26 mi beside the PRR Grand Rapids & Indiana (OSM abandoned PRR grade / OHM way 198823058), including a 0.4 mi connector at the Avilla crossing of the two. No source says the T&CI ran beside either road - ERR06b only says it was on its own fenced right of way except in Garrett and Waterloo. The drawn line passes 0.2 km from Lisbon's geocode and ends 0.3 km from Kendallville's. Kendallville terminal and Garrett street running not located. No straight-line legs beyond the 0.4 mi Avilla connector.",
+    "segments": [
+     {
+      "start": 1924,
+      "end": 1930,
+      "headway_min": 70,
+      "note": "Indiana Service Corporation, Garrett - Kendallville (ISC car barn at Kendallville, CERA). START 1924: ISC took over active operation (ERJ24 23 Aug 1924, 'will assume active operation ... merger ... within sixty days'); day disputed - 1 Oct 1924 (MARL), 20 Sep or 24 Oct 1924 (BATES). Run as its Northern Division (TTISC, employee Time Table No. 52, undated). END 1930: operator change only - the Indiana Railroad took over operation of all ISC interurbans on 1 Aug 1930 (CERA, MARL, BATES); ISC stayed owner. headway_min 70 is an ESTIMATE; ISC-era frequency NOT SOURCED.",
+      "sources": [
+       "Segment-level: start autumn 1924 (ERJ24; MARL), end 1 Aug 1930 (CERA; MARL); headway NOT SOURCED, an estimate. As quoted in research/branches/fort_wayne_and_northwestern_railway.txt; not re-read for this layer.",
+       "https://archive.org/details/transit-journal-1932_1924-08_64_8",
+       "https://archive.org/details/electricrailroad00marl",
+       "https://archive.org/details/interurbanrailwa00bate",
+       "https://archive.org/details/electricrailways00cent_1"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -85.135644,
+      41.350409
+     ],
+     [
+      -85.135658,
+      41.351412
+     ],
+     [
+      -85.135668,
+      41.351705
+     ],
+     [
+      -85.135672,
+      41.352353
+     ],
+     [
+      -85.135237,
+      41.352208
+     ],
+     [
+      -85.136973,
+      41.352353
+     ],
+     [
+      -85.160623,
+      41.352224
+     ],
+     [
+      -85.162887,
+      41.35232
+     ],
+     [
+      -85.166556,
+      41.352865
+     ],
+     [
+      -85.197317,
+      41.358581
+     ],
+     [
+      -85.203345,
+      41.359837
+     ],
+     [
+      -85.207,
+      41.360382
+     ],
+     [
+      -85.210508,
+      41.360814
+     ],
+     [
+      -85.228036,
+      41.361072
+     ],
+     [
+      -85.235864,
+      41.361468
+     ],
+     [
+      -85.236933,
+      41.367399
+     ],
+     [
+      -85.236877,
+      41.369687
+     ],
+     [
+      -85.235844,
+      41.383537
+     ],
+     [
+      -85.236053,
+      41.385317
+     ],
+     [
+      -85.236493,
+      41.38647
+     ],
+     [
+      -85.237483,
+      41.38804
+     ],
+     [
+      -85.238375,
+      41.388965
+     ],
+     [
+      -85.244053,
+      41.392789
+     ],
+     [
+      -85.244847,
+      41.393693
+     ],
+     [
+      -85.245318,
+      41.394542
+     ],
+     [
+      -85.247042,
+      41.398847
+     ],
+     [
+      -85.24814,
+      41.400354
+     ],
+     [
+      -85.253024,
+      41.406237
+     ],
+     [
+      -85.256726,
+      41.41095
+     ],
+     [
+      -85.259387,
+      41.415232
+     ],
+     [
+      -85.261996,
+      41.422141
+     ],
+     [
+      -85.26817,
+      41.437153
+     ],
+     [
+      -85.269464,
+      41.442321
+     ],
+     [
+      -85.269951,
+      41.445727
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Indiana Service Corporation",
+    "line": "Indiana Service Corporation: Garrett – Waterloo",
+    "id": "isc-garrett-waterloo",
+    "color": "#9C3D74",
+    "mode": "interurban",
+    "avg_speed_kmh": 36,
+    "speed_source": "ESTIMATE, not sourced for this era: carried over from the Aug 1909 Toledo & Chicago timetable (TT09: Fort Wayne - Garrett 52 min for 20.4 mi).",
+    "geometry_source": "OpenStreetMap railway ways (railtrace degree tiles, opstrace graph, fetched 2026-12-28) plus OpenHistoricalMap ways, routed through the TT09 stations, simplified (Douglas-Peucker 8 m, trim_reversals) and offset 20 m to one side so the interurban is not drawn on the steam road.",
+    "geometry_quality": "RAILWAY-PARALLEL APPROXIMATION, not the interurban's own grade. Drawn 9.86 mi Garrett - Auburn - Waterloo against 9.75 mi (TT09) / 9.8 mi (MARL) / 10 mi (MARL, ISC record). OSM and OHM hold nothing identifiable as this line. Garrett - Waterloo is drawn 20 m beside the steam roads through the same stations in order: Randolph St connector at Garrett 0.1 mi, then beside the B&O east to Auburn Junction (the B&O / LS&MS Fort Wayne branch crossing), 3.2 mi, then beside the LS&MS / NYC (ex Fort Wayne, Jackson & Saginaw, now partly the Pufferbelly Trail grade) through Auburn to Waterloo, 6.54 mi. That the T&CI ran beside these roads is NOT sourced; the stop name 'Auburn Junction' (TT09) suggests it passed that crossing. Auburn is cut at the point 0.43 km west of the town's geocode, where the NYC passes downtown; the 1913 depot at Cedar & Twelfth Sts (ERJ13) was not located. Waterloo street running (ERR06b) not located; the line ends 0.4 km from Waterloo's geocode. No straight-line legs.",
+    "segments": [
+     {
+      "start": 1924,
+      "end": 1930,
+      "headway_min": 70,
+      "note": "Indiana Service Corporation, Garrett - Auburn - Waterloo ('Garrett-Waterloo, 10 miles', MARL ISC case history). START 1924: ISC took over active operation (ERJ24 23 Aug 1924, 'will assume active operation ... merger ... within sixty days'); day disputed - 1 Oct 1924 (MARL), 20 Sep or 24 Oct 1924 (BATES). Run as its Northern Division (TTISC, employee Time Table No. 52, undated). END 1930: operator change only - the Indiana Railroad took over operation of all ISC interurbans on 1 Aug 1930 (CERA, MARL, BATES); ISC stayed owner. headway_min 70 is an ESTIMATE; ISC-era frequency NOT SOURCED.",
+      "sources": [
+       "Segment-level: start autumn 1924 (ERJ24; MARL), end 1 Aug 1930 (CERA; MARL); headway NOT SOURCED, an estimate. As quoted in research/branches/fort_wayne_and_northwestern_railway.txt; not re-read for this layer.",
+       "https://archive.org/details/transit-journal-1932_1924-08_64_8",
+       "https://archive.org/details/electricrailroad00marl",
+       "https://archive.org/details/interurbanrailwa00bate",
+       "https://archive.org/details/electricrailways00cent_1"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -85.135644,
+      41.350409
+     ],
+     [
+      -85.135658,
+      41.351412
+     ],
+     [
+      -85.135668,
+      41.351705
+     ],
+     [
+      -85.135672,
+      41.352353
+     ],
+     [
+      -85.135179,
+      41.352208
+     ],
+     [
+      -85.134382,
+      41.352292
+     ],
+     [
+      -85.116783,
+      41.352419
+     ],
+     [
+      -85.111091,
+      41.352621
+     ],
+     [
+      -85.084667,
+      41.352884
+     ],
+     [
+      -85.080414,
+      41.352779
+     ],
+     [
+      -85.075408,
+      41.352008
+     ],
+     [
+      -85.074427,
+      41.35215
+     ],
+     [
+      -85.073805,
+      41.352505
+     ],
+     [
+      -85.06782,
+      41.359565
+     ],
+     [
+      -85.066788,
+      41.361112
+     ],
+     [
+      -85.061811,
+      41.370198
+     ],
+     [
+      -85.057824,
+      41.377013
+     ],
+     [
+      -85.057289,
+      41.378395
+     ],
+     [
+      -85.056938,
+      41.380705
+     ],
+     [
+      -85.057227,
+      41.389751
+     ],
+     [
+      -85.057112,
+      41.392902
+     ],
+     [
+      -85.056834,
+      41.393836
+     ],
+     [
+      -85.056248,
+      41.394928
+     ],
+     [
+      -85.046104,
+      41.407697
+     ],
+     [
+      -85.022718,
+      41.436439
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Indiana Railroad",
+    "line": "Indiana Railroad: Fort Wayne – Garrett",
+    "id": "irr-fort-wayne-garrett",
+    "color": "#311B92",
+    "mode": "interurban",
+    "avg_speed_kmh": 38,
+    "speed_source": "ESTIMATE, not sourced for this era: carried over from the Aug 1909 Toledo & Chicago timetable (TT09: Fort Wayne - Garrett 52 min for 20.4 mi).",
+    "geometry_source": "OpenStreetMap street centrelines (Overpass, maps.mail.ru mirror, fetched 2026-12-28) for Fort Wayne streets, Wells St, Lima Road and CR/SR 327; OpenHistoricalMap way 199389403 (CC0) for Huntertown - Garrett. opstrace probes of old_railway_operator for T&CI / FW&NW / ISC / IR spellings and of name~Electric|Traction|Interurban found nothing for this road.",
+    "geometry_quality": "PARTLY ROAD PROXY. Drawn 20.27 mi Fort Wayne (Pearl St at Webster St, the 1912 interurban terminal block) - Garrett (Randolph St at the B&O) against 20.40 mi documented (TT09, MARL). Station check along the drawn line: Wells Street 1.21 mi (TT09 1.22), Huntertown 11.50 mi (TT09 11.20). Legs: (1) Fort Wayne streets 0.6 mi, Pearl - Harrison - Columbia - Calhoun - Superior, today's centrelines on the route BATES describes; the pre-1 Apr 1912 terminal at Pearl & Harrison lies on the drawn path one block east of its start, so the 1906-1912 years overdraw by about 0.1 mi. (2) Wells Street 2.5 mi, road proxy: BATES puts the cars on Wells St to just north of 6th St, then 'east and north around the property of St. Vincents Villa' onto a private right of way; that detour and the 2 mi city-limits private right of way (ERR06b) are NOT traced - drawn instead on Wells St to its junction with Lima Road. (3) Lima Road 8.4 mi, ROAD PROXY on today's centreline (old Lima Road through Huntertown, not the SR 3 bypass); BATES puts the line on the east side of State Road 3, so the true grade lay a few metres to tens of metres east. (4) Huntertown - CR 327 south of Garrett 5.1 mi on OpenHistoricalMap way 199389403, a grade its mapper identified from USGS topo and 3DEP lidar but did not name ('not entirely sure what this grade is'); identifying it as this interurban is MY INFERENCE - it leaves old Lima Road at Huntertown and runs to Garrett where no steam road ran. Its OHM dates (1900-1901) are not used. (5) CR 327 / SR 327 (Randolph St) into Garrett 3.7 mi, ROAD PROXY; the Vandalia (Eel River, later PRR) crossing falls on it at about 18.1 mi vs TT09 18.84. Garrett street running (ERR06b) not located; the line ends at Randolph St & the B&O. LATER ALIGNMENT: legs 1-3 and 5 are present-day street centrelines. No straight-line legs.",
+    "segments": [
+     {
+      "start": 1930,
+      "end": 1937,
+      "headway_min": 60,
+      "note": "Indiana Railroad, Fort Wayne - Garrett. START 1930: the Indiana Railroad took over operation of all ISC interurbans on Friday 1 Aug 1930 (CERA, MARL, BATES); ISC still owned the line, but the trains were the IRR's, so this is a Rule 4 split. END 1937: passenger service ended and the Garrett - Kendallville and Garrett - Waterloo legs were abandoned - 15 Feb 1937 (MARL, chronology and two case histories) or 15 Mar 1937 (BATES, when the line 'reverted to the Indiana Service Corporation. Passenger service was immediately abolished'); year firm, day disputed. First consolidated IRR timetable, 28 Sep 1930: Fort Wayne - Waterloo 7 daily round trips and Fort Wayne - Kendallville 8, each with a connection at Garrett (MARL) - 15 out of Fort Wayne, roughly hourly, hence headway_min 60 (derived from the 1930 card; later years NOT SOURCED). The ISC lightweights 323-326 ran to the end (BATES). FREIGHT AFTERLIFE, context only and NOT drawn (Rule 1): ISC kept Fort Wayne - Vandalia Crossing as a freight-only coal line to its Spy Run power house ('freight only since 1937'), handed back from the IRR 18 Jan 1941 and abandoned 10 May 1945 (MARL; BATES).",
+      "sources": [
+       "Segment-level: start 1 Aug 1930 (CERA; MARL; BATES), end Feb/Mar 1937 (MARL; BATES); headway derived from the 28 Sep 1930 card (MARL). As quoted in research/branches/fort_wayne_and_northwestern_railway.txt; not re-read for this layer.",
+       "https://archive.org/details/electricrailroad00marl",
+       "https://archive.org/details/interurbanrailwa00bate",
+       "https://archive.org/details/electricrailways00cent_1"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -85.143742,
+      41.080307
+     ],
+     [
+      -85.141598,
+      41.080638
+     ],
+     [
+      -85.141733,
+      41.08109
+     ],
+     [
+      -85.140175,
+      41.08133
+     ],
+     [
+      -85.140453,
+      41.082351
+     ],
+     [
+      -85.145482,
+      41.081555
+     ],
+     [
+      -85.146141,
+      41.081353
+     ],
+     [
+      -85.146401,
+      41.081368
+     ],
+     [
+      -85.14651,
+      41.081666
+     ],
+     [
+      -85.146475,
+      41.082486
+     ],
+     [
+      -85.145788,
+      41.083716
+     ],
+     [
+      -85.145574,
+      41.084499
+     ],
+     [
+      -85.14579,
+      41.092603
+     ],
+     [
+      -85.147158,
+      41.099752
+     ],
+     [
+      -85.147845,
+      41.110479
+     ],
+     [
+      -85.148532,
+      41.116109
+     ],
+     [
+      -85.148416,
+      41.116459
+     ],
+     [
+      -85.148129,
+      41.116517
+     ],
+     [
+      -85.155231,
+      41.125158
+     ],
+     [
+      -85.158625,
+      41.129669
+     ],
+     [
+      -85.160669,
+      41.132773
+     ],
+     [
+      -85.161076,
+      41.133769
+     ],
+     [
+      -85.162363,
+      41.139561
+     ],
+     [
+      -85.165182,
+      41.149095
+     ],
+     [
+      -85.165409,
+      41.151049
+     ],
+     [
+      -85.166466,
+      41.187704
+     ],
+     [
+      -85.166703,
+      41.189252
+     ],
+     [
+      -85.167372,
+      41.191817
+     ],
+     [
+      -85.170273,
+      41.199515
+     ],
+     [
+      -85.171108,
+      41.202555
+     ],
+     [
+      -85.17123,
+      41.20397
+     ],
+     [
+      -85.171003,
+      41.208491
+     ],
+     [
+      -85.171063,
+      41.210396
+     ],
+     [
+      -85.171473,
+      41.213912
+     ],
+     [
+      -85.171423,
+      41.214864
+     ],
+     [
+      -85.171139,
+      41.215985
+     ],
+     [
+      -85.171628,
+      41.216376
+     ],
+     [
+      -85.1719,
+      41.217857
+     ],
+     [
+      -85.172193,
+      41.229168
+     ],
+     [
+      -85.171971,
+      41.233228
+     ],
+     [
+      -85.172127,
+      41.234256
+     ],
+     [
+      -85.171483,
+      41.235434
+     ],
+     [
+      -85.164488,
+      41.242663
+     ],
+     [
+      -85.162986,
+      41.243986
+     ],
+     [
+      -85.162192,
+      41.244373
+     ],
+     [
+      -85.15009,
+      41.248083
+     ],
+     [
+      -85.149618,
+      41.248455
+     ],
+     [
+      -85.14921,
+      41.249519
+     ],
+     [
+      -85.149296,
+      41.25281
+     ],
+     [
+      -85.148974,
+      41.25865
+     ],
+     [
+      -85.14906,
+      41.262198
+     ],
+     [
+      -85.148266,
+      41.264731
+     ],
+     [
+      -85.147773,
+      41.26565
+     ],
+     [
+      -85.140799,
+      41.275956
+     ],
+     [
+      -85.140585,
+      41.276456
+     ],
+     [
+      -85.140434,
+      41.277585
+     ],
+     [
+      -85.140391,
+      41.280181
+     ],
+     [
+      -85.140091,
+      41.281954
+     ],
+     [
+      -85.139276,
+      41.284486
+     ],
+     [
+      -85.138439,
+      41.285905
+     ],
+     [
+      -85.136615,
+      41.287662
+     ],
+     [
+      -85.136186,
+      41.288291
+     ],
+     [
+      -85.135735,
+      41.289581
+     ],
+     [
+      -85.135987,
+      41.296829
+     ],
+     [
+      -85.136439,
+      41.306599
+     ],
+     [
+      -85.136192,
+      41.30765
+     ],
+     [
+      -85.134511,
+      41.311248
+     ],
+     [
+      -85.134328,
+      41.312433
+     ],
+     [
+      -85.134764,
+      41.336578
+     ],
+     [
+      -85.135394,
+      41.338642
+     ],
+     [
+      -85.135552,
+      41.339733
+     ],
+     [
+      -85.135644,
+      41.350409
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Indiana Railroad",
+    "line": "Indiana Railroad: Garrett – Kendallville",
+    "id": "irr-garrett-kendallville",
+    "color": "#311B92",
+    "mode": "interurban",
+    "avg_speed_kmh": 36,
+    "speed_source": "ESTIMATE, not sourced for this era: carried over from the Aug 1909 Toledo & Chicago timetable (TT09: Fort Wayne - Garrett 52 min for 20.4 mi).",
+    "geometry_source": "OpenStreetMap railway ways (railtrace degree tiles, opstrace graph, fetched 2026-12-28) plus OpenHistoricalMap ways, routed through the TT09 stations, simplified (Douglas-Peucker 8 m, trim_reversals) and offset 20 m to one side so the interurban is not drawn on the steam road.",
+    "geometry_quality": "RAILWAY-PARALLEL APPROXIMATION, not the interurban's own grade. Drawn 11.71 mi Garrett - Kendallville against 11.22 mi (TT09) / 11.6 mi (MARL). OSM and OHM hold nothing identifiable as this line. Drawn 20 m beside steam roads through the same stations in the same order: Randolph St connector at Garrett 0.1 mi; Garrett - Altona - Avilla 5.3 mi beside the B&O (CSX Garrett Sub and the OSM 'Old B&O alignment' way 355549324 through Avilla); Avilla - Lisbon - Kendallville 6.26 mi beside the PRR Grand Rapids & Indiana (OSM abandoned PRR grade / OHM way 198823058), including a 0.4 mi connector at the Avilla crossing of the two. No source says the T&CI ran beside either road - ERR06b only says it was on its own fenced right of way except in Garrett and Waterloo. The drawn line passes 0.2 km from Lisbon's geocode and ends 0.3 km from Kendallville's. Kendallville terminal and Garrett street running not located. No straight-line legs beyond the 0.4 mi Avilla connector.",
+    "segments": [
+     {
+      "start": 1930,
+      "end": 1937,
+      "headway_min": 100,
+      "note": "Indiana Railroad, Garrett - Kendallville. START 1930: the Indiana Railroad took over operation of all ISC interurbans on Friday 1 Aug 1930 (CERA, MARL, BATES); ISC still owned the line, but the trains were the IRR's, so this is a Rule 4 split. END 1937: passenger service ended and the Garrett - Kendallville and Garrett - Waterloo legs were abandoned - 15 Feb 1937 (MARL, chronology and two case histories) or 15 Mar 1937 (BATES, when the line 'reverted to the Indiana Service Corporation. Passenger service was immediately abolished'); year firm, day disputed. Abandoned outright with the passenger service; no freight afterlife on this leg. headway_min 100 is DERIVED from the 28 Sep 1930 card (8 Fort Wayne - Kendallville round trips plus 7 Waterloo trips connecting at Garrett, MARL, i.e. about 8-15 cars a day over an 18-hour day); later years NOT SOURCED.",
+      "sources": [
+       "Segment-level: start 1 Aug 1930 (CERA; MARL; BATES), end Feb/Mar 1937 (MARL; BATES); headway derived from the 28 Sep 1930 card (MARL). As quoted in research/branches/fort_wayne_and_northwestern_railway.txt; not re-read for this layer.",
+       "https://archive.org/details/electricrailroad00marl",
+       "https://archive.org/details/interurbanrailwa00bate",
+       "https://archive.org/details/electricrailways00cent_1"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -85.135644,
+      41.350409
+     ],
+     [
+      -85.135658,
+      41.351412
+     ],
+     [
+      -85.135668,
+      41.351705
+     ],
+     [
+      -85.135672,
+      41.352353
+     ],
+     [
+      -85.135237,
+      41.352208
+     ],
+     [
+      -85.136973,
+      41.352353
+     ],
+     [
+      -85.160623,
+      41.352224
+     ],
+     [
+      -85.162887,
+      41.35232
+     ],
+     [
+      -85.166556,
+      41.352865
+     ],
+     [
+      -85.197317,
+      41.358581
+     ],
+     [
+      -85.203345,
+      41.359837
+     ],
+     [
+      -85.207,
+      41.360382
+     ],
+     [
+      -85.210508,
+      41.360814
+     ],
+     [
+      -85.228036,
+      41.361072
+     ],
+     [
+      -85.235864,
+      41.361468
+     ],
+     [
+      -85.236933,
+      41.367399
+     ],
+     [
+      -85.236877,
+      41.369687
+     ],
+     [
+      -85.235844,
+      41.383537
+     ],
+     [
+      -85.236053,
+      41.385317
+     ],
+     [
+      -85.236493,
+      41.38647
+     ],
+     [
+      -85.237483,
+      41.38804
+     ],
+     [
+      -85.238375,
+      41.388965
+     ],
+     [
+      -85.244053,
+      41.392789
+     ],
+     [
+      -85.244847,
+      41.393693
+     ],
+     [
+      -85.245318,
+      41.394542
+     ],
+     [
+      -85.247042,
+      41.398847
+     ],
+     [
+      -85.24814,
+      41.400354
+     ],
+     [
+      -85.253024,
+      41.406237
+     ],
+     [
+      -85.256726,
+      41.41095
+     ],
+     [
+      -85.259387,
+      41.415232
+     ],
+     [
+      -85.261996,
+      41.422141
+     ],
+     [
+      -85.26817,
+      41.437153
+     ],
+     [
+      -85.269464,
+      41.442321
+     ],
+     [
+      -85.269951,
+      41.445727
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Indiana Railroad",
+    "line": "Indiana Railroad: Garrett – Waterloo",
+    "id": "irr-garrett-waterloo",
+    "color": "#311B92",
+    "mode": "interurban",
+    "avg_speed_kmh": 36,
+    "speed_source": "ESTIMATE, not sourced for this era: carried over from the Aug 1909 Toledo & Chicago timetable (TT09: Fort Wayne - Garrett 52 min for 20.4 mi).",
+    "geometry_source": "OpenStreetMap railway ways (railtrace degree tiles, opstrace graph, fetched 2026-12-28) plus OpenHistoricalMap ways, routed through the TT09 stations, simplified (Douglas-Peucker 8 m, trim_reversals) and offset 20 m to one side so the interurban is not drawn on the steam road.",
+    "geometry_quality": "RAILWAY-PARALLEL APPROXIMATION, not the interurban's own grade. Drawn 9.86 mi Garrett - Auburn - Waterloo against 9.75 mi (TT09) / 9.8 mi (MARL) / 10 mi (MARL, ISC record). OSM and OHM hold nothing identifiable as this line. Garrett - Waterloo is drawn 20 m beside the steam roads through the same stations in order: Randolph St connector at Garrett 0.1 mi, then beside the B&O east to Auburn Junction (the B&O / LS&MS Fort Wayne branch crossing), 3.2 mi, then beside the LS&MS / NYC (ex Fort Wayne, Jackson & Saginaw, now partly the Pufferbelly Trail grade) through Auburn to Waterloo, 6.54 mi. That the T&CI ran beside these roads is NOT sourced; the stop name 'Auburn Junction' (TT09) suggests it passed that crossing. Auburn is cut at the point 0.43 km west of the town's geocode, where the NYC passes downtown; the 1913 depot at Cedar & Twelfth Sts (ERJ13) was not located. Waterloo street running (ERR06b) not located; the line ends 0.4 km from Waterloo's geocode. No straight-line legs.",
+    "segments": [
+     {
+      "start": 1930,
+      "end": 1937,
+      "headway_min": 100,
+      "note": "Indiana Railroad, Garrett - Auburn - Waterloo. START 1930: the Indiana Railroad took over operation of all ISC interurbans on Friday 1 Aug 1930 (CERA, MARL, BATES); ISC still owned the line, but the trains were the IRR's, so this is a Rule 4 split. END 1937: passenger service ended and the Garrett - Kendallville and Garrett - Waterloo legs were abandoned - 15 Feb 1937 (MARL, chronology and two case histories) or 15 Mar 1937 (BATES, when the line 'reverted to the Indiana Service Corporation. Passenger service was immediately abolished'); year firm, day disputed. Abandoned with the passenger service. headway_min 100 is DERIVED from the 28 Sep 1930 card (7 Fort Wayne - Waterloo round trips plus 8 Kendallville trips connecting at Garrett, MARL); later years NOT SOURCED.",
+      "sources": [
+       "Segment-level: start 1 Aug 1930 (CERA; MARL; BATES), end Feb/Mar 1937 (MARL; BATES); headway derived from the 28 Sep 1930 card (MARL). As quoted in research/branches/fort_wayne_and_northwestern_railway.txt; not re-read for this layer.",
+       "https://archive.org/details/electricrailroad00marl",
+       "https://archive.org/details/interurbanrailwa00bate",
+       "https://archive.org/details/electricrailways00cent_1"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -85.135644,
+      41.350409
+     ],
+     [
+      -85.135658,
+      41.351412
+     ],
+     [
+      -85.135668,
+      41.351705
+     ],
+     [
+      -85.135672,
+      41.352353
+     ],
+     [
+      -85.135179,
+      41.352208
+     ],
+     [
+      -85.134382,
+      41.352292
+     ],
+     [
+      -85.116783,
+      41.352419
+     ],
+     [
+      -85.111091,
+      41.352621
+     ],
+     [
+      -85.084667,
+      41.352884
+     ],
+     [
+      -85.080414,
+      41.352779
+     ],
+     [
+      -85.075408,
+      41.352008
+     ],
+     [
+      -85.074427,
+      41.35215
+     ],
+     [
+      -85.073805,
+      41.352505
+     ],
+     [
+      -85.06782,
+      41.359565
+     ],
+     [
+      -85.066788,
+      41.361112
+     ],
+     [
+      -85.061811,
+      41.370198
+     ],
+     [
+      -85.057824,
+      41.377013
+     ],
+     [
+      -85.057289,
+      41.378395
+     ],
+     [
+      -85.056938,
+      41.380705
+     ],
+     [
+      -85.057227,
+      41.389751
+     ],
+     [
+      -85.057112,
+      41.392902
+     ],
+     [
+      -85.056834,
+      41.393836
+     ],
+     [
+      -85.056248,
+      41.394928
+     ],
+     [
+      -85.046104,
+      41.407697
+     ],
+     [
+      -85.022718,
+      41.436439
+     ]
+    ]
+   }
+  }
+ ]
+}
