@@ -1,0 +1,727 @@
+{
+ "type": "FeatureCollection",
+ "metadata": {
+  "railroad": "Fort Wayne and Decatur Traction Company (1916-1927) and its predecessor, the Fort Wayne & Springfield Railway (1907-1916)",
+  "research_report": "research/branches/fort_wayne_and_decatur_traction.txt (2026-12-27)",
+  "traced": "2026-12-27",
+  "note": "Single-track electric interurban Fort Wayne - Decatur, Indiana, 21.6 mi, opened 1907 and closed 1927. Mode interurban (Rule 7).",
+  "ownership_note": "Split at 1 Jul 1916, when the Fort Wayne and Decatur Traction Co. took over the Fort Wayne & Springfield; the two features share identical geometry. NOT split: the 1912 receivership and 1915 trustee's sale (same operating name), or the Indiana Service Corporation's management from about 1920. ISC managed the line but the company stayed separate and ISC bought the property only after closure; a reviewer could argue for a third era.",
+  "colour_note": "Both companies are new to the dataset. #ED0188 and #20EA02 were checked against every colour in data/ and are used by no other company.",
+  "freight_only_audit": "Nothing trimmed: passengers and freight ended together in 1927.",
+  "horsecar_audit": "Not applicable: electric from opening.",
+  "omitted": "Extensions south of Decatur (Springfield and Celina, Ohio; Berne and Portland, Indiana) were promoted from 1903 to 1915 but never opened, so nothing is drawn.",
+  "not_yet_sourced": [
+   "Exact opening day (24 Jan, 1 Feb or 2 Feb 1907) and closing day (9 Aug, 20 Sep or 30 Sep 1927).",
+   "The street used in Decatur: 2nd St is inferred from the two station sites.",
+   "The track's own position in Allen County: no map of the period showing it was found.",
+   "Headways after 1917, and when the hourly trial of 1908 ended."
+  ]
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Fort Wayne & Springfield Railway",
+    "line": "Fort Wayne & Springfield: Fort Wayne – Decatur",
+    "id": "fort-wayne-springfield-fort-wayne-decatur",
+    "color": "#ED0188",
+    "mode": "interurban",
+    "avg_speed_kmh": 30,
+    "speed_source": "Derived: the 70-minute Fort Wayne - Decatur run reported by the Fort Wayne Sentinel, 8 May 1911, over about 22 mi is about 19 mph (30 km/h). One year's schedule applied to the whole span as an estimate.",
+    "geometry_source": "OpenStreetMap road centrelines (queried 2026-12-27), routed only over the streets and roads the sources name: Pearl, Harrison, Main and Calhoun Sts, Calumet Ave, Decatur Rd / Old Decatur Rd / US 27, North Piqua Rd, Monmouth Rd and 2nd St. Adams County alignment confirmed from the 1921 USDA Bureau of Soils sheet, which prints the track as \"FT. WAYNE AND DECATUR (ELECTRIC)\" (https://digitalcollections.iu.edu/concern/images/rb68zg16s). Old Piqua road course in Allen County confirmed from the 1908 soil sheet (https://digitalcollections.iu.edu/concern/images/gb19g9208), which draws no electric lines at all.",
+    "geometry_quality": "ROAD PROXY for the whole 21.8 mi: the grade is lifted and neither OpenStreetMap nor OpenHistoricalMap maps it, so the line is approximated on the centreline of the road it ran beside. The real track lay on its own right of way just WEST of the road (Bates; Electric Railway Review 1907; 1921 soil map), a few tens of metres from the drawn line. Drawn 21.8 mi against 21.6 mi documented (+1%). By section: Fort Wayne streets, Pearl & Harrison to Calumet Ave, 2.7 mi (Bates's street list); Calumet Ave to the Allen/Adams county line 10.9 mi beside the old Piqua (Decatur) road - no map showing the track itself was found for this part; county line - Monmouth - St. Marys River - head of 2nd St 7.3 mi, where the 1921 sheet prints the track and the drawn line sits a mean ~70 m from it (15 sample points, 6-237 m; the sheet's own fit error is up to ~100 m); 2nd St, Decatur, 0.8 mi. STRAIGHT-LINE bridges, approximated, where modern US 27 severed the old road: Calumet Ave to Decatur Rd 0.1 mi; Decatur Rd near Tillman Rd 0.1 mi; both ends of Old Decatur Rd and its middle at Hessen Cassel, under 0.2 mi each; North Piqua Rd at Monmouth 0.2 mi. The street in Decatur is inferred from the two station sites (2nd St), not stated by a source. ALIGNMENT ERA: modern US 27 is used only where it lies on the old road; the relocated highway near Fort Wayne and Hessen Cassel, and the later US 27 river crossing north of Decatur, are avoided.",
+    "segments": [
+     {
+      "start": 1907,
+      "end": 1907,
+      "headway_min": 120,
+      "note": "Electric interurban opened in early 1907, built for 6,600-volt single-phase AC as the first leg of a line to Springfield, Ohio, that never got past Decatur. Regular service from 1 Feb (Bates) or 2 Feb 1907 (Electric Railway Journal 1917, Marlette); a 1907 trade item says 24 Jan. Stops: Hessen Cassel, Middletown, St. Johns, Monmouth, Decatur. Cars ran every 2 hours at first, then every 90 minutes.",
+      "sources": [
+       "Segment-level: 1907 start from Bates, ERJ 6 Oct 1917 and Marlette (sources differ on the day, not the year). Headway from the research report's newspaper and trade-press reading.",
+       "https://archive.org/details/interurbanrailwa00bate",
+       "https://archive.org/details/transit-journal-1932_1917-10-06_50_14",
+       "https://archive.org/details/electricrailroad00marl",
+       "https://archive.org/details/electricrailwayr17amer"
+      ]
+     },
+     {
+      "start": 1908,
+      "end": 1910,
+      "headway_min": 60,
+      "note": "Hourly service, introduced as a trial on 1 Jan 1908: locals 1 h 10 min, limiteds 55 min stopping only at Nine Mile House. 201,935 passengers in 1910 (Marlette). When the hourly trial ended is not established; the next schedule found is May 1911.",
+      "sources": [
+       "Segment-level: Headway from the Fort Wayne Sentinel, 27 Dec 1907; its duration to 1910 is an estimate.",
+       "https://archive.org/details/fort-wayne-sentinel-1907-12-27",
+       "https://archive.org/details/electricrailroad00marl"
+      ]
+     },
+     {
+      "start": 1911,
+      "end": 1916,
+      "headway_min": 120,
+      "note": "Every 2 hours from 10 May 1911 with a 70-minute run; about every 3 hours by the receivership years (ERJ 1917), so 120 is generous for the end of this span. Marlette's 'half-hourly' for 1914 is contradicted by ERJ. Receiver appointed Sep 1912; sold 2 Dec 1915 to trustee C. H. Worden; taken over by the Fort Wayne and Decatur Traction Co. on 1 Jul 1916, with service continuing. Still run under the Fort Wayne & Springfield name until then.",
+      "sources": [
+       "Segment-level: 1911 schedule from the Fort Wayne Sentinel, 8 May 1911, and the Dec 1911 timetable; 1915 sale and 1916 transfer from ERJ and the Sentinel, 26 Jun 1916.",
+       "https://archive.org/details/fort-wayne-sentinel-1911-05-08",
+       "https://archive.org/details/willennar-2013.07.14.A36.221",
+       "https://archive.org/details/transit-journal-1932_1915-12-18_46_25",
+       "https://archive.org/details/transit-journal-1932_1917-10-06_50_14",
+       "https://archive.org/details/fort-wayne-sentinel-1916-06-26"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -85.142243,
+      41.080542
+     ],
+     [
+      -85.141598,
+      41.080638
+     ],
+     [
+      -85.141465,
+      41.080101
+     ],
+     [
+      -85.14134,
+      41.08007
+     ],
+     [
+      -85.139887,
+      41.080283
+     ],
+     [
+      -85.139519,
+      41.079272
+     ],
+     [
+      -85.138496,
+      41.075156
+     ],
+     [
+      -85.13704,
+      41.043281
+     ],
+     [
+      -85.136557,
+      41.042312
+     ],
+     [
+      -85.13277,
+      41.038865
+     ],
+     [
+      -85.13192,
+      41.037445
+     ],
+     [
+      -85.130759,
+      41.037158
+     ],
+     [
+      -85.129751,
+      41.036122
+     ],
+     [
+      -85.123388,
+      41.02751
+     ],
+     [
+      -85.122663,
+      41.026916
+     ],
+     [
+      -85.120945,
+      41.025875
+     ],
+     [
+      -85.120143,
+      41.025158
+     ],
+     [
+      -85.117849,
+      41.022128
+     ],
+     [
+      -85.11752,
+      41.021586
+     ],
+     [
+      -85.116899,
+      41.020871
+     ],
+     [
+      -85.115108,
+      41.018359
+     ],
+     [
+      -85.113243,
+      41.016836
+     ],
+     [
+      -85.11111,
+      41.015754
+     ],
+     [
+      -85.110056,
+      41.015025
+     ],
+     [
+      -85.109405,
+      41.014362
+     ],
+     [
+      -85.10748,
+      41.011663
+     ],
+     [
+      -85.107073,
+      41.010499
+     ],
+     [
+      -85.105931,
+      41.009507
+     ],
+     [
+      -85.104325,
+      41.007776
+     ],
+     [
+      -85.099034,
+      41.000374
+     ],
+     [
+      -85.094704,
+      40.994135
+     ],
+     [
+      -85.092309,
+      40.99088
+     ],
+     [
+      -85.090388,
+      40.990112
+     ],
+     [
+      -85.087572,
+      40.988404
+     ],
+     [
+      -85.086655,
+      40.987528
+     ],
+     [
+      -85.085913,
+      40.986333
+     ],
+     [
+      -85.085009,
+      40.983759
+     ],
+     [
+      -85.085002,
+      40.983577
+     ],
+     [
+      -85.084117,
+      40.981698
+     ],
+     [
+      -85.082076,
+      40.977595
+     ],
+     [
+      -85.082232,
+      40.977133
+     ],
+     [
+      -85.076378,
+      40.965524
+     ],
+     [
+      -85.074932,
+      40.96306
+     ],
+     [
+      -85.073119,
+      40.960679
+     ],
+     [
+      -85.070995,
+      40.958627
+     ],
+     [
+      -85.060598,
+      40.950344
+     ],
+     [
+      -85.050413,
+      40.943407
+     ],
+     [
+      -85.039792,
+      40.936341
+     ],
+     [
+      -85.035435,
+      40.93333
+     ],
+     [
+      -85.017815,
+      40.919829
+     ],
+     [
+      -85.016005,
+      40.918275
+     ],
+     [
+      -85.010204,
+      40.91436
+     ],
+     [
+      -84.999305,
+      40.906618
+     ],
+     [
+      -84.997036,
+      40.905095
+     ],
+     [
+      -84.989537,
+      40.900258
+     ],
+     [
+      -84.98009,
+      40.894298
+     ],
+     [
+      -84.97716,
+      40.892312
+     ],
+     [
+      -84.96271,
+      40.881732
+     ],
+     [
+      -84.959182,
+      40.879046
+     ],
+     [
+      -84.949476,
+      40.871948
+     ],
+     [
+      -84.94749,
+      40.870117
+     ],
+     [
+      -84.946445,
+      40.869302
+     ],
+     [
+      -84.943387,
+      40.867069
+     ],
+     [
+      -84.941373,
+      40.865954
+     ],
+     [
+      -84.940765,
+      40.865503
+     ],
+     [
+      -84.931747,
+      40.855596
+     ],
+     [
+      -84.929517,
+      40.853823
+     ],
+     [
+      -84.929544,
+      40.853699
+     ],
+     [
+      -84.929203,
+      40.852874
+     ],
+     [
+      -84.928433,
+      40.845837
+     ],
+     [
+      -84.929232,
+      40.840339
+     ],
+     [
+      -84.926998,
+      40.838343
+     ],
+     [
+      -84.926873,
+      40.838126
+     ],
+     [
+      -84.924998,
+      40.833911
+     ],
+     [
+      -84.923859,
+      40.829437
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Fort Wayne and Decatur Traction",
+    "line": "Fort Wayne and Decatur Traction: Fort Wayne – Decatur",
+    "id": "fort-wayne-decatur-traction-fort-wayne-decatur",
+    "color": "#20EA02",
+    "mode": "interurban",
+    "avg_speed_kmh": 30,
+    "speed_source": "Derived: the 70-minute Fort Wayne - Decatur run reported by the Fort Wayne Sentinel, 8 May 1911, over about 22 mi is about 19 mph (30 km/h). One year's schedule applied to the whole span as an estimate.",
+    "geometry_source": "OpenStreetMap road centrelines (queried 2026-12-27), routed only over the streets and roads the sources name: Pearl, Harrison, Main and Calhoun Sts, Calumet Ave, Decatur Rd / Old Decatur Rd / US 27, North Piqua Rd, Monmouth Rd and 2nd St. Adams County alignment confirmed from the 1921 USDA Bureau of Soils sheet, which prints the track as \"FT. WAYNE AND DECATUR (ELECTRIC)\" (https://digitalcollections.iu.edu/concern/images/rb68zg16s). Old Piqua road course in Allen County confirmed from the 1908 soil sheet (https://digitalcollections.iu.edu/concern/images/gb19g9208), which draws no electric lines at all.",
+    "geometry_quality": "ROAD PROXY for the whole 21.8 mi: the grade is lifted and neither OpenStreetMap nor OpenHistoricalMap maps it, so the line is approximated on the centreline of the road it ran beside. The real track lay on its own right of way just WEST of the road (Bates; Electric Railway Review 1907; 1921 soil map), a few tens of metres from the drawn line. Drawn 21.8 mi against 21.6 mi documented (+1%). By section: Fort Wayne streets, Pearl & Harrison to Calumet Ave, 2.7 mi (Bates's street list); Calumet Ave to the Allen/Adams county line 10.9 mi beside the old Piqua (Decatur) road - no map showing the track itself was found for this part; county line - Monmouth - St. Marys River - head of 2nd St 7.3 mi, where the 1921 sheet prints the track and the drawn line sits a mean ~70 m from it (15 sample points, 6-237 m; the sheet's own fit error is up to ~100 m); 2nd St, Decatur, 0.8 mi. STRAIGHT-LINE bridges, approximated, where modern US 27 severed the old road: Calumet Ave to Decatur Rd 0.1 mi; Decatur Rd near Tillman Rd 0.1 mi; both ends of Old Decatur Rd and its middle at Hessen Cassel, under 0.2 mi each; North Piqua Rd at Monmouth 0.2 mi. The street in Decatur is inferred from the two station sites (2nd St), not stated by a source. ALIGNMENT ERA: modern US 27 is used only where it lies on the old road; the relocated highway near Fort Wayne and Hessen Cassel, and the later US 27 river crossing north of Decatur, are avoided.",
+    "segments": [
+     {
+      "start": 1916,
+      "end": 1916,
+      "headway_min": 180,
+      "note": "Reorganised company, incorporated Feb 1916, took over the Fort Wayne & Springfield on 1 Jul 1916. Cars about every 3 hours until the line was rebuilt in 1917.",
+      "sources": [
+       "Segment-level: ERJ 6 Oct 1917 (1 Jul 1916 purchase, 3-hour headway); deed filing in the Fort Wayne Sentinel, 26 Jun 1916.",
+       "https://archive.org/details/transit-journal-1932_1917-10-06_50_14",
+       "https://archive.org/details/fort-wayne-sentinel-1916-06-26"
+      ]
+     },
+     {
+      "start": 1917,
+      "end": 1927,
+      "headway_min": 90,
+      "note": "Rebuilt in 1917 to 1,200-volt DC with three new cars and a 90-minute headway in place of 3 hours (ERJ); 90 is a 1917 figure applied to the rest of the span as an estimate. 166,385 passengers in 1920. Managed by the Fort Wayne & Northern Indiana Traction Co. and from about 1920 by the Indiana Service Corporation, but a separate company to the end. Service to Decatur ended in 1927: 9 Aug by the Electric Railway Journal of 3 Sep 1927, 20 or 30 Sep by later local histories. Residents then leased the Fort Wayne - Philleys end and ran one car for about three weeks.",
+      "sources": [
+       "Segment-level: 1917 rebuilding from ERJ 6 Oct 1917; 1927 end from ERJ 3 Sep and 15 Oct 1927, Bates and Marlette (they differ on the day, not the year).",
+       "https://archive.org/details/transit-journal-1932_1917-10-06_50_14",
+       "https://archive.org/details/erj-70c",
+       "https://archive.org/details/interurbanrailwa00bate",
+       "https://archive.org/details/electricrailroad00marl",
+       "https://www.waymarking.com/waymarks/wmD3NV_Fort_Wayne_Springfield_Railway_Station_Decatur_IN"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -85.142243,
+      41.080542
+     ],
+     [
+      -85.141598,
+      41.080638
+     ],
+     [
+      -85.141465,
+      41.080101
+     ],
+     [
+      -85.14134,
+      41.08007
+     ],
+     [
+      -85.139887,
+      41.080283
+     ],
+     [
+      -85.139519,
+      41.079272
+     ],
+     [
+      -85.138496,
+      41.075156
+     ],
+     [
+      -85.13704,
+      41.043281
+     ],
+     [
+      -85.136557,
+      41.042312
+     ],
+     [
+      -85.13277,
+      41.038865
+     ],
+     [
+      -85.13192,
+      41.037445
+     ],
+     [
+      -85.130759,
+      41.037158
+     ],
+     [
+      -85.129751,
+      41.036122
+     ],
+     [
+      -85.123388,
+      41.02751
+     ],
+     [
+      -85.122663,
+      41.026916
+     ],
+     [
+      -85.120945,
+      41.025875
+     ],
+     [
+      -85.120143,
+      41.025158
+     ],
+     [
+      -85.117849,
+      41.022128
+     ],
+     [
+      -85.11752,
+      41.021586
+     ],
+     [
+      -85.116899,
+      41.020871
+     ],
+     [
+      -85.115108,
+      41.018359
+     ],
+     [
+      -85.113243,
+      41.016836
+     ],
+     [
+      -85.11111,
+      41.015754
+     ],
+     [
+      -85.110056,
+      41.015025
+     ],
+     [
+      -85.109405,
+      41.014362
+     ],
+     [
+      -85.10748,
+      41.011663
+     ],
+     [
+      -85.107073,
+      41.010499
+     ],
+     [
+      -85.105931,
+      41.009507
+     ],
+     [
+      -85.104325,
+      41.007776
+     ],
+     [
+      -85.099034,
+      41.000374
+     ],
+     [
+      -85.094704,
+      40.994135
+     ],
+     [
+      -85.092309,
+      40.99088
+     ],
+     [
+      -85.090388,
+      40.990112
+     ],
+     [
+      -85.087572,
+      40.988404
+     ],
+     [
+      -85.086655,
+      40.987528
+     ],
+     [
+      -85.085913,
+      40.986333
+     ],
+     [
+      -85.085009,
+      40.983759
+     ],
+     [
+      -85.085002,
+      40.983577
+     ],
+     [
+      -85.084117,
+      40.981698
+     ],
+     [
+      -85.082076,
+      40.977595
+     ],
+     [
+      -85.082232,
+      40.977133
+     ],
+     [
+      -85.076378,
+      40.965524
+     ],
+     [
+      -85.074932,
+      40.96306
+     ],
+     [
+      -85.073119,
+      40.960679
+     ],
+     [
+      -85.070995,
+      40.958627
+     ],
+     [
+      -85.060598,
+      40.950344
+     ],
+     [
+      -85.050413,
+      40.943407
+     ],
+     [
+      -85.039792,
+      40.936341
+     ],
+     [
+      -85.035435,
+      40.93333
+     ],
+     [
+      -85.017815,
+      40.919829
+     ],
+     [
+      -85.016005,
+      40.918275
+     ],
+     [
+      -85.010204,
+      40.91436
+     ],
+     [
+      -84.999305,
+      40.906618
+     ],
+     [
+      -84.997036,
+      40.905095
+     ],
+     [
+      -84.989537,
+      40.900258
+     ],
+     [
+      -84.98009,
+      40.894298
+     ],
+     [
+      -84.97716,
+      40.892312
+     ],
+     [
+      -84.96271,
+      40.881732
+     ],
+     [
+      -84.959182,
+      40.879046
+     ],
+     [
+      -84.949476,
+      40.871948
+     ],
+     [
+      -84.94749,
+      40.870117
+     ],
+     [
+      -84.946445,
+      40.869302
+     ],
+     [
+      -84.943387,
+      40.867069
+     ],
+     [
+      -84.941373,
+      40.865954
+     ],
+     [
+      -84.940765,
+      40.865503
+     ],
+     [
+      -84.931747,
+      40.855596
+     ],
+     [
+      -84.929517,
+      40.853823
+     ],
+     [
+      -84.929544,
+      40.853699
+     ],
+     [
+      -84.929203,
+      40.852874
+     ],
+     [
+      -84.928433,
+      40.845837
+     ],
+     [
+      -84.929232,
+      40.840339
+     ],
+     [
+      -84.926998,
+      40.838343
+     ],
+     [
+      -84.926873,
+      40.838126
+     ],
+     [
+      -84.924998,
+      40.833911
+     ],
+     [
+      -84.923859,
+      40.829437
+     ]
+    ]
+   }
+  }
+ ]
+}
