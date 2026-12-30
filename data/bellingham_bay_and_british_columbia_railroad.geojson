@@ -12,17 +12,20 @@
    "https://en.wikipedia.org/wiki/Bellingham_Bay_and_British_Columbia_Railroad",
    "https://www.historylink.org/file/9204",
    "https://mckeencar.com/?p=135",
-   "research/sources/official_guide_1952.txt (Feb 1952 Official Guide, Table 81 + index)"
+   "research/sources/official_guide_1952.txt (Feb 1952 Official Guide, Table 81 + index)",
+   "https://streamlinermemories.info/Milw/Milw40TT.pdf#page=36",
+   "https://www.milwaukeeroadarchives.com/Construction/HistoryofPCEConstruction.pdf#page=178",
+   "https://milwaukeeroadarchives.com/Bankruptcy/Coverdale%26Colpitts.pdf#page=53"
   ],
   "geometry_sources": [
    "OpenHistoricalMap (CC0) via its Overpass endpoint, routed with opstrace.py over OSM rail + OHM + OSM rail-trail/abandoned ways (bbox 48.70,-122.55 to 49.02,-121.85). OSM old_railway_operator probing: only 'MILW' occurs in the area (13 ways, all inside Bellingham city: Railroad Avenue (razed), 'Bellingham Sub', parts of the Bay-to-Baker Trail and BNSF waterfront track); 'Milwaukee Road', 'Milwaukee', 'Chicago, Milwaukee, St. Paul and Pacific Railroad', 'CMSTP&P', 'CM&StP', 'BB&BC' and 'Bellingham Bay and British Columbia' return nothing in Whatcom County. OHM carries the road almost whole: way 198188984 'Bellingham Bay & British Columbia Railroad CMSTP&P' (Bellingham - Hampton, lifted), way 198315398 same name (Hampton - Sumas), unnamed way 198315396 (Sumas - Glacier), unnamed way 198315397 (Hampton - Lynden) and way 198315394 'Bellingham and Northern Railway' (Goshen - Deming - beyond Welcome). OHM start/end dates on those ways were NOT used for any segment year (they are track-existence dates and OHM dates are unreliable). Geocodes (Nominatim, type checked): Van Wyck, Wahl, Goshen, Hampton, Clearbrook, Limestone Junction, Welcome hamlets; Everson, Sumas, Lynden administrative (town, correct); Kendall, Maple Falls, Glacier, Deming CDPs; Warnick locality. Rejected: 'Columbia' (returned Columbia neighbourhood of Bellingham), 'Kulshan' (returned Mount Baker volcano), 'Nicolay' and 'Worthen' (no result) -- none used as waypoints. Bellingham terminal pinned to the south end of OHM way 198188984 on the Whatcom waterfront (-122.4891, 48.7424), near the OSM MILW-tagged razed Railroad Avenue track."
   ],
   "not_yet_sourced": [
-   "END OF PASSENGER SERVICE on Bellingham - Sumas - Glacier: drawn to 1925 [OPEN], the last year a primary timetable (1925 Milwaukee public TT, Fowler b) proves. A 2008 Bellingham Business Journal article (\"Railroad an influential presence for a century\"), seen only as a search-index quotation, says mixed passenger-and-freight trains ran Bellingham - Glacier until 1951; that 1951 claim is UNVERIFIED and deliberately not drawn. The Feb 1952 Official Guide marks Table 81 Bellingham-Lynden-Glacier Freight Service only. Reading the article, or a 1926-1951 Milwaukee employee/public timetable, would settle up to 26 years.",
-   "Lynden Branch end: [OPEN] at 1925; possibly earlier than the main line (Lynden had only connections by 1916). Not extendable on the 1951 claim.",
-   "Lynden Branch opening: 1902 (Wikipedia, \"by 1902\") vs 1903 (lyndenbranch blog); drawn 1903.",
-   "Maple Falls - Glacier opening: 1902 (lyndenbranch blog, Wikipedia) vs first Guide listing 1905 (Fowler); drawn from 1905. Sumas - Maple Falls drawn from 1902.",
-   "Kulshan Branch: builder and opening year unknown (ICC lists a B&N-built branch Goshen - Welcome, undated); only 1925 proven; reportedly abandoned 1943 (BBJ, search-quoted). Kulshan station not located; the line is cut at Fowler's 12.0 mi chainage. OHM dates its way 1916-12-01 to 1950 -- not used (OHM dates are unreliable).",
+   "END OF PASSENGER SERVICE on Bellingham - Sumas - Glacier: drawn to 1925 [OPEN], the last year a primary timetable (1925 Milwaukee public TT, Fowler b) proves. A 2008 Bellingham Business Journal article (\"Railroad an influential presence for a century\"), seen only as a search-index quotation, says mixed passenger-and-freight trains ran Bellingham - Glacier until 1951; that 1951 claim is UNVERIFIED and deliberately not drawn. The Feb 1952 Official Guide marks Table 81 Bellingham-Lynden-Glacier Freight Service only. The Jan-Mar 1940 Milwaukee public timetable (Table 87A, page dated 11-25-39) already marks the route Freight Service only, which weighs against the 1951 claim. A 1926-1939 Milwaukee public or employee timetable would narrow the end date.",
+   "Lynden Branch end: [OPEN] at 1925; possibly earlier than the main line (Lynden had only connections by 1916). Freight Service only by the Jan-Mar 1940 timetable. Not extendable on the 1951 claim.",
+   "Lynden Branch opening: 1902 (Wikipedia, \"by 1902\") vs 1903 (lyndenbranch blog); the Milwaukee construction history gives 1903 for construction. Drawn 1903; the first passenger year is still not directly sourced.",
+   "Maple Falls - Glacier opening: 1902 (lyndenbranch blog, Wikipedia) vs first Guide listing 1905 (Fowler); drawn from 1905. Company construction dates: Sumas - Maple Falls 1901, on to Glacier 1902-03; no source found dates the first passenger train. Sumas - Maple Falls drawn from 1902.",
+   "Kulshan Branch: built by the B&N in 1915-16 (Milwaukee construction history); first and last passenger years unknown, only 1925 proven; Freight Service only by the Jan-Mar 1940 timetable; reportedly abandoned 1943 (BBJ, search-quoted). Kulshan station not located, but the construction history calls it 'formerly Welcome'; the line is cut at Fowler's 12.0 mi chainage. OHM dates its way 1916-12-01 to 1950 -- not used (OHM dates are unreliable).",
    "McKeen motor car No. 2 Kulshan: sold to the Milwaukee as No. 5908 (McKeen society) vs retired 1922 after a collision at Hampton (BBJ 2008). Unreconciled.",
    "Every headway_min and avg_speed_kmh in this layer is an estimate; the only frequency found (1916: three Bellingham - Sumas and one Bellingham - Glacier round trips daily) is itself a search-index quotation."
   ],
@@ -685,12 +688,13 @@
       "start": 1918,
       "end": 1925,
       "headway_min": 360,
-      "note": "Milwaukee Road era: USRA control from 1 Jan 1918 (to 1 Mar 1920), then operated as part of the Chicago, Milwaukee & St. Paul (from 1928 the Chicago, Milwaukee, St. Paul & Pacific). In the 1920 and 1925 Milwaukee public timetables (Fowler letters r1, b). END IS [OPEN]: 1925 is the last year a primary timetable (the 1925 Milwaukee public timetable, Fowler letter b) proves passenger service. It is NOT a known end -- no station on the line carries Fowler's 1938 letter, which is a floor, not proof, and a 2008 Bellingham Business Journal article, seen only as a search-index quotation, says mixed trains ran Bellingham - Glacier until 1951. The Feb 1952 Official Guide prints Table 81 Bellingham-Lynden-Glacier as Freight Service only. Do not extend without reading that article or a 1926-1951 timetable. Freight continued under the Milwaukee to 1980; Bellingham - Hampton was later lifted by BN. headway_min is an ESTIMATE (Rule 3). 360 carried over from the 1916 description, not counted from a Milwaukee timetable.",
+      "note": "Milwaukee Road era: USRA control from 1 Jan 1918 (to 1 Mar 1920), then operated as part of the Chicago, Milwaukee & St. Paul (from 1928 the Chicago, Milwaukee, St. Paul & Pacific). In the 1920 and 1925 Milwaukee public timetables (Fowler letters r1, b). END IS [OPEN]: 1925 is the last year a primary timetable (the 1925 Milwaukee public timetable, Fowler letter b) proves passenger service. It is NOT a known end -- no station on the line carries Fowler's 1938 letter, which is a floor, not proof, and a 2008 Bellingham Business Journal article, seen only as a search-index quotation, says mixed trains ran Bellingham - Glacier until 1951. Against it, the Milwaukee's Jan-Mar 1940 public timetable already marks Table 87A Bellingham-Kulshan-Lynden-Glacier (page dated 11-25-39) Freight Service only, while printing mixed-train times for other branches on the same page; the Feb 1952 Official Guide (Table 81) says the same. So the end most likely falls between 1925 and late 1939, though a later resumption is not ruled out. Do not extend without a timetable from those years. Freight continued under the Milwaukee to 1980; Bellingham - Hampton was later lifted by BN. headway_min is an ESTIMATE (Rule 3). 360 carried over from the 1916 description, not counted from a Milwaukee timetable.",
       "sources": [
-       "Segment-level: start 1918 = USRA/Milwaukee operation per the ICC valuation abstract; end 1925 = last year proven by Fowler letter b (1925 Milwaukee public timetable). Headway not sourced. (Taken from the research report research/branches/bellingham_bay_and_british_columbia_railroad.txt; the sources were not re-read in the tracing pass.)",
+       "Segment-level: start 1918 = USRA/Milwaukee operation per the ICC valuation abstract; end 1925 = last year proven by Fowler letter b (1925 Milwaukee public timetable). Headway not sourced. (Taken from the research report research/branches/bellingham_bay_and_british_columbia_railroad.txt; the sources were not re-read in the tracing pass.) Added 2026-12-27, read directly: Milwaukee's Jan-Mar 1940 public timetable, Table 87A Bellingham-Kulshan-Lynden-Glacier (page dated 11-25-39), marked Freight Service only.",
        "https://en.wikipedia.org/wiki/Wikipedia:WikiProject_Trains/ICC_valuations/Bellingham_and_Northern_Railway",
        "https://www.branchline.uk/jfpdf/washingtonstaterrs.pdf",
-       "research/sources/official_guide_1952.txt (Feb 1952 Official Guide, Table 81 + index)"
+       "research/sources/official_guide_1952.txt (Feb 1952 Official Guide, Table 81 + index)",
+       "https://streamlinermemories.info/Milw/Milw40TT.pdf#page=36"
       ]
      }
     ]
@@ -1002,12 +1006,14 @@
       "start": 1902,
       "end": 1912,
       "headway_min": 1440,
-      "note": "Mount Baker extension, first section. START APPROXIMATE: the extension is dated 1902 by the lyndenbranch blog and \"by 1902\" by Wikipedia, and Fowler finds Maple Falls (as Hardan) in the 1902 Official Guide station list. Limestone (Columbia Portland Cement) and timber traffic; the McKeen car Kulshan ran through to Glacier from c.1906-07. headway_min is an ESTIMATE (Rule 3). 1440 = one through round trip a day, a guess.",
+      "note": "Mount Baker extension, first section. START APPROXIMATE: the Milwaukee construction history and Coverdale & Colpitts both have the line built to Maple Falls in 1901, but that is construction, not passenger service; the extension is dated 1902 by the lyndenbranch blog and \"by 1902\" by Wikipedia, and Fowler finds Maple Falls (as Hardan) in the 1902 Official Guide station list. Limestone (Columbia Portland Cement) and timber traffic; the McKeen car Kulshan ran through to Glacier from c.1906-07. headway_min is an ESTIMATE (Rule 3). 1440 = one through round trip a day, a guess.",
       "sources": [
-       "Segment-level: start 1902 from Fowler (Hardan in the 1902 Guide station list) and the lyndenbranch blog; end 1912 = end of BB&BC operation (ICC valuation). Headway not sourced. (Taken from the research report research/branches/bellingham_bay_and_british_columbia_railroad.txt; the sources were not re-read in the tracing pass.)",
+       "Segment-level: start 1902 from Fowler (Hardan in the 1902 Guide station list) and the lyndenbranch blog; end 1912 = end of BB&BC operation (ICC valuation). Headway not sourced. (Taken from the research report research/branches/bellingham_bay_and_british_columbia_railroad.txt; the sources were not re-read in the tracing pass.) Added 2026-12-27, read directly: construction in 1901 per the Milwaukee construction history (typescript p. 174) and Coverdale & Colpitts p. 99. Neither dates passenger service.",
        "https://www.branchline.uk/jfpdf/washingtonstaterrs.pdf",
        "https://lyndenbranch.blogspot.com/2018/02/milwaukee-roads-bellingham-operations.html",
-       "https://en.wikipedia.org/wiki/Wikipedia:WikiProject_Trains/ICC_valuations/Bellingham_and_Northern_Railway"
+       "https://en.wikipedia.org/wiki/Wikipedia:WikiProject_Trains/ICC_valuations/Bellingham_and_Northern_Railway",
+       "https://www.milwaukeeroadarchives.com/Construction/HistoryofPCEConstruction.pdf#page=178",
+       "https://milwaukeeroadarchives.com/Bankruptcy/Coverdale%26Colpitts.pdf#page=53"
       ]
      }
     ]
@@ -1668,12 +1674,13 @@
       "start": 1918,
       "end": 1925,
       "headway_min": 1440,
-      "note": "Milwaukee Road era (USRA 1918-1920, then CM&StP). In the 1912 and 1925 Milwaukee public timetables. END IS [OPEN]: 1925 is the last year a primary timetable (the 1925 Milwaukee public timetable, Fowler letter b) proves passenger service. It is NOT a known end -- no station on the line carries Fowler's 1938 letter, which is a floor, not proof, and a 2008 Bellingham Business Journal article, seen only as a search-index quotation, says mixed trains ran Bellingham - Glacier until 1951. The Feb 1952 Official Guide prints Table 81 Bellingham-Lynden-Glacier as Freight Service only. Do not extend without reading that article or a 1926-1951 timetable. headway_min is an ESTIMATE (Rule 3).",
+      "note": "Milwaukee Road era (USRA 1918-1920, then CM&StP). In the 1912 and 1925 Milwaukee public timetables. END IS [OPEN]: 1925 is the last year a primary timetable (the 1925 Milwaukee public timetable, Fowler letter b) proves passenger service. It is NOT a known end -- no station on the line carries Fowler's 1938 letter, which is a floor, not proof, and a 2008 Bellingham Business Journal article, seen only as a search-index quotation, says mixed trains ran Bellingham - Glacier until 1951. Against it, the Milwaukee's Jan-Mar 1940 public timetable already marks Table 87A Bellingham-Kulshan-Lynden-Glacier (page dated 11-25-39) Freight Service only, while printing mixed-train times for other branches on the same page; the Feb 1952 Official Guide (Table 81) says the same. So the end most likely falls between 1925 and late 1939, though a later resumption is not ruled out. Do not extend without a timetable from those years. headway_min is an ESTIMATE (Rule 3).",
       "sources": [
-       "Segment-level: start 1918 = USRA/Milwaukee operation (ICC valuation abstract); end 1925 = last year proven by Fowler letter b (1925 Milwaukee public timetable). (Taken from the research report research/branches/bellingham_bay_and_british_columbia_railroad.txt; the sources were not re-read in the tracing pass.)",
+       "Segment-level: start 1918 = USRA/Milwaukee operation (ICC valuation abstract); end 1925 = last year proven by Fowler letter b (1925 Milwaukee public timetable). (Taken from the research report research/branches/bellingham_bay_and_british_columbia_railroad.txt; the sources were not re-read in the tracing pass.) Added 2026-12-27, read directly: Milwaukee's Jan-Mar 1940 public timetable, Table 87A Bellingham-Kulshan-Lynden-Glacier (page dated 11-25-39), marked Freight Service only.",
        "https://en.wikipedia.org/wiki/Wikipedia:WikiProject_Trains/ICC_valuations/Bellingham_and_Northern_Railway",
        "https://www.branchline.uk/jfpdf/washingtonstaterrs.pdf",
-       "research/sources/official_guide_1952.txt (Feb 1952 Official Guide, Table 81 + index)"
+       "research/sources/official_guide_1952.txt (Feb 1952 Official Guide, Table 81 + index)",
+       "https://streamlinermemories.info/Milw/Milw40TT.pdf#page=36"
       ]
      }
     ]
@@ -2001,13 +2008,15 @@
       "start": 1905,
       "end": 1912,
       "headway_min": 1440,
-      "note": "Mount Baker extension, Maple Falls - Glacier (Glacier was first listed as 'Cornell'). START IS THE CONFIRMED YEAR, not the opening: the lyndenbranch blog and Wikipedia put the line to Glacier in 1902, but Fowler finds Glacier (as Cornell) first in the 1905 Official Guide station list (Hilltop in 1904), so it is drawn from 1905. Opening lies between 1902 and 1905. headway_min is an ESTIMATE (Rule 3). 1440 = one through round trip a day, a guess.",
+      "note": "Mount Baker extension, Maple Falls - Glacier (Glacier was first listed as 'Cornell'). START IS THE CONFIRMED YEAR, not the opening: the lyndenbranch blog and Wikipedia put the line to Glacier in 1902, but Fowler finds Glacier (as Cornell) first in the 1905 Official Guide station list (Hilltop in 1904), so it is drawn from 1905. The Milwaukee construction history has this section built in 1902 and 1903, and Coverdale & Colpitts has the road extended to Glacier in 1903, so passenger service to Glacier most likely began between 1903 and 1905. headway_min is an ESTIMATE (Rule 3). 1440 = one through round trip a day, a guess.",
       "sources": [
-       "Segment-level: start 1905 from Fowler (Cornell in the 1905 Guide station list); end 1912 = end of BB&BC operation (ICC valuation). The 1902 opening date (lyndenbranch blog, Wikipedia) conflicts and was not used. Headway not sourced. (Taken from the research report research/branches/bellingham_bay_and_british_columbia_railroad.txt; the sources were not re-read in the tracing pass.)",
+       "Segment-level: start 1905 from Fowler (Cornell in the 1905 Guide station list); end 1912 = end of BB&BC operation (ICC valuation). The 1902 opening date (lyndenbranch blog, Wikipedia) conflicts and was not used. Headway not sourced. (Taken from the research report research/branches/bellingham_bay_and_british_columbia_railroad.txt; the sources were not re-read in the tracing pass.) Added 2026-12-27, read directly: construction in 1902-03 per the Milwaukee construction history (typescript p. 174); extended to Glacier in 1903 per Coverdale & Colpitts p. 99. Neither dates passenger service.",
        "https://www.branchline.uk/jfpdf/washingtonstaterrs.pdf",
        "https://lyndenbranch.blogspot.com/2018/02/milwaukee-roads-bellingham-operations.html",
        "https://en.wikipedia.org/wiki/Bellingham_Bay_and_British_Columbia_Railroad",
-       "https://en.wikipedia.org/wiki/Wikipedia:WikiProject_Trains/ICC_valuations/Bellingham_and_Northern_Railway"
+       "https://en.wikipedia.org/wiki/Wikipedia:WikiProject_Trains/ICC_valuations/Bellingham_and_Northern_Railway",
+       "https://www.milwaukeeroadarchives.com/Construction/HistoryofPCEConstruction.pdf#page=178",
+       "https://milwaukeeroadarchives.com/Bankruptcy/Coverdale%26Colpitts.pdf#page=53"
       ]
      }
     ]
@@ -2348,12 +2357,13 @@
       "start": 1918,
       "end": 1925,
       "headway_min": 1440,
-      "note": "Milwaukee Road era (USRA 1918-1920, then CM&StP). Glacier in the 1912 and 1925 Milwaukee public timetables. END IS [OPEN]: 1925 is the last year a primary timetable (the 1925 Milwaukee public timetable, Fowler letter b) proves passenger service. It is NOT a known end -- no station on the line carries Fowler's 1938 letter, which is a floor, not proof, and a 2008 Bellingham Business Journal article, seen only as a search-index quotation, says mixed trains ran Bellingham - Glacier until 1951. The Feb 1952 Official Guide prints Table 81 Bellingham-Lynden-Glacier as Freight Service only. Do not extend without reading that article or a 1926-1951 timetable. headway_min is an ESTIMATE (Rule 3).",
+      "note": "Milwaukee Road era (USRA 1918-1920, then CM&StP). Glacier in the 1912 and 1925 Milwaukee public timetables. END IS [OPEN]: 1925 is the last year a primary timetable (the 1925 Milwaukee public timetable, Fowler letter b) proves passenger service. It is NOT a known end -- no station on the line carries Fowler's 1938 letter, which is a floor, not proof, and a 2008 Bellingham Business Journal article, seen only as a search-index quotation, says mixed trains ran Bellingham - Glacier until 1951. Against it, the Milwaukee's Jan-Mar 1940 public timetable already marks Table 87A Bellingham-Kulshan-Lynden-Glacier (page dated 11-25-39) Freight Service only, while printing mixed-train times for other branches on the same page; the Feb 1952 Official Guide (Table 81) says the same. So the end most likely falls between 1925 and late 1939, though a later resumption is not ruled out. Do not extend without a timetable from those years. headway_min is an ESTIMATE (Rule 3).",
       "sources": [
-       "Segment-level: start 1918 = USRA/Milwaukee operation (ICC valuation abstract); end 1925 = last year proven by Fowler letter b (1925 Milwaukee public timetable). (Taken from the research report research/branches/bellingham_bay_and_british_columbia_railroad.txt; the sources were not re-read in the tracing pass.)",
+       "Segment-level: start 1918 = USRA/Milwaukee operation (ICC valuation abstract); end 1925 = last year proven by Fowler letter b (1925 Milwaukee public timetable). (Taken from the research report research/branches/bellingham_bay_and_british_columbia_railroad.txt; the sources were not re-read in the tracing pass.) Added 2026-12-27, read directly: Milwaukee's Jan-Mar 1940 public timetable, Table 87A Bellingham-Kulshan-Lynden-Glacier (page dated 11-25-39), marked Freight Service only.",
        "https://en.wikipedia.org/wiki/Wikipedia:WikiProject_Trains/ICC_valuations/Bellingham_and_Northern_Railway",
        "https://www.branchline.uk/jfpdf/washingtonstaterrs.pdf",
-       "research/sources/official_guide_1952.txt (Feb 1952 Official Guide, Table 81 + index)"
+       "research/sources/official_guide_1952.txt (Feb 1952 Official Guide, Table 81 + index)",
+       "https://streamlinermemories.info/Milw/Milw40TT.pdf#page=36"
       ]
      }
     ]
@@ -2521,13 +2531,14 @@
       "start": 1903,
       "end": 1912,
       "headway_min": 1440,
-      "note": "Lynden Branch, a dairy and farm branch from Hampton. START APPROXIMATE AND IN CONFLICT: the lyndenbranch blog has it built the year after the 1902 Glacier extension (1903); Wikipedia says lines to Glacier and Lynden were built \"by 1902\". Drawn from 1903; the first timetable proof is the 1912 Milwaukee public timetable (Fowler a). headway_min is an ESTIMATE (Rule 3). 1440 is a guess.",
+      "note": "Lynden Branch, a dairy and farm branch from Hampton. START APPROXIMATE AND IN CONFLICT: the lyndenbranch blog has it built the year after the 1902 Glacier extension (1903); Wikipedia says lines to Glacier and Lynden were built \"by 1902\". The Milwaukee construction history gives 1903 for construction, supporting the blog. Drawn from 1903; the first timetable proof is the 1912 Milwaukee public timetable (Fowler a). headway_min is an ESTIMATE (Rule 3). 1440 is a guess.",
       "sources": [
-       "Segment-level: start 1903 approx from the lyndenbranch blog (conflicts with Wikipedia's \"by 1902\"); end 1912 = end of BB&BC operation (ICC valuation). First timetable proof 1912 (Fowler a). Headway not sourced. (Taken from the research report research/branches/bellingham_bay_and_british_columbia_railroad.txt; the sources were not re-read in the tracing pass.)",
+       "Segment-level: start 1903 approx from the lyndenbranch blog (conflicts with Wikipedia's \"by 1902\"); end 1912 = end of BB&BC operation (ICC valuation). First timetable proof 1912 (Fowler a). Headway not sourced. (Taken from the research report research/branches/bellingham_bay_and_british_columbia_railroad.txt; the sources were not re-read in the tracing pass.) Added 2026-12-27, read directly: constructed in 1903 per the Milwaukee construction history (typescript p. 174). It does not date passenger service.",
        "https://lyndenbranch.blogspot.com/2018/02/milwaukee-roads-bellingham-operations.html",
        "https://en.wikipedia.org/wiki/Bellingham_Bay_and_British_Columbia_Railroad",
        "https://www.branchline.uk/jfpdf/washingtonstaterrs.pdf",
-       "https://en.wikipedia.org/wiki/Wikipedia:WikiProject_Trains/ICC_valuations/Bellingham_and_Northern_Railway"
+       "https://en.wikipedia.org/wiki/Wikipedia:WikiProject_Trains/ICC_valuations/Bellingham_and_Northern_Railway",
+       "https://www.milwaukeeroadarchives.com/Construction/HistoryofPCEConstruction.pdf#page=178"
       ]
      }
     ]
@@ -2724,12 +2735,13 @@
       "start": 1918,
       "end": 1925,
       "headway_min": 1440,
-      "note": "Milwaukee Road era (USRA 1918-1920, then CM&StP). Lynden in the 1925 Milwaukee public timetable (Fowler b). END IS [OPEN] at 1925, the last proven year, and may have come earlier than the main line's: the search-quoted 1951 mixed-train claim names Bellingham - Glacier only, so it cannot extend this branch. Freight-only by the Feb 1952 Guide (Table 81); BNSF freight to 2019 is excluded (Rule 1). headway_min is an ESTIMATE (Rule 3).",
+      "note": "Milwaukee Road era (USRA 1918-1920, then CM&StP). Lynden in the 1925 Milwaukee public timetable (Fowler b). END IS [OPEN] at 1925, the last proven year, and may have come earlier than the main line's: the search-quoted 1951 mixed-train claim names Bellingham - Glacier only, so it cannot extend this branch. Freight-only by the Milwaukee's Jan-Mar 1940 public timetable (Table 87A, page dated 11-25-39) and still so in the Feb 1952 Guide (Table 81); BNSF freight to 2019 is excluded (Rule 1). headway_min is an ESTIMATE (Rule 3).",
       "sources": [
-       "Segment-level: start 1918 = USRA/Milwaukee operation (ICC valuation abstract); end 1925 = last year proven by Fowler letter b (1925 Milwaukee public timetable). The 1951 mixed-train claim does not apply to this branch. (Taken from the research report research/branches/bellingham_bay_and_british_columbia_railroad.txt; the sources were not re-read in the tracing pass.)",
+       "Segment-level: start 1918 = USRA/Milwaukee operation (ICC valuation abstract); end 1925 = last year proven by Fowler letter b (1925 Milwaukee public timetable). The 1951 mixed-train claim does not apply to this branch. (Taken from the research report research/branches/bellingham_bay_and_british_columbia_railroad.txt; the sources were not re-read in the tracing pass.) Added 2026-12-27, read directly: Milwaukee's Jan-Mar 1940 public timetable, Table 87A Bellingham-Kulshan-Lynden-Glacier (page dated 11-25-39), marked Freight Service only.",
        "https://en.wikipedia.org/wiki/Wikipedia:WikiProject_Trains/ICC_valuations/Bellingham_and_Northern_Railway",
        "https://www.branchline.uk/jfpdf/washingtonstaterrs.pdf",
-       "research/sources/official_guide_1952.txt (Feb 1952 Official Guide, Table 81 + index)"
+       "research/sources/official_guide_1952.txt (Feb 1952 Official Guide, Table 81 + index)",
+       "https://streamlinermemories.info/Milw/Milw40TT.pdf#page=36"
       ]
      }
     ]
@@ -2819,18 +2831,20 @@
     "avg_speed_kmh": 30,
     "speed_source": "estimated: rural steam branch with a McKeen motor car on the Glacier run from c.1906; no running time was checked against a timetable. Rule 3.",
     "geometry_source": "OpenHistoricalMap (CC0) via its Overpass endpoint, routed with opstrace.py over OSM rail + OHM + OSM rail-trail/abandoned ways (bbox 48.70,-122.55 to 49.02,-121.85). OSM old_railway_operator probing: only 'MILW' occurs in the area (13 ways, all inside Bellingham city: Railroad Avenue (razed), 'Bellingham Sub', parts of the Bay-to-Baker Trail and BNSF waterfront track); 'Milwaukee Road', 'Milwaukee', 'Chicago, Milwaukee, St. Paul and Pacific Railroad', 'CMSTP&P', 'CM&StP', 'BB&BC' and 'Bellingham Bay and British Columbia' return nothing in Whatcom County. OHM carries the road almost whole: way 198188984 'Bellingham Bay & British Columbia Railroad CMSTP&P' (Bellingham - Hampton, lifted), way 198315398 same name (Hampton - Sumas), unnamed way 198315396 (Sumas - Glacier), unnamed way 198315397 (Hampton - Lynden) and way 198315394 'Bellingham and Northern Railway' (Goshen - Deming - beyond Welcome). OHM start/end dates on those ways were NOT used for any segment year (they are track-existence dates and OHM dates are unreliable). Geocodes (Nominatim, type checked): Van Wyck, Wahl, Goshen, Hampton, Clearbrook, Limestone Junction, Welcome hamlets; Everson, Sumas, Lynden administrative (town, correct); Kendall, Maple Falls, Glacier, Deming CDPs; Warnick locality. Rejected: 'Columbia' (returned Columbia neighbourhood of Bellingham), 'Kulshan' (returned Mount Baker volcano), 'Nicolay' and 'Worthen' (no result) -- none used as waypoints. Bellingham terminal pinned to the south end of OHM way 198188984 on the Whatcom waterfront (-122.4891, 48.7424), near the OSM MILW-tagged razed Railroad Avenue track.",
-    "geometry_quality": "Goshen - Deming - Kulshan: 11.9 mi against a documented 12.0 mi (Fowler line 63, Goshen 10.8 - Kulshan 22.8). Taken from OHM way 198315394 'Bellingham and Northern Railway' (lifted; abandoned 1943 per a search-quoted 2008 Bellingham Business Journal article), which runs 17.4 mi from Goshen. KULSHAN IS NOT LOCATED: Nominatim's 'Kulshan' is Mount Baker itself, so the line is CUT AT FOWLER'S 12.0 MI CHAINAGE along the OHM way (-122.1319, 48.8265, about 1.4 mi past Welcome). That end point is an inference from mileage, not a mapped station. Deming lies 0.9 km and Welcome 0.5 km from the line. The remaining 5.4 mi of the OHM way beyond the cut is not drawn (no passenger evidence). No straight-line legs.",
+    "geometry_quality": "Goshen - Deming - Kulshan: 11.9 mi against a documented 12.0 mi (Fowler line 63, Goshen 10.8 - Kulshan 22.8). Taken from OHM way 198315394 'Bellingham and Northern Railway' (lifted; abandoned 1943 per a search-quoted 2008 Bellingham Business Journal article), which runs 17.4 mi from Goshen. KULSHAN IS NOT LOCATED: Nominatim's 'Kulshan' is Mount Baker itself, so the line is CUT AT FOWLER'S 12.0 MI CHAINAGE along the OHM way (-122.1319, 48.8265, about 1.4 mi past Welcome). That end point is an inference from mileage, not a mapped station. Deming lies 0.9 km and Welcome 0.5 km from the line. The Milwaukee construction history calls the terminus 'Kulshan (formerly Welcome)', so the station may have stood nearer Welcome than this mileage-based end point; geometry not changed. The remaining 5.4 mi of the OHM way beyond the cut is not drawn (no passenger evidence). No straight-line legs.",
     "segments": [
      {
       "start": 1925,
       "end": 1925,
       "headway_min": 1440,
-      "note": "[ANCHOR] Kulshan Branch, a logging line east from Goshen across the Nooksack through Deming toward Welcome. Its stations appear ONLY in the 1925 Milwaukee public timetable (Fowler letter b; absent from the 1912 timetable), so 1925 is the single proven year. Service certainly ran wider both ways but no other year is confirmed: the branch was probably built by the Bellingham and Northern 1913-1917 (the ICC valuation lists a B&N-built branch 'Goshen to Welcome', undated) and was reportedly abandoned in 1943 (Bellingham Business Journal 2008, search-quoted). Do not widen this anchor without a timetable. headway_min is an ESTIMATE (Rule 3). 1440 is a guess.",
+      "note": "[ANCHOR] Kulshan Branch, a logging line east from Goshen across the Nooksack through Deming toward Welcome. Its stations appear ONLY in the 1925 Milwaukee public timetable (Fowler letter b; absent from the 1912 timetable), so 1925 is the single proven year. Service certainly ran wider both ways but no other year is confirmed: the Bellingham and Northern built the branch in 1915-16 (Milwaukee construction history, which calls the terminus 'Kulshan (formerly Welcome)', matching the ICC valuation's undated 'Goshen to Welcome'), a construction date that does not prove passenger trains; the Jan-Mar 1940 public timetable (Table 87A, page dated 11-25-39) marks it Freight Service only; it was reportedly abandoned in 1943 (Bellingham Business Journal 2008, search-quoted). Do not widen this anchor without a timetable. headway_min is an ESTIMATE (Rule 3). 1440 is a guess.",
       "sources": [
-       "Segment-level: 1925 from Fowler line 63, letter b (1925 Milwaukee public timetable). Branch existence and B&N construction from the ICC valuation abstract (no dates). (Taken from the research report research/branches/bellingham_bay_and_british_columbia_railroad.txt; the sources were not re-read in the tracing pass.)",
+       "Segment-level: 1925 from Fowler line 63, letter b (1925 Milwaukee public timetable). Branch existence and B&N construction from the ICC valuation abstract (no dates). (Taken from the research report research/branches/bellingham_bay_and_british_columbia_railroad.txt; the sources were not re-read in the tracing pass.) Added 2026-12-27, read directly: built 1915-16 per the Milwaukee Valuation Department construction history (compiled 1915-16, revised Nov 1925), typescript p. 174. Milwaukee's Jan-Mar 1940 public timetable, Table 87A Bellingham-Kulshan-Lynden-Glacier (page dated 11-25-39), marked Freight Service only.",
        "https://www.branchline.uk/jfpdf/washingtonstaterrs.pdf",
        "https://en.wikipedia.org/wiki/Wikipedia:WikiProject_Trains/ICC_valuations/Bellingham_and_Northern_Railway",
-       "https://bbjtoday.com/blog/railroad-an-influential-presence-for-a-century/1221/"
+       "https://bbjtoday.com/blog/railroad-an-influential-presence-for-a-century/1221/",
+       "https://www.milwaukeeroadarchives.com/Construction/HistoryofPCEConstruction.pdf#page=178",
+       "https://streamlinermemories.info/Milw/Milw40TT.pdf#page=36"
       ]
      }
     ]
