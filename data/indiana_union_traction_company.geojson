@@ -1,0 +1,5505 @@
+{
+ "type": "FeatureCollection",
+ "metadata": {
+  "note": "Union Traction Company of Indiana interurbans (1899-1930), the predecessor companies that ran cars over the same lines under their own names (1893-1916), and the Indiana Railroad's operation of the same lines from 1 Aug 1930 to their abandonment (1930-1941). Union Traction Company of Indiana no. 1 (1899-1903), its lessee the Indiana Union Traction Company (1 Jul 1903 - May 1912) and the consolidated Union Traction Company of Indiana no. 2 (1912-1930) are treated as ONE company for Rule 4 - same management, shops, cars, divisions and 'Union Traction' public name; the 1903 lease and 1912 consolidation are recorded in segment notes, not split. Real changes of operator are feature splits sharing geometry: Union Traction Company (Henry) 1898-1899, Marion Electric Street Railway 1893-1894, Marion City Railway 1894-1899, Elwood and Alexandria 1899-1901, Indiana Northern Traction 1904-1905, Muncie, Hartford and Fort Wayne 1903-1906, Dayton and Muncie 1904-1906, Muncie and Portland 1906-1916, Indianapolis, New Castle and Toledo 1910-1912 and Indianapolis, New Castle and Eastern 1912 -> Union Traction -> Indiana Railroad. All interurban (Rule 7). Research report: research/branches/indiana_union_traction_company.txt (researched 2026-12-31); built 2026-12-31. Sources: MARL = Jerry Marlette, Electric Railroads of Indiana (1959), https://archive.org/details/electricrailroad00marl; CERA = Central Electric Railfans' Association, Electric Railways of Indiana (1960), https://archive.org/details/electricrailways00cent_1.",
+  "colour_note": "Indiana Railroad #311B92 and Dayton and Muncie Traction Company #2E6E8E pulled programmatically from their existing features (columbus_indiana_rail.geojson / richmond_indiana_rail.geojson; indiana_columbus_and_eastern_traction.geojson). New, each checked programmatically 2026-12-31 against every colour and company in data/ and in the pending Indiana Service Corporation layer: Union Traction Company of Indiana #D35400, Union Traction Company #AF601A, Marion Electric Street Railway #117A65, Marion City Railway #4B7F52, Elwood and Alexandria Railway #9A7D0A, Indiana Northern Traction Company #884EA0, Muncie, Hartford and Fort Wayne Railway #2C6E91, Muncie and Portland Traction Company #7E5109, Indianapolis, New Castle and Toledo Electric Railway #1F618D, Indianapolis, New Castle and Eastern Traction Company #6C3483.",
+  "omitted": "City streetcar systems NOT DRAWN (no street alignments placed; an omitted feature is a gap, not a claim): Anderson city lines (Anderson Electric Street Railway 1892-1899, Union Traction 1899-1930, Indiana Railroad 1930-1939, report [15]/[P12]); Muncie city lines (Citizens' Street Railway 1893-1899, Union Traction 1899-1930, IRR 1930-1931, [16]/[P13]); Marion city lines and the Marion - Gas City suburban (Marion Transit Railway 1900-1902, Union Traction 1899-1930, IRR 1930-1933, Marion Railways, Inc. 1933-1947, [17]/[P14]/[P15]); Elwood city lines (Elwood Electric Street Railway 1893-1899, Union Traction 1899-1924, [18]/[P16]); Alexandria local service (Indiana Union Traction 1905-1907, [19]). Drawable NONE and not drawn: Indianapolis - Broad Ripple as Union Traction ([20]; three conflicting statements on whether UTI ever ran it - belongs to an Indianapolis streetcar layer); the Fort Harrison branch before 1930 ([14]; no opening date); an IRR era of Muncie - Portland ([10]; CERA alone implies one, MARL three times says otherwise); CERA's 'Eaton - Riverside' park run (location and dates unknown). Never railed, so not drawn: the graded Anderson - Elwood, Alexandria - Muncie and Middletown - New Castle routes. Rule 1: no UTI line was found carrying only freight. Rule 5: the Anderson Street Railway mule cars (to 14 Mar 1892), the Muncie Street Railway horse cars and an undated 'Marion St. R.R.' are outside every drawn span; the Citizens' Street Railroad steam-dummy years in Muncie are undated and not drawn. Not part of this layer: the Indianapolis and Northwestern (leased to the THI&E 1907, never to Union Traction); the Logansport Junction - Logansport, Peru - Fort Wayne and Bluffton - Fort Wayne track of the through services (Indiana Service Corporation layer).",
+  "geometry_note": "Indiana interurbans are absent from OSM and OpenHistoricalMap, as found before for the ISC, the Interstate Public Service and the THI&E. Every line but one is therefore drawn on the steam railroad that served the same towns in the same order (ex-Big Four, ex-Lake Erie and Western / Nickel Plate, ex-Pennsylvania, Monon), labelled RAIL PROXY with every straight leg named in its geometry_quality; on the map these dashed interurbans sit on top of those steam roads. The exception is the Honey Bee Line east of Indianapolis, drawn on an unnamed abandoned grade parallel to the ex-Big Four, identified by elimination. The 1905-1925 USDA county soil maps, which print interurban track (research/notes/usda-soil-maps-indiana-interurbans.md), were not used: they are the way to replace these proxies with the real grades. Where a line's own segments are cut from a longer trace (Anderson - Summitville, Summitville - Marion, Jonesboro - Marion) they share its geometry exactly.",
+  "not_yet_sourced": "[OPEN] Indiana Railroad: Fort Harrison Branch - drawn to 1936, the last confirmed year (CERA photographs); its real end, and its opening under Union Traction, are unknown (an Indianapolis newspaper search for c.1906-1918 should date the opening). Union Traction's first car: 23 Dec 1897 (MARL case history, chronology) vs 1 Jan 1898 (MARL narrative, state marker) - drawn from 1898. 1912 consolidation day 13 vs 28 May (immaterial under the one-company treatment). Muncie and Portland opening 1 Jul 1906 (MARL) vs '7-1905' (CERA family tree). Muncie - Portland's last operator: Union Traction 28 Feb 1930 (MARL) vs Indiana Railroad September 1930 (CERA) - drawn as Union Traction only. Marion - Wabash IRR end: 15 Sep 1930 vs 'six weeks' after 28 Sep 1930 (both MARL). Kokomo - Peru opening 30 Jul (MARL) vs 14 Aug 1904 (kokomo_railroads.geojson). Routes NOT established and drawn as proxies or straight lines: the Indianapolis & Northern between Westfield and Cicero (and whether via Noblesville), Muncie and Portland between Albany and Dunkirk, every line's real offset from the steam road drawn, and the Fort Harrison branch's junction and course. Headways: only MARL's dated snapshots (1893-1917, 1930) are sourced; every other headway and every avg_speed_kmh is an ESTIMATE."
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Union Traction Company of Indiana",
+    "line": "Union Traction: Indianapolis – Muncie",
+    "id": "ut-indianapolis-muncie",
+    "color": "#D35400",
+    "mode": "interurban",
+    "avg_speed_kmh": 40,
+    "speed_source": "ESTIMATE, not sourced: 40 km/h assumed for an Indiana interurban with limited trains and city street running at the ends; no schedule was timed.",
+    "geometry_source": "OpenStreetMap (Overpass, maps.mail.ru mirror, fetched 2026-12-31) via opstrace.py, a steam railroad's track used as a proxy (see geometry_quality).",
+    "geometry_quality": "RAIL PROXY. Drawn 54.6 mi against 57 mi documented (MARL: Indianapolis - Anderson 38, Anderson - Muncie 19), 4% short. Neither OSM nor OpenHistoricalMap holds this interurban by name: probed 2026-12-31 over 39.6-40.95 N, 84.75-86.5 W for old_railway_operator (only steam roads, plus two 0.4 mi 'Indiana Railroad' ways south-west of Bluffton), for ways named interurban/traction (only street names, Indianapolis's unrelated south-side Interurban Trail and a 50 m 'Indiana Railroad Interurban' bridge on Indianapolis's east side) and for OHM railway ways (steam roads, plus the one unnamed grade used for the Honey Bee Line). Drawn instead on the ex-Big Four 'Bee Line' (CSX Indianapolis Line Subdivision, old_railway_operator=NYC), which the interurban paralleled through the same towns in the same order: Lawrence, Oaklandon, Fortville, Ingalls, Pendleton, Anderson, Chesterfield, Daleville and Yorktown all lie within 0.7 km of the drawn line. Straight-line legs: 0.56 mi from a pin at the Indianapolis Traction Terminal (Illinois and Market Streets) to the Big Four; 0.67 mi STRAIGHT LINE into central Muncie. LATER ALIGNMENT / OTHER COMPANY: the whole line is a steam railroad's present-day track standing in for the interurban's own right of way, and the Indianapolis end, where Union Traction cars ran over Indianapolis Street Railway track, is drawn on Big Four track instead. Read as a corridor; on the map the dashed interurban sits on any Big Four layer.",
+    "segments": [
+     {
+      "start": 1901,
+      "end": 1930,
+      "headway_min": 60,
+      "note": "Indianapolis - Anderson opened 4 Jan 1901 and Anderson - Muncie 8 Jul 1901 (MARL UTI#1 history and chronology agree). Operated by Union Traction Company of Indiana (no. 1) 1901-1903, by its lessee the Indiana Union Traction Company 1 Jul 1903 - May 1912, and by the consolidated Union Traction Company of Indiana (no. 2) from 13/28 May 1912; the lease and consolidation are internal restructurings of one management and one 'Union Traction' public name, so not split (report RULE NOTES). The heaviest UTI line: hourly plus 8 limited round trips and the Muncie Meteor in 1905 (MARL IUT); two-hourly locals plus 7 limiteds in 1917 (MARL UTI#2); Hoosierland limiteds with parlor-buffet cars from 1923. Receivership from 1925. Alfont - Ingalls head-on collision 2 Feb 1924 killed 21. Ends 1930: sold at foreclosure to the Indiana Railroad 2 Jul 1930, which ran it from 1 Aug 1930. headway_min 60 reflects the 1905 hourly snapshot; other years ESTIMATE.",
+      "sources": [
+       "Segment-level: opening 4 Jan / 8 Jul 1901 (MARL UTI#1 history, chronology 1901); 1905 and 1917 service (MARL IUT, UTI#2 histories); IRR takeover 1 Aug 1930 (MARL, CERA). As quoted in research/branches/indiana_union_traction_company.txt; the books were not re-read for this layer.",
+       "https://archive.org/details/electricrailroad00marl",
+       "https://archive.org/details/electricrailways00cent_1"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -86.1607,
+      39.769
+     ],
+     [
+      -86.152213,
+      39.764137
+     ],
+     [
+      -86.148596,
+      39.765449
+     ],
+     [
+      -86.146015,
+      39.766766
+     ],
+     [
+      -86.145203,
+      39.767443
+     ],
+     [
+      -86.144117,
+      39.768826
+     ],
+     [
+      -86.142029,
+      39.76995
+     ],
+     [
+      -86.140824,
+      39.771135
+     ],
+     [
+      -86.140447,
+      39.772119
+     ],
+     [
+      -86.140125,
+      39.780023
+     ],
+     [
+      -86.13985,
+      39.780908
+     ],
+     [
+      -86.139355,
+      39.781527
+     ],
+     [
+      -86.127467,
+      39.788404
+     ],
+     [
+      -85.93802,
+      39.887197
+     ],
+     [
+      -85.746974,
+      39.986239
+     ],
+     [
+      -85.744559,
+      39.987705
+     ],
+     [
+      -85.742591,
+      39.98931
+     ],
+     [
+      -85.740678,
+      39.991446
+     ],
+     [
+      -85.739241,
+      39.9938
+     ],
+     [
+      -85.738347,
+      39.996224
+     ],
+     [
+      -85.737971,
+      39.99879
+     ],
+     [
+      -85.737947,
+      40.016128
+     ],
+     [
+      -85.737466,
+      40.020231
+     ],
+     [
+      -85.73674,
+      40.022999
+     ],
+     [
+      -85.736118,
+      40.024711
+     ],
+     [
+      -85.729108,
+      40.0406
+     ],
+     [
+      -85.706884,
+      40.083094
+     ],
+     [
+      -85.699223,
+      40.094004
+     ],
+     [
+      -85.696925,
+      40.096254
+     ],
+     [
+      -85.694295,
+      40.098062
+     ],
+     [
+      -85.69098,
+      40.099625
+     ],
+     [
+      -85.688473,
+      40.100419
+     ],
+     [
+      -85.686551,
+      40.100849
+     ],
+     [
+      -85.682365,
+      40.101283
+     ],
+     [
+      -85.679431,
+      40.10126
+     ],
+     [
+      -85.677886,
+      40.101072
+     ],
+     [
+      -85.668651,
+      40.098708
+     ],
+     [
+      -85.665881,
+      40.097776
+     ],
+     [
+      -85.663649,
+      40.096711
+     ],
+     [
+      -85.656293,
+      40.092273
+     ],
+     [
+      -85.653658,
+      40.091139
+     ],
+     [
+      -85.651576,
+      40.090491
+     ],
+     [
+      -85.640096,
+      40.087819
+     ],
+     [
+      -85.636968,
+      40.087341
+     ],
+     [
+      -85.634486,
+      40.087229
+     ],
+     [
+      -85.632004,
+      40.087347
+     ],
+     [
+      -85.629559,
+      40.087694
+     ],
+     [
+      -85.627187,
+      40.088264
+     ],
+     [
+      -85.623993,
+      40.089449
+     ],
+     [
+      -85.621385,
+      40.090861
+     ],
+     [
+      -85.598161,
+      40.106588
+     ],
+     [
+      -85.59548,
+      40.108134
+     ],
+     [
+      -85.593719,
+      40.108904
+     ],
+     [
+      -85.558579,
+      40.121643
+     ],
+     [
+      -85.556563,
+      40.122488
+     ],
+     [
+      -85.554818,
+      40.123416
+     ],
+     [
+      -85.552847,
+      40.124749
+     ],
+     [
+      -85.528909,
+      40.143089
+     ],
+     [
+      -85.499896,
+      40.165771
+     ],
+     [
+      -85.497866,
+      40.167112
+     ],
+     [
+      -85.495304,
+      40.1684
+     ],
+     [
+      -85.492567,
+      40.169394
+     ],
+     [
+      -85.489698,
+      40.170088
+     ],
+     [
+      -85.395371,
+      40.186743
+     ],
+     [
+      -85.386527,
+      40.193689
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Indiana Railroad",
+    "line": "Indiana Railroad: Indianapolis – Muncie",
+    "id": "irr-indianapolis-muncie",
+    "color": "#311B92",
+    "mode": "interurban",
+    "avg_speed_kmh": 45,
+    "speed_source": "ESTIMATE, not sourced: 45 km/h assumed for the IRR's limited trains; no schedule was timed.",
+    "geometry_source": "OpenStreetMap (Overpass, maps.mail.ru mirror, fetched 2026-12-31) via opstrace.py, a steam railroad's track used as a proxy (see geometry_quality).",
+    "geometry_quality": "RAIL PROXY. Drawn 54.6 mi against 57 mi documented (MARL: Indianapolis - Anderson 38, Anderson - Muncie 19), 4% short. Neither OSM nor OpenHistoricalMap holds this interurban by name: probed 2026-12-31 over 39.6-40.95 N, 84.75-86.5 W for old_railway_operator (only steam roads, plus two 0.4 mi 'Indiana Railroad' ways south-west of Bluffton), for ways named interurban/traction (only street names, Indianapolis's unrelated south-side Interurban Trail and a 50 m 'Indiana Railroad Interurban' bridge on Indianapolis's east side) and for OHM railway ways (steam roads, plus the one unnamed grade used for the Honey Bee Line). Drawn instead on the ex-Big Four 'Bee Line' (CSX Indianapolis Line Subdivision, old_railway_operator=NYC), which the interurban paralleled through the same towns in the same order: Lawrence, Oaklandon, Fortville, Ingalls, Pendleton, Anderson, Chesterfield, Daleville and Yorktown all lie within 0.7 km of the drawn line. Straight-line legs: 0.56 mi from a pin at the Indianapolis Traction Terminal (Illinois and Market Streets) to the Big Four; 0.67 mi STRAIGHT LINE into central Muncie. LATER ALIGNMENT / OTHER COMPANY: the whole line is a steam railroad's present-day track standing in for the interurban's own right of way, and the Indianapolis end, where Union Traction cars ran over Indianapolis Street Railway track, is drawn on Big Four track instead. Read as a corridor; on the map the dashed interurban sits on any Big Four layer.",
+    "segments": [
+     {
+      "start": 1930,
+      "end": 1941,
+      "headway_min": 60,
+      "note": "Indiana Railroad (Midland United / Insull) ran all Union Traction lines from 1 Aug 1930 (MARL; CERA 'Friday, August 1st, 1930'). First consolidated timetable 28 Sep 1930: 8 daily Indianapolis - Muncie - Fort Wayne round trips plus Indianapolis - Muncie locals (MARL IRR history). Steel cars 427-441 in Hoosierland service. END 1941: last car 18 Jan 1941 (MARL chronology 'Indiana Railroad abandoned Indianapolis to Fort Wayne (via Muncie)'; CERA 19 Jan 1941); replaced by IRR buses. headway_min 60 is an ESTIMATE from the 1930 timetable count.",
+      "sources": [
+       "Segment-level: start 1 Aug 1930 (MARL, CERA), 1930 service (MARL IRR history), end 18/19 Jan 1941 (MARL chronology 1941; CERA). As quoted in research/branches/indiana_union_traction_company.txt; the books were not re-read for this layer.",
+       "https://archive.org/details/electricrailroad00marl",
+       "https://archive.org/details/electricrailways00cent_1"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -86.1607,
+      39.769
+     ],
+     [
+      -86.152213,
+      39.764137
+     ],
+     [
+      -86.148596,
+      39.765449
+     ],
+     [
+      -86.146015,
+      39.766766
+     ],
+     [
+      -86.145203,
+      39.767443
+     ],
+     [
+      -86.144117,
+      39.768826
+     ],
+     [
+      -86.142029,
+      39.76995
+     ],
+     [
+      -86.140824,
+      39.771135
+     ],
+     [
+      -86.140447,
+      39.772119
+     ],
+     [
+      -86.140125,
+      39.780023
+     ],
+     [
+      -86.13985,
+      39.780908
+     ],
+     [
+      -86.139355,
+      39.781527
+     ],
+     [
+      -86.127467,
+      39.788404
+     ],
+     [
+      -85.93802,
+      39.887197
+     ],
+     [
+      -85.746974,
+      39.986239
+     ],
+     [
+      -85.744559,
+      39.987705
+     ],
+     [
+      -85.742591,
+      39.98931
+     ],
+     [
+      -85.740678,
+      39.991446
+     ],
+     [
+      -85.739241,
+      39.9938
+     ],
+     [
+      -85.738347,
+      39.996224
+     ],
+     [
+      -85.737971,
+      39.99879
+     ],
+     [
+      -85.737947,
+      40.016128
+     ],
+     [
+      -85.737466,
+      40.020231
+     ],
+     [
+      -85.73674,
+      40.022999
+     ],
+     [
+      -85.736118,
+      40.024711
+     ],
+     [
+      -85.729108,
+      40.0406
+     ],
+     [
+      -85.706884,
+      40.083094
+     ],
+     [
+      -85.699223,
+      40.094004
+     ],
+     [
+      -85.696925,
+      40.096254
+     ],
+     [
+      -85.694295,
+      40.098062
+     ],
+     [
+      -85.69098,
+      40.099625
+     ],
+     [
+      -85.688473,
+      40.100419
+     ],
+     [
+      -85.686551,
+      40.100849
+     ],
+     [
+      -85.682365,
+      40.101283
+     ],
+     [
+      -85.679431,
+      40.10126
+     ],
+     [
+      -85.677886,
+      40.101072
+     ],
+     [
+      -85.668651,
+      40.098708
+     ],
+     [
+      -85.665881,
+      40.097776
+     ],
+     [
+      -85.663649,
+      40.096711
+     ],
+     [
+      -85.656293,
+      40.092273
+     ],
+     [
+      -85.653658,
+      40.091139
+     ],
+     [
+      -85.651576,
+      40.090491
+     ],
+     [
+      -85.640096,
+      40.087819
+     ],
+     [
+      -85.636968,
+      40.087341
+     ],
+     [
+      -85.634486,
+      40.087229
+     ],
+     [
+      -85.632004,
+      40.087347
+     ],
+     [
+      -85.629559,
+      40.087694
+     ],
+     [
+      -85.627187,
+      40.088264
+     ],
+     [
+      -85.623993,
+      40.089449
+     ],
+     [
+      -85.621385,
+      40.090861
+     ],
+     [
+      -85.598161,
+      40.106588
+     ],
+     [
+      -85.59548,
+      40.108134
+     ],
+     [
+      -85.593719,
+      40.108904
+     ],
+     [
+      -85.558579,
+      40.121643
+     ],
+     [
+      -85.556563,
+      40.122488
+     ],
+     [
+      -85.554818,
+      40.123416
+     ],
+     [
+      -85.552847,
+      40.124749
+     ],
+     [
+      -85.528909,
+      40.143089
+     ],
+     [
+      -85.499896,
+      40.165771
+     ],
+     [
+      -85.497866,
+      40.167112
+     ],
+     [
+      -85.495304,
+      40.1684
+     ],
+     [
+      -85.492567,
+      40.169394
+     ],
+     [
+      -85.489698,
+      40.170088
+     ],
+     [
+      -85.395371,
+      40.186743
+     ],
+     [
+      -85.386527,
+      40.193689
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Union Traction Company of Indiana",
+    "line": "Union Traction: Anderson – Marion",
+    "id": "ut-anderson-marion",
+    "color": "#D35400",
+    "mode": "interurban",
+    "avg_speed_kmh": 40,
+    "speed_source": "ESTIMATE, not sourced: 40 km/h assumed for an Indiana interurban with limited trains and city street running at the ends; no schedule was timed.",
+    "geometry_source": "OpenStreetMap (Overpass, maps.mail.ru mirror, fetched 2026-12-31) via opstrace.py, a steam railroad's track used as a proxy (see geometry_quality).",
+    "geometry_quality": "RAIL PROXY. Drawn 32.3 mi against 34 mi documented (MARL), 5% short. Neither OSM nor OpenHistoricalMap holds this interurban by name: probed 2026-12-31 over 39.6-40.95 N, 84.75-86.5 W for old_railway_operator (only steam roads, plus two 0.4 mi 'Indiana Railroad' ways south-west of Bluffton), for ways named interurban/traction (only street names, Indianapolis's unrelated south-side Interurban Trail and a 50 m 'Indiana Railroad Interurban' bridge on Indianapolis's east side) and for OHM railway ways (steam roads, plus the one unnamed grade used for the Honey Bee Line). Drawn on the ex-Big Four Michigan Division (NS Marion District, old_railway_operator=NYC) through Alexandria, Summitville, Fairmount and Jonesboro (all within 0.6 km); Gas City, which the interurban served, lies 1.7 km east of the drawn line. Straight-line legs: 0.4 mi STRAIGHT LINE into central Anderson; 0.35 mi from the rail to central Marion (the same Marion point as the Indiana Service Corporation's Bluffton - Marion line). LATER ALIGNMENT / OTHER COMPANY: a steam railroad's present-day track stands in for the interurban's own right of way (its Deer Creek trestle south of Marion is not on the drawn line). Read as a corridor.",
+    "segments": [
+     {
+      "start": 1899,
+      "end": 1930,
+      "headway_min": 60,
+      "note": "Union Traction Company of Indiana formed 27 Jun 1899 by consolidating Charles L. Henry's Union Traction Company (Anderson - Summitville) with city companies, after Henry's company had bought the Marion City Railway (Summitville - Jonesboro - Marion) on 19 Jun 1899; 'both lines were operated as divisions of the new company' (MARL), and control passed to a Philadelphia syndicate (CERA). Marion Flyer limiteds Indianapolis - Marion via Anderson: 2 daily each way 1905; two-hourly cars alternating with Anderson - Wabash through cars in 1917, i.e. about hourly on this section (MARL). The Marion - Gas City section also carried a 5c suburban service sharing single track with hourly interurbans (CERA). Ends 1930: IRR from 1 Aug 1930. headway_min 60 from the 1917 combined pattern; other years ESTIMATE.",
+      "sources": [
+       "Segment-level: start 27 Jun 1899 (MARL Union Traction Co., Marion City Ry and UTI#1 histories; chronology 1899); service 1905/1917 (MARL); IRR takeover 1 Aug 1930 (MARL, CERA). As quoted in research/branches/indiana_union_traction_company.txt; the books were not re-read for this layer.",
+       "https://archive.org/details/electricrailroad00marl",
+       "https://archive.org/details/electricrailways00cent_1"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -85.680254,
+      40.10532
+     ],
+     [
+      -85.687124,
+      40.107875
+     ],
+     [
+      -85.687065,
+      40.113941
+     ],
+     [
+      -85.686907,
+      40.115265
+     ],
+     [
+      -85.681699,
+      40.130617
+     ],
+     [
+      -85.68143,
+      40.132228
+     ],
+     [
+      -85.681683,
+      40.138256
+     ],
+     [
+      -85.680653,
+      40.259548
+     ],
+     [
+      -85.680172,
+      40.261083
+     ],
+     [
+      -85.679616,
+      40.262195
+     ],
+     [
+      -85.679085,
+      40.263079
+     ],
+     [
+      -85.679085,
+      40.263079
+     ],
+     [
+      -85.673204,
+      40.273239
+     ],
+     [
+      -85.645408,
+      40.328116
+     ],
+     [
+      -85.644348,
+      40.330936
+     ],
+     [
+      -85.64407,
+      40.332518
+     ],
+     [
+      -85.643993,
+      40.33411
+     ],
+     [
+      -85.645498,
+      40.379547
+     ],
+     [
+      -85.645768,
+      40.393786
+     ],
+     [
+      -85.645454,
+      40.395383
+     ],
+     [
+      -85.64466,
+      40.397463
+     ],
+     [
+      -85.644513,
+      40.398689
+     ],
+     [
+      -85.644534,
+      40.420895
+     ],
+     [
+      -85.644042,
+      40.42268
+     ],
+     [
+      -85.635797,
+      40.446035
+     ],
+     [
+      -85.62924,
+      40.47509
+     ],
+     [
+      -85.629209,
+      40.478993
+     ],
+     [
+      -85.629429,
+      40.479829
+     ],
+     [
+      -85.631256,
+      40.482462
+     ],
+     [
+      -85.632629,
+      40.48498
+     ],
+     [
+      -85.653565,
+      40.525373
+     ],
+     [
+      -85.654747,
+      40.527921
+     ],
+     [
+      -85.655188,
+      40.530254
+     ],
+     [
+      -85.656212,
+      40.539284
+     ],
+     [
+      -85.655462,
+      40.548741
+     ],
+     [
+      -85.655454,
+      40.554196
+     ],
+     [
+      -85.659144,
+      40.558374
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Indiana Railroad",
+    "line": "Indiana Railroad: Anderson – Marion",
+    "id": "irr-anderson-marion",
+    "color": "#311B92",
+    "mode": "interurban",
+    "avg_speed_kmh": 40,
+    "speed_source": "ESTIMATE, not sourced: 40 km/h assumed for an Indiana interurban with limited trains and city street running at the ends; no schedule was timed.",
+    "geometry_source": "OpenStreetMap (Overpass, maps.mail.ru mirror, fetched 2026-12-31) via opstrace.py, a steam railroad's track used as a proxy (see geometry_quality).",
+    "geometry_quality": "RAIL PROXY. Drawn 32.3 mi against 34 mi documented (MARL), 5% short. Neither OSM nor OpenHistoricalMap holds this interurban by name: probed 2026-12-31 over 39.6-40.95 N, 84.75-86.5 W for old_railway_operator (only steam roads, plus two 0.4 mi 'Indiana Railroad' ways south-west of Bluffton), for ways named interurban/traction (only street names, Indianapolis's unrelated south-side Interurban Trail and a 50 m 'Indiana Railroad Interurban' bridge on Indianapolis's east side) and for OHM railway ways (steam roads, plus the one unnamed grade used for the Honey Bee Line). Drawn on the ex-Big Four Michigan Division (NS Marion District, old_railway_operator=NYC) through Alexandria, Summitville, Fairmount and Jonesboro (all within 0.6 km); Gas City, which the interurban served, lies 1.7 km east of the drawn line. Straight-line legs: 0.4 mi STRAIGHT LINE into central Anderson; 0.35 mi from the rail to central Marion (the same Marion point as the Indiana Service Corporation's Bluffton - Marion line). LATER ALIGNMENT / OTHER COMPANY: a steam railroad's present-day track stands in for the interurban's own right of way (its Deer Creek trestle south of Marion is not on the drawn line). Read as a corridor.",
+    "segments": [
+     {
+      "start": 1930,
+      "end": 1932,
+      "headway_min": 80,
+      "note": "Indiana Railroad from 1 Aug 1930; 12 round trips in the first consolidated timetable, 28 Sep 1930 (MARL IRR history). END 1932: abandoned 24 Jun 1932 (MARL chronology 'Indiana Railroad abandoned Anderson to Marion and Frankfort to Marion'). headway_min 80 is an ESTIMATE from the 1930 trip count.",
+      "sources": [
+       "Segment-level: start 1 Aug 1930 (MARL, CERA); 1930 service (MARL IRR history); end 24 Jun 1932 (MARL chronology 1932). As quoted in research/branches/indiana_union_traction_company.txt; the books were not re-read for this layer.",
+       "https://archive.org/details/electricrailroad00marl",
+       "https://archive.org/details/electricrailways00cent_1"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -85.680254,
+      40.10532
+     ],
+     [
+      -85.687124,
+      40.107875
+     ],
+     [
+      -85.687065,
+      40.113941
+     ],
+     [
+      -85.686907,
+      40.115265
+     ],
+     [
+      -85.681699,
+      40.130617
+     ],
+     [
+      -85.68143,
+      40.132228
+     ],
+     [
+      -85.681683,
+      40.138256
+     ],
+     [
+      -85.680653,
+      40.259548
+     ],
+     [
+      -85.680172,
+      40.261083
+     ],
+     [
+      -85.679616,
+      40.262195
+     ],
+     [
+      -85.679085,
+      40.263079
+     ],
+     [
+      -85.679085,
+      40.263079
+     ],
+     [
+      -85.673204,
+      40.273239
+     ],
+     [
+      -85.645408,
+      40.328116
+     ],
+     [
+      -85.644348,
+      40.330936
+     ],
+     [
+      -85.64407,
+      40.332518
+     ],
+     [
+      -85.643993,
+      40.33411
+     ],
+     [
+      -85.645498,
+      40.379547
+     ],
+     [
+      -85.645768,
+      40.393786
+     ],
+     [
+      -85.645454,
+      40.395383
+     ],
+     [
+      -85.64466,
+      40.397463
+     ],
+     [
+      -85.644513,
+      40.398689
+     ],
+     [
+      -85.644534,
+      40.420895
+     ],
+     [
+      -85.644042,
+      40.42268
+     ],
+     [
+      -85.635797,
+      40.446035
+     ],
+     [
+      -85.62924,
+      40.47509
+     ],
+     [
+      -85.629209,
+      40.478993
+     ],
+     [
+      -85.629429,
+      40.479829
+     ],
+     [
+      -85.631256,
+      40.482462
+     ],
+     [
+      -85.632629,
+      40.48498
+     ],
+     [
+      -85.653565,
+      40.525373
+     ],
+     [
+      -85.654747,
+      40.527921
+     ],
+     [
+      -85.655188,
+      40.530254
+     ],
+     [
+      -85.656212,
+      40.539284
+     ],
+     [
+      -85.655462,
+      40.548741
+     ],
+     [
+      -85.655454,
+      40.554196
+     ],
+     [
+      -85.659144,
+      40.558374
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Union Traction Company",
+    "line": "Union Traction Company: Anderson – Summitville",
+    "id": "utc-anderson-summitville",
+    "color": "#AF601A",
+    "mode": "interurban",
+    "avg_speed_kmh": 30,
+    "speed_source": "ESTIMATE, not sourced: 30 km/h assumed for an early or short interurban; no schedule was timed.",
+    "geometry_source": "OpenStreetMap (Overpass, maps.mail.ru mirror, fetched 2026-12-31) via opstrace.py, a steam railroad's track used as a proxy (see geometry_quality).",
+    "geometry_quality": "RAIL PROXY, cut from the Anderson - Marion trace at its vertex nearest Summitville. Drawn 16.4 mi against 17 mi documented (MARL: Anderson - Alexandria 11, Alexandria - Summitville 6). Neither OSM nor OpenHistoricalMap holds this interurban by name: probed 2026-12-31 over 39.6-40.95 N, 84.75-86.5 W for old_railway_operator (only steam roads, plus two 0.4 mi 'Indiana Railroad' ways south-west of Bluffton), for ways named interurban/traction (only street names, Indianapolis's unrelated south-side Interurban Trail and a 50 m 'Indiana Railroad Interurban' bridge on Indianapolis's east side) and for OHM railway ways (steam roads, plus the one unnamed grade used for the Honey Bee Line). On the ex-Big Four Michigan Division (NS Marion District, old_railway_operator=NYC); 0.4 mi STRAIGHT LINE from central Anderson. LATER ALIGNMENT / OTHER COMPANY: steam road's present-day track, not the interurban's own grade. Read as a corridor.",
+    "segments": [
+     {
+      "start": 1898,
+      "end": 1899,
+      "headway_min": 60,
+      "note": "Charles L. Henry's Union Traction Company (incorporated 3 Sep 1897) - a different company from the Union Traction Company of Indiana it merged into, and coloured separately (Rule 4). Anderson - Alexandria first car 1 Jan 1898 (MARL narrative; Indiana state historical marker) or 23 Dec 1897 (MARL case history and chronology) - drawn from 1898, the undisputed year; Alexandria - Summitville opened 12 Apr 1898 (MARL). Indiana's first car built for interurban service (MARL, MARKER). Hourly Anderson - Summitville in 1898, connecting with the Marion City Railway for Marion (MARL). Ends 1899: merged into the Union Traction Company of Indiana 27 Jun 1899. headway_min 60 from MARL's 1898 'hourly'.",
+      "sources": [
+       "Segment-level: start 1 Jan 1898 / 12 Apr 1898 (MARL Union Traction Co. history and narrative; MARKER); conflict with MARL's 23 Dec 1897 recorded; end 27 Jun 1899 (MARL). As quoted in research/branches/indiana_union_traction_company.txt; the books were not re-read for this layer.",
+       "https://archive.org/details/electricrailroad00marl",
+       "https://www.in.gov/history/state-historical-markers/find-a-marker/indianas-first-interurban/"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -85.680254,
+      40.10532
+     ],
+     [
+      -85.687124,
+      40.107875
+     ],
+     [
+      -85.687065,
+      40.113941
+     ],
+     [
+      -85.686907,
+      40.115265
+     ],
+     [
+      -85.681699,
+      40.130617
+     ],
+     [
+      -85.68143,
+      40.132228
+     ],
+     [
+      -85.681683,
+      40.138256
+     ],
+     [
+      -85.680653,
+      40.259548
+     ],
+     [
+      -85.680172,
+      40.261083
+     ],
+     [
+      -85.679616,
+      40.262195
+     ],
+     [
+      -85.679085,
+      40.263079
+     ],
+     [
+      -85.679085,
+      40.263079
+     ],
+     [
+      -85.673204,
+      40.273239
+     ],
+     [
+      -85.645408,
+      40.328116
+     ],
+     [
+      -85.644348,
+      40.330936
+     ],
+     [
+      -85.64407,
+      40.332518
+     ],
+     [
+      -85.643993,
+      40.33411
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Marion Electric Street Railway",
+    "line": "Marion Electric Street Railway: Marion – Jonesboro",
+    "id": "mesr-marion-jonesboro",
+    "color": "#117A65",
+    "mode": "interurban",
+    "avg_speed_kmh": 25,
+    "speed_source": "ESTIMATE, not sourced: 30 km/h assumed for an early or short interurban; no schedule was timed.",
+    "geometry_source": "OpenStreetMap (Overpass, maps.mail.ru mirror, fetched 2026-12-31) via opstrace.py, a steam railroad's track used as a proxy (see geometry_quality).",
+    "geometry_quality": "RAIL PROXY, cut from the Anderson - Marion trace at its vertex nearest Jonesboro. Drawn 5.7 mi against 6 mi documented (MARL). Neither OSM nor OpenHistoricalMap holds this interurban by name: probed 2026-12-31 over 39.6-40.95 N, 84.75-86.5 W for old_railway_operator (only steam roads, plus two 0.4 mi 'Indiana Railroad' ways south-west of Bluffton), for ways named interurban/traction (only street names, Indianapolis's unrelated south-side Interurban Trail and a 50 m 'Indiana Railroad Interurban' bridge on Indianapolis's east side) and for OHM railway ways (steam roads, plus the one unnamed grade used for the Honey Bee Line). On the ex-Big Four Michigan Division (NS Marion District, old_railway_operator=NYC); Gas City lies 1.7 km off the drawn line. 0.35 mi STRAIGHT LINE from the rail into central Marion. LATER ALIGNMENT / OTHER COMPANY: steam road's present-day track, not the street railway's own track. Read as a corridor.",
+    "segments": [
+     {
+      "start": 1893,
+      "end": 1894,
+      "headway_min": 60,
+      "note": "Opened 1 Aug 1893, electric from opening; Marlette calls it 'generally ... the first true interurban, since it connected two cities'. Hourly in 1893 (MARL). Ends 1894: reorganized as the Marion City Railway 1 Feb 1894 (MARL). headway_min 60 from MARL's 1893 'hourly'.",
+      "sources": [
+       "Segment-level: start 1 Aug 1893, end 1 Feb 1894 (MARL Marion Electric St Ry and Marion City Ry histories; chronology 1893). As quoted in research/branches/indiana_union_traction_company.txt; the books were not re-read for this layer.",
+       "https://archive.org/details/electricrailroad00marl"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -85.629429,
+      40.479829
+     ],
+     [
+      -85.631256,
+      40.482462
+     ],
+     [
+      -85.632629,
+      40.48498
+     ],
+     [
+      -85.653565,
+      40.525373
+     ],
+     [
+      -85.654747,
+      40.527921
+     ],
+     [
+      -85.655188,
+      40.530254
+     ],
+     [
+      -85.656212,
+      40.539284
+     ],
+     [
+      -85.655462,
+      40.548741
+     ],
+     [
+      -85.655454,
+      40.554196
+     ],
+     [
+      -85.659144,
+      40.558374
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Marion City Railway",
+    "line": "Marion City Railway: Marion – Summitville",
+    "id": "mcr-marion-summitville",
+    "color": "#4B7F52",
+    "mode": "interurban",
+    "avg_speed_kmh": 30,
+    "speed_source": "ESTIMATE, not sourced: 30 km/h assumed for an early or short interurban; no schedule was timed.",
+    "geometry_source": "OpenStreetMap (Overpass, maps.mail.ru mirror, fetched 2026-12-31) via opstrace.py, a steam railroad's track used as a proxy (see geometry_quality).",
+    "geometry_quality": "RAIL PROXY, cut from the Anderson - Marion trace at its vertex nearest Summitville. Drawn 15.9 mi against 17 mi documented for the whole 1895 system (MARL, which includes Marion city track). Neither OSM nor OpenHistoricalMap holds this interurban by name: probed 2026-12-31 over 39.6-40.95 N, 84.75-86.5 W for old_railway_operator (only steam roads, plus two 0.4 mi 'Indiana Railroad' ways south-west of Bluffton), for ways named interurban/traction (only street names, Indianapolis's unrelated south-side Interurban Trail and a 50 m 'Indiana Railroad Interurban' bridge on Indianapolis's east side) and for OHM railway ways (steam roads, plus the one unnamed grade used for the Honey Bee Line). On the ex-Big Four Michigan Division (NS Marion District, old_railway_operator=NYC) through Fairmount and Jonesboro; Gas City lies 1.7 km off the drawn line. 0.35 mi STRAIGHT LINE from the rail into central Marion. LATER ALIGNMENT / OTHER COMPANY: steam road's present-day track, not the interurban's own grade. Read as a corridor.",
+    "segments": [
+     {
+      "start": 1894,
+      "end": 1899,
+      "headway_min": 60,
+      "note": "Marion City Railway, successor to the Marion Electric Street Railway 1 Feb 1894 (Marion - Jonesboro); extended Jonesboro - Summitville 1 Jul 1894 (MARL). 1895: Marion - Jonesboro half-hourly, Marion - Summitville hourly (MARL). Sold to Henry's Union Traction Company 19 Jun 1899 and operated by the Union Traction Company of Indiana from 27 Jun 1899. The Jonesboro - Summitville part is drawn from 1894 too, since it opened that July. Marion city track is not drawn. headway_min 60 is the 1895 through-car interval.",
+      "sources": [
+       "Segment-level: start 1 Feb / 1 Jul 1894, 1895 service, end 19/27 Jun 1899 (MARL Marion City Ry history; chronology 1894, 1899). As quoted in research/branches/indiana_union_traction_company.txt; the books were not re-read for this layer.",
+       "https://archive.org/details/electricrailroad00marl"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -85.643993,
+      40.33411
+     ],
+     [
+      -85.645498,
+      40.379547
+     ],
+     [
+      -85.645768,
+      40.393786
+     ],
+     [
+      -85.645454,
+      40.395383
+     ],
+     [
+      -85.64466,
+      40.397463
+     ],
+     [
+      -85.644513,
+      40.398689
+     ],
+     [
+      -85.644534,
+      40.420895
+     ],
+     [
+      -85.644042,
+      40.42268
+     ],
+     [
+      -85.635797,
+      40.446035
+     ],
+     [
+      -85.62924,
+      40.47509
+     ],
+     [
+      -85.629209,
+      40.478993
+     ],
+     [
+      -85.629429,
+      40.479829
+     ],
+     [
+      -85.631256,
+      40.482462
+     ],
+     [
+      -85.632629,
+      40.48498
+     ],
+     [
+      -85.653565,
+      40.525373
+     ],
+     [
+      -85.654747,
+      40.527921
+     ],
+     [
+      -85.655188,
+      40.530254
+     ],
+     [
+      -85.656212,
+      40.539284
+     ],
+     [
+      -85.655462,
+      40.548741
+     ],
+     [
+      -85.655454,
+      40.554196
+     ],
+     [
+      -85.659144,
+      40.558374
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Indiana Northern Traction Company",
+    "line": "Indiana Northern Traction: Marion – Wabash",
+    "id": "int-marion-wabash",
+    "color": "#884EA0",
+    "mode": "interurban",
+    "avg_speed_kmh": 30,
+    "speed_source": "ESTIMATE, not sourced: 30 km/h assumed for an early or short interurban; no schedule was timed.",
+    "geometry_source": "OpenStreetMap (Overpass, maps.mail.ru mirror, fetched 2026-12-31) via opstrace.py, a steam railroad's track used as a proxy (see geometry_quality).",
+    "geometry_quality": "RAIL PROXY. Drawn 19.6 mi against 19.8 mi documented (MARL Indiana Northern; '20 mi' MARL IUT). Neither OSM nor OpenHistoricalMap holds this interurban by name: probed 2026-12-31 over 39.6-40.95 N, 84.75-86.5 W for old_railway_operator (only steam roads, plus two 0.4 mi 'Indiana Railroad' ways south-west of Bluffton), for ways named interurban/traction (only street names, Indianapolis's unrelated south-side Interurban Trail and a 50 m 'Indiana Railroad Interurban' bridge on Indianapolis's east side) and for OHM railway ways (steam roads, plus the one unnamed grade used for the Honey Bee Line). Drawn on the ex-Big Four Michigan Division (NS Marion District, old_railway_operator=NYC) through La Fontaine (0.3 km) and Treaty (0.1 km). Straight-line legs: 0.25 mi from central Marion and 0.41 mi into central Wabash; both ends are the same points as the Indiana Service Corporation layer's Marion and Wabash. LATER ALIGNMENT / OTHER COMPANY: steam road's present-day track, not the interurban's own grade. Read as a corridor.",
+    "segments": [
+     {
+      "start": 1904,
+      "end": 1905,
+      "headway_min": 60,
+      "note": "Indiana Northern Traction Company (not the Indianapolis & Northern Traction of the Kokomo line): opened 22 Dec 1904; hourly in 1905, 4 motor cars (MARL). Ends 1905: sold to the Indiana Union Traction 2 Dec 1905. headway_min 60 from MARL's 1905 'hourly'.",
+      "sources": [
+       "Segment-level: start 22 Dec 1904, end 2 Dec 1905, hourly 1905 (MARL Indiana Northern history; chronology 1904). As quoted in research/branches/indiana_union_traction_company.txt; the books were not re-read for this layer.",
+       "https://archive.org/details/electricrailroad00marl"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -85.659144,
+      40.558374
+     ],
+     [
+      -85.65632,
+      40.561314
+     ],
+     [
+      -85.657724,
+      40.565264
+     ],
+     [
+      -85.65797,
+      40.566585
+     ],
+     [
+      -85.657777,
+      40.57884
+     ],
+     [
+      -85.658132,
+      40.581589
+     ],
+     [
+      -85.663464,
+      40.595023
+     ],
+     [
+      -85.664136,
+      40.595984
+     ],
+     [
+      -85.665463,
+      40.597213
+     ],
+     [
+      -85.66618,
+      40.598319
+     ],
+     [
+      -85.666669,
+      40.600165
+     ],
+     [
+      -85.667043,
+      40.607686
+     ],
+     [
+      -85.667697,
+      40.609221
+     ],
+     [
+      -85.689901,
+      40.634109
+     ],
+     [
+      -85.722937,
+      40.67056
+     ],
+     [
+      -85.724049,
+      40.671904
+     ],
+     [
+      -85.72601,
+      40.674861
+     ],
+     [
+      -85.727403,
+      40.676509
+     ],
+     [
+      -85.781057,
+      40.724386
+     ],
+     [
+      -85.782583,
+      40.725954
+     ],
+     [
+      -85.787425,
+      40.73177
+     ],
+     [
+      -85.789931,
+      40.73448
+     ],
+     [
+      -85.816613,
+      40.765469
+     ],
+     [
+      -85.817733,
+      40.76772
+     ],
+     [
+      -85.818133,
+      40.769393
+     ],
+     [
+      -85.818164,
+      40.771305
+     ],
+     [
+      -85.816494,
+      40.776112
+     ],
+     [
+      -85.815504,
+      40.777573
+     ],
+     [
+      -85.813973,
+      40.779017
+     ],
+     [
+      -85.813718,
+      40.779627
+     ],
+     [
+      -85.812424,
+      40.783563
+     ],
+     [
+      -85.811134,
+      40.788492
+     ],
+     [
+      -85.811178,
+      40.789901
+     ],
+     [
+      -85.811594,
+      40.791218
+     ],
+     [
+      -85.812078,
+      40.792124
+     ],
+     [
+      -85.813523,
+      40.793958
+     ],
+     [
+      -85.813925,
+      40.794807
+     ],
+     [
+      -85.818641,
+      40.799552
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Union Traction Company of Indiana",
+    "line": "Union Traction: Marion – Wabash",
+    "id": "ut-marion-wabash",
+    "color": "#D35400",
+    "mode": "interurban",
+    "avg_speed_kmh": 40,
+    "speed_source": "ESTIMATE, not sourced: 40 km/h assumed for an Indiana interurban with limited trains and city street running at the ends; no schedule was timed.",
+    "geometry_source": "OpenStreetMap (Overpass, maps.mail.ru mirror, fetched 2026-12-31) via opstrace.py, a steam railroad's track used as a proxy (see geometry_quality).",
+    "geometry_quality": "RAIL PROXY. Drawn 19.6 mi against 19.8 mi documented (MARL Indiana Northern; '20 mi' MARL IUT). Neither OSM nor OpenHistoricalMap holds this interurban by name: probed 2026-12-31 over 39.6-40.95 N, 84.75-86.5 W for old_railway_operator (only steam roads, plus two 0.4 mi 'Indiana Railroad' ways south-west of Bluffton), for ways named interurban/traction (only street names, Indianapolis's unrelated south-side Interurban Trail and a 50 m 'Indiana Railroad Interurban' bridge on Indianapolis's east side) and for OHM railway ways (steam roads, plus the one unnamed grade used for the Honey Bee Line). Drawn on the ex-Big Four Michigan Division (NS Marion District, old_railway_operator=NYC) through La Fontaine (0.3 km) and Treaty (0.1 km). Straight-line legs: 0.25 mi from central Marion and 0.41 mi into central Wabash; both ends are the same points as the Indiana Service Corporation layer's Marion and Wabash. LATER ALIGNMENT / OTHER COMPANY: steam road's present-day track, not the interurban's own grade. Read as a corridor.",
+    "segments": [
+     {
+      "start": 1905,
+      "end": 1930,
+      "headway_min": 120,
+      "note": "Bought from the Indiana Northern Traction 2 Dec 1905 (MARL). Anderson - Wabash through cars two-hourly in 1917 (MARL UTI#2). At Wabash it met the Wabash River Traction / Fort Wayne and Wabash Valley lines. The UTI receiver had already petitioned to abandon it before the 1930 sale (CERA). Ends 1930: IRR from 1 Aug 1930. headway_min 120 from the 1917 snapshot; other years ESTIMATE.",
+      "sources": [
+       "Segment-level: start 2 Dec 1905 (MARL Indiana Northern and IUT histories); 1917 service (MARL UTI#2); IRR takeover 1 Aug 1930 (MARL, CERA). As quoted in research/branches/indiana_union_traction_company.txt; the books were not re-read for this layer.",
+       "https://archive.org/details/electricrailroad00marl",
+       "https://archive.org/details/electricrailways00cent_1"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -85.659144,
+      40.558374
+     ],
+     [
+      -85.65632,
+      40.561314
+     ],
+     [
+      -85.657724,
+      40.565264
+     ],
+     [
+      -85.65797,
+      40.566585
+     ],
+     [
+      -85.657777,
+      40.57884
+     ],
+     [
+      -85.658132,
+      40.581589
+     ],
+     [
+      -85.663464,
+      40.595023
+     ],
+     [
+      -85.664136,
+      40.595984
+     ],
+     [
+      -85.665463,
+      40.597213
+     ],
+     [
+      -85.66618,
+      40.598319
+     ],
+     [
+      -85.666669,
+      40.600165
+     ],
+     [
+      -85.667043,
+      40.607686
+     ],
+     [
+      -85.667697,
+      40.609221
+     ],
+     [
+      -85.689901,
+      40.634109
+     ],
+     [
+      -85.722937,
+      40.67056
+     ],
+     [
+      -85.724049,
+      40.671904
+     ],
+     [
+      -85.72601,
+      40.674861
+     ],
+     [
+      -85.727403,
+      40.676509
+     ],
+     [
+      -85.781057,
+      40.724386
+     ],
+     [
+      -85.782583,
+      40.725954
+     ],
+     [
+      -85.787425,
+      40.73177
+     ],
+     [
+      -85.789931,
+      40.73448
+     ],
+     [
+      -85.816613,
+      40.765469
+     ],
+     [
+      -85.817733,
+      40.76772
+     ],
+     [
+      -85.818133,
+      40.769393
+     ],
+     [
+      -85.818164,
+      40.771305
+     ],
+     [
+      -85.816494,
+      40.776112
+     ],
+     [
+      -85.815504,
+      40.777573
+     ],
+     [
+      -85.813973,
+      40.779017
+     ],
+     [
+      -85.813718,
+      40.779627
+     ],
+     [
+      -85.812424,
+      40.783563
+     ],
+     [
+      -85.811134,
+      40.788492
+     ],
+     [
+      -85.811178,
+      40.789901
+     ],
+     [
+      -85.811594,
+      40.791218
+     ],
+     [
+      -85.812078,
+      40.792124
+     ],
+     [
+      -85.813523,
+      40.793958
+     ],
+     [
+      -85.813925,
+      40.794807
+     ],
+     [
+      -85.818641,
+      40.799552
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Indiana Railroad",
+    "line": "Indiana Railroad: Marion – Wabash",
+    "id": "irr-marion-wabash",
+    "color": "#311B92",
+    "mode": "interurban",
+    "avg_speed_kmh": 40,
+    "speed_source": "ESTIMATE, not sourced: 40 km/h assumed for an Indiana interurban with limited trains and city street running at the ends; no schedule was timed.",
+    "geometry_source": "OpenStreetMap (Overpass, maps.mail.ru mirror, fetched 2026-12-31) via opstrace.py, a steam railroad's track used as a proxy (see geometry_quality).",
+    "geometry_quality": "RAIL PROXY. Drawn 19.6 mi against 19.8 mi documented (MARL Indiana Northern; '20 mi' MARL IUT). Neither OSM nor OpenHistoricalMap holds this interurban by name: probed 2026-12-31 over 39.6-40.95 N, 84.75-86.5 W for old_railway_operator (only steam roads, plus two 0.4 mi 'Indiana Railroad' ways south-west of Bluffton), for ways named interurban/traction (only street names, Indianapolis's unrelated south-side Interurban Trail and a 50 m 'Indiana Railroad Interurban' bridge on Indianapolis's east side) and for OHM railway ways (steam roads, plus the one unnamed grade used for the Honey Bee Line). Drawn on the ex-Big Four Michigan Division (NS Marion District, old_railway_operator=NYC) through La Fontaine (0.3 km) and Treaty (0.1 km). Straight-line legs: 0.25 mi from central Marion and 0.41 mi into central Wabash; both ends are the same points as the Indiana Service Corporation layer's Marion and Wabash. LATER ALIGNMENT / OTHER COMPANY: steam road's present-day track, not the interurban's own grade. Read as a corridor.",
+    "segments": [
+     {
+      "start": 1930,
+      "end": 1930,
+      "headway_min": 120,
+      "note": "[ANCHOR] One-year span by nature, not by caution: the Indiana Railroad ran this line only from 1 Aug 1930 until abandonment 15 Sep 1930 (MARL chronology; CERA 'in September' 1930). MARL's IRR history adds that it was left out of the 28 Sep 1930 timetable but 'local service was offered for six weeks thereafter' - a day-level conflict inside the same year. Do not widen: Union Traction ran it before, and nothing ran after. headway_min 120 is an ESTIMATE carried from the 1917 pattern.",
+      "sources": [
+       "Segment-level: start 1 Aug 1930 (MARL, CERA), end 15 Sep 1930 (MARL chronology 1930; CERA IRR section), with MARL IRR history's 'six weeks thereafter' conflict recorded. As quoted in research/branches/indiana_union_traction_company.txt; the books were not re-read for this layer.",
+       "https://archive.org/details/electricrailroad00marl",
+       "https://archive.org/details/electricrailways00cent_1"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -85.659144,
+      40.558374
+     ],
+     [
+      -85.65632,
+      40.561314
+     ],
+     [
+      -85.657724,
+      40.565264
+     ],
+     [
+      -85.65797,
+      40.566585
+     ],
+     [
+      -85.657777,
+      40.57884
+     ],
+     [
+      -85.658132,
+      40.581589
+     ],
+     [
+      -85.663464,
+      40.595023
+     ],
+     [
+      -85.664136,
+      40.595984
+     ],
+     [
+      -85.665463,
+      40.597213
+     ],
+     [
+      -85.66618,
+      40.598319
+     ],
+     [
+      -85.666669,
+      40.600165
+     ],
+     [
+      -85.667043,
+      40.607686
+     ],
+     [
+      -85.667697,
+      40.609221
+     ],
+     [
+      -85.689901,
+      40.634109
+     ],
+     [
+      -85.722937,
+      40.67056
+     ],
+     [
+      -85.724049,
+      40.671904
+     ],
+     [
+      -85.72601,
+      40.674861
+     ],
+     [
+      -85.727403,
+      40.676509
+     ],
+     [
+      -85.781057,
+      40.724386
+     ],
+     [
+      -85.782583,
+      40.725954
+     ],
+     [
+      -85.787425,
+      40.73177
+     ],
+     [
+      -85.789931,
+      40.73448
+     ],
+     [
+      -85.816613,
+      40.765469
+     ],
+     [
+      -85.817733,
+      40.76772
+     ],
+     [
+      -85.818133,
+      40.769393
+     ],
+     [
+      -85.818164,
+      40.771305
+     ],
+     [
+      -85.816494,
+      40.776112
+     ],
+     [
+      -85.815504,
+      40.777573
+     ],
+     [
+      -85.813973,
+      40.779017
+     ],
+     [
+      -85.813718,
+      40.779627
+     ],
+     [
+      -85.812424,
+      40.783563
+     ],
+     [
+      -85.811134,
+      40.788492
+     ],
+     [
+      -85.811178,
+      40.789901
+     ],
+     [
+      -85.811594,
+      40.791218
+     ],
+     [
+      -85.812078,
+      40.792124
+     ],
+     [
+      -85.813523,
+      40.793958
+     ],
+     [
+      -85.813925,
+      40.794807
+     ],
+     [
+      -85.818641,
+      40.799552
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Elwood and Alexandria Railway",
+    "line": "Elwood and Alexandria: Alexandria – Elwood",
+    "id": "ea-alexandria-elwood",
+    "color": "#9A7D0A",
+    "mode": "interurban",
+    "avg_speed_kmh": 30,
+    "speed_source": "ESTIMATE, not sourced: 30 km/h assumed for an early or short interurban; no schedule was timed.",
+    "geometry_source": "OpenStreetMap (Overpass, maps.mail.ru mirror, fetched 2026-12-31) via opstrace.py, a steam railroad's track used as a proxy (see geometry_quality).",
+    "geometry_quality": "RAIL PROXY. Drawn 8.8 mi against 9 mi documented (MARL). Neither OSM nor OpenHistoricalMap holds this interurban by name: probed 2026-12-31 over 39.6-40.95 N, 84.75-86.5 W for old_railway_operator (only steam roads, plus two 0.4 mi 'Indiana Railroad' ways south-west of Bluffton), for ways named interurban/traction (only street names, Indianapolis's unrelated south-side Interurban Trail and a 50 m 'Indiana Railroad Interurban' bridge on Indianapolis's east side) and for OHM railway ways (steam roads, plus the one unnamed grade used for the Honey Bee Line). Drawn on the ex-Lake Erie and Western main line (NS Frankfort District, old_railway_operator=NKP) through Orestes (0.1 km). No straight-line legs. LATER ALIGNMENT / OTHER COMPANY: steam road's present-day track, not the interurban's own grade. Read as a corridor.",
+    "segments": [
+     {
+      "start": 1899,
+      "end": 1901,
+      "headway_min": 60,
+      "note": "Elwood and Alexandria Railway opened 26 Jun 1899 with 2 cars (MARL). Sold to the Union Traction Company of Indiana 21 or 23 Sep 1901 (MARL gives both days in two histories); UTI service from 1 Oct 1901. headway_min 60 is an ESTIMATE, NOT SOURCED.",
+      "sources": [
+       "Segment-level: start 26 Jun 1899, end Sep 1901 (MARL E&A and UTI#1 histories); headway NOT SOURCED. As quoted in research/branches/indiana_union_traction_company.txt; the books were not re-read for this layer.",
+       "https://archive.org/details/electricrailroad00marl"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -85.675744,
+      40.259577
+     ],
+     [
+      -85.731984,
+      40.269378
+     ],
+     [
+      -85.734752,
+      40.269751
+     ],
+     [
+      -85.822772,
+      40.274149
+     ],
+     [
+      -85.841908,
+      40.274157
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Union Traction Company of Indiana",
+    "line": "Union Traction: Alexandria – Elwood",
+    "id": "ut-alexandria-elwood",
+    "color": "#D35400",
+    "mode": "interurban",
+    "avg_speed_kmh": 40,
+    "speed_source": "ESTIMATE, not sourced: 40 km/h assumed for an Indiana interurban with limited trains and city street running at the ends; no schedule was timed.",
+    "geometry_source": "OpenStreetMap (Overpass, maps.mail.ru mirror, fetched 2026-12-31) via opstrace.py, a steam railroad's track used as a proxy (see geometry_quality).",
+    "geometry_quality": "RAIL PROXY. Drawn 8.8 mi against 9 mi documented (MARL). Neither OSM nor OpenHistoricalMap holds this interurban by name: probed 2026-12-31 over 39.6-40.95 N, 84.75-86.5 W for old_railway_operator (only steam roads, plus two 0.4 mi 'Indiana Railroad' ways south-west of Bluffton), for ways named interurban/traction (only street names, Indianapolis's unrelated south-side Interurban Trail and a 50 m 'Indiana Railroad Interurban' bridge on Indianapolis's east side) and for OHM railway ways (steam roads, plus the one unnamed grade used for the Honey Bee Line). Drawn on the ex-Lake Erie and Western main line (NS Frankfort District, old_railway_operator=NKP) through Orestes (0.1 km). No straight-line legs. LATER ALIGNMENT / OTHER COMPANY: steam road's present-day track, not the interurban's own grade. Read as a corridor.",
+    "segments": [
+     {
+      "start": 1901,
+      "end": 1930,
+      "headway_min": 70,
+      "note": "Union Traction from 1 Oct 1901 after buying the Elwood and Alexandria (MARL). Part of the Tipton - Alexandria line: 4 limiteds and 10 locals in 1917, plus one Indianapolis - Tipton - Alexandria through car (MARL). Ends 1930: IRR from 1 Aug 1930. headway_min 70 from the 1917 count of 14 trips; other years ESTIMATE.",
+      "sources": [
+       "Segment-level: start 1 Oct 1901 (MARL E&A, UTI#1 histories); 1917 service (MARL UTI#2); IRR takeover 1 Aug 1930 (MARL, CERA). As quoted in research/branches/indiana_union_traction_company.txt; the books were not re-read for this layer.",
+       "https://archive.org/details/electricrailroad00marl",
+       "https://archive.org/details/electricrailways00cent_1"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -85.675744,
+      40.259577
+     ],
+     [
+      -85.731984,
+      40.269378
+     ],
+     [
+      -85.734752,
+      40.269751
+     ],
+     [
+      -85.822772,
+      40.274149
+     ],
+     [
+      -85.841908,
+      40.274157
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Union Traction Company of Indiana",
+    "line": "Union Traction: Elwood – Tipton",
+    "id": "ut-elwood-tipton",
+    "color": "#D35400",
+    "mode": "interurban",
+    "avg_speed_kmh": 40,
+    "speed_source": "ESTIMATE, not sourced: 40 km/h assumed for an Indiana interurban with limited trains and city street running at the ends; no schedule was timed.",
+    "geometry_source": "OpenStreetMap (Overpass, maps.mail.ru mirror, fetched 2026-12-31) via opstrace.py, a steam railroad's track used as a proxy (see geometry_quality).",
+    "geometry_quality": "RAIL PROXY. Drawn 10.1 mi against 11 mi documented (MARL). Neither OSM nor OpenHistoricalMap holds this interurban by name: probed 2026-12-31 over 39.6-40.95 N, 84.75-86.5 W for old_railway_operator (only steam roads, plus two 0.4 mi 'Indiana Railroad' ways south-west of Bluffton), for ways named interurban/traction (only street names, Indianapolis's unrelated south-side Interurban Trail and a 50 m 'Indiana Railroad Interurban' bridge on Indianapolis's east side) and for OHM railway ways (steam roads, plus the one unnamed grade used for the Honey Bee Line). Drawn on the ex-Lake Erie and Western (NS Frankfort District, old_railway_operator=NKP). The interurban crossed the LE&W about 3 mi west of Elwood (MARL), so west of there the two lay on opposite sides and the true offset is unknown. Tipton (hand-pinned: Nominatim returned the county) is 1.2 km from the drawn end. Straight-line legs: 0.16 mi at Elwood joining this trace to the Alexandria - Elwood trace. LATER ALIGNMENT / OTHER COMPANY: steam road's present-day track. Read as a corridor.",
+    "segments": [
+     {
+      "start": 1903,
+      "end": 1930,
+      "headway_min": 70,
+      "note": "Built by Union Traction: one franchise-saving car ran 31 Dec 1902; regular service from 10 Feb 1903 (MARL) - drawn from 1903, as the single 1902 car was not a service. 4 limiteds and 10 locals Tipton - Alexandria in 1917 (MARL). Ends 1930: IRR from 1 Aug 1930. headway_min 70 from the 1917 count; other years ESTIMATE.",
+      "sources": [
+       "Segment-level: regular service 10 Feb 1903 (MARL UTI#1 history; chronology 1902, 1903); 1917 service (MARL UTI#2); IRR takeover 1 Aug 1930 (MARL, CERA). As quoted in research/branches/indiana_union_traction_company.txt; the books were not re-read for this layer.",
+       "https://archive.org/details/electricrailroad00marl",
+       "https://archive.org/details/electricrailways00cent_1"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -85.841908,
+      40.274157
+     ],
+     [
+      -85.844958,
+      40.274142
+     ],
+     [
+      -85.848822,
+      40.274149
+     ],
+     [
+      -85.851798,
+      40.274283
+     ],
+     [
+      -85.888748,
+      40.277566
+     ],
+     [
+      -85.893932,
+      40.278118
+     ],
+     [
+      -86.006862,
+      40.288367
+     ],
+     [
+      -86.02902,
+      40.290317
+     ],
+     [
+      -86.032821,
+      40.290393
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Indiana Railroad",
+    "line": "Indiana Railroad: Alexandria – Tipton",
+    "id": "irr-alexandria-tipton",
+    "color": "#311B92",
+    "mode": "interurban",
+    "avg_speed_kmh": 40,
+    "speed_source": "ESTIMATE, not sourced: 40 km/h assumed for an Indiana interurban with limited trains and city street running at the ends; no schedule was timed.",
+    "geometry_source": "OpenStreetMap (Overpass, maps.mail.ru mirror, fetched 2026-12-31) via opstrace.py, a steam railroad's track used as a proxy (see geometry_quality).",
+    "geometry_quality": "RAIL PROXY. The Alexandria - Elwood and Elwood - Tipton traces joined. Drawn 19.0 mi against 20 mi documented (MARL IUT 1906, UTI#2 1912). Neither OSM nor OpenHistoricalMap holds this interurban by name: probed 2026-12-31 over 39.6-40.95 N, 84.75-86.5 W for old_railway_operator (only steam roads, plus two 0.4 mi 'Indiana Railroad' ways south-west of Bluffton), for ways named interurban/traction (only street names, Indianapolis's unrelated south-side Interurban Trail and a 50 m 'Indiana Railroad Interurban' bridge on Indianapolis's east side) and for OHM railway ways (steam roads, plus the one unnamed grade used for the Honey Bee Line). Drawn on the ex-Lake Erie and Western main line (NS Frankfort District, old_railway_operator=NKP) through Orestes and Elwood. The interurban crossed the LE&W about 3 mi west of Elwood (MARL), so west of there the true offset is unknown; Tipton (hand-pinned: Nominatim returned the county) is 1.2 km from the drawn end. Straight-line legs: 0.16 mi at Elwood joining the two traces. LATER ALIGNMENT / OTHER COMPANY: steam road's present-day track. Read as a corridor.",
+    "segments": [
+     {
+      "start": 1930,
+      "end": 1931,
+      "headway_min": 75,
+      "note": "Indiana Railroad from 1 Aug 1930: 13 daily round trips in the 28 Sep 1930 timetable (MARL IRR history). END 1931: abandoned 31 Oct 1931 (MARL chronology 'Indiana Railroad abandoned Alexandria to Tipton and local service in Muncie'). headway_min 75 is an ESTIMATE from the 1930 trip count.",
+      "sources": [
+       "Segment-level: start 1 Aug 1930 (MARL, CERA); 1930 service (MARL IRR history); end 31 Oct 1931 (MARL chronology 1931). As quoted in research/branches/indiana_union_traction_company.txt; the books were not re-read for this layer.",
+       "https://archive.org/details/electricrailroad00marl",
+       "https://archive.org/details/electricrailways00cent_1"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -85.675744,
+      40.259577
+     ],
+     [
+      -85.731984,
+      40.269378
+     ],
+     [
+      -85.734752,
+      40.269751
+     ],
+     [
+      -85.822772,
+      40.274149
+     ],
+     [
+      -85.841908,
+      40.274157
+     ],
+     [
+      -85.844958,
+      40.274142
+     ],
+     [
+      -85.848822,
+      40.274149
+     ],
+     [
+      -85.851798,
+      40.274283
+     ],
+     [
+      -85.888748,
+      40.277566
+     ],
+     [
+      -85.893932,
+      40.278118
+     ],
+     [
+      -86.006862,
+      40.288367
+     ],
+     [
+      -86.02902,
+      40.290317
+     ],
+     [
+      -86.032821,
+      40.290393
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Union Traction Company of Indiana",
+    "line": "Union Traction: Indianapolis – Kokomo",
+    "id": "ut-indianapolis-kokomo",
+    "color": "#D35400",
+    "mode": "interurban",
+    "avg_speed_kmh": 40,
+    "speed_source": "ESTIMATE, not sourced: 40 km/h assumed for an Indiana interurban with limited trains and city street running at the ends; no schedule was timed.",
+    "geometry_source": "OpenStreetMap (Overpass, maps.mail.ru mirror, fetched 2026-12-31) via opstrace.py, a steam railroad's track used as a proxy (see geometry_quality).",
+    "geometry_quality": "RAIL PROXY WITH A LONG STRAIGHT LEG. Drawn 54.2 mi against 56 mi documented (MARL Indianapolis & Northern), 3% short. Neither OSM nor OpenHistoricalMap holds this interurban by name: probed 2026-12-31 over 39.6-40.95 N, 84.75-86.5 W for old_railway_operator (only steam roads, plus two 0.4 mi 'Indiana Railroad' ways south-west of Bluffton), for ways named interurban/traction (only street names, Indianapolis's unrelated south-side Interurban Trail and a 50 m 'Indiana Railroad Interurban' bridge on Indianapolis's east side) and for OHM railway ways (steam roads, plus the one unnamed grade used for the Honey Bee Line). Indianapolis - Broad Ripple - Nora - Carmel - Westfield (18.0 mi) is drawn on the Monon (Monon Trail and Monon track, old_railway_operator=Monon); Cicero - Arcadia - Atlanta - Tipton - Sharpsville - Kokomo (25.5 mi) on the ex-Lake Erie and Western (old_railway_operator=NKP); every listed town is within 1.1 km of the drawn line. Straight-line legs: 1.39 mi from a pin at the Indianapolis Traction Terminal to the Monon; Westfield - Cicero 9.3 mi STRAIGHT LINE, because no railway joins those towns and the interurban's course between them (whether via Noblesville is unconfirmed) is not established. LATER ALIGNMENT / OTHER COMPANY: two steam roads' present-day lines stand in for the interurban's own right of way, and its Indianapolis entry over city street track is drawn on the Monon. Read as a corridor.",
+    "segments": [
+     {
+      "start": 1903,
+      "end": 1930,
+      "headway_min": 60,
+      "note": "Built by the Indianapolis & Northern Traction Co. and leased on completion, 6 Dec 1903, to the Indiana Union Traction, which supplied the cars - so there is no Indianapolis & Northern own-name era (MARL). (kokomo_railroads.geojson's metadata dates the first southbound car through Carmel to 31 Oct 1903 - same year.) 1917: Indianapolis - Logansport 9 limiteds and 8 locals, hourly, plus two-hourly Indianapolis - Peru cars (MARL UTI#2). Kokomo Traveler limited to Logansport 'up till about 1926'; Wabash Valley Flyer Indianapolis - Fort Wayne via Peru jointly with the Fort Wayne lines; Winona Flyer to Goshen c.1910 - c.1926 (CERA). Tipton wreck 24 Sep 1910 killed six. Ends 1930: IRR from 1 Aug 1930. headway_min 60 from the 1917 snapshot; other years ESTIMATE.",
+      "sources": [
+       "Segment-level: start 6 Dec 1903 (MARL Indianapolis & Northern, IUT histories; chronology 1903); 1917 service (MARL UTI#2); through trains (CERA); IRR takeover 1 Aug 1930 (MARL, CERA). As quoted in research/branches/indiana_union_traction_company.txt; the books were not re-read for this layer.",
+       "https://archive.org/details/electricrailroad00marl",
+       "https://archive.org/details/electricrailways00cent_1"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -86.1607,
+      39.769
+     ],
+     [
+      -86.140109,
+      39.781375
+     ],
+     [
+      -86.140049,
+      39.800487
+     ],
+     [
+      -86.136132,
+      39.81567
+     ],
+     [
+      -86.135611,
+      39.81725
+     ],
+     [
+      -86.135691,
+      39.818279
+     ],
+     [
+      -86.136138,
+      39.8195
+     ],
+     [
+      -86.139664,
+      39.824656
+     ],
+     [
+      -86.140249,
+      39.826638
+     ],
+     [
+      -86.140823,
+      39.867403
+     ],
+     [
+      -86.140904,
+      39.868358
+     ],
+     [
+      -86.141258,
+      39.869696
+     ],
+     [
+      -86.141539,
+      39.870472
+     ],
+     [
+      -86.141801,
+      39.870617
+     ],
+     [
+      -86.141723,
+      39.871023
+     ],
+     [
+      -86.142193,
+      39.873276
+     ],
+     [
+      -86.142191,
+      39.875016
+     ],
+     [
+      -86.141971,
+      39.876239
+     ],
+     [
+      -86.140389,
+      39.88061
+     ],
+     [
+      -86.139532,
+      39.884719
+     ],
+     [
+      -86.139647,
+      39.886403
+     ],
+     [
+      -86.14113,
+      39.89194
+     ],
+     [
+      -86.141096,
+      39.904607
+     ],
+     [
+      -86.140838,
+      39.905998
+     ],
+     [
+      -86.140319,
+      39.906993
+     ],
+     [
+      -86.136975,
+      39.910518
+     ],
+     [
+      -86.136575,
+      39.911242
+     ],
+     [
+      -86.136344,
+      39.912401
+     ],
+     [
+      -86.135764,
+      39.912402
+     ],
+     [
+      -86.135766,
+      39.912626
+     ],
+     [
+      -86.136331,
+      39.912628
+     ],
+     [
+      -86.136429,
+      39.941246
+     ],
+     [
+      -86.136271,
+      39.956426
+     ],
+     [
+      -86.135837,
+      39.957747
+     ],
+     [
+      -86.134854,
+      39.959058
+     ],
+     [
+      -86.131441,
+      39.96152
+     ],
+     [
+      -86.130484,
+      39.962474
+     ],
+     [
+      -86.129837,
+      39.963564
+     ],
+     [
+      -86.129492,
+      39.965035
+     ],
+     [
+      -86.129576,
+      39.969463
+     ],
+     [
+      -86.129776,
+      39.97091
+     ],
+     [
+      -86.1297,
+      39.973252
+     ],
+     [
+      -86.130121,
+      39.985961
+     ],
+     [
+      -86.130365,
+      39.986707
+     ],
+     [
+      -86.131079,
+      39.987899
+     ],
+     [
+      -86.135663,
+      39.993256
+     ],
+     [
+      -86.136173,
+      39.994232
+     ],
+     [
+      -86.136426,
+      39.995324
+     ],
+     [
+      -86.136807,
+      40.035519
+     ],
+     [
+      -86.014003,
+      40.132375
+     ],
+     [
+      -86.01383,
+      40.134491
+     ],
+     [
+      -86.014272,
+      40.136422
+     ],
+     [
+      -86.01519,
+      40.138042
+     ],
+     [
+      -86.017155,
+      40.140107
+     ],
+     [
+      -86.017865,
+      40.14107
+     ],
+     [
+      -86.018481,
+      40.142335
+     ],
+     [
+      -86.018819,
+      40.143709
+     ],
+     [
+      -86.031495,
+      40.264171
+     ],
+     [
+      -86.032444,
+      40.272883
+     ],
+     [
+      -86.032996,
+      40.275365
+     ],
+     [
+      -86.034161,
+      40.277917
+     ],
+     [
+      -86.037274,
+      40.282724
+     ],
+     [
+      -86.037969,
+      40.284007
+     ],
+     [
+      -86.081162,
+      40.370642
+     ],
+     [
+      -86.081986,
+      40.372533
+     ],
+     [
+      -86.083765,
+      40.375752
+     ],
+     [
+      -86.098555,
+      40.405663
+     ],
+     [
+      -86.118753,
+      40.457746
+     ],
+     [
+      -86.119729,
+      40.459518
+     ],
+     [
+      -86.13,
+      40.474642
+     ],
+     [
+      -86.131453,
+      40.477303
+     ],
+     [
+      -86.132057,
+      40.479145
+     ],
+     [
+      -86.132371,
+      40.481002
+     ],
+     [
+      -86.132446,
+      40.486478
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Indiana Railroad",
+    "line": "Indiana Railroad: Indianapolis – Kokomo",
+    "id": "irr-indianapolis-kokomo",
+    "color": "#311B92",
+    "mode": "interurban",
+    "avg_speed_kmh": 45,
+    "speed_source": "ESTIMATE, not sourced: 45 km/h assumed for the IRR's limited trains; no schedule was timed.",
+    "geometry_source": "OpenStreetMap (Overpass, maps.mail.ru mirror, fetched 2026-12-31) via opstrace.py, a steam railroad's track used as a proxy (see geometry_quality).",
+    "geometry_quality": "RAIL PROXY WITH A LONG STRAIGHT LEG. Drawn 54.2 mi against 56 mi documented (MARL Indianapolis & Northern), 3% short. Neither OSM nor OpenHistoricalMap holds this interurban by name: probed 2026-12-31 over 39.6-40.95 N, 84.75-86.5 W for old_railway_operator (only steam roads, plus two 0.4 mi 'Indiana Railroad' ways south-west of Bluffton), for ways named interurban/traction (only street names, Indianapolis's unrelated south-side Interurban Trail and a 50 m 'Indiana Railroad Interurban' bridge on Indianapolis's east side) and for OHM railway ways (steam roads, plus the one unnamed grade used for the Honey Bee Line). Indianapolis - Broad Ripple - Nora - Carmel - Westfield (18.0 mi) is drawn on the Monon (Monon Trail and Monon track, old_railway_operator=Monon); Cicero - Arcadia - Atlanta - Tipton - Sharpsville - Kokomo (25.5 mi) on the ex-Lake Erie and Western (old_railway_operator=NKP); every listed town is within 1.1 km of the drawn line. Straight-line legs: 1.39 mi from a pin at the Indianapolis Traction Terminal to the Monon; Westfield - Cicero 9.3 mi STRAIGHT LINE, because no railway joins those towns and the interurban's course between them (whether via Noblesville is unconfirmed) is not established. LATER ALIGNMENT / OTHER COMPANY: two steam roads' present-day lines stand in for the interurban's own right of way, and its Indianapolis entry over city street track is drawn on the Monon. Read as a corridor.",
+    "segments": [
+     {
+      "start": 1930,
+      "end": 1938,
+      "headway_min": 120,
+      "note": "Indiana Railroad from 1 Aug 1930; RPO cars Indianapolis - Peru from 1935 (MARL). END 1938: the IRR abandoned 'Indianapolis to Fort Wayne (via Peru)' 10 Sep 1938 (MARL chronology); last run 11 Sep 1938 (BATES via the ISC report); kokomo_railroads.geojson gives buses from 6 Sep 1938 - 1938 in every source. 'First to go was the Peru line' (CERA). headway_min 120 is an ESTIMATE, NOT SOURCED.",
+      "sources": [
+       "Segment-level: start 1 Aug 1930 (MARL, CERA); end 10/11 Sep 1938 (MARL chronology 1938; BATES p.27 as quoted in research/branches/indiana_service_corporation.txt); headway NOT SOURCED. As quoted in research/branches/indiana_union_traction_company.txt; the books were not re-read for this layer.",
+       "https://archive.org/details/electricrailroad00marl",
+       "https://archive.org/details/electricrailways00cent_1"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -86.1607,
+      39.769
+     ],
+     [
+      -86.140109,
+      39.781375
+     ],
+     [
+      -86.140049,
+      39.800487
+     ],
+     [
+      -86.136132,
+      39.81567
+     ],
+     [
+      -86.135611,
+      39.81725
+     ],
+     [
+      -86.135691,
+      39.818279
+     ],
+     [
+      -86.136138,
+      39.8195
+     ],
+     [
+      -86.139664,
+      39.824656
+     ],
+     [
+      -86.140249,
+      39.826638
+     ],
+     [
+      -86.140823,
+      39.867403
+     ],
+     [
+      -86.140904,
+      39.868358
+     ],
+     [
+      -86.141258,
+      39.869696
+     ],
+     [
+      -86.141539,
+      39.870472
+     ],
+     [
+      -86.141801,
+      39.870617
+     ],
+     [
+      -86.141723,
+      39.871023
+     ],
+     [
+      -86.142193,
+      39.873276
+     ],
+     [
+      -86.142191,
+      39.875016
+     ],
+     [
+      -86.141971,
+      39.876239
+     ],
+     [
+      -86.140389,
+      39.88061
+     ],
+     [
+      -86.139532,
+      39.884719
+     ],
+     [
+      -86.139647,
+      39.886403
+     ],
+     [
+      -86.14113,
+      39.89194
+     ],
+     [
+      -86.141096,
+      39.904607
+     ],
+     [
+      -86.140838,
+      39.905998
+     ],
+     [
+      -86.140319,
+      39.906993
+     ],
+     [
+      -86.136975,
+      39.910518
+     ],
+     [
+      -86.136575,
+      39.911242
+     ],
+     [
+      -86.136344,
+      39.912401
+     ],
+     [
+      -86.135764,
+      39.912402
+     ],
+     [
+      -86.135766,
+      39.912626
+     ],
+     [
+      -86.136331,
+      39.912628
+     ],
+     [
+      -86.136429,
+      39.941246
+     ],
+     [
+      -86.136271,
+      39.956426
+     ],
+     [
+      -86.135837,
+      39.957747
+     ],
+     [
+      -86.134854,
+      39.959058
+     ],
+     [
+      -86.131441,
+      39.96152
+     ],
+     [
+      -86.130484,
+      39.962474
+     ],
+     [
+      -86.129837,
+      39.963564
+     ],
+     [
+      -86.129492,
+      39.965035
+     ],
+     [
+      -86.129576,
+      39.969463
+     ],
+     [
+      -86.129776,
+      39.97091
+     ],
+     [
+      -86.1297,
+      39.973252
+     ],
+     [
+      -86.130121,
+      39.985961
+     ],
+     [
+      -86.130365,
+      39.986707
+     ],
+     [
+      -86.131079,
+      39.987899
+     ],
+     [
+      -86.135663,
+      39.993256
+     ],
+     [
+      -86.136173,
+      39.994232
+     ],
+     [
+      -86.136426,
+      39.995324
+     ],
+     [
+      -86.136807,
+      40.035519
+     ],
+     [
+      -86.014003,
+      40.132375
+     ],
+     [
+      -86.01383,
+      40.134491
+     ],
+     [
+      -86.014272,
+      40.136422
+     ],
+     [
+      -86.01519,
+      40.138042
+     ],
+     [
+      -86.017155,
+      40.140107
+     ],
+     [
+      -86.017865,
+      40.14107
+     ],
+     [
+      -86.018481,
+      40.142335
+     ],
+     [
+      -86.018819,
+      40.143709
+     ],
+     [
+      -86.031495,
+      40.264171
+     ],
+     [
+      -86.032444,
+      40.272883
+     ],
+     [
+      -86.032996,
+      40.275365
+     ],
+     [
+      -86.034161,
+      40.277917
+     ],
+     [
+      -86.037274,
+      40.282724
+     ],
+     [
+      -86.037969,
+      40.284007
+     ],
+     [
+      -86.081162,
+      40.370642
+     ],
+     [
+      -86.081986,
+      40.372533
+     ],
+     [
+      -86.083765,
+      40.375752
+     ],
+     [
+      -86.098555,
+      40.405663
+     ],
+     [
+      -86.118753,
+      40.457746
+     ],
+     [
+      -86.119729,
+      40.459518
+     ],
+     [
+      -86.13,
+      40.474642
+     ],
+     [
+      -86.131453,
+      40.477303
+     ],
+     [
+      -86.132057,
+      40.479145
+     ],
+     [
+      -86.132371,
+      40.481002
+     ],
+     [
+      -86.132446,
+      40.486478
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Union Traction Company of Indiana",
+    "line": "Union Traction: Kokomo – Peru",
+    "id": "ut-kokomo-peru",
+    "color": "#D35400",
+    "mode": "interurban",
+    "avg_speed_kmh": 40,
+    "speed_source": "ESTIMATE, not sourced: 40 km/h assumed for an Indiana interurban with limited trains and city street running at the ends; no schedule was timed.",
+    "geometry_source": "OpenStreetMap (Overpass, maps.mail.ru mirror, fetched 2026-12-31) via opstrace.py, a steam railroad's track used as a proxy (see geometry_quality).",
+    "geometry_quality": "RAIL PROXY. Drawn 19.7 mi against 20 mi documented (MARL). Neither OSM nor OpenHistoricalMap holds this interurban by name: probed 2026-12-31 over 39.6-40.95 N, 84.75-86.5 W for old_railway_operator (only steam roads, plus two 0.4 mi 'Indiana Railroad' ways south-west of Bluffton), for ways named interurban/traction (only street names, Indianapolis's unrelated south-side Interurban Trail and a 50 m 'Indiana Railroad Interurban' bridge on Indianapolis's east side) and for OHM railway ways (steam roads, plus the one unnamed grade used for the Honey Bee Line). Drawn on the ex-Lake Erie and Western Michigan City line (Nickel Plate Trail and NKP-tagged track, 16.8 mi; 2.1 mi of untagged Kokomo yard and connecting track) through Bunker Hill (0.2 km). Peru end: 0.74 mi STRAIGHT LINE from the rail to the same Peru point as the Indiana Service Corporation layer. LATER ALIGNMENT / OTHER COMPANY: steam road's grade and present-day track, not the interurban's own. Read as a corridor.",
+    "segments": [
+     {
+      "start": 1904,
+      "end": 1930,
+      "headway_min": 90,
+      "note": "Opened 30 Jul 1904 (MARL IUT history and chronology; kokomo_railroads.geojson's metadata gives 14 Aug 1904 - same year). 1917: two-hourly Indianapolis - Peru cars plus 4 Kokomo - Peru locals (MARL UTI#2). Peru bridge damaged by the March 1913 flood. At Peru it met the Fort Wayne and Wabash Valley / Indiana Service Corporation and the Winona Interurban. Ends 1930: IRR from 1 Aug 1930. headway_min 90 is an ESTIMATE combining the 1917 through and local cars.",
+      "sources": [
+       "Segment-level: start 30 Jul 1904 (MARL IUT history, chronology 1904); 1917 service (MARL UTI#2); IRR takeover 1 Aug 1930 (MARL, CERA). As quoted in research/branches/indiana_union_traction_company.txt; the books were not re-read for this layer.",
+       "https://archive.org/details/electricrailroad00marl",
+       "https://archive.org/details/electricrailways00cent_1"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -86.132446,
+      40.486478
+     ],
+     [
+      -86.132469,
+      40.49099
+     ],
+     [
+      -86.132333,
+      40.492706
+     ],
+     [
+      -86.122603,
+      40.550086
+     ],
+     [
+      -86.121491,
+      40.553669
+     ],
+     [
+      -86.121111,
+      40.555551
+     ],
+     [
+      -86.121023,
+      40.557393
+     ],
+     [
+      -86.121215,
+      40.562198
+     ],
+     [
+      -86.120977,
+      40.564234
+     ],
+     [
+      -86.09962,
+      40.644806
+     ],
+     [
+      -86.099329,
+      40.646382
+     ],
+     [
+      -86.099337,
+      40.649375
+     ],
+     [
+      -86.10131,
+      40.664642
+     ],
+     [
+      -86.101252,
+      40.667089
+     ],
+     [
+      -86.100618,
+      40.670098
+     ],
+     [
+      -86.100505,
+      40.671535
+     ],
+     [
+      -86.101207,
+      40.676066
+     ],
+     [
+      -86.101304,
+      40.683789
+     ],
+     [
+      -86.101564,
+      40.685284
+     ],
+     [
+      -86.10248,
+      40.688042
+     ],
+     [
+      -86.102858,
+      40.68976
+     ],
+     [
+      -86.103001,
+      40.691444
+     ],
+     [
+      -86.102744,
+      40.698583
+     ],
+     [
+      -86.103034,
+      40.699855
+     ],
+     [
+      -86.104057,
+      40.701917
+     ],
+     [
+      -86.104129,
+      40.703697
+     ],
+     [
+      -86.103895,
+      40.704478
+     ],
+     [
+      -86.102768,
+      40.70666
+     ],
+     [
+      -86.101972,
+      40.708872
+     ],
+     [
+      -86.099865,
+      40.71263
+     ],
+     [
+      -86.099731,
+      40.713299
+     ],
+     [
+      -86.099692,
+      40.715697
+     ],
+     [
+      -86.099315,
+      40.716842
+     ],
+     [
+      -86.096925,
+      40.720138
+     ],
+     [
+      -86.094723,
+      40.721904
+     ],
+     [
+      -86.094112,
+      40.722566
+     ],
+     [
+      -86.093615,
+      40.723365
+     ],
+     [
+      -86.093393,
+      40.724116
+     ],
+     [
+      -86.093449,
+      40.72568
+     ],
+     [
+      -86.094076,
+      40.727427
+     ],
+     [
+      -86.094723,
+      40.72844
+     ],
+     [
+      -86.096857,
+      40.730862
+     ],
+     [
+      -86.097367,
+      40.73188
+     ],
+     [
+      -86.097202,
+      40.734837
+     ],
+     [
+      -86.097803,
+      40.737737
+     ],
+     [
+      -86.097696,
+      40.738822
+     ],
+     [
+      -86.097439,
+      40.739574
+     ],
+     [
+      -86.096352,
+      40.741293
+     ],
+     [
+      -86.093002,
+      40.744695
+     ],
+     [
+      -86.093,
+      40.744843
+     ],
+     [
+      -86.088253,
+      40.749465
+     ],
+     [
+      -86.087095,
+      40.750379
+     ],
+     [
+      -86.085195,
+      40.751451
+     ],
+     [
+      -86.073328,
+      40.757354
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Indiana Railroad",
+    "line": "Indiana Railroad: Kokomo – Peru",
+    "id": "irr-kokomo-peru",
+    "color": "#311B92",
+    "mode": "interurban",
+    "avg_speed_kmh": 40,
+    "speed_source": "ESTIMATE, not sourced: 40 km/h assumed for an Indiana interurban with limited trains and city street running at the ends; no schedule was timed.",
+    "geometry_source": "OpenStreetMap (Overpass, maps.mail.ru mirror, fetched 2026-12-31) via opstrace.py, a steam railroad's track used as a proxy (see geometry_quality).",
+    "geometry_quality": "RAIL PROXY. Drawn 19.7 mi against 20 mi documented (MARL). Neither OSM nor OpenHistoricalMap holds this interurban by name: probed 2026-12-31 over 39.6-40.95 N, 84.75-86.5 W for old_railway_operator (only steam roads, plus two 0.4 mi 'Indiana Railroad' ways south-west of Bluffton), for ways named interurban/traction (only street names, Indianapolis's unrelated south-side Interurban Trail and a 50 m 'Indiana Railroad Interurban' bridge on Indianapolis's east side) and for OHM railway ways (steam roads, plus the one unnamed grade used for the Honey Bee Line). Drawn on the ex-Lake Erie and Western Michigan City line (Nickel Plate Trail and NKP-tagged track, 16.8 mi; 2.1 mi of untagged Kokomo yard and connecting track) through Bunker Hill (0.2 km). Peru end: 0.74 mi STRAIGHT LINE from the rail to the same Peru point as the Indiana Service Corporation layer. LATER ALIGNMENT / OTHER COMPANY: steam road's grade and present-day track, not the interurban's own. Read as a corridor.",
+    "segments": [
+     {
+      "start": 1930,
+      "end": 1938,
+      "headway_min": 120,
+      "note": "Indiana Railroad from 1 Aug 1930, part of the Indianapolis - Peru - Fort Wayne route. END 1938: abandoned with Indianapolis - Fort Wayne via Peru, 10/11 Sep 1938 (MARL chronology; BATES via the ISC report). headway_min 120 is an ESTIMATE, NOT SOURCED.",
+      "sources": [
+       "Segment-level: start 1 Aug 1930 (MARL, CERA); end 10/11 Sep 1938 (MARL chronology 1938); headway NOT SOURCED. As quoted in research/branches/indiana_union_traction_company.txt; the books were not re-read for this layer.",
+       "https://archive.org/details/electricrailroad00marl",
+       "https://archive.org/details/electricrailways00cent_1"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -86.132446,
+      40.486478
+     ],
+     [
+      -86.132469,
+      40.49099
+     ],
+     [
+      -86.132333,
+      40.492706
+     ],
+     [
+      -86.122603,
+      40.550086
+     ],
+     [
+      -86.121491,
+      40.553669
+     ],
+     [
+      -86.121111,
+      40.555551
+     ],
+     [
+      -86.121023,
+      40.557393
+     ],
+     [
+      -86.121215,
+      40.562198
+     ],
+     [
+      -86.120977,
+      40.564234
+     ],
+     [
+      -86.09962,
+      40.644806
+     ],
+     [
+      -86.099329,
+      40.646382
+     ],
+     [
+      -86.099337,
+      40.649375
+     ],
+     [
+      -86.10131,
+      40.664642
+     ],
+     [
+      -86.101252,
+      40.667089
+     ],
+     [
+      -86.100618,
+      40.670098
+     ],
+     [
+      -86.100505,
+      40.671535
+     ],
+     [
+      -86.101207,
+      40.676066
+     ],
+     [
+      -86.101304,
+      40.683789
+     ],
+     [
+      -86.101564,
+      40.685284
+     ],
+     [
+      -86.10248,
+      40.688042
+     ],
+     [
+      -86.102858,
+      40.68976
+     ],
+     [
+      -86.103001,
+      40.691444
+     ],
+     [
+      -86.102744,
+      40.698583
+     ],
+     [
+      -86.103034,
+      40.699855
+     ],
+     [
+      -86.104057,
+      40.701917
+     ],
+     [
+      -86.104129,
+      40.703697
+     ],
+     [
+      -86.103895,
+      40.704478
+     ],
+     [
+      -86.102768,
+      40.70666
+     ],
+     [
+      -86.101972,
+      40.708872
+     ],
+     [
+      -86.099865,
+      40.71263
+     ],
+     [
+      -86.099731,
+      40.713299
+     ],
+     [
+      -86.099692,
+      40.715697
+     ],
+     [
+      -86.099315,
+      40.716842
+     ],
+     [
+      -86.096925,
+      40.720138
+     ],
+     [
+      -86.094723,
+      40.721904
+     ],
+     [
+      -86.094112,
+      40.722566
+     ],
+     [
+      -86.093615,
+      40.723365
+     ],
+     [
+      -86.093393,
+      40.724116
+     ],
+     [
+      -86.093449,
+      40.72568
+     ],
+     [
+      -86.094076,
+      40.727427
+     ],
+     [
+      -86.094723,
+      40.72844
+     ],
+     [
+      -86.096857,
+      40.730862
+     ],
+     [
+      -86.097367,
+      40.73188
+     ],
+     [
+      -86.097202,
+      40.734837
+     ],
+     [
+      -86.097803,
+      40.737737
+     ],
+     [
+      -86.097696,
+      40.738822
+     ],
+     [
+      -86.097439,
+      40.739574
+     ],
+     [
+      -86.096352,
+      40.741293
+     ],
+     [
+      -86.093002,
+      40.744695
+     ],
+     [
+      -86.093,
+      40.744843
+     ],
+     [
+      -86.088253,
+      40.749465
+     ],
+     [
+      -86.087095,
+      40.750379
+     ],
+     [
+      -86.085195,
+      40.751451
+     ],
+     [
+      -86.073328,
+      40.757354
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Union Traction Company of Indiana",
+    "line": "Union Traction: Kokomo – Logansport",
+    "id": "ut-kokomo-logansport",
+    "color": "#D35400",
+    "mode": "interurban",
+    "avg_speed_kmh": 40,
+    "speed_source": "ESTIMATE, not sourced: 40 km/h assumed for an Indiana interurban with limited trains and city street running at the ends; no schedule was timed.",
+    "geometry_source": "OpenStreetMap (Overpass, maps.mail.ru mirror, fetched 2026-12-31) via opstrace.py, a steam railroad's track used as a proxy (see geometry_quality).",
+    "geometry_quality": "RAIL PROXY. Drawn 20.8 mi against 24 mi documented (MARL) Kokomo - Logansport; the drawn line stops at Logansport Junction, about 2.4 mi short of central Logansport, which accounts for most of the difference (20.8 + 2.4 = 23.2). Neither OSM nor OpenHistoricalMap holds this interurban by name: probed 2026-12-31 over 39.6-40.95 N, 84.75-86.5 W for old_railway_operator (only steam roads, plus two 0.4 mi 'Indiana Railroad' ways south-west of Bluffton), for ways named interurban/traction (only street names, Indianapolis's unrelated south-side Interurban Trail and a 50 m 'Indiana Railroad Interurban' bridge on Indianapolis's east side) and for OHM railway ways (steam roads, plus the one unnamed grade used for the Honey Bee Line). Drawn on the ex-Pennsylvania (Panhandle) Kokomo - Logansport line (old_railway_operator=PRR) through Galveston (0.3 km) and Walton (0.1 km). Straight-line legs: 0.47 mi STRAIGHT LINE into central Kokomo; 1.85 mi from the PRR to Logansport Junction, placed on the Indiana Service Corporation's Peru - Logansport line 2.4 mi east of its Logansport end (the report's 'about 2.4 mi east of town'; the junction's exact position is not established). Union Traction cars ran on into Logansport over Logansport Railway / ISC track, which is drawn in the ISC layer. LATER ALIGNMENT / OTHER COMPANY: steam road's present-day track. Read as a corridor.",
+    "segments": [
+     {
+      "start": 1904,
+      "end": 1930,
+      "headway_min": 60,
+      "note": "Opened 28 Jul 1904 (MARL). Indianapolis - Logansport was the 1917 trunk service, 9 limiteds and 8 locals, hourly (MARL UTI#2). Cars reached central Logansport over Logansport Railway / ISC track from Logansport Junction (drawn in the ISC layer). The UTI receiver petitioned to abandon before the 1930 sale (CERA). Ends 1930: IRR from 1 Aug 1930. headway_min 60 from the 1917 snapshot; other years ESTIMATE.",
+      "sources": [
+       "Segment-level: start 28 Jul 1904 (MARL IUT history, chronology 1904); 1917 service (MARL UTI#2); IRR takeover 1 Aug 1930 (MARL, CERA). As quoted in research/branches/indiana_union_traction_company.txt; the books were not re-read for this layer.",
+       "https://archive.org/details/electricrailroad00marl",
+       "https://archive.org/details/electricrailways00cent_1"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -86.133635,
+      40.486444
+     ],
+     [
+      -86.128328,
+      40.491833
+     ],
+     [
+      -86.188222,
+      40.581778
+     ],
+     [
+      -86.282646,
+      40.7228
+     ],
+     [
+      -86.284281,
+      40.724796
+     ],
+     [
+      -86.285927,
+      40.726293
+     ],
+     [
+      -86.288126,
+      40.727798
+     ],
+     [
+      -86.290166,
+      40.72891
+     ],
+     [
+      -86.289063,
+      40.755625
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Indiana Railroad",
+    "line": "Indiana Railroad: Kokomo – Logansport",
+    "id": "irr-kokomo-logansport",
+    "color": "#311B92",
+    "mode": "interurban",
+    "avg_speed_kmh": 40,
+    "speed_source": "ESTIMATE, not sourced: 40 km/h assumed for an Indiana interurban with limited trains and city street running at the ends; no schedule was timed.",
+    "geometry_source": "OpenStreetMap (Overpass, maps.mail.ru mirror, fetched 2026-12-31) via opstrace.py, a steam railroad's track used as a proxy (see geometry_quality).",
+    "geometry_quality": "RAIL PROXY. Drawn 20.8 mi against 24 mi documented (MARL) Kokomo - Logansport; the drawn line stops at Logansport Junction, about 2.4 mi short of central Logansport, which accounts for most of the difference (20.8 + 2.4 = 23.2). Neither OSM nor OpenHistoricalMap holds this interurban by name: probed 2026-12-31 over 39.6-40.95 N, 84.75-86.5 W for old_railway_operator (only steam roads, plus two 0.4 mi 'Indiana Railroad' ways south-west of Bluffton), for ways named interurban/traction (only street names, Indianapolis's unrelated south-side Interurban Trail and a 50 m 'Indiana Railroad Interurban' bridge on Indianapolis's east side) and for OHM railway ways (steam roads, plus the one unnamed grade used for the Honey Bee Line). Drawn on the ex-Pennsylvania (Panhandle) Kokomo - Logansport line (old_railway_operator=PRR) through Galveston (0.3 km) and Walton (0.1 km). Straight-line legs: 0.47 mi STRAIGHT LINE into central Kokomo; 1.85 mi from the PRR to Logansport Junction, placed on the Indiana Service Corporation's Peru - Logansport line 2.4 mi east of its Logansport end (the report's 'about 2.4 mi east of town'; the junction's exact position is not established). Union Traction cars ran on into Logansport over Logansport Railway / ISC track, which is drawn in the ISC layer. LATER ALIGNMENT / OTHER COMPANY: steam road's present-day track. Read as a corridor.",
+    "segments": [
+     {
+      "start": 1930,
+      "end": 1930,
+      "headway_min": 120,
+      "note": "[ANCHOR] One-year span by nature: the Indiana Railroad ran this line only from 1 Aug 1930 until it abandoned it 15 Sep 1930 (MARL chronology; CERA 'September 1930'). Do not widen: Union Traction ran it before, nothing after. headway_min 120 is an ESTIMATE, NOT SOURCED.",
+      "sources": [
+       "Segment-level: start 1 Aug 1930 (MARL, CERA), end 15 Sep 1930 (MARL chronology 1930; CERA IRR section); headway NOT SOURCED. As quoted in research/branches/indiana_union_traction_company.txt; the books were not re-read for this layer.",
+       "https://archive.org/details/electricrailroad00marl",
+       "https://archive.org/details/electricrailways00cent_1"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -86.133635,
+      40.486444
+     ],
+     [
+      -86.128328,
+      40.491833
+     ],
+     [
+      -86.188222,
+      40.581778
+     ],
+     [
+      -86.282646,
+      40.7228
+     ],
+     [
+      -86.284281,
+      40.724796
+     ],
+     [
+      -86.285927,
+      40.726293
+     ],
+     [
+      -86.288126,
+      40.727798
+     ],
+     [
+      -86.290166,
+      40.72891
+     ],
+     [
+      -86.289063,
+      40.755625
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Muncie, Hartford and Fort Wayne Railway",
+    "line": "Muncie, Hartford and Fort Wayne: Muncie – Bluffton",
+    "id": "mhfw-muncie-bluffton",
+    "color": "#2C6E91",
+    "mode": "interurban",
+    "avg_speed_kmh": 35,
+    "speed_source": "ESTIMATE, not sourced: 30 km/h assumed for an early or short interurban; no schedule was timed.",
+    "geometry_source": "OpenStreetMap (Overpass, maps.mail.ru mirror, fetched 2026-12-31) via opstrace.py, a steam railroad's track used as a proxy (see geometry_quality).",
+    "geometry_quality": "RAIL PROXY. Drawn 40.5 mi against 42 mi documented (MARL MH&FW, IUT), 4% short. Neither OSM nor OpenHistoricalMap holds this interurban by name: probed 2026-12-31 over 39.6-40.95 N, 84.75-86.5 W for old_railway_operator (only steam roads, plus two 0.4 mi 'Indiana Railroad' ways south-west of Bluffton), for ways named interurban/traction (only street names, Indianapolis's unrelated south-side Interurban Trail and a 50 m 'Indiana Railroad Interurban' bridge on Indianapolis's east side) and for OHM railway ways (steam roads, plus the one unnamed grade used for the Honey Bee Line). Drawn on the ex-Lake Erie and Western Fort Wayne branch (NS New Castle District, old_railway_operator=NKP) through Eaton, Hartford City and Montpelier (all within 0.9 km). Two disconnected 0.4 mi OSM ways tagged old_railway_operator='Indiana Railroad' (1117752625, 1117752633) lie 0.25-0.47 mi west of the drawn line just south-west of Bluffton and are probably this interurban's own grade; they could not be joined to anything and were not used. Straight-line legs: 0.59 mi STRAIGHT LINE into central Muncie; 0.4 mi from the rail into central Bluffton (the same Bluffton point as the ISC layer's Fort Wayne - Bluffton line). LATER ALIGNMENT / OTHER COMPANY: steam road's present-day track. Read as a corridor.",
+    "segments": [
+     {
+      "start": 1903,
+      "end": 1906,
+      "headway_min": 120,
+      "note": "Opened Muncie - Hartford City 24 Jan 1903, Hartford City - Montpelier 10 May 1903, Montpelier - Bluffton 1 Dec 1903 (MARL) - every leg opened in 1903, so one feature. Two-hourly in 1904; 7 daily round trips in 1905 (MARL). Ends 1906: leased for 999 years to the Indiana Union Traction from 27 Jun 1906. headway_min 120 from MARL's 1904 'two-hourly'.",
+      "sources": [
+       "Segment-level: openings 24 Jan / 10 May / 1 Dec 1903, 1904-05 service, lease 27 Jun 1906 (MARL MH&FW history; chronology 1903). As quoted in research/branches/indiana_union_traction_company.txt; the books were not re-read for this layer.",
+       "https://archive.org/details/electricrailroad00marl"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -85.386527,
+      40.193689
+     ],
+     [
+      -85.380047,
+      40.200611
+     ],
+     [
+      -85.375063,
+      40.216196
+     ],
+     [
+      -85.367975,
+      40.23072
+     ],
+     [
+      -85.36736,
+      40.232308
+     ],
+     [
+      -85.366947,
+      40.234131
+     ],
+     [
+      -85.357844,
+      40.337861
+     ],
+     [
+      -85.357691,
+      40.34058
+     ],
+     [
+      -85.360299,
+      40.444619
+     ],
+     [
+      -85.360156,
+      40.446685
+     ],
+     [
+      -85.359508,
+      40.449051
+     ],
+     [
+      -85.358487,
+      40.451169
+     ],
+     [
+      -85.356957,
+      40.453348
+     ],
+     [
+      -85.283423,
+      40.549735
+     ],
+     [
+      -85.179346,
+      40.738755
+     ],
+     [
+      -85.171637,
+      40.738658
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Union Traction Company of Indiana",
+    "line": "Union Traction: Muncie – Bluffton",
+    "id": "ut-muncie-bluffton",
+    "color": "#D35400",
+    "mode": "interurban",
+    "avg_speed_kmh": 40,
+    "speed_source": "ESTIMATE, not sourced: 40 km/h assumed for an Indiana interurban with limited trains and city street running at the ends; no schedule was timed.",
+    "geometry_source": "OpenStreetMap (Overpass, maps.mail.ru mirror, fetched 2026-12-31) via opstrace.py, a steam railroad's track used as a proxy (see geometry_quality).",
+    "geometry_quality": "RAIL PROXY. Drawn 40.5 mi against 42 mi documented (MARL MH&FW, IUT), 4% short. Neither OSM nor OpenHistoricalMap holds this interurban by name: probed 2026-12-31 over 39.6-40.95 N, 84.75-86.5 W for old_railway_operator (only steam roads, plus two 0.4 mi 'Indiana Railroad' ways south-west of Bluffton), for ways named interurban/traction (only street names, Indianapolis's unrelated south-side Interurban Trail and a 50 m 'Indiana Railroad Interurban' bridge on Indianapolis's east side) and for OHM railway ways (steam roads, plus the one unnamed grade used for the Honey Bee Line). Drawn on the ex-Lake Erie and Western Fort Wayne branch (NS New Castle District, old_railway_operator=NKP) through Eaton, Hartford City and Montpelier (all within 0.9 km). Two disconnected 0.4 mi OSM ways tagged old_railway_operator='Indiana Railroad' (1117752625, 1117752633) lie 0.25-0.47 mi west of the drawn line just south-west of Bluffton and are probably this interurban's own grade; they could not be joined to anything and were not used. Straight-line legs: 0.59 mi STRAIGHT LINE into central Muncie; 0.4 mi from the rail into central Bluffton (the same Bluffton point as the ISC layer's Fort Wayne - Bluffton line). LATER ALIGNMENT / OTHER COMPANY: steam road's present-day track. Read as a corridor.",
+    "segments": [
+     {
+      "start": 1906,
+      "end": 1930,
+      "headway_min": 80,
+      "note": "Indiana Union Traction lessee of the Muncie, Hartford and Fort Wayne from 27 Jun 1906 (MARL). 1917: 5 locals plus 7 Indianapolis - Fort Wayne limiteds run with the Fort Wayne and Northern Indiana (MARL UTI#2) - the Hoosierland route, 98 of its 125 miles on UTI (CERA). Ends 1930: IRR from 1 Aug 1930. headway_min 80 from the 1917 count of 12 trips; other years ESTIMATE.",
+      "sources": [
+       "Segment-level: lease 27 Jun 1906 (MARL MH&FW, IUT histories); 1917 service (MARL UTI#2); IRR takeover 1 Aug 1930 (MARL, CERA). As quoted in research/branches/indiana_union_traction_company.txt; the books were not re-read for this layer.",
+       "https://archive.org/details/electricrailroad00marl",
+       "https://archive.org/details/electricrailways00cent_1"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -85.386527,
+      40.193689
+     ],
+     [
+      -85.380047,
+      40.200611
+     ],
+     [
+      -85.375063,
+      40.216196
+     ],
+     [
+      -85.367975,
+      40.23072
+     ],
+     [
+      -85.36736,
+      40.232308
+     ],
+     [
+      -85.366947,
+      40.234131
+     ],
+     [
+      -85.357844,
+      40.337861
+     ],
+     [
+      -85.357691,
+      40.34058
+     ],
+     [
+      -85.360299,
+      40.444619
+     ],
+     [
+      -85.360156,
+      40.446685
+     ],
+     [
+      -85.359508,
+      40.449051
+     ],
+     [
+      -85.358487,
+      40.451169
+     ],
+     [
+      -85.356957,
+      40.453348
+     ],
+     [
+      -85.283423,
+      40.549735
+     ],
+     [
+      -85.179346,
+      40.738755
+     ],
+     [
+      -85.171637,
+      40.738658
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Indiana Railroad",
+    "line": "Indiana Railroad: Muncie – Bluffton",
+    "id": "irr-muncie-bluffton",
+    "color": "#311B92",
+    "mode": "interurban",
+    "avg_speed_kmh": 45,
+    "speed_source": "ESTIMATE, not sourced: 45 km/h assumed for the IRR's limited trains; no schedule was timed.",
+    "geometry_source": "OpenStreetMap (Overpass, maps.mail.ru mirror, fetched 2026-12-31) via opstrace.py, a steam railroad's track used as a proxy (see geometry_quality).",
+    "geometry_quality": "RAIL PROXY. Drawn 40.5 mi against 42 mi documented (MARL MH&FW, IUT), 4% short. Neither OSM nor OpenHistoricalMap holds this interurban by name: probed 2026-12-31 over 39.6-40.95 N, 84.75-86.5 W for old_railway_operator (only steam roads, plus two 0.4 mi 'Indiana Railroad' ways south-west of Bluffton), for ways named interurban/traction (only street names, Indianapolis's unrelated south-side Interurban Trail and a 50 m 'Indiana Railroad Interurban' bridge on Indianapolis's east side) and for OHM railway ways (steam roads, plus the one unnamed grade used for the Honey Bee Line). Drawn on the ex-Lake Erie and Western Fort Wayne branch (NS New Castle District, old_railway_operator=NKP) through Eaton, Hartford City and Montpelier (all within 0.9 km). Two disconnected 0.4 mi OSM ways tagged old_railway_operator='Indiana Railroad' (1117752625, 1117752633) lie 0.25-0.47 mi west of the drawn line just south-west of Bluffton and are probably this interurban's own grade; they could not be joined to anything and were not used. Straight-line legs: 0.59 mi STRAIGHT LINE into central Muncie; 0.4 mi from the rail into central Bluffton (the same Bluffton point as the ISC layer's Fort Wayne - Bluffton line). LATER ALIGNMENT / OTHER COMPANY: steam road's present-day track. Read as a corridor.",
+    "segments": [
+     {
+      "start": 1930,
+      "end": 1941,
+      "headway_min": 120,
+      "note": "Indiana Railroad from 1 Aug 1930; it took over the MH&FW lease and cancelled it 'upon cessation of service in 1941' (MARL). 8 daily Indianapolis - Muncie - Fort Wayne round trips in the 28 Sep 1930 timetable (MARL IRR history); through Fort Wayne - New Castle cars via Bluffton and Muncie 15 Sep 1935 - 18 Jan 1941 (BATES via the ISC report). END 1941: last car 18 Jan 1941 (MARL chronology; CERA 19 Jan). headway_min 120 is an ESTIMATE from the 1930 count.",
+      "sources": [
+       "Segment-level: start 1 Aug 1930 (MARL, CERA); 1930 service (MARL IRR history); end 18/19 Jan 1941 (MARL chronology 1941; CERA). As quoted in research/branches/indiana_union_traction_company.txt; the books were not re-read for this layer.",
+       "https://archive.org/details/electricrailroad00marl",
+       "https://archive.org/details/electricrailways00cent_1"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -85.386527,
+      40.193689
+     ],
+     [
+      -85.380047,
+      40.200611
+     ],
+     [
+      -85.375063,
+      40.216196
+     ],
+     [
+      -85.367975,
+      40.23072
+     ],
+     [
+      -85.36736,
+      40.232308
+     ],
+     [
+      -85.366947,
+      40.234131
+     ],
+     [
+      -85.357844,
+      40.337861
+     ],
+     [
+      -85.357691,
+      40.34058
+     ],
+     [
+      -85.360299,
+      40.444619
+     ],
+     [
+      -85.360156,
+      40.446685
+     ],
+     [
+      -85.359508,
+      40.449051
+     ],
+     [
+      -85.358487,
+      40.451169
+     ],
+     [
+      -85.356957,
+      40.453348
+     ],
+     [
+      -85.283423,
+      40.549735
+     ],
+     [
+      -85.179346,
+      40.738755
+     ],
+     [
+      -85.171637,
+      40.738658
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Dayton and Muncie Traction Company",
+    "line": "Dayton and Muncie: Muncie – Union City",
+    "id": "dm-muncie-union-city",
+    "color": "#2E6E8E",
+    "mode": "interurban",
+    "avg_speed_kmh": 35,
+    "speed_source": "ESTIMATE, not sourced: 30 km/h assumed for an early or short interurban; no schedule was timed.",
+    "geometry_source": "OpenStreetMap (Overpass, maps.mail.ru mirror, fetched 2026-12-31) via opstrace.py, a steam railroad's track used as a proxy (see geometry_quality).",
+    "geometry_quality": "RAIL PROXY. Drawn 31.1 mi against 32 mi documented (MARL M&UC, IUT). Neither OSM nor OpenHistoricalMap holds this interurban by name: probed 2026-12-31 over 39.6-40.95 N, 84.75-86.5 W for old_railway_operator (only steam roads, plus two 0.4 mi 'Indiana Railroad' ways south-west of Bluffton), for ways named interurban/traction (only street names, Indianapolis's unrelated south-side Interurban Trail and a 50 m 'Indiana Railroad Interurban' bridge on Indianapolis's east side) and for OHM railway ways (steam roads, plus the one unnamed grade used for the Honey Bee Line). Drawn on the ex-Big Four 'Bee Line' (CSX Indianapolis Line Subdivision, old_railway_operator=NYC) through Selma, Parker City, Farmland and Winchester (all within 0.3 km). Straight-line legs: 0.65 mi STRAIGHT LINE into central Muncie; 0.07 mi at Union City to the end point of the existing Dayton and Muncie Greenville - Union City feature. LATER ALIGNMENT / OTHER COMPANY: steam road's present-day track. Read as a corridor.",
+    "segments": [
+     {
+      "start": 1904,
+      "end": 1906,
+      "headway_min": 60,
+      "note": "The Indiana half of the Dayton and Muncie's Muncie - Greenville line, opened 1 Oct 1904 (MARL chronology 'Dayton and Muncie opened Muncie to Greenville (Ohio)'); the Ohio half is the existing dm-greenville-union-city feature, whose company string and colour this reuses. Ends 1906: the Muncie - Union City section was sold 22 Jun 1906 to the Muncie & Union City Traction and run by the Indiana Union Traction from 1 Jul 1906 (MARL M&UC). headway_min 60 is an ESTIMATE, NOT SOURCED for this era.",
+      "sources": [
+       "Segment-level: start 1 Oct 1904 (MARL chronology 1904), end 22 Jun / 1 Jul 1906 (MARL M&UC history); headway NOT SOURCED. As quoted in research/branches/indiana_union_traction_company.txt; the books were not re-read for this layer.",
+       "https://archive.org/details/electricrailroad00marl"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -85.386527,
+      40.193689
+     ],
+     [
+      -85.374961,
+      40.190417
+     ],
+     [
+      -85.367457,
+      40.1917
+     ],
+     [
+      -85.359564,
+      40.191978
+     ],
+     [
+      -85.311187,
+      40.191023
+     ],
+     [
+      -85.254419,
+      40.190111
+     ],
+     [
+      -85.129279,
+      40.188519
+     ],
+     [
+      -85.125764,
+      40.188376
+     ],
+     [
+      -85.095401,
+      40.187988
+     ],
+     [
+      -85.091356,
+      40.187716
+     ],
+     [
+      -84.985309,
+      40.17498
+     ],
+     [
+      -84.982522,
+      40.174876
+     ],
+     [
+      -84.942236,
+      40.175313
+     ],
+     [
+      -84.939995,
+      40.175413
+     ],
+     [
+      -84.93794,
+      40.17568
+     ],
+     [
+      -84.900515,
+      40.182269
+     ],
+     [
+      -84.862229,
+      40.188656
+     ],
+     [
+      -84.804787,
+      40.198512
+     ],
+     [
+      -84.804896,
+      40.199478
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Union Traction Company of Indiana",
+    "line": "Union Traction: Muncie – Union City",
+    "id": "ut-muncie-union-city",
+    "color": "#D35400",
+    "mode": "interurban",
+    "avg_speed_kmh": 40,
+    "speed_source": "ESTIMATE, not sourced: 40 km/h assumed for an Indiana interurban with limited trains and city street running at the ends; no schedule was timed.",
+    "geometry_source": "OpenStreetMap (Overpass, maps.mail.ru mirror, fetched 2026-12-31) via opstrace.py, a steam railroad's track used as a proxy (see geometry_quality).",
+    "geometry_quality": "RAIL PROXY. Drawn 31.1 mi against 32 mi documented (MARL M&UC, IUT). Neither OSM nor OpenHistoricalMap holds this interurban by name: probed 2026-12-31 over 39.6-40.95 N, 84.75-86.5 W for old_railway_operator (only steam roads, plus two 0.4 mi 'Indiana Railroad' ways south-west of Bluffton), for ways named interurban/traction (only street names, Indianapolis's unrelated south-side Interurban Trail and a 50 m 'Indiana Railroad Interurban' bridge on Indianapolis's east side) and for OHM railway ways (steam roads, plus the one unnamed grade used for the Honey Bee Line). Drawn on the ex-Big Four 'Bee Line' (CSX Indianapolis Line Subdivision, old_railway_operator=NYC) through Selma, Parker City, Farmland and Winchester (all within 0.3 km). Straight-line legs: 0.65 mi STRAIGHT LINE into central Muncie; 0.07 mi at Union City to the end point of the existing Dayton and Muncie Greenville - Union City feature. LATER ALIGNMENT / OTHER COMPANY: steam road's present-day track. Read as a corridor.",
+    "segments": [
+     {
+      "start": 1906,
+      "end": 1930,
+      "headway_min": 60,
+      "note": "Muncie & Union City Traction, a captive company 'formed by officials of the Indiana Union Traction', operated as an IUT division with IUT cars from 1 Jul 1906 - not a separate operator (MARL). Hourly in 1906; 13 locals in 1917 (MARL). Interchange at Union City with the Ohio Electric kept it 'out of the red' until the Dayton - Union City line closed in 1925 (CERA). END 1930: operations ceased 28 Feb 1930, before the IRR sale - no Indiana Railroad era (MARL UTI#2 history and chronology; CERA). headway_min 60 from the 1906 'hourly'; other years ESTIMATE.",
+      "sources": [
+       "Segment-level: start 1 Jul 1906 (MARL M&UC history); 1906/1917 service (MARL); end 28 Feb 1930 (MARL UTI#2 history, chronology 1930; CERA). As quoted in research/branches/indiana_union_traction_company.txt; the books were not re-read for this layer.",
+       "https://archive.org/details/electricrailroad00marl",
+       "https://archive.org/details/electricrailways00cent_1"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -85.386527,
+      40.193689
+     ],
+     [
+      -85.374961,
+      40.190417
+     ],
+     [
+      -85.367457,
+      40.1917
+     ],
+     [
+      -85.359564,
+      40.191978
+     ],
+     [
+      -85.311187,
+      40.191023
+     ],
+     [
+      -85.254419,
+      40.190111
+     ],
+     [
+      -85.129279,
+      40.188519
+     ],
+     [
+      -85.125764,
+      40.188376
+     ],
+     [
+      -85.095401,
+      40.187988
+     ],
+     [
+      -85.091356,
+      40.187716
+     ],
+     [
+      -84.985309,
+      40.17498
+     ],
+     [
+      -84.982522,
+      40.174876
+     ],
+     [
+      -84.942236,
+      40.175313
+     ],
+     [
+      -84.939995,
+      40.175413
+     ],
+     [
+      -84.93794,
+      40.17568
+     ],
+     [
+      -84.900515,
+      40.182269
+     ],
+     [
+      -84.862229,
+      40.188656
+     ],
+     [
+      -84.804787,
+      40.198512
+     ],
+     [
+      -84.804896,
+      40.199478
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Muncie and Portland Traction Company",
+    "line": "Muncie and Portland: Muncie – Portland",
+    "id": "mp-muncie-portland",
+    "color": "#7E5109",
+    "mode": "interurban",
+    "avg_speed_kmh": 35,
+    "speed_source": "ESTIMATE, not sourced: 30 km/h assumed for an early or short interurban; no schedule was timed.",
+    "geometry_source": "OpenStreetMap (Overpass, maps.mail.ru mirror, fetched 2026-12-31) via opstrace.py, a steam railroad's track used as a proxy (see geometry_quality).",
+    "geometry_quality": "RAIL PROXY WITH A STRAIGHT LEG. Drawn 31.4 mi against 30.6 mi plus 1.1 mi of trackage over Union Traction in Muncie documented (MARL M&P; 32 mi MARL UTI#2). Neither OSM nor OpenHistoricalMap holds this interurban by name: probed 2026-12-31 over 39.6-40.95 N, 84.75-86.5 W for old_railway_operator (only steam roads, plus two 0.4 mi 'Indiana Railroad' ways south-west of Bluffton), for ways named interurban/traction (only street names, Indianapolis's unrelated south-side Interurban Trail and a 50 m 'Indiana Railroad Interurban' bridge on Indianapolis's east side) and for OHM railway ways (steam roads, plus the one unnamed grade used for the Honey Bee Line). Muncie - Albany (10.8 mi) on the ex-Lake Erie and Western (NS Frankfort District, old_railway_operator=NKP); Albany - Dunkirk 5.4 mi STRAIGHT LINE (no railway joins them; the interurban's course is unknown); Dunkirk - Redkey - Portland (14.6 mi) on ex-PRR and ex-LE&W track (old_railway_operator=PRR / NKP). Other straight-line legs: 0.45 mi STRAIGHT LINE into central Muncie; 0.15 mi STRAIGHT LINE into central Portland. LATER ALIGNMENT / OTHER COMPANY: steam roads' present-day track. Read as a corridor.",
+    "segments": [
+     {
+      "start": 1906,
+      "end": 1916,
+      "headway_min": 80,
+      "note": "Opened 1 Jul 1906 (MARL chronology); CERA's family tree has '7-1905', probably the reorganization - conflict recorded, the MARL date drawn. Every 1h20m in 1910 (MARL). Ends 1916: leased to the Indianapolis, New Castle and Eastern and operated by the Union Traction from 15 Jun 1916. headway_min 80 from the 1910 snapshot.",
+      "sources": [
+       "Segment-level: start 1 Jul 1906 (MARL chronology 1906; CERA family tree '7-1905' conflict recorded); 1910 service and 1916 lease (MARL M&P history). As quoted in research/branches/indiana_union_traction_company.txt; the books were not re-read for this layer.",
+       "https://archive.org/details/electricrailroad00marl",
+       "https://archive.org/details/electricrailways00cent_1"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -85.386527,
+      40.193689
+     ],
+     [
+      -85.379711,
+      40.189666
+     ],
+     [
+      -85.368991,
+      40.191626
+     ],
+     [
+      -85.367282,
+      40.19215
+     ],
+     [
+      -85.365621,
+      40.192962
+     ],
+     [
+      -85.275516,
+      40.255709
+     ],
+     [
+      -85.273632,
+      40.257437
+     ],
+     [
+      -85.272379,
+      40.258943
+     ],
+     [
+      -85.245394,
+      40.296843
+     ],
+     [
+      -85.243603,
+      40.298656
+     ],
+     [
+      -85.240914,
+      40.300313
+     ],
+     [
+      -85.210316,
+      40.374271
+     ],
+     [
+      -85.209722,
+      40.37507
+     ],
+     [
+      -85.153802,
+      40.349131
+     ],
+     [
+      -85.153218,
+      40.348561
+     ],
+     [
+      -85.149867,
+      40.349925
+     ],
+     [
+      -85.144672,
+      40.352507
+     ],
+     [
+      -85.086096,
+      40.383947
+     ],
+     [
+      -85.078506,
+      40.388986
+     ],
+     [
+      -85.069563,
+      40.395453
+     ],
+     [
+      -85.067568,
+      40.396737
+     ],
+     [
+      -85.048341,
+      40.408092
+     ],
+     [
+      -85.028736,
+      40.417843
+     ],
+     [
+      -85.021893,
+      40.421978
+     ],
+     [
+      -85.018275,
+      40.423619
+     ],
+     [
+      -85.016929,
+      40.424072
+     ],
+     [
+      -85.009312,
+      40.425767
+     ],
+     [
+      -84.98677,
+      40.431923
+     ],
+     [
+      -84.984957,
+      40.432162
+     ],
+     [
+      -84.983339,
+      40.432008
+     ],
+     [
+      -84.981837,
+      40.431464
+     ],
+     [
+      -84.980524,
+      40.434305
+     ],
+     [
+      -84.977745,
+      40.434489
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Union Traction Company of Indiana",
+    "line": "Union Traction: Muncie – Portland",
+    "id": "ut-muncie-portland",
+    "color": "#D35400",
+    "mode": "interurban",
+    "avg_speed_kmh": 40,
+    "speed_source": "ESTIMATE, not sourced: 40 km/h assumed for an Indiana interurban with limited trains and city street running at the ends; no schedule was timed.",
+    "geometry_source": "OpenStreetMap (Overpass, maps.mail.ru mirror, fetched 2026-12-31) via opstrace.py, a steam railroad's track used as a proxy (see geometry_quality).",
+    "geometry_quality": "RAIL PROXY WITH A STRAIGHT LEG. Drawn 31.4 mi against 30.6 mi plus 1.1 mi of trackage over Union Traction in Muncie documented (MARL M&P; 32 mi MARL UTI#2). Neither OSM nor OpenHistoricalMap holds this interurban by name: probed 2026-12-31 over 39.6-40.95 N, 84.75-86.5 W for old_railway_operator (only steam roads, plus two 0.4 mi 'Indiana Railroad' ways south-west of Bluffton), for ways named interurban/traction (only street names, Indianapolis's unrelated south-side Interurban Trail and a 50 m 'Indiana Railroad Interurban' bridge on Indianapolis's east side) and for OHM railway ways (steam roads, plus the one unnamed grade used for the Honey Bee Line). Muncie - Albany (10.8 mi) on the ex-Lake Erie and Western (NS Frankfort District, old_railway_operator=NKP); Albany - Dunkirk 5.4 mi STRAIGHT LINE (no railway joins them; the interurban's course is unknown); Dunkirk - Redkey - Portland (14.6 mi) on ex-PRR and ex-LE&W track (old_railway_operator=PRR / NKP). Other straight-line legs: 0.45 mi STRAIGHT LINE into central Muncie; 0.15 mi STRAIGHT LINE into central Portland. LATER ALIGNMENT / OTHER COMPANY: steam roads' present-day track. Read as a corridor.",
+    "segments": [
+     {
+      "start": 1916,
+      "end": 1930,
+      "headway_min": 90,
+      "note": "Union Traction from 15 Jun 1916 through the INC&E lease (MARL; CERA's traffic chart 'includes Muncie & Portland from July 1, 1916'). One-and-a-half-hourly in 1917 (MARL). END 1930: abandoned by Union Traction 28 Feb 1930 (MARL M&P and UTI#2 histories and chronology). CERA instead has the Indiana Railroad closing it 'in September' 1930 - an operator conflict; no IRR era is drawn because MARL three times says otherwise. headway_min 90 from the 1917 snapshot.",
+      "sources": [
+       "Segment-level: start 15 Jun 1916 (MARL M&P history; CERA), end 28 Feb 1930 (MARL M&P, UTI#2, chronology 1930), CERA September 1930 IRR closure recorded as a conflict. As quoted in research/branches/indiana_union_traction_company.txt; the books were not re-read for this layer.",
+       "https://archive.org/details/electricrailroad00marl",
+       "https://archive.org/details/electricrailways00cent_1"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -85.386527,
+      40.193689
+     ],
+     [
+      -85.379711,
+      40.189666
+     ],
+     [
+      -85.368991,
+      40.191626
+     ],
+     [
+      -85.367282,
+      40.19215
+     ],
+     [
+      -85.365621,
+      40.192962
+     ],
+     [
+      -85.275516,
+      40.255709
+     ],
+     [
+      -85.273632,
+      40.257437
+     ],
+     [
+      -85.272379,
+      40.258943
+     ],
+     [
+      -85.245394,
+      40.296843
+     ],
+     [
+      -85.243603,
+      40.298656
+     ],
+     [
+      -85.240914,
+      40.300313
+     ],
+     [
+      -85.210316,
+      40.374271
+     ],
+     [
+      -85.209722,
+      40.37507
+     ],
+     [
+      -85.153802,
+      40.349131
+     ],
+     [
+      -85.153218,
+      40.348561
+     ],
+     [
+      -85.149867,
+      40.349925
+     ],
+     [
+      -85.144672,
+      40.352507
+     ],
+     [
+      -85.086096,
+      40.383947
+     ],
+     [
+      -85.078506,
+      40.388986
+     ],
+     [
+      -85.069563,
+      40.395453
+     ],
+     [
+      -85.067568,
+      40.396737
+     ],
+     [
+      -85.048341,
+      40.408092
+     ],
+     [
+      -85.028736,
+      40.417843
+     ],
+     [
+      -85.021893,
+      40.421978
+     ],
+     [
+      -85.018275,
+      40.423619
+     ],
+     [
+      -85.016929,
+      40.424072
+     ],
+     [
+      -85.009312,
+      40.425767
+     ],
+     [
+      -84.98677,
+      40.431923
+     ],
+     [
+      -84.984957,
+      40.432162
+     ],
+     [
+      -84.983339,
+      40.432008
+     ],
+     [
+      -84.981837,
+      40.431464
+     ],
+     [
+      -84.980524,
+      40.434305
+     ],
+     [
+      -84.977745,
+      40.434489
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Union Traction Company of Indiana",
+    "line": "Union Traction: Anderson – Middletown",
+    "id": "ut-anderson-middletown",
+    "color": "#D35400",
+    "mode": "interurban",
+    "avg_speed_kmh": 35,
+    "speed_source": "ESTIMATE, not sourced: 30 km/h assumed for an early or short interurban; no schedule was timed.",
+    "geometry_source": "OpenStreetMap (Overpass, maps.mail.ru mirror, fetched 2026-12-31) via opstrace.py, a steam railroad's track used as a proxy (see geometry_quality).",
+    "geometry_quality": "RAIL PROXY. Drawn 8.5 mi against 10 mi documented (MARL IUT), 15% short - the interurban probably followed roads with more turns than the steam road. Neither OSM nor OpenHistoricalMap holds this interurban by name: probed 2026-12-31 over 39.6-40.95 N, 84.75-86.5 W for old_railway_operator (only steam roads, plus two 0.4 mi 'Indiana Railroad' ways south-west of Bluffton), for ways named interurban/traction (only street names, Indianapolis's unrelated south-side Interurban Trail and a 50 m 'Indiana Railroad Interurban' bridge on Indianapolis's east side) and for OHM railway ways (steam roads, plus the one unnamed grade used for the Honey Bee Line). Drawn on the ex-Pennsylvania Anderson - New Castle line (old_railway_operator=PRR / Conrail, part of it now the Honey Creek Trail), with 0.7 mi of ex-Big Four and 1.8 mi of untagged track in Anderson. Straight-line legs: 0.34 mi STRAIGHT LINE into central Anderson; 0.4 mi across a gap in the mapped grade west of Middletown; 0.28 mi into central Middletown. LATER ALIGNMENT / OTHER COMPANY: steam road's grade, not the interurban's own. Read as a corridor.",
+    "segments": [
+     {
+      "start": 1905,
+      "end": 1930,
+      "headway_min": 90,
+      "note": "Opened 1 Aug 1905 (MARL IUT history and chronology). 'Never-profitable'; one-and-a-half-hourly in 1917; abandonment permission granted in 1925 but the last cars ran 28 Feb 1930 (CERA; MARL) - no Indiana Railroad era. A graded Middletown - New Castle extension was never railed. headway_min 90 from the 1917 snapshot.",
+      "sources": [
+       "Segment-level: start 1 Aug 1905 (MARL IUT, chronology 1905); 1917 service (MARL UTI#2); end 28 Feb 1930 (MARL; CERA). As quoted in research/branches/indiana_union_traction_company.txt; the books were not re-read for this layer.",
+       "https://archive.org/details/electricrailroad00marl",
+       "https://archive.org/details/electricrailways00cent_1"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -85.680254,
+      40.10532
+     ],
+     [
+      -85.677192,
+      40.100952
+     ],
+     [
+      -85.668651,
+      40.098708
+     ],
+     [
+      -85.665605,
+      40.097658
+     ],
+     [
+      -85.665135,
+      40.097344
+     ],
+     [
+      -85.663517,
+      40.095687
+     ],
+     [
+      -85.661278,
+      40.093874
+     ],
+     [
+      -85.659346,
+      40.09266
+     ],
+     [
+      -85.655663,
+      40.091102
+     ],
+     [
+      -85.564487,
+      40.0626
+     ],
+     [
+      -85.564,
+      40.063
+     ],
+     [
+      -85.557394,
+      40.060322
+     ],
+     [
+      -85.557308,
+      40.060322
+     ],
+     [
+      -85.556099,
+      40.059949
+     ],
+     [
+      -85.553716,
+      40.059204
+     ],
+     [
+      -85.548296,
+      40.057524
+     ],
+     [
+      -85.548013,
+      40.057464
+     ],
+     [
+      -85.54795,
+      40.057451
+     ],
+     [
+      -85.547684,
+      40.05739
+     ],
+     [
+      -85.547151,
+      40.057234
+     ],
+     [
+      -85.546621,
+      40.056989
+     ],
+     [
+      -85.544751,
+      40.056398
+     ],
+     [
+      -85.543691,
+      40.056077
+     ],
+     [
+      -85.543194,
+      40.055937
+     ],
+     [
+      -85.543043,
+      40.055941
+     ],
+     [
+      -85.542152,
+      40.05566
+     ],
+     [
+      -85.537197,
+      40.057267
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Indianapolis, New Castle and Toledo Electric Railway",
+    "line": "Indianapolis, New Castle and Toledo: Indianapolis – New Castle",
+    "id": "inct-indianapolis-new-castle",
+    "color": "#1F618D",
+    "mode": "interurban",
+    "avg_speed_kmh": 40,
+    "speed_source": "ESTIMATE, not sourced: 40 km/h assumed for an Indiana interurban with limited trains and city street running at the ends; no schedule was timed.",
+    "geometry_source": "OpenStreetMap (Overpass, maps.mail.ru mirror, fetched 2026-12-31) and OpenHistoricalMap way 198179970, via opstrace.py: an unnamed abandoned grade beside the ex-Big Four east of Indianapolis, railway track as a proxy in the city (see geometry_quality).",
+    "geometry_quality": "PROBABLE OWN GRADE EAST OF INDIANAPOLIS; RAIL PROXY IN THE CITY. Drawn 45.2 mi against 45 mi documented (MARL INC&T, INC&E). 32.2 mi run on an unnamed abandoned railway grade mapped both as untagged TIGER-derived OSM ways (312609567, 1558578029, 321240531, 312640192, 312643001/3/4, 312643715/8, 312648553/4) and as OpenHistoricalMap way 198179970, from the east edge of Indianapolis (85.99 W) through Mount Comfort, Wilkinson and Shirley (all within 0.1 km) to New Castle. It runs beside the ex-Big Four (Indiana, Bloomington and Western) Indianapolis - New Castle line, at 20 m to 950 m from it, and no other railway ran there; it is identified as the Honey Bee Line BY ELIMINATION, not by any map or source that names it. Gaps between those ways are bridged by straight connectors totalling 0.6 mi (the largest 0.47 mi near 85.94 W). Indianapolis end: 0.49 mi STRAIGHT LINE from a pin at the Traction Terminal, then about 11 mi on Indianapolis railway track (ex-Big Four, untagged yard and belt lines) as a PROXY for the cars' entry over city street track by way of 21st St and Emerson Ave. New Castle end: 1.05 mi STRAIGHT LINE from the end of the grade into the town centre. Read the city end as approximate.",
+    "segments": [
+     {
+      "start": 1910,
+      "end": 1912,
+      "headway_min": 60,
+      "note": "The 'Honey Bee Line', run with Jewett 'Windsplitter' cars: New Castle - Shirley opened 20 Jan 1910 and Indianapolis - Shirley 29 Jun 1910 (MARL; CERA 'first train ran in June, 1910') - both in 1910, so one feature. Hourly in 1910 (MARL). Ends 1912: foreclosure sale to the Indianapolis, New Castle and Eastern 1 Jun 1912. headway_min 60 from the 1910 'hourly'.",
+      "sources": [
+       "Segment-level: openings 20 Jan / 29 Jun 1910, hourly 1910, sale 1 Jun 1912 (MARL INC&T history; chronology 1910; CERA). As quoted in research/branches/indiana_union_traction_company.txt; the books were not re-read for this layer.",
+       "https://archive.org/details/electricrailroad00marl",
+       "https://archive.org/details/electricrailways00cent_1"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -86.1607,
+      39.769
+     ],
+     [
+      -86.155178,
+      39.763253
+     ],
+     [
+      -86.149284,
+      39.765152
+     ],
+     [
+      -86.14801,
+      39.765372
+     ],
+     [
+      -86.14368,
+      39.765372
+     ],
+     [
+      -86.1248,
+      39.764961
+     ],
+     [
+      -86.111564,
+      39.765649
+     ],
+     [
+      -86.108818,
+      39.765583
+     ],
+     [
+      -86.107817,
+      39.765264
+     ],
+     [
+      -86.107225,
+      39.769269
+     ],
+     [
+      -86.10739,
+      39.774149
+     ],
+     [
+      -86.107305,
+      39.774982
+     ],
+     [
+      -86.107,
+      39.775885
+     ],
+     [
+      -86.106491,
+      39.77671
+     ],
+     [
+      -86.105653,
+      39.777578
+     ],
+     [
+      -86.103824,
+      39.778978
+     ],
+     [
+      -86.103182,
+      39.779779
+     ],
+     [
+      -86.102741,
+      39.780668
+     ],
+     [
+      -86.102511,
+      39.781784
+     ],
+     [
+      -86.102418,
+      39.784535
+     ],
+     [
+      -86.102424,
+      39.794602
+     ],
+     [
+      -86.102087,
+      39.795313
+     ],
+     [
+      -86.101415,
+      39.795961
+     ],
+     [
+      -86.100555,
+      39.796387
+     ],
+     [
+      -86.099421,
+      39.796657
+     ],
+     [
+      -86.038001,
+      39.80808
+     ],
+     [
+      -86.036209,
+      39.808525
+     ],
+     [
+      -86.035076,
+      39.808722
+     ],
+     [
+      -86.034777,
+      39.808679
+     ],
+     [
+      -85.990943,
+      39.816749
+     ],
+     [
+      -85.988875,
+      39.816962
+     ],
+     [
+      -85.889537,
+      39.835274
+     ],
+     [
+      -85.727424,
+      39.864838
+     ],
+     [
+      -85.595935,
+      39.888694
+     ],
+     [
+      -85.430612,
+      39.918238
+     ],
+     [
+      -85.428365,
+      39.918459
+     ],
+     [
+      -85.411988,
+      39.918539
+     ],
+     [
+      -85.410018,
+      39.918716
+     ],
+     [
+      -85.407822,
+      39.919285
+     ],
+     [
+      -85.406209,
+      39.919971
+     ],
+     [
+      -85.401058,
+      39.922736
+     ],
+     [
+      -85.3988,
+      39.923753
+     ],
+     [
+      -85.397626,
+      39.924054
+     ],
+     [
+      -85.395388,
+      39.924285
+     ],
+     [
+      -85.389021,
+      39.924235
+     ],
+     [
+      -85.370248,
+      39.928935
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Indianapolis, New Castle and Eastern Traction Company",
+    "line": "Indianapolis, New Castle and Eastern: Indianapolis – New Castle",
+    "id": "ince-indianapolis-new-castle",
+    "color": "#6C3483",
+    "mode": "interurban",
+    "avg_speed_kmh": 40,
+    "speed_source": "ESTIMATE, not sourced: 40 km/h assumed for an Indiana interurban with limited trains and city street running at the ends; no schedule was timed.",
+    "geometry_source": "OpenStreetMap (Overpass, maps.mail.ru mirror, fetched 2026-12-31) and OpenHistoricalMap way 198179970, via opstrace.py: an unnamed abandoned grade beside the ex-Big Four east of Indianapolis, railway track as a proxy in the city (see geometry_quality).",
+    "geometry_quality": "PROBABLE OWN GRADE EAST OF INDIANAPOLIS; RAIL PROXY IN THE CITY. Drawn 45.2 mi against 45 mi documented (MARL INC&T, INC&E). 32.2 mi run on an unnamed abandoned railway grade mapped both as untagged TIGER-derived OSM ways (312609567, 1558578029, 321240531, 312640192, 312643001/3/4, 312643715/8, 312648553/4) and as OpenHistoricalMap way 198179970, from the east edge of Indianapolis (85.99 W) through Mount Comfort, Wilkinson and Shirley (all within 0.1 km) to New Castle. It runs beside the ex-Big Four (Indiana, Bloomington and Western) Indianapolis - New Castle line, at 20 m to 950 m from it, and no other railway ran there; it is identified as the Honey Bee Line BY ELIMINATION, not by any map or source that names it. Gaps between those ways are bridged by straight connectors totalling 0.6 mi (the largest 0.47 mi near 85.94 W). Indianapolis end: 0.49 mi STRAIGHT LINE from a pin at the Traction Terminal, then about 11 mi on Indianapolis railway track (ex-Big Four, untagged yard and belt lines) as a PROXY for the cars' entry over city street track by way of 21st St and Emerson Ave. New Castle end: 1.05 mi STRAIGHT LINE from the end of the grade into the town centre. Read the city end as approximate.",
+    "segments": [
+     {
+      "start": 1912,
+      "end": 1912,
+      "headway_min": 60,
+      "note": "[ANCHOR] One-year span by nature: the INC&E, the foreclosure purchaser and a company distinct from the INC&T, ran the line itself only from 1 Jun 1912 until leasing it to the Union Traction 25 Oct 1912 (MARL INC&E). Do not widen it or merge it into the INC&T feature - that would mislabel the operator. Hourly in 1912 (MARL).",
+      "sources": [
+       "Segment-level: start 1 Jun 1912, end 25 Oct 1912, hourly 1912 (MARL INC&E history). As quoted in research/branches/indiana_union_traction_company.txt; the books were not re-read for this layer.",
+       "https://archive.org/details/electricrailroad00marl"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -86.1607,
+      39.769
+     ],
+     [
+      -86.155178,
+      39.763253
+     ],
+     [
+      -86.149284,
+      39.765152
+     ],
+     [
+      -86.14801,
+      39.765372
+     ],
+     [
+      -86.14368,
+      39.765372
+     ],
+     [
+      -86.1248,
+      39.764961
+     ],
+     [
+      -86.111564,
+      39.765649
+     ],
+     [
+      -86.108818,
+      39.765583
+     ],
+     [
+      -86.107817,
+      39.765264
+     ],
+     [
+      -86.107225,
+      39.769269
+     ],
+     [
+      -86.10739,
+      39.774149
+     ],
+     [
+      -86.107305,
+      39.774982
+     ],
+     [
+      -86.107,
+      39.775885
+     ],
+     [
+      -86.106491,
+      39.77671
+     ],
+     [
+      -86.105653,
+      39.777578
+     ],
+     [
+      -86.103824,
+      39.778978
+     ],
+     [
+      -86.103182,
+      39.779779
+     ],
+     [
+      -86.102741,
+      39.780668
+     ],
+     [
+      -86.102511,
+      39.781784
+     ],
+     [
+      -86.102418,
+      39.784535
+     ],
+     [
+      -86.102424,
+      39.794602
+     ],
+     [
+      -86.102087,
+      39.795313
+     ],
+     [
+      -86.101415,
+      39.795961
+     ],
+     [
+      -86.100555,
+      39.796387
+     ],
+     [
+      -86.099421,
+      39.796657
+     ],
+     [
+      -86.038001,
+      39.80808
+     ],
+     [
+      -86.036209,
+      39.808525
+     ],
+     [
+      -86.035076,
+      39.808722
+     ],
+     [
+      -86.034777,
+      39.808679
+     ],
+     [
+      -85.990943,
+      39.816749
+     ],
+     [
+      -85.988875,
+      39.816962
+     ],
+     [
+      -85.889537,
+      39.835274
+     ],
+     [
+      -85.727424,
+      39.864838
+     ],
+     [
+      -85.595935,
+      39.888694
+     ],
+     [
+      -85.430612,
+      39.918238
+     ],
+     [
+      -85.428365,
+      39.918459
+     ],
+     [
+      -85.411988,
+      39.918539
+     ],
+     [
+      -85.410018,
+      39.918716
+     ],
+     [
+      -85.407822,
+      39.919285
+     ],
+     [
+      -85.406209,
+      39.919971
+     ],
+     [
+      -85.401058,
+      39.922736
+     ],
+     [
+      -85.3988,
+      39.923753
+     ],
+     [
+      -85.397626,
+      39.924054
+     ],
+     [
+      -85.395388,
+      39.924285
+     ],
+     [
+      -85.389021,
+      39.924235
+     ],
+     [
+      -85.370248,
+      39.928935
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Union Traction Company of Indiana",
+    "line": "Union Traction: Indianapolis – New Castle (Honey Bee Line)",
+    "id": "ut-indianapolis-new-castle",
+    "color": "#D35400",
+    "mode": "interurban",
+    "avg_speed_kmh": 40,
+    "speed_source": "ESTIMATE, not sourced: 40 km/h assumed for an Indiana interurban with limited trains and city street running at the ends; no schedule was timed.",
+    "geometry_source": "OpenStreetMap (Overpass, maps.mail.ru mirror, fetched 2026-12-31) and OpenHistoricalMap way 198179970, via opstrace.py: an unnamed abandoned grade beside the ex-Big Four east of Indianapolis, railway track as a proxy in the city (see geometry_quality).",
+    "geometry_quality": "PROBABLE OWN GRADE EAST OF INDIANAPOLIS; RAIL PROXY IN THE CITY. Drawn 45.2 mi against 45 mi documented (MARL INC&T, INC&E). 32.2 mi run on an unnamed abandoned railway grade mapped both as untagged TIGER-derived OSM ways (312609567, 1558578029, 321240531, 312640192, 312643001/3/4, 312643715/8, 312648553/4) and as OpenHistoricalMap way 198179970, from the east edge of Indianapolis (85.99 W) through Mount Comfort, Wilkinson and Shirley (all within 0.1 km) to New Castle. It runs beside the ex-Big Four (Indiana, Bloomington and Western) Indianapolis - New Castle line, at 20 m to 950 m from it, and no other railway ran there; it is identified as the Honey Bee Line BY ELIMINATION, not by any map or source that names it. Gaps between those ways are bridged by straight connectors totalling 0.6 mi (the largest 0.47 mi near 85.94 W). Indianapolis end: 0.49 mi STRAIGHT LINE from a pin at the Traction Terminal, then about 11 mi on Indianapolis railway track (ex-Big Four, untagged yard and belt lines) as a PROXY for the cars' entry over city street track by way of 21st St and Emerson Ave. New Castle end: 1.05 mi STRAIGHT LINE from the end of the grade into the town centre. Read the city end as approximate.",
+    "segments": [
+     {
+      "start": 1912,
+      "end": 1930,
+      "headway_min": 75,
+      "note": "Leased by the Union Traction Company of Indiana for 999 years from 25 Oct 1912 (MARL). 1917: 1 limited (the Muncie Meteor, via New Castle) and 12 locals (MARL). A Honey Bee car hit a truck at 21st St and Emerson Ave, Indianapolis, 14 Oct 1927 (MARL). Ends 1930: IRR from 1 Aug 1930. headway_min 75 from the 1917 count of 13 trips; other years ESTIMATE.",
+      "sources": [
+       "Segment-level: lease 25 Oct 1912 (MARL INC&E, UTI#2 histories); 1917 service (MARL UTI#2); IRR takeover 1 Aug 1930 (MARL, CERA). As quoted in research/branches/indiana_union_traction_company.txt; the books were not re-read for this layer.",
+       "https://archive.org/details/electricrailroad00marl",
+       "https://archive.org/details/electricrailways00cent_1"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -86.1607,
+      39.769
+     ],
+     [
+      -86.155178,
+      39.763253
+     ],
+     [
+      -86.149284,
+      39.765152
+     ],
+     [
+      -86.14801,
+      39.765372
+     ],
+     [
+      -86.14368,
+      39.765372
+     ],
+     [
+      -86.1248,
+      39.764961
+     ],
+     [
+      -86.111564,
+      39.765649
+     ],
+     [
+      -86.108818,
+      39.765583
+     ],
+     [
+      -86.107817,
+      39.765264
+     ],
+     [
+      -86.107225,
+      39.769269
+     ],
+     [
+      -86.10739,
+      39.774149
+     ],
+     [
+      -86.107305,
+      39.774982
+     ],
+     [
+      -86.107,
+      39.775885
+     ],
+     [
+      -86.106491,
+      39.77671
+     ],
+     [
+      -86.105653,
+      39.777578
+     ],
+     [
+      -86.103824,
+      39.778978
+     ],
+     [
+      -86.103182,
+      39.779779
+     ],
+     [
+      -86.102741,
+      39.780668
+     ],
+     [
+      -86.102511,
+      39.781784
+     ],
+     [
+      -86.102418,
+      39.784535
+     ],
+     [
+      -86.102424,
+      39.794602
+     ],
+     [
+      -86.102087,
+      39.795313
+     ],
+     [
+      -86.101415,
+      39.795961
+     ],
+     [
+      -86.100555,
+      39.796387
+     ],
+     [
+      -86.099421,
+      39.796657
+     ],
+     [
+      -86.038001,
+      39.80808
+     ],
+     [
+      -86.036209,
+      39.808525
+     ],
+     [
+      -86.035076,
+      39.808722
+     ],
+     [
+      -86.034777,
+      39.808679
+     ],
+     [
+      -85.990943,
+      39.816749
+     ],
+     [
+      -85.988875,
+      39.816962
+     ],
+     [
+      -85.889537,
+      39.835274
+     ],
+     [
+      -85.727424,
+      39.864838
+     ],
+     [
+      -85.595935,
+      39.888694
+     ],
+     [
+      -85.430612,
+      39.918238
+     ],
+     [
+      -85.428365,
+      39.918459
+     ],
+     [
+      -85.411988,
+      39.918539
+     ],
+     [
+      -85.410018,
+      39.918716
+     ],
+     [
+      -85.407822,
+      39.919285
+     ],
+     [
+      -85.406209,
+      39.919971
+     ],
+     [
+      -85.401058,
+      39.922736
+     ],
+     [
+      -85.3988,
+      39.923753
+     ],
+     [
+      -85.397626,
+      39.924054
+     ],
+     [
+      -85.395388,
+      39.924285
+     ],
+     [
+      -85.389021,
+      39.924235
+     ],
+     [
+      -85.370248,
+      39.928935
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Indiana Railroad",
+    "line": "Indiana Railroad: Indianapolis – New Castle",
+    "id": "irr-indianapolis-new-castle",
+    "color": "#311B92",
+    "mode": "interurban",
+    "avg_speed_kmh": 40,
+    "speed_source": "ESTIMATE, not sourced: 40 km/h assumed for an Indiana interurban with limited trains and city street running at the ends; no schedule was timed.",
+    "geometry_source": "OpenStreetMap (Overpass, maps.mail.ru mirror, fetched 2026-12-31) and OpenHistoricalMap way 198179970, via opstrace.py: an unnamed abandoned grade beside the ex-Big Four east of Indianapolis, railway track as a proxy in the city (see geometry_quality).",
+    "geometry_quality": "PROBABLE OWN GRADE EAST OF INDIANAPOLIS; RAIL PROXY IN THE CITY. Drawn 45.2 mi against 45 mi documented (MARL INC&T, INC&E). 32.2 mi run on an unnamed abandoned railway grade mapped both as untagged TIGER-derived OSM ways (312609567, 1558578029, 321240531, 312640192, 312643001/3/4, 312643715/8, 312648553/4) and as OpenHistoricalMap way 198179970, from the east edge of Indianapolis (85.99 W) through Mount Comfort, Wilkinson and Shirley (all within 0.1 km) to New Castle. It runs beside the ex-Big Four (Indiana, Bloomington and Western) Indianapolis - New Castle line, at 20 m to 950 m from it, and no other railway ran there; it is identified as the Honey Bee Line BY ELIMINATION, not by any map or source that names it. Gaps between those ways are bridged by straight connectors totalling 0.6 mi (the largest 0.47 mi near 85.94 W). Indianapolis end: 0.49 mi STRAIGHT LINE from a pin at the Traction Terminal, then about 11 mi on Indianapolis railway track (ex-Big Four, untagged yard and belt lines) as a PROXY for the cars' entry over city street track by way of 21st St and Emerson Ave. New Castle end: 1.05 mi STRAIGHT LINE from the end of the grade into the town centre. Read the city end as approximate.",
+    "segments": [
+     {
+      "start": 1930,
+      "end": 1937,
+      "headway_min": 120,
+      "note": "Indiana Railroad from 1 Aug 1930: 8 Indianapolis - New Castle - Muncie round trips in 1930 (MARL). From January 1932 the IRR's Indianapolis - Richmond / Dayton cars also ran this way to New Castle (see richmond_indiana_rail.geojson). END 1937: abandoned 9 May 1937 (MARL INC&E history 'operated by Indiana Railroad System from August 1, 1930 until abandonment May 9, 1937'; chronology 'abandoned Indianapolis to Dayton (via New Castle)'); CERA ties it to the Anderson plant strike. headway_min 120 is an ESTIMATE from the 1930 count.",
+      "sources": [
+       "Segment-level: start 1 Aug 1930 (MARL, CERA); 1930 service (MARL); end 9 May 1937 (MARL INC&E history, chronology 1937; CERA). As quoted in research/branches/indiana_union_traction_company.txt; the books were not re-read for this layer.",
+       "https://archive.org/details/electricrailroad00marl",
+       "https://archive.org/details/electricrailways00cent_1"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -86.1607,
+      39.769
+     ],
+     [
+      -86.155178,
+      39.763253
+     ],
+     [
+      -86.149284,
+      39.765152
+     ],
+     [
+      -86.14801,
+      39.765372
+     ],
+     [
+      -86.14368,
+      39.765372
+     ],
+     [
+      -86.1248,
+      39.764961
+     ],
+     [
+      -86.111564,
+      39.765649
+     ],
+     [
+      -86.108818,
+      39.765583
+     ],
+     [
+      -86.107817,
+      39.765264
+     ],
+     [
+      -86.107225,
+      39.769269
+     ],
+     [
+      -86.10739,
+      39.774149
+     ],
+     [
+      -86.107305,
+      39.774982
+     ],
+     [
+      -86.107,
+      39.775885
+     ],
+     [
+      -86.106491,
+      39.77671
+     ],
+     [
+      -86.105653,
+      39.777578
+     ],
+     [
+      -86.103824,
+      39.778978
+     ],
+     [
+      -86.103182,
+      39.779779
+     ],
+     [
+      -86.102741,
+      39.780668
+     ],
+     [
+      -86.102511,
+      39.781784
+     ],
+     [
+      -86.102418,
+      39.784535
+     ],
+     [
+      -86.102424,
+      39.794602
+     ],
+     [
+      -86.102087,
+      39.795313
+     ],
+     [
+      -86.101415,
+      39.795961
+     ],
+     [
+      -86.100555,
+      39.796387
+     ],
+     [
+      -86.099421,
+      39.796657
+     ],
+     [
+      -86.038001,
+      39.80808
+     ],
+     [
+      -86.036209,
+      39.808525
+     ],
+     [
+      -86.035076,
+      39.808722
+     ],
+     [
+      -86.034777,
+      39.808679
+     ],
+     [
+      -85.990943,
+      39.816749
+     ],
+     [
+      -85.988875,
+      39.816962
+     ],
+     [
+      -85.889537,
+      39.835274
+     ],
+     [
+      -85.727424,
+      39.864838
+     ],
+     [
+      -85.595935,
+      39.888694
+     ],
+     [
+      -85.430612,
+      39.918238
+     ],
+     [
+      -85.428365,
+      39.918459
+     ],
+     [
+      -85.411988,
+      39.918539
+     ],
+     [
+      -85.410018,
+      39.918716
+     ],
+     [
+      -85.407822,
+      39.919285
+     ],
+     [
+      -85.406209,
+      39.919971
+     ],
+     [
+      -85.401058,
+      39.922736
+     ],
+     [
+      -85.3988,
+      39.923753
+     ],
+     [
+      -85.397626,
+      39.924054
+     ],
+     [
+      -85.395388,
+      39.924285
+     ],
+     [
+      -85.389021,
+      39.924235
+     ],
+     [
+      -85.370248,
+      39.928935
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Union Traction Company of Indiana",
+    "line": "Union Traction: Muncie – New Castle",
+    "id": "ut-muncie-new-castle",
+    "color": "#D35400",
+    "mode": "interurban",
+    "avg_speed_kmh": 40,
+    "speed_source": "ESTIMATE, not sourced: 40 km/h assumed for an Indiana interurban with limited trains and city street running at the ends; no schedule was timed.",
+    "geometry_source": "OpenStreetMap (Overpass, maps.mail.ru mirror, fetched 2026-12-31) via opstrace.py, a steam railroad's track used as a proxy (see geometry_quality).",
+    "geometry_quality": "RAIL PROXY. Drawn 18.9 mi against 18 mi documented (MARL UTI#2). Neither OSM nor OpenHistoricalMap holds this interurban by name: probed 2026-12-31 over 39.6-40.95 N, 84.75-86.5 W for old_railway_operator (only steam roads, plus two 0.4 mi 'Indiana Railroad' ways south-west of Bluffton), for ways named interurban/traction (only street names, Indianapolis's unrelated south-side Interurban Trail and a 50 m 'Indiana Railroad Interurban' bridge on Indianapolis's east side) and for OHM railway ways (steam roads, plus the one unnamed grade used for the Honey Bee Line). Drawn on the ex-Fort Wayne, Cincinnati and Louisville / Lake Erie and Western line (NS New Castle District, old_railway_operator=NKP) through Cowan, Springport and Mount Summit (all within 0.3 km), with 2.9 mi of untagged track at the ends. Straight-line legs: 0.55 mi STRAIGHT LINE into central Muncie; 0.5 mi STRAIGHT LINE into central New Castle. LATER ALIGNMENT / OTHER COMPANY: steam road's present-day track (the interurban's concrete skew arch over the PRR north of New Castle, CERA, is not on it). Read as a corridor.",
+    "segments": [
+     {
+      "start": 1913,
+      "end": 1930,
+      "headway_min": 120,
+      "note": "Built by the Union Traction to join the Honey Bee Line to Muncie; opened 1 Sep 1913 (MARL UTI#2 history and chronology). Carried the Muncie Meteor limited Indianapolis - New Castle - Muncie. Ends 1930: IRR from 1 Aug 1930. headway_min 120 is an ESTIMATE, NOT SOURCED.",
+      "sources": [
+       "Segment-level: start 1 Sep 1913 (MARL UTI#2 history, chronology 1913); IRR takeover 1 Aug 1930 (MARL, CERA); headway NOT SOURCED. As quoted in research/branches/indiana_union_traction_company.txt; the books were not re-read for this layer.",
+       "https://archive.org/details/electricrailroad00marl",
+       "https://archive.org/details/electricrailways00cent_1"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -85.386527,
+      40.193689
+     ],
+     [
+      -85.390409,
+      40.186248
+     ],
+     [
+      -85.391038,
+      40.18531
+     ],
+     [
+      -85.39121,
+      40.184329
+     ],
+     [
+      -85.389917,
+      40.107492
+     ],
+     [
+      -85.389613,
+      40.074464
+     ],
+     [
+      -85.391809,
+      40.016919
+     ],
+     [
+      -85.391364,
+      40.014316
+     ],
+     [
+      -85.379644,
+      39.971324
+     ],
+     [
+      -85.377553,
+      39.968182
+     ],
+     [
+      -85.376744,
+      39.966065
+     ],
+     [
+      -85.376655,
+      39.963957
+     ],
+     [
+      -85.377014,
+      39.962724
+     ],
+     [
+      -85.378468,
+      39.960149
+     ],
+     [
+      -85.381566,
+      39.955983
+     ],
+     [
+      -85.383036,
+      39.953765
+     ],
+     [
+      -85.383682,
+      39.952196
+     ],
+     [
+      -85.383852,
+      39.951393
+     ],
+     [
+      -85.383929,
+      39.949369
+     ],
+     [
+      -85.383832,
+      39.94838
+     ],
+     [
+      -85.383189,
+      39.946318
+     ],
+     [
+      -85.382395,
+      39.944753
+     ],
+     [
+      -85.380916,
+      39.94329
+     ],
+     [
+      -85.378189,
+      39.941068
+     ],
+     [
+      -85.374048,
+      39.937419
+     ],
+     [
+      -85.373516,
+      39.937208
+     ],
+     [
+      -85.374997,
+      39.935353
+     ],
+     [
+      -85.375947,
+      39.934707
+     ],
+     [
+      -85.370248,
+      39.928935
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Indiana Railroad",
+    "line": "Indiana Railroad: Muncie – New Castle",
+    "id": "irr-muncie-new-castle",
+    "color": "#311B92",
+    "mode": "interurban",
+    "avg_speed_kmh": 40,
+    "speed_source": "ESTIMATE, not sourced: 40 km/h assumed for an Indiana interurban with limited trains and city street running at the ends; no schedule was timed.",
+    "geometry_source": "OpenStreetMap (Overpass, maps.mail.ru mirror, fetched 2026-12-31) via opstrace.py, a steam railroad's track used as a proxy (see geometry_quality).",
+    "geometry_quality": "RAIL PROXY. Drawn 18.9 mi against 18 mi documented (MARL UTI#2). Neither OSM nor OpenHistoricalMap holds this interurban by name: probed 2026-12-31 over 39.6-40.95 N, 84.75-86.5 W for old_railway_operator (only steam roads, plus two 0.4 mi 'Indiana Railroad' ways south-west of Bluffton), for ways named interurban/traction (only street names, Indianapolis's unrelated south-side Interurban Trail and a 50 m 'Indiana Railroad Interurban' bridge on Indianapolis's east side) and for OHM railway ways (steam roads, plus the one unnamed grade used for the Honey Bee Line). Drawn on the ex-Fort Wayne, Cincinnati and Louisville / Lake Erie and Western line (NS New Castle District, old_railway_operator=NKP) through Cowan, Springport and Mount Summit (all within 0.3 km), with 2.9 mi of untagged track at the ends. Straight-line legs: 0.55 mi STRAIGHT LINE into central Muncie; 0.5 mi STRAIGHT LINE into central New Castle. LATER ALIGNMENT / OTHER COMPANY: steam road's present-day track (the interurban's concrete skew arch over the PRR north of New Castle, CERA, is not on it). Read as a corridor.",
+    "segments": [
+     {
+      "start": 1930,
+      "end": 1941,
+      "headway_min": 120,
+      "note": "Indiana Railroad from 1 Aug 1930; lightweight ex-Northern Indiana cars on Muncie - New Castle runs from 1935 (MARL). After the Honey Bee closed in 1937 it was the stub of the Fort Wayne - New Castle through service (BATES via the ISC report). END 1941: abandoned 18 Jan 1941 (MARL chronology '... Muncie to New Castle'; CERA 19 Jan 1941). headway_min 120 is an ESTIMATE, NOT SOURCED.",
+      "sources": [
+       "Segment-level: start 1 Aug 1930 (MARL, CERA); end 18/19 Jan 1941 (MARL chronology 1941; CERA); headway NOT SOURCED. As quoted in research/branches/indiana_union_traction_company.txt; the books were not re-read for this layer.",
+       "https://archive.org/details/electricrailroad00marl",
+       "https://archive.org/details/electricrailways00cent_1"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -85.386527,
+      40.193689
+     ],
+     [
+      -85.390409,
+      40.186248
+     ],
+     [
+      -85.391038,
+      40.18531
+     ],
+     [
+      -85.39121,
+      40.184329
+     ],
+     [
+      -85.389917,
+      40.107492
+     ],
+     [
+      -85.389613,
+      40.074464
+     ],
+     [
+      -85.391809,
+      40.016919
+     ],
+     [
+      -85.391364,
+      40.014316
+     ],
+     [
+      -85.379644,
+      39.971324
+     ],
+     [
+      -85.377553,
+      39.968182
+     ],
+     [
+      -85.376744,
+      39.966065
+     ],
+     [
+      -85.376655,
+      39.963957
+     ],
+     [
+      -85.377014,
+      39.962724
+     ],
+     [
+      -85.378468,
+      39.960149
+     ],
+     [
+      -85.381566,
+      39.955983
+     ],
+     [
+      -85.383036,
+      39.953765
+     ],
+     [
+      -85.383682,
+      39.952196
+     ],
+     [
+      -85.383852,
+      39.951393
+     ],
+     [
+      -85.383929,
+      39.949369
+     ],
+     [
+      -85.383832,
+      39.94838
+     ],
+     [
+      -85.383189,
+      39.946318
+     ],
+     [
+      -85.382395,
+      39.944753
+     ],
+     [
+      -85.380916,
+      39.94329
+     ],
+     [
+      -85.378189,
+      39.941068
+     ],
+     [
+      -85.374048,
+      39.937419
+     ],
+     [
+      -85.373516,
+      39.937208
+     ],
+     [
+      -85.374997,
+      39.935353
+     ],
+     [
+      -85.375947,
+      39.934707
+     ],
+     [
+      -85.370248,
+      39.928935
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Indiana Railroad",
+    "line": "Indiana Railroad: Fort Harrison Branch",
+    "id": "irr-fort-harrison",
+    "color": "#311B92",
+    "mode": "interurban",
+    "avg_speed_kmh": 30,
+    "speed_source": "ESTIMATE, not sourced: 30 km/h assumed for an early or short interurban; no schedule was timed.",
+    "geometry_source": "Straight line between a point on the Indianapolis - Muncie trace and an approximate pin; nothing traced.",
+    "geometry_quality": "STRAIGHT LINE THROUGHOUT. The whole feature is a 0.6 mi straight line from the nearest point of the Indianapolis - Muncie trace to an approximate pin at Fort Benjamin Harrison's post (about 39.863 N, 86.005 W). The branch's junction (at Spring Valley, per CERA) and its course are not established, and no mileage is documented ('a couple of miles' at most). Read as a marker of the branch's existence, not its route.",
+    "segments": [
+     {
+      "start": 1930,
+      "end": 1936,
+      "headway_min": 75,
+      "note": "[OPEN] Indianapolis - Fort Benjamin Harrison service, 13 daily round trips in the Indiana Railroad's first consolidated timetable of 28 Sep 1930 (MARL IRR history); a 1935 trial run and a 1936 'Ft. Harrison tripper' are photographed (CERA). 1936 is the LAST CONFIRMED year, not a known end - no source dates when service stopped (at the latest 18 Jan 1941, with the parent line). Do not extend without evidence. The Union Traction era is not drawn: CERA's WWI double-tracking of 'Indianapolis - Spring Valley, junction of the branch to Fort Harrison' implies the branch by about 1917-18 but dates nothing. headway_min 75 is an ESTIMATE from the 1930 count.",
+      "sources": [
+       "Segment-level: 1930 timetable (MARL IRR history); 1935-36 photographs (CERA pp. ~6, 123-127 captions); opening and end NOT SOURCED. As quoted in research/branches/indiana_union_traction_company.txt; the books were not re-read for this layer.",
+       "https://archive.org/details/electricrailroad00marl",
+       "https://archive.org/details/electricrailways00cent_1"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -85.998643,
+      39.855584
+     ],
+     [
+      -86.005,
+      39.863
+     ]
+    ]
+   }
+  }
+ ]
+}
