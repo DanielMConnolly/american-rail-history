@@ -1,0 +1,5764 @@
+{
+ "type": "FeatureCollection",
+ "metadata": {
+  "railroad": "Gary and Interurban Railway/Railroad and the Gary Railways system, Gary, Indiana, with the Chicago - New York Electric Air Line (Goshen, South Bend & Chicago RR) La Porte - Goodrum group, the Valparaiso & Northern, Gary Connecting, Gary, Hobart & Eastern / Gary & Hobart Traction, Gary & Southern Traction, Gary Street Railway and Gary & Valparaiso Railway.",
+  "research_report": "research/branches/gary_and_interurban_railroad.txt (2026-12-31)",
+  "traced": "2026-12-31",
+  "note": "Electric interurban and city streetcar system centred on Gary, 1907 (Air Line, La Porte) / 1908 (Gary) to 28 Feb 1947 (last Gary streetcar). Interurban lines (Rule 7): Air Line La Porte - Goodrum, Chesterton and Valparaiso lines, Gary - Garyton - Woodville, Hobart, Crown Point, Hammond, Indiana Harbor, Kennedy Ave. In-city Gary lines are streetcar. Every line was electric (plus the 1912 Hobart gas-electric car and 1910 steam-hauled opening-day extras at Valparaiso - both mechanical); no animal power ever.",
+  "sources": [
+   "BUCK: James J. Buckley, 'Gary Railways', CERA Bulletin 84 (1949; enlarged ed. Aug 1975), incl. its dated corporate Family Tree (pp.6-7) and the trackage maps on pp.32-33 used for the geometry. https://archive.org/details/gary-railways-images",
+   "WP-AL: Wikipedia, 'Chicago - New York Electric Air Line Railroad'. https://en.wikipedia.org/wiki/Chicago_%E2%80%93_New_York_Electric_Air_Line_Railroad",
+   "HICKS: Hicks Car Works, 'History of Gary Railways 19' (IRM car 19), 2023. https://hickscarworks.blogspot.com/2023/09/h19.html",
+   "INDOT: INDOT/FHWA Section 106 sign 'Gary, Indiana's Street Car System'. https://secure.in.gov/indot/engineering/files/Gary5thAveSignFinal.pdf",
+   "VID36: Vidette-Messenger Centennial Edition 1936, 'Valpo interurban hub'. https://inportercounty.org/Data/PorterCountyCentennial/Sec1-18_ValpoInterurbanHub.html",
+   "LCT: The Lake County Times (Hammond), 13 Dec 1912 p.7. https://www.loc.gov/resource/sn86058242/1912-12-13/ed-1/?sp=7",
+   "TD: The Trolley Dodger, 'Gary Railways, Part One'. https://thetrolleydodger.com/2021/12/27/gary-railways-part-one/"
+  ],
+  "ownership_note": "Features split by operator with identical geometry (Rule 4): (a) 28 Jan 1913 Air Line (GSB&C) and V&N lines pass to the Gary and Interurban Railroad; (b) 18 Sep 1917 receiver's sale - Gary Street Railway (city lines, Hammond, Indiana Harbor, Kennedy Ave), Gary and Valparaiso Railway (Valparaiso, Chesterton, Gary - Woodville), and the GSB&C revived on La Porte - Goodrum until 3 Nov 1917 (a 1917-1917 Air Line segment); (c) 26 Mar 1917 GH&E sold to the Gary and Hobart Traction Co.; (d) 15 Aug 1925 Gary Railways formed by consolidation; (e) 1 Oct 1928 Gary & Southern leased to Gary Railways. Edge cases, as the research report recommends: the Gary Connecting line 1912 is coloured Gary and Interurban (who ran the locals); V&N 1910-1912 and the Air Line 1907-1912 are both drawn as the GSB&C 'Electric Air Line' (the V&N was a leased GSB&C subsidiary). NOT splits: G&I Railway -> G&I Railroad (1913, same display company); Midland Utilities' 1924 stock purchase; Chicago & Calumet District Transit control (1932); 1941 bondholders' control; the 1942/1 Jan 1943 reorganization as 'Gary Railways, Inc.' (same name).",
+  "colour_note": "All eight companies are new to the dataset (no feature named Gary and Interurban, Gary Railways, Gary Street Railway, Gary & Valparaiso, Gary Hobart & Eastern, Gary & Hobart, Gary & Southern or Goshen South Bend & Chicago existed). Colours were chosen programmatically to maximise CIELAB distance from every colour already in data/, and verified used by no other company.",
+  "freight_only_audit": "Nothing drawn for freight-only years: the Valparaiso - Hammond milk train (to 1924) rode passenger lines; the Michigan Central interchange at Garyton, the Pere Marquette spur at South La Porte and the 11th Ave dairy siding are not drawn; the Goodrum barn track 1922-1927 (BUCK map 8) is not drawn; the Crown Point line ends 1933, not with the 1934 trial car.",
+  "horsecar_audit": "Not applicable: electric from opening (Air Line 1907, G&I 1908).",
+  "geometry_note": "Indiana interurbans are generally absent from OSM, but this system is unusually well covered: OSM has the Air Line main line (ways 1163972585, 167795107, 1163972595 - the last is the never-used grade west of Goodrum to the abandoned B&O skew bridge at Babcock, NOT drawn), OSM ways tagged 'Valparaiso and Northern Railway' at Woodville Jct and Wahob, untagged railway=abandoned ways on the Gary Connecting grade (1163786493-1163786505), and OpenHistoricalMap has the whole Valparaiso & Northern (ways 199426563, 199442580-83, 199447779). OHM's dates were NOT used. Everything else is a ROAD PROXY on the streets named by Buckley's trackage maps (BUCK pp.32-33) and WP-AL, or a labelled straight line. Trap: OSM 'operator=Gary Railway' on EJ&E spurs is today's U.S. Steel switching road, not this company. The Gary & Southern did NOT run on Broadway/SR 53 south of 45th Ave as the research report assumed: BUCK map 1 puts it about a mile west, through Lottaville (Taft St).",
+  "not_yet_sourced": [
+   "Hobart east stub (3rd & Main - Pennsylvania RR crossing): drawn 1914-1914 [ANCHOR][OPEN]. Neither start nor end proven - BUCK says only 'for many years' and cut back 'prior to 1924'. Its street is not named; drawn as a straight line.",
+   "Broadway north of 4th Ave to the North Broadway loop: first year cars ran there not stated; drawn from 1914 [OPEN START].",
+   "Broadway 45th Ave - Grant St leg: opening date not found; drawn 1946-1946 [ANCHOR] only.",
+   "Kennedy Avenue line (1914-1924): passenger status inferred from BUCK's wording, no timetable or headway seen; opening March 1914 (BUCK) vs 1913 (WP-AL); end '1924' to the year only. Remove if positive passenger evidence is required.",
+   "Gary Street Railway as a separate company from 1917 (split on every city/Hammond/Indiana Harbor feature) is debatable: BUCK's Family Tree shows 'Gary & Interurban Railway Co. - 9/18/17 Regained existence' over 'Gary Street Railway Co.', i.e. possibly the old 1907 G&I Railway corporation renamed. Split anyway because 1913-1917 the operator was the different G&I RAILROAD corporation and the change came through a receiver's sale (research report UNRESOLVED 4). A reviewer could collapse it.",
+   "Gary - Garyton end: BUCK and HICKS 25 Jan 1942, WP-AL 22 Oct 1942 (same year).",
+   "Last streetcar: BUCK, INDOT, HICKS 28 Feb 1947; WP-AL 28 Feb 1948; TD 'to 1948'. 1947 used.",
+   "Hammond shuttle in 1909 (ex-Denver car within Hammond before the 8 Feb 1910 through service): whether it ran in calendar 1909 is unsettled; not drawn.",
+   "WP-AL's 5th Ave crosstown route 'by the end of 1908' is not supported by BUCK or INDOT; 5th Ave drawn from 1913.",
+   "Unproven geometry: the Gary & Southern course south of 45th Ave (drawn on a utility corridor that matches BUCK's map, not on a proven grade); the Hobart line beside the PRR; the Chesterton terminal; the plant-interior ends of the Tin Mill, Coke Plant and Tube Works lines (scaled from BUCK's schematic map); the 1910 Flint Lake terminal; mileages of the Hammond, Indiana Harbor, Kennedy Ave and city lines (none documented).",
+   "Headways after the years BUCK counts them, and all avg_speed_kmh values, are estimates.",
+   "Chronicling America (Lake County Times, South Bend News-Times) not searched beyond the 1912 Hobart item; Kennedy Ave timetables and the Crown Point opening could be confirmed there."
+  ],
+  "branches_deliberately_omitted": "None of the report's 21 blocks is omitted. Not drawn as separate pieces: terminal loops (La Porte, Hammond, North Broadway, Garyton 1938, Valparaiso wye); the Air Line grade west of Goodrum to Babcock (never used); the Hobart line's 1912-1914 dead years."
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Goshen, South Bend and Chicago Railroad",
+    "line": "Electric Air Line: La Porte – South La Porte",
+    "id": "air-line-la-porte-south-la-porte",
+    "color": "#D86161",
+    "mode": "interurban",
+    "avg_speed_kmh": 30,
+    "speed_source": "Estimate: through cars Hammond - Gary - La Porte took 2 h 30 min for about 46 mi including a 15-minute layover at Gary (BUCK p.10; WP-AL), about 30 km/h. Not a published average.",
+    "geometry_source": "OSM street centrelines (I Street, S 150 W, Lincolnway, Madison St) per WP-AL 'Route' and BUCK map 6; terminal loop (Lincoln/Monroe/Jefferson/Madison) not drawn, the line stops at Madison & Jefferson.",
+    "geometry_quality": "Traced 3.31 mi La Porte (Madison & Jefferson) - South La Porte against 4 mi documented (BUCK Family Tree; BUCK text says five, WP-AL 3.5). ROAD PROXY for the whole branch: the track ran on or beside I Street / S 150 W, drawn along the street the track occupied, per Buckley's trackage map 1 (BUCK pp.32-33) and WP-AL's street list, on today's OSM street centreline. APPROXIMATED, straight line: 0.26 mi from S 150 W at W 250 S to the OSM Air Line grade's east end at South La Porte (the junction curve shown on BUCK map 5 is not mapped).",
+    "segments": [
+     {
+      "start": 1907,
+      "end": 1912,
+      "headway_min": 120,
+      "note": "Opened 15 Jun 1907 - 'Over 2000 people rode' (BUCK p.4; WP-AL). The only piece of the Chicago - New York Electric Air Line built first; terminal loop round Lincoln, Monroe, Jefferson and Madison Sts, stops Fair Grounds and Andrews. 1908-1911 the only public service was a 10-cent shuttle La Porte - Westville Road for Air Line Park (WP-AL); from 5 Sep 1912 through cars Hammond - Gary - La Porte, eight weekday round trips (BUCK p.10). Headway 120 is an estimate from that 1912 count, not a full-span figure. Ownership: Goshen, South Bend & Chicago ('Air Line') to 28 Jan 1913; Gary and Interurban Railroad (consolidation) 28 Jan 1913 - 18 Sep 1917; the GSB&C again from the receiver's sale of 18 Sep 1917 until service ended 3 Nov 1917.",
+      "sources": [
+       "Segment-level: BUCK Family Tree and p.4/p.7-8 (opening and closing dates); WP-AL agrees.",
+       "https://archive.org/details/gary-railways-images",
+       "https://en.wikipedia.org/wiki/Chicago_%E2%80%93_New_York_Electric_Air_Line_Railroad"
+      ]
+     },
+     {
+      "start": 1917,
+      "end": 1917,
+      "headway_min": 120,
+      "note": "Air Line revived for the last weeks: at the receiver's sale of 18 Sep 1917 the GSB&C was bought back and ran a statutory shuttle La Porte - Goodrum until a newspaper notice ended service 'from November 3, 1917 ... from Woodville to LaPorte' (BUCK). Tracks east of Goodrum were scrapped after Nov 1917; all rail at South La Porte was gone by 1919. Headway not known; 120 is a placeholder estimate.",
+      "sources": [
+       "Segment-level: BUCK p.8 (receiver's sale 18 Sep 1917; notice ending service 3 Nov 1917) and Family Tree '11/3/17 - Discontinued LaPorte-Goodrum'; WP-AL agrees.",
+       "https://archive.org/details/gary-railways-images",
+       "https://en.wikipedia.org/wiki/Chicago_%E2%80%93_New_York_Electric_Air_Line_Railroad"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -86.722688,
+      41.609398
+     ],
+     [
+      -86.723368,
+      41.610124
+     ],
+     [
+      -86.72897,
+      41.607223
+     ],
+     [
+      -86.729181,
+      41.598452
+     ],
+     [
+      -86.729465,
+      41.591093
+     ],
+     [
+      -86.7297,
+      41.569
+     ],
+     [
+      -86.733067,
+      41.566214
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Gary and Interurban Railroad",
+    "line": "Gary and Interurban: La Porte – South La Porte (Air Line)",
+    "id": "gary-and-interurban-la-porte-south-la-porte",
+    "color": "#20A7D8",
+    "mode": "interurban",
+    "avg_speed_kmh": 30,
+    "speed_source": "Estimate: through cars Hammond - Gary - La Porte took 2 h 30 min for about 46 mi including a 15-minute layover at Gary (BUCK p.10; WP-AL), about 30 km/h. Not a published average.",
+    "geometry_source": "OSM street centrelines (I Street, S 150 W, Lincolnway, Madison St) per WP-AL 'Route' and BUCK map 6; terminal loop (Lincoln/Monroe/Jefferson/Madison) not drawn, the line stops at Madison & Jefferson.",
+    "geometry_quality": "Traced 3.31 mi La Porte (Madison & Jefferson) - South La Porte against 4 mi documented (BUCK Family Tree; BUCK text says five, WP-AL 3.5). ROAD PROXY for the whole branch: the track ran on or beside I Street / S 150 W, drawn along the street the track occupied, per Buckley's trackage map 1 (BUCK pp.32-33) and WP-AL's street list, on today's OSM street centreline. APPROXIMATED, straight line: 0.26 mi from S 150 W at W 250 S to the OSM Air Line grade's east end at South La Porte (the junction curve shown on BUCK map 5 is not mapped).",
+    "segments": [
+     {
+      "start": 1913,
+      "end": 1917,
+      "headway_min": 120,
+      "note": "Gary and Interurban Railroad era: the GSB&C was consolidated into the G&I Railroad on 28 Jan 1913 and the G&I ran the Air Line through cars Hammond - Gary - La Porte, 2 h 30 min, eight weekday round trips (nine at weekends), six each way by 1916 (BUCK p.10). 1 Jan 1916 head-on collision at Brooks killed three. Ends at the receiver's sale of 18 Sep 1917. Headway 120 is an estimate from BUCK's count.",
+      "sources": [
+       "Segment-level: BUCK p.7-8 (consolidation 28 Jan 1913; sale 18 Sep 1917) and p.10 (service); WP-AL agrees.",
+       "https://archive.org/details/gary-railways-images",
+       "https://en.wikipedia.org/wiki/Chicago_%E2%80%93_New_York_Electric_Air_Line_Railroad"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -86.722688,
+      41.609398
+     ],
+     [
+      -86.723368,
+      41.610124
+     ],
+     [
+      -86.72897,
+      41.607223
+     ],
+     [
+      -86.729181,
+      41.598452
+     ],
+     [
+      -86.729465,
+      41.591093
+     ],
+     [
+      -86.7297,
+      41.569
+     ],
+     [
+      -86.733067,
+      41.566214
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Goshen, South Bend and Chicago Railroad",
+    "line": "Electric Air Line: South La Porte – Westville Road",
+    "id": "air-line-south-la-porte-westville-road",
+    "color": "#D86161",
+    "mode": "interurban",
+    "avg_speed_kmh": 30,
+    "speed_source": "Estimate: through cars Hammond - Gary - La Porte took 2 h 30 min for about 46 mi including a 15-minute layover at Gary (BUCK p.10; WP-AL), about 30 km/h. Not a published average.",
+    "geometry_source": "OSM way 1163972585 'Chicago - New York Electric Air Line Railroad' (railway=abandoned, start_date 1908-06-01), used verbatim.",
+    "geometry_quality": "Traced 8.47 mi South La Porte - Westville Road (US 421) against 8 mi documented (BUCK Family Tree). Real grade as mapped in OSM; no straight-line leg added (the grade itself is the famous dead-straight tangent).",
+    "segments": [
+     {
+      "start": 1908,
+      "end": 1912,
+      "headway_min": 120,
+      "note": "Opened June 1908 (BUCK Family Tree '6/1908'; WP-AL). Stops Door Village, Air Line Park (west of the Pere Marquette bridge), Brooks. 1908-1911 a park shuttle only (WP-AL); through Hammond - La Porte cars from Sep 1912. Headway 120 is an estimate from the 1912 through-car count (BUCK p.10). Ownership: Goshen, South Bend & Chicago ('Air Line') to 28 Jan 1913; Gary and Interurban Railroad (consolidation) 28 Jan 1913 - 18 Sep 1917; the GSB&C again from the receiver's sale of 18 Sep 1917 until service ended 3 Nov 1917.",
+      "sources": [
+       "Segment-level: BUCK Family Tree and p.4/p.7-8 (opening and closing dates); WP-AL agrees.",
+       "https://archive.org/details/gary-railways-images",
+       "https://en.wikipedia.org/wiki/Chicago_%E2%80%93_New_York_Electric_Air_Line_Railroad"
+      ]
+     },
+     {
+      "start": 1917,
+      "end": 1917,
+      "headway_min": 120,
+      "note": "Air Line revived for the last weeks: at the receiver's sale of 18 Sep 1917 the GSB&C was bought back and ran a statutory shuttle La Porte - Goodrum until a newspaper notice ended service 'from November 3, 1917 ... from Woodville to LaPorte' (BUCK). Tracks east of Goodrum were scrapped after Nov 1917; all rail at South La Porte was gone by 1919. Headway not known; 120 is a placeholder estimate.",
+      "sources": [
+       "Segment-level: BUCK p.8 (receiver's sale 18 Sep 1917; notice ending service 3 Nov 1917) and Family Tree '11/3/17 - Discontinued LaPorte-Goodrum'; WP-AL agrees.",
+       "https://archive.org/details/gary-railways-images",
+       "https://en.wikipedia.org/wiki/Chicago_%E2%80%93_New_York_Electric_Air_Line_Railroad"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -86.733067,
+      41.566214
+     ],
+     [
+      -86.775992,
+      41.567279
+     ],
+     [
+      -86.89688,
+      41.569314
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Gary and Interurban Railroad",
+    "line": "Gary and Interurban: South La Porte – Westville Road (Air Line)",
+    "id": "gary-and-interurban-south-la-porte-westville-road",
+    "color": "#20A7D8",
+    "mode": "interurban",
+    "avg_speed_kmh": 30,
+    "speed_source": "Estimate: through cars Hammond - Gary - La Porte took 2 h 30 min for about 46 mi including a 15-minute layover at Gary (BUCK p.10; WP-AL), about 30 km/h. Not a published average.",
+    "geometry_source": "OSM way 1163972585 'Chicago - New York Electric Air Line Railroad' (railway=abandoned, start_date 1908-06-01), used verbatim.",
+    "geometry_quality": "Traced 8.47 mi South La Porte - Westville Road (US 421) against 8 mi documented (BUCK Family Tree). Real grade as mapped in OSM; no straight-line leg added (the grade itself is the famous dead-straight tangent).",
+    "segments": [
+     {
+      "start": 1913,
+      "end": 1917,
+      "headway_min": 120,
+      "note": "Gary and Interurban Railroad era: the GSB&C was consolidated into the G&I Railroad on 28 Jan 1913 and the G&I ran the Air Line through cars Hammond - Gary - La Porte, 2 h 30 min, eight weekday round trips (nine at weekends), six each way by 1916 (BUCK p.10). 1 Jan 1916 head-on collision at Brooks killed three. Ends at the receiver's sale of 18 Sep 1917. Headway 120 is an estimate from BUCK's count.",
+      "sources": [
+       "Segment-level: BUCK p.7-8 (consolidation 28 Jan 1913; sale 18 Sep 1917) and p.10 (service); WP-AL agrees.",
+       "https://archive.org/details/gary-railways-images",
+       "https://en.wikipedia.org/wiki/Chicago_%E2%80%93_New_York_Electric_Air_Line_Railroad"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -86.733067,
+      41.566214
+     ],
+     [
+      -86.775992,
+      41.567279
+     ],
+     [
+      -86.89688,
+      41.569314
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Goshen, South Bend and Chicago Railroad",
+    "line": "Electric Air Line: Westville Road – Goodrum",
+    "id": "air-line-westville-road-goodrum",
+    "color": "#D86161",
+    "mode": "interurban",
+    "avg_speed_kmh": 30,
+    "speed_source": "Estimate: through cars Hammond - Gary - La Porte took 2 h 30 min for about 46 mi including a 15-minute layover at Gary (BUCK p.10; WP-AL), about 30 km/h. Not a published average.",
+    "geometry_source": "OSM way 167795107 'Chicago - New York Electric Air Line Railroad' (railway=abandoned, start_date 1911-11-01), used verbatim.",
+    "geometry_quality": "Traced 7.68 mi Westville Road - Goodrum against 8 mi documented (BUCK Family Tree; the whole Goodrum - South La Porte tangent is 15 mi in BUCK, 17.5 in WP-AL - traced 16.15). Real grade as mapped in OSM, including the Coffee Creek fill now largely under the Indiana Toll Road; no straight-line leg added.",
+    "segments": [
+     {
+      "start": 1911,
+      "end": 1912,
+      "headway_min": 120,
+      "note": "Opened to Goodrum 1 Nov 1911 after the 2-mile Coffee Creek fill was finished (BUCK Family Tree; WP-AL). Stops County Line and Smiley. At Goodrum through cars reversed onto the Valparaiso & Northern. Headway 120 is an estimate from the 1912 through-car count (BUCK p.10). Ownership: Goshen, South Bend & Chicago ('Air Line') to 28 Jan 1913; Gary and Interurban Railroad (consolidation) 28 Jan 1913 - 18 Sep 1917; the GSB&C again from the receiver's sale of 18 Sep 1917 until service ended 3 Nov 1917.",
+      "sources": [
+       "Segment-level: BUCK Family Tree and p.4/p.7-8 (opening and closing dates); WP-AL agrees.",
+       "https://archive.org/details/gary-railways-images",
+       "https://en.wikipedia.org/wiki/Chicago_%E2%80%93_New_York_Electric_Air_Line_Railroad"
+      ]
+     },
+     {
+      "start": 1917,
+      "end": 1917,
+      "headway_min": 120,
+      "note": "Air Line revived for the last weeks: at the receiver's sale of 18 Sep 1917 the GSB&C was bought back and ran a statutory shuttle La Porte - Goodrum until a newspaper notice ended service 'from November 3, 1917 ... from Woodville to LaPorte' (BUCK). Tracks east of Goodrum were scrapped after Nov 1917; all rail at South La Porte was gone by 1919. Headway not known; 120 is a placeholder estimate.",
+      "sources": [
+       "Segment-level: BUCK p.8 (receiver's sale 18 Sep 1917; notice ending service 3 Nov 1917) and Family Tree '11/3/17 - Discontinued LaPorte-Goodrum'; WP-AL agrees.",
+       "https://archive.org/details/gary-railways-images",
+       "https://en.wikipedia.org/wiki/Chicago_%E2%80%93_New_York_Electric_Air_Line_Railroad"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -86.89688,
+      41.569314
+     ],
+     [
+      -86.994212,
+      41.570737
+     ],
+     [
+      -87.045393,
+      41.57139
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Gary and Interurban Railroad",
+    "line": "Gary and Interurban: Westville Road – Goodrum (Air Line)",
+    "id": "gary-and-interurban-westville-road-goodrum",
+    "color": "#20A7D8",
+    "mode": "interurban",
+    "avg_speed_kmh": 30,
+    "speed_source": "Estimate: through cars Hammond - Gary - La Porte took 2 h 30 min for about 46 mi including a 15-minute layover at Gary (BUCK p.10; WP-AL), about 30 km/h. Not a published average.",
+    "geometry_source": "OSM way 167795107 'Chicago - New York Electric Air Line Railroad' (railway=abandoned, start_date 1911-11-01), used verbatim.",
+    "geometry_quality": "Traced 7.68 mi Westville Road - Goodrum against 8 mi documented (BUCK Family Tree; the whole Goodrum - South La Porte tangent is 15 mi in BUCK, 17.5 in WP-AL - traced 16.15). Real grade as mapped in OSM, including the Coffee Creek fill now largely under the Indiana Toll Road; no straight-line leg added.",
+    "segments": [
+     {
+      "start": 1913,
+      "end": 1917,
+      "headway_min": 120,
+      "note": "Gary and Interurban Railroad era: the GSB&C was consolidated into the G&I Railroad on 28 Jan 1913 and the G&I ran the Air Line through cars Hammond - Gary - La Porte, 2 h 30 min, eight weekday round trips (nine at weekends), six each way by 1916 (BUCK p.10). 1 Jan 1916 head-on collision at Brooks killed three. Ends at the receiver's sale of 18 Sep 1917. Headway 120 is an estimate from BUCK's count.",
+      "sources": [
+       "Segment-level: BUCK p.7-8 (consolidation 28 Jan 1913; sale 18 Sep 1917) and p.10 (service); WP-AL agrees.",
+       "https://archive.org/details/gary-railways-images",
+       "https://en.wikipedia.org/wiki/Chicago_%E2%80%93_New_York_Electric_Air_Line_Railroad"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -86.89688,
+      41.569314
+     ],
+     [
+      -86.994212,
+      41.570737
+     ],
+     [
+      -87.045393,
+      41.57139
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Goshen, South Bend and Chicago Railroad",
+    "line": "Electric Air Line: Goodrum – Chesterton",
+    "id": "air-line-goodrum-chesterton",
+    "color": "#D86161",
+    "mode": "interurban",
+    "avg_speed_kmh": 30,
+    "speed_source": "Estimate only: no published run time found for Gary - Valparaiso; assumed similar to the Air Line through cars (about 30 km/h).",
+    "geometry_source": "OpenHistoricalMap way 199426563 'Valparaiso and Northern Railroad' (CC0) north from Goodrum to its end, then OSM Calumet Road / Broadway centrelines into Chesterton.",
+    "geometry_quality": "Traced 2.7 mi Goodrum - Chesterton (Calumet Road at Broadway) against 2.5 mi documented (BUCK Family Tree). OHM grade for the first ~1.5 mi; the last 1.23 mi is a ROAD PROXY on Calumet Road (old IN 49) and Broadway, which BUCK map 2 shows the line following into town ('Main St., now Broadway'); the exact terminal (a store used as ticket office) is not located, so the line stops at Calumet Road & Broadway. A 97 m hop off the named road near the Toll Road interchange. The OHM way's dates (1910-1938) are OHM's own and were NOT used for the drawn years.",
+    "segments": [
+     {
+      "start": 1911,
+      "end": 1912,
+      "headway_min": 60,
+      "note": "Valparaiso & Northern Chesterton branch opened 18 Feb 1911 (BUCK Family Tree and text; WP-AL). Feb-Oct 1911 isolated, with a bus Goodrum - Flint Lake; joined to Valparaiso Oct 1911 and the Air Line Nov 1911; shuttles met Air Line cars. Cars were lettered 'Valparaiso & Northern', a GSB&C subsidiary leased to it; drawn in the Air Line colour for 1910-1912 as the research report recommends (the same Air Line group). Headway 60 is an estimate, not sourced.",
+      "sources": [
+       "Segment-level: BUCK Family Tree and p.7; WP-AL; VID36 for the 1910 opening.",
+       "https://archive.org/details/gary-railways-images",
+       "https://en.wikipedia.org/wiki/Chicago_%E2%80%93_New_York_Electric_Air_Line_Railroad"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -87.045576,
+      41.572896
+     ],
+     [
+      -87.045684,
+      41.575284
+     ],
+     [
+      -87.045279,
+      41.581794
+     ],
+     [
+      -87.044928,
+      41.583719
+     ],
+     [
+      -87.044565,
+      41.586721
+     ],
+     [
+      -87.044554,
+      41.587333
+     ],
+     [
+      -87.044699,
+      41.588514
+     ],
+     [
+      -87.045503,
+      41.591471
+     ],
+     [
+      -87.046346,
+      41.594009
+     ],
+     [
+      -87.046465,
+      41.594085
+     ],
+     [
+      -87.047101,
+      41.595799
+     ],
+     [
+      -87.047194,
+      41.595901
+     ],
+     [
+      -87.047693,
+      41.595965
+     ],
+     [
+      -87.047752,
+      41.597449
+     ],
+     [
+      -87.04859,
+      41.599513
+     ],
+     [
+      -87.051432,
+      41.604237
+     ],
+     [
+      -87.051543,
+      41.604789
+     ],
+     [
+      -87.051767,
+      41.608733
+     ],
+     [
+      -87.05228,
+      41.610737
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Gary and Interurban Railroad",
+    "line": "Gary and Interurban: Goodrum – Chesterton (V&N)",
+    "id": "gary-and-interurban-goodrum-chesterton",
+    "color": "#20A7D8",
+    "mode": "interurban",
+    "avg_speed_kmh": 30,
+    "speed_source": "Estimate only: no published run time found for Gary - Valparaiso; assumed similar to the Air Line through cars (about 30 km/h).",
+    "geometry_source": "OpenHistoricalMap way 199426563 'Valparaiso and Northern Railroad' (CC0) north from Goodrum to its end, then OSM Calumet Road / Broadway centrelines into Chesterton.",
+    "geometry_quality": "Traced 2.7 mi Goodrum - Chesterton (Calumet Road at Broadway) against 2.5 mi documented (BUCK Family Tree). OHM grade for the first ~1.5 mi; the last 1.23 mi is a ROAD PROXY on Calumet Road (old IN 49) and Broadway, which BUCK map 2 shows the line following into town ('Main St., now Broadway'); the exact terminal (a store used as ticket office) is not located, so the line stops at Calumet Road & Broadway. A 97 m hop off the named road near the Toll Road interchange. The OHM way's dates (1910-1938) are OHM's own and were NOT used for the drawn years.",
+    "segments": [
+     {
+      "start": 1913,
+      "end": 1917,
+      "headway_min": 60,
+      "note": "G&I Railroad era (V&N consolidated 28 Jan 1913). Shuttles met Air Line cars at Goodrum/Woodville; one morning and evening tripper ran Chesterton - Gary direct (BUCK p.10). Headway 60 is an estimate.",
+      "sources": [
+       "Segment-level: BUCK p.7-8, p.10.",
+       "https://archive.org/details/gary-railways-images",
+       "https://en.wikipedia.org/wiki/Chicago_%E2%80%93_New_York_Electric_Air_Line_Railroad"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -87.045576,
+      41.572896
+     ],
+     [
+      -87.045684,
+      41.575284
+     ],
+     [
+      -87.045279,
+      41.581794
+     ],
+     [
+      -87.044928,
+      41.583719
+     ],
+     [
+      -87.044565,
+      41.586721
+     ],
+     [
+      -87.044554,
+      41.587333
+     ],
+     [
+      -87.044699,
+      41.588514
+     ],
+     [
+      -87.045503,
+      41.591471
+     ],
+     [
+      -87.046346,
+      41.594009
+     ],
+     [
+      -87.046465,
+      41.594085
+     ],
+     [
+      -87.047101,
+      41.595799
+     ],
+     [
+      -87.047194,
+      41.595901
+     ],
+     [
+      -87.047693,
+      41.595965
+     ],
+     [
+      -87.047752,
+      41.597449
+     ],
+     [
+      -87.04859,
+      41.599513
+     ],
+     [
+      -87.051432,
+      41.604237
+     ],
+     [
+      -87.051543,
+      41.604789
+     ],
+     [
+      -87.051767,
+      41.608733
+     ],
+     [
+      -87.05228,
+      41.610737
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Gary and Valparaiso Railway",
+    "line": "Gary and Valparaiso: Goodrum – Chesterton",
+    "id": "gary-and-valparaiso-goodrum-chesterton",
+    "color": "#D8418F",
+    "mode": "interurban",
+    "avg_speed_kmh": 30,
+    "speed_source": "Estimate only: no published run time found for Gary - Valparaiso; assumed similar to the Air Line through cars (about 30 km/h).",
+    "geometry_source": "OpenHistoricalMap way 199426563 'Valparaiso and Northern Railroad' (CC0) north from Goodrum to its end, then OSM Calumet Road / Broadway centrelines into Chesterton.",
+    "geometry_quality": "Traced 2.7 mi Goodrum - Chesterton (Calumet Road at Broadway) against 2.5 mi documented (BUCK Family Tree). OHM grade for the first ~1.5 mi; the last 1.23 mi is a ROAD PROXY on Calumet Road (old IN 49) and Broadway, which BUCK map 2 shows the line following into town ('Main St., now Broadway'); the exact terminal (a store used as ticket office) is not located, so the line stops at Calumet Road & Broadway. A 97 m hop off the named road near the Toll Road interchange. The OHM way's dates (1910-1938) are OHM's own and were NOT used for the drawn years.",
+    "segments": [
+     {
+      "start": 1917,
+      "end": 1922,
+      "headway_min": 60,
+      "note": "Gary and Valparaiso Railway (incorporated 19 Nov 1917) bought the V&N at the 1917 receiver's sale and leased the Gary & Connecting; from 1917 cars ran through to Gary's North Broadway loop (BUCK). A shuttle car ran Woodville - Chesterton 'until 1922, when it was replaced by a bus' - discontinued 30 Apr 1922 (BUCK Family Tree '4/30/22'; text; WP-AL). BUCK map 8 says the line north of Woodville Jct was 'discontinued in 1927' - the track kept for the Goodrum barn until the 1927 Valparaiso barn replaced it, not passenger service, so 1922-1927 is NOT drawn (Rule 1). Headway 60 is an estimate.",
+      "sources": [
+       "Segment-level: BUCK Family Tree '4/30/22 - Discontinued Chesterton-Woodville' and text p.8; WP-AL.",
+       "https://archive.org/details/gary-railways-images",
+       "https://en.wikipedia.org/wiki/Chicago_%E2%80%93_New_York_Electric_Air_Line_Railroad"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -87.045576,
+      41.572896
+     ],
+     [
+      -87.045684,
+      41.575284
+     ],
+     [
+      -87.045279,
+      41.581794
+     ],
+     [
+      -87.044928,
+      41.583719
+     ],
+     [
+      -87.044565,
+      41.586721
+     ],
+     [
+      -87.044554,
+      41.587333
+     ],
+     [
+      -87.044699,
+      41.588514
+     ],
+     [
+      -87.045503,
+      41.591471
+     ],
+     [
+      -87.046346,
+      41.594009
+     ],
+     [
+      -87.046465,
+      41.594085
+     ],
+     [
+      -87.047101,
+      41.595799
+     ],
+     [
+      -87.047194,
+      41.595901
+     ],
+     [
+      -87.047693,
+      41.595965
+     ],
+     [
+      -87.047752,
+      41.597449
+     ],
+     [
+      -87.04859,
+      41.599513
+     ],
+     [
+      -87.051432,
+      41.604237
+     ],
+     [
+      -87.051543,
+      41.604789
+     ],
+     [
+      -87.051767,
+      41.608733
+     ],
+     [
+      -87.05228,
+      41.610737
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Goshen, South Bend and Chicago Railroad",
+    "line": "Electric Air Line: Goodrum – Woodville Junction",
+    "id": "air-line-goodrum-woodville-junction",
+    "color": "#D86161",
+    "mode": "interurban",
+    "avg_speed_kmh": 30,
+    "speed_source": "Estimate only: no published run time found for Gary - Valparaiso; assumed similar to the Air Line through cars (about 30 km/h).",
+    "geometry_source": "OpenHistoricalMap way 199426563 'Valparaiso and Northern Railroad' (CC0); OSM ways 1163972586/1353045294 tagged 'Valparaiso and Northern Railway' agree with it at Woodville Junction.",
+    "geometry_quality": "Traced 0.75 mi Goodrum - Woodville Junction (over the B&O bridge) against 0.6 mi documented (BUCK Family Tree). Real grade from OHM; no straight-line leg.",
+    "segments": [
+     {
+      "start": 1912,
+      "end": 1912,
+      "headway_min": 60,
+      "note": "B&O bridge link opened 17 Feb 1912 (BUCK Family Tree and text; WP-AL); Air Line cars crossed it to the Gary Connecting line from Aug 1912. Cars were lettered 'Valparaiso & Northern', a GSB&C subsidiary leased to it; drawn in the Air Line colour for 1910-1912 as the research report recommends (the same Air Line group). Headway 60 is an estimate.",
+      "sources": [
+       "Segment-level: BUCK Family Tree; WP-AL.",
+       "https://archive.org/details/gary-railways-images",
+       "https://en.wikipedia.org/wiki/Chicago_%E2%80%93_New_York_Electric_Air_Line_Railroad"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -87.045576,
+      41.572896
+     ],
+     [
+      -87.044706,
+      41.568496
+     ],
+     [
+      -87.044809,
+      41.567888
+     ],
+     [
+      -87.044754,
+      41.567666
+     ],
+     [
+      -87.041915,
+      41.563077
+     ],
+     [
+      -87.041807,
+      41.562701
+     ],
+     [
+      -87.041853,
+      41.562535
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Gary and Interurban Railroad",
+    "line": "Gary and Interurban: Goodrum – Woodville Junction (V&N)",
+    "id": "gary-and-interurban-goodrum-woodville-junction",
+    "color": "#20A7D8",
+    "mode": "interurban",
+    "avg_speed_kmh": 30,
+    "speed_source": "Estimate only: no published run time found for Gary - Valparaiso; assumed similar to the Air Line through cars (about 30 km/h).",
+    "geometry_source": "OpenHistoricalMap way 199426563 'Valparaiso and Northern Railroad' (CC0); OSM ways 1163972586/1353045294 tagged 'Valparaiso and Northern Railway' agree with it at Woodville Junction.",
+    "geometry_quality": "Traced 0.75 mi Goodrum - Woodville Junction (over the B&O bridge) against 0.6 mi documented (BUCK Family Tree). Real grade from OHM; no straight-line leg.",
+    "segments": [
+     {
+      "start": 1913,
+      "end": 1917,
+      "headway_min": 60,
+      "note": "G&I Railroad era; Air Line through cars and Chesterton shuttles. Headway 60 is an estimate.",
+      "sources": [
+       "Segment-level: BUCK Family Tree, p.7-8.",
+       "https://archive.org/details/gary-railways-images"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -87.045576,
+      41.572896
+     ],
+     [
+      -87.044706,
+      41.568496
+     ],
+     [
+      -87.044809,
+      41.567888
+     ],
+     [
+      -87.044754,
+      41.567666
+     ],
+     [
+      -87.041915,
+      41.563077
+     ],
+     [
+      -87.041807,
+      41.562701
+     ],
+     [
+      -87.041853,
+      41.562535
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Gary and Valparaiso Railway",
+    "line": "Gary and Valparaiso: Goodrum – Woodville Junction",
+    "id": "gary-and-valparaiso-goodrum-woodville-junction",
+    "color": "#D8418F",
+    "mode": "interurban",
+    "avg_speed_kmh": 30,
+    "speed_source": "Estimate only: no published run time found for Gary - Valparaiso; assumed similar to the Air Line through cars (about 30 km/h).",
+    "geometry_source": "OpenHistoricalMap way 199426563 'Valparaiso and Northern Railroad' (CC0); OSM ways 1163972586/1353045294 tagged 'Valparaiso and Northern Railway' agree with it at Woodville Junction.",
+    "geometry_quality": "Traced 0.75 mi Goodrum - Woodville Junction (over the B&O bridge) against 0.6 mi documented (BUCK Family Tree). Real grade from OHM; no straight-line leg.",
+    "segments": [
+     {
+      "start": 1917,
+      "end": 1922,
+      "headway_min": 60,
+      "note": "Carried the Woodville - Chesterton shuttle to its end on 30 Apr 1922 (BUCK); Air Line cars until 3 Nov 1917. Headway 60 is an estimate.",
+      "sources": [
+       "Segment-level: BUCK Family Tree '4/30/22'.",
+       "https://archive.org/details/gary-railways-images"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -87.045576,
+      41.572896
+     ],
+     [
+      -87.044706,
+      41.568496
+     ],
+     [
+      -87.044809,
+      41.567888
+     ],
+     [
+      -87.044754,
+      41.567666
+     ],
+     [
+      -87.041915,
+      41.563077
+     ],
+     [
+      -87.041807,
+      41.562701
+     ],
+     [
+      -87.041853,
+      41.562535
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Goshen, South Bend and Chicago Railroad",
+    "line": "Electric Air Line: Valparaiso – Flint Lake",
+    "id": "air-line-valparaiso-flint-lake",
+    "color": "#D86161",
+    "mode": "interurban",
+    "avg_speed_kmh": 30,
+    "speed_source": "Estimate only: no published run time found for Gary - Valparaiso; assumed similar to the Air Line through cars (about 30 km/h).",
+    "geometry_source": "OpenHistoricalMap ways 199447779/199442580 'Valparaiso and Northern Railroad' (CC0) to Lincolnway & Franklin St, Valparaiso.",
+    "geometry_quality": "Traced 3.32 mi Flint Lake - Valparaiso (Lincolnway & Franklin St) against 3 mi documented (BUCK Family Tree); with the line north of Flint Lake, Woodville Jct - Valparaiso traces 7.52 mi against 7.5. Real grade from OHM (Calumet Ave/Franklin St approach included); the reversing wye at Lincolnway is not drawn. No straight-line leg.",
+    "segments": [
+     {
+      "start": 1910,
+      "end": 1912,
+      "headway_min": 60,
+      "note": "Valparaiso - Flint Lake opened 4 Jul 1910 (BUCK Family Tree; VID36 'July 4, 1910'; WP-AL), with two second-hand cars plus construction locomotives hauling benched flatcars (steam - mechanical, fine under Rule 5). The first car left 'near the Methodist church on Franklin avenue' (VID36). Cars were lettered 'Valparaiso & Northern', a GSB&C subsidiary leased to it; drawn in the Air Line colour for 1910-1912 as the research report recommends (the same Air Line group). Headway 60 is an estimate.",
+      "sources": [
+       "Segment-level: BUCK Family Tree and p.7; WP-AL; VID36 for the 1910 opening.",
+       "https://archive.org/details/gary-railways-images",
+       "https://en.wikipedia.org/wiki/Chicago_%E2%80%93_New_York_Electric_Air_Line_Railroad",
+       "https://inportercounty.org/Data/PorterCountyCentennial/Sec1-18_ValpoInterurbanHub.html"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -87.037372,
+      41.513299
+     ],
+     [
+      -87.037304,
+      41.507634
+     ],
+     [
+      -87.039626,
+      41.504148
+     ],
+     [
+      -87.041188,
+      41.501135
+     ],
+     [
+      -87.041865,
+      41.499998
+     ],
+     [
+      -87.044406,
+      41.496472
+     ],
+     [
+      -87.046347,
+      41.493103
+     ],
+     [
+      -87.046544,
+      41.492599
+     ],
+     [
+      -87.050821,
+      41.485408
+     ],
+     [
+      -87.055342,
+      41.478213
+     ],
+     [
+      -87.059705,
+      41.470951
+     ],
+     [
+      -87.059709,
+      41.468861
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Gary and Interurban Railroad",
+    "line": "Gary and Interurban: Valparaiso – Flint Lake (V&N)",
+    "id": "gary-and-interurban-valparaiso-flint-lake",
+    "color": "#20A7D8",
+    "mode": "interurban",
+    "avg_speed_kmh": 30,
+    "speed_source": "Estimate only: no published run time found for Gary - Valparaiso; assumed similar to the Air Line through cars (about 30 km/h).",
+    "geometry_source": "OpenHistoricalMap ways 199447779/199442580 'Valparaiso and Northern Railroad' (CC0) to Lincolnway & Franklin St, Valparaiso.",
+    "geometry_quality": "Traced 3.32 mi Flint Lake - Valparaiso (Lincolnway & Franklin St) against 3 mi documented (BUCK Family Tree); with the line north of Flint Lake, Woodville Jct - Valparaiso traces 7.52 mi against 7.5. Real grade from OHM (Calumet Ave/Franklin St approach included); the reversing wye at Lincolnway is not drawn. No straight-line leg.",
+    "segments": [
+     {
+      "start": 1913,
+      "end": 1917,
+      "headway_min": 60,
+      "note": "G&I Railroad era (V&N consolidated 28 Jan 1913). Headway 60 is an estimate.",
+      "sources": [
+       "Segment-level: BUCK p.7-8.",
+       "https://archive.org/details/gary-railways-images"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -87.037372,
+      41.513299
+     ],
+     [
+      -87.037304,
+      41.507634
+     ],
+     [
+      -87.039626,
+      41.504148
+     ],
+     [
+      -87.041188,
+      41.501135
+     ],
+     [
+      -87.041865,
+      41.499998
+     ],
+     [
+      -87.044406,
+      41.496472
+     ],
+     [
+      -87.046347,
+      41.493103
+     ],
+     [
+      -87.046544,
+      41.492599
+     ],
+     [
+      -87.050821,
+      41.485408
+     ],
+     [
+      -87.055342,
+      41.478213
+     ],
+     [
+      -87.059705,
+      41.470951
+     ],
+     [
+      -87.059709,
+      41.468861
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Gary and Valparaiso Railway",
+    "line": "Gary and Valparaiso: Valparaiso – Flint Lake",
+    "id": "gary-and-valparaiso-valparaiso-flint-lake",
+    "color": "#D8418F",
+    "mode": "interurban",
+    "avg_speed_kmh": 30,
+    "speed_source": "Estimate only: no published run time found for Gary - Valparaiso; assumed similar to the Air Line through cars (about 30 km/h).",
+    "geometry_source": "OpenHistoricalMap ways 199447779/199442580 'Valparaiso and Northern Railroad' (CC0) to Lincolnway & Franklin St, Valparaiso.",
+    "geometry_quality": "Traced 3.32 mi Flint Lake - Valparaiso (Lincolnway & Franklin St) against 3 mi documented (BUCK Family Tree); with the line north of Flint Lake, Woodville Jct - Valparaiso traces 7.52 mi against 7.5. Real grade from OHM (Calumet Ave/Franklin St approach included); the reversing wye at Lincolnway is not drawn. No straight-line leg.",
+    "segments": [
+     {
+      "start": 1917,
+      "end": 1925,
+      "headway_min": 60,
+      "note": "Gary and Valparaiso Railway (incorporated 19 Nov 1917) bought the V&N at the 1917 receiver's sale and leased the Gary & Connecting; from 1917 cars ran through to Gary's North Broadway loop (BUCK). Bondholders tried to scrap the line c.1917-1920; Valparaiso citizens bought it (BUCK; VID36). Hourly service (BUCK p.17). Milk train Valparaiso - Hammond to 1924.",
+      "sources": [
+       "Segment-level: BUCK p.8, p.17; VID36.",
+       "https://archive.org/details/gary-railways-images",
+       "https://inportercounty.org/Data/PorterCountyCentennial/Sec1-18_ValpoInterurbanHub.html"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -87.037372,
+      41.513299
+     ],
+     [
+      -87.037304,
+      41.507634
+     ],
+     [
+      -87.039626,
+      41.504148
+     ],
+     [
+      -87.041188,
+      41.501135
+     ],
+     [
+      -87.041865,
+      41.499998
+     ],
+     [
+      -87.044406,
+      41.496472
+     ],
+     [
+      -87.046347,
+      41.493103
+     ],
+     [
+      -87.046544,
+      41.492599
+     ],
+     [
+      -87.050821,
+      41.485408
+     ],
+     [
+      -87.055342,
+      41.478213
+     ],
+     [
+      -87.059705,
+      41.470951
+     ],
+     [
+      -87.059709,
+      41.468861
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Gary Railways",
+    "line": "Gary Railways: Valparaiso – Flint Lake",
+    "id": "gary-railways-valparaiso-flint-lake",
+    "color": "#9561D8",
+    "mode": "interurban",
+    "avg_speed_kmh": 30,
+    "speed_source": "Estimate only: no published run time found for Gary - Valparaiso; assumed similar to the Air Line through cars (about 30 km/h).",
+    "geometry_source": "OpenHistoricalMap ways 199447779/199442580 'Valparaiso and Northern Railroad' (CC0) to Lincolnway & Franklin St, Valparaiso.",
+    "geometry_quality": "Traced 3.32 mi Flint Lake - Valparaiso (Lincolnway & Franklin St) against 3 mi documented (BUCK Family Tree); with the line north of Flint Lake, Woodville Jct - Valparaiso traces 7.52 mi against 7.5. Real grade from OHM (Calumet Ave/Franklin St approach included); the reversing wye at Lincolnway is not drawn. No straight-line leg.",
+    "segments": [
+     {
+      "start": 1925,
+      "end": 1938,
+      "headway_min": 120,
+      "note": "Gary Railways formed 15 Aug 1925 by consolidation of the Gary Street Ry, Gary & Valparaiso, Gary & Connecting and Gary & Hobart Traction (Midland Utilities' 1924 stock purchase is not drawn as a split). By the late 1920s two-hourly through to Valparaiso (BUCK p.17). Abandoned at the close of business 22 Oct 1938 (BUCK p.19; Family Tree '10/23/38 - Discontinued Garyton-Valparaiso'; WP-AL).",
+      "sources": [
+       "Segment-level: BUCK p.17, p.19 and Family Tree; WP-AL.",
+       "https://archive.org/details/gary-railways-images",
+       "https://en.wikipedia.org/wiki/Chicago_%E2%80%93_New_York_Electric_Air_Line_Railroad",
+       "https://thetrolleydodger.com/2021/12/27/gary-railways-part-one/"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -87.037372,
+      41.513299
+     ],
+     [
+      -87.037304,
+      41.507634
+     ],
+     [
+      -87.039626,
+      41.504148
+     ],
+     [
+      -87.041188,
+      41.501135
+     ],
+     [
+      -87.041865,
+      41.499998
+     ],
+     [
+      -87.044406,
+      41.496472
+     ],
+     [
+      -87.046347,
+      41.493103
+     ],
+     [
+      -87.046544,
+      41.492599
+     ],
+     [
+      -87.050821,
+      41.485408
+     ],
+     [
+      -87.055342,
+      41.478213
+     ],
+     [
+      -87.059705,
+      41.470951
+     ],
+     [
+      -87.059709,
+      41.468861
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Goshen, South Bend and Chicago Railroad",
+    "line": "Electric Air Line: Flint Lake – Woodville Junction",
+    "id": "air-line-flint-lake-woodville-junction",
+    "color": "#D86161",
+    "mode": "interurban",
+    "avg_speed_kmh": 30,
+    "speed_source": "Estimate only: no published run time found for Gary - Valparaiso; assumed similar to the Air Line through cars (about 30 km/h).",
+    "geometry_source": "OpenHistoricalMap ways 199426563/199442580-83 'Valparaiso and Northern Railroad' (CC0), incl. the Long Lake trestle.",
+    "geometry_quality": "Traced 4.2 mi Woodville Junction - Flint Lake against 4.5 mi documented (BUCK Family Tree). Real grade from OHM; no straight-line leg. The Flint Lake cut point is placed 3.0 mi up the OHM line from Valparaiso, matching BUCK's 3-mile Valparaiso - Flint Lake figure; the 1910 Flint Lake terminal itself is not located more precisely than that (it falls ~0.5 mi east of the lake's centre, near Burlington Beach).",
+    "segments": [
+     {
+      "start": 1911,
+      "end": 1912,
+      "headway_min": 60,
+      "note": "Flint Lake - Woodville opened 7 Oct 1911 (BUCK Family Tree; WP-AL), via Long Lake (trestle) and the cut at Wahob. Cars were lettered 'Valparaiso & Northern', a GSB&C subsidiary leased to it; drawn in the Air Line colour for 1910-1912 as the research report recommends (the same Air Line group). Headway 60 is an estimate.",
+      "sources": [
+       "Segment-level: BUCK Family Tree and p.7; WP-AL; VID36 for the 1910 opening.",
+       "https://archive.org/details/gary-railways-images",
+       "https://en.wikipedia.org/wiki/Chicago_%E2%80%93_New_York_Electric_Air_Line_Railroad",
+       "https://inportercounty.org/Data/PorterCountyCentennial/Sec1-18_ValpoInterurbanHub.html"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -87.041853,
+      41.562535
+     ],
+     [
+      -87.045727,
+      41.557014
+     ],
+     [
+      -87.0469,
+      41.554795
+     ],
+     [
+      -87.04704,
+      41.554327
+     ],
+     [
+      -87.047095,
+      41.542884
+     ],
+     [
+      -87.04694,
+      41.542487
+     ],
+     [
+      -87.046015,
+      41.541486
+     ],
+     [
+      -87.045549,
+      41.54117
+     ],
+     [
+      -87.045022,
+      41.53995
+     ],
+     [
+      -87.045098,
+      41.539687
+     ],
+     [
+      -87.045999,
+      41.538813
+     ],
+     [
+      -87.045934,
+      41.537722
+     ],
+     [
+      -87.04564,
+      41.535655
+     ],
+     [
+      -87.045616,
+      41.534917
+     ],
+     [
+      -87.04585,
+      41.534334
+     ],
+     [
+      -87.046157,
+      41.533945
+     ],
+     [
+      -87.048454,
+      41.531802
+     ],
+     [
+      -87.04888,
+      41.531171
+     ],
+     [
+      -87.051847,
+      41.525539
+     ],
+     [
+      -87.05312,
+      41.51995
+     ],
+     [
+      -87.053174,
+      41.51938
+     ],
+     [
+      -87.052969,
+      41.518893
+     ],
+     [
+      -87.052585,
+      41.518477
+     ],
+     [
+      -87.05202,
+      41.518188
+     ],
+     [
+      -87.050896,
+      41.517832
+     ],
+     [
+      -87.042721,
+      41.516931
+     ],
+     [
+      -87.040788,
+      41.516767
+     ],
+     [
+      -87.040171,
+      41.51665
+     ],
+     [
+      -87.039587,
+      41.51645
+     ],
+     [
+      -87.038513,
+      41.515872
+     ],
+     [
+      -87.037902,
+      41.515192
+     ],
+     [
+      -87.037498,
+      41.514196
+     ],
+     [
+      -87.037372,
+      41.513299
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Gary and Interurban Railroad",
+    "line": "Gary and Interurban: Flint Lake – Woodville Junction (V&N)",
+    "id": "gary-and-interurban-flint-lake-woodville-junction",
+    "color": "#20A7D8",
+    "mode": "interurban",
+    "avg_speed_kmh": 30,
+    "speed_source": "Estimate only: no published run time found for Gary - Valparaiso; assumed similar to the Air Line through cars (about 30 km/h).",
+    "geometry_source": "OpenHistoricalMap ways 199426563/199442580-83 'Valparaiso and Northern Railroad' (CC0), incl. the Long Lake trestle.",
+    "geometry_quality": "Traced 4.2 mi Woodville Junction - Flint Lake against 4.5 mi documented (BUCK Family Tree). Real grade from OHM; no straight-line leg. The Flint Lake cut point is placed 3.0 mi up the OHM line from Valparaiso, matching BUCK's 3-mile Valparaiso - Flint Lake figure; the 1910 Flint Lake terminal itself is not located more precisely than that (it falls ~0.5 mi east of the lake's centre, near Burlington Beach).",
+    "segments": [
+     {
+      "start": 1913,
+      "end": 1917,
+      "headway_min": 60,
+      "note": "G&I Railroad era (V&N consolidated 28 Jan 1913). Headway 60 is an estimate.",
+      "sources": [
+       "Segment-level: BUCK p.7-8.",
+       "https://archive.org/details/gary-railways-images"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -87.041853,
+      41.562535
+     ],
+     [
+      -87.045727,
+      41.557014
+     ],
+     [
+      -87.0469,
+      41.554795
+     ],
+     [
+      -87.04704,
+      41.554327
+     ],
+     [
+      -87.047095,
+      41.542884
+     ],
+     [
+      -87.04694,
+      41.542487
+     ],
+     [
+      -87.046015,
+      41.541486
+     ],
+     [
+      -87.045549,
+      41.54117
+     ],
+     [
+      -87.045022,
+      41.53995
+     ],
+     [
+      -87.045098,
+      41.539687
+     ],
+     [
+      -87.045999,
+      41.538813
+     ],
+     [
+      -87.045934,
+      41.537722
+     ],
+     [
+      -87.04564,
+      41.535655
+     ],
+     [
+      -87.045616,
+      41.534917
+     ],
+     [
+      -87.04585,
+      41.534334
+     ],
+     [
+      -87.046157,
+      41.533945
+     ],
+     [
+      -87.048454,
+      41.531802
+     ],
+     [
+      -87.04888,
+      41.531171
+     ],
+     [
+      -87.051847,
+      41.525539
+     ],
+     [
+      -87.05312,
+      41.51995
+     ],
+     [
+      -87.053174,
+      41.51938
+     ],
+     [
+      -87.052969,
+      41.518893
+     ],
+     [
+      -87.052585,
+      41.518477
+     ],
+     [
+      -87.05202,
+      41.518188
+     ],
+     [
+      -87.050896,
+      41.517832
+     ],
+     [
+      -87.042721,
+      41.516931
+     ],
+     [
+      -87.040788,
+      41.516767
+     ],
+     [
+      -87.040171,
+      41.51665
+     ],
+     [
+      -87.039587,
+      41.51645
+     ],
+     [
+      -87.038513,
+      41.515872
+     ],
+     [
+      -87.037902,
+      41.515192
+     ],
+     [
+      -87.037498,
+      41.514196
+     ],
+     [
+      -87.037372,
+      41.513299
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Gary and Valparaiso Railway",
+    "line": "Gary and Valparaiso: Flint Lake – Woodville Junction",
+    "id": "gary-and-valparaiso-flint-lake-woodville-junction",
+    "color": "#D8418F",
+    "mode": "interurban",
+    "avg_speed_kmh": 30,
+    "speed_source": "Estimate only: no published run time found for Gary - Valparaiso; assumed similar to the Air Line through cars (about 30 km/h).",
+    "geometry_source": "OpenHistoricalMap ways 199426563/199442580-83 'Valparaiso and Northern Railroad' (CC0), incl. the Long Lake trestle.",
+    "geometry_quality": "Traced 4.2 mi Woodville Junction - Flint Lake against 4.5 mi documented (BUCK Family Tree). Real grade from OHM; no straight-line leg. The Flint Lake cut point is placed 3.0 mi up the OHM line from Valparaiso, matching BUCK's 3-mile Valparaiso - Flint Lake figure; the 1910 Flint Lake terminal itself is not located more precisely than that (it falls ~0.5 mi east of the lake's centre, near Burlington Beach).",
+    "segments": [
+     {
+      "start": 1917,
+      "end": 1925,
+      "headway_min": 60,
+      "note": "Gary and Valparaiso Railway (incorporated 19 Nov 1917) bought the V&N at the 1917 receiver's sale and leased the Gary & Connecting; from 1917 cars ran through to Gary's North Broadway loop (BUCK). Bondholders tried to scrap the line c.1917-1920; Valparaiso citizens bought it (BUCK; VID36). Hourly service (BUCK p.17). Milk train Valparaiso - Hammond to 1924.",
+      "sources": [
+       "Segment-level: BUCK p.8, p.17; VID36.",
+       "https://archive.org/details/gary-railways-images",
+       "https://inportercounty.org/Data/PorterCountyCentennial/Sec1-18_ValpoInterurbanHub.html"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -87.041853,
+      41.562535
+     ],
+     [
+      -87.045727,
+      41.557014
+     ],
+     [
+      -87.0469,
+      41.554795
+     ],
+     [
+      -87.04704,
+      41.554327
+     ],
+     [
+      -87.047095,
+      41.542884
+     ],
+     [
+      -87.04694,
+      41.542487
+     ],
+     [
+      -87.046015,
+      41.541486
+     ],
+     [
+      -87.045549,
+      41.54117
+     ],
+     [
+      -87.045022,
+      41.53995
+     ],
+     [
+      -87.045098,
+      41.539687
+     ],
+     [
+      -87.045999,
+      41.538813
+     ],
+     [
+      -87.045934,
+      41.537722
+     ],
+     [
+      -87.04564,
+      41.535655
+     ],
+     [
+      -87.045616,
+      41.534917
+     ],
+     [
+      -87.04585,
+      41.534334
+     ],
+     [
+      -87.046157,
+      41.533945
+     ],
+     [
+      -87.048454,
+      41.531802
+     ],
+     [
+      -87.04888,
+      41.531171
+     ],
+     [
+      -87.051847,
+      41.525539
+     ],
+     [
+      -87.05312,
+      41.51995
+     ],
+     [
+      -87.053174,
+      41.51938
+     ],
+     [
+      -87.052969,
+      41.518893
+     ],
+     [
+      -87.052585,
+      41.518477
+     ],
+     [
+      -87.05202,
+      41.518188
+     ],
+     [
+      -87.050896,
+      41.517832
+     ],
+     [
+      -87.042721,
+      41.516931
+     ],
+     [
+      -87.040788,
+      41.516767
+     ],
+     [
+      -87.040171,
+      41.51665
+     ],
+     [
+      -87.039587,
+      41.51645
+     ],
+     [
+      -87.038513,
+      41.515872
+     ],
+     [
+      -87.037902,
+      41.515192
+     ],
+     [
+      -87.037498,
+      41.514196
+     ],
+     [
+      -87.037372,
+      41.513299
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Gary Railways",
+    "line": "Gary Railways: Flint Lake – Woodville Junction",
+    "id": "gary-railways-flint-lake-woodville-junction",
+    "color": "#9561D8",
+    "mode": "interurban",
+    "avg_speed_kmh": 30,
+    "speed_source": "Estimate only: no published run time found for Gary - Valparaiso; assumed similar to the Air Line through cars (about 30 km/h).",
+    "geometry_source": "OpenHistoricalMap ways 199426563/199442580-83 'Valparaiso and Northern Railroad' (CC0), incl. the Long Lake trestle.",
+    "geometry_quality": "Traced 4.2 mi Woodville Junction - Flint Lake against 4.5 mi documented (BUCK Family Tree). Real grade from OHM; no straight-line leg. The Flint Lake cut point is placed 3.0 mi up the OHM line from Valparaiso, matching BUCK's 3-mile Valparaiso - Flint Lake figure; the 1910 Flint Lake terminal itself is not located more precisely than that (it falls ~0.5 mi east of the lake's centre, near Burlington Beach).",
+    "segments": [
+     {
+      "start": 1925,
+      "end": 1938,
+      "headway_min": 120,
+      "note": "Gary Railways formed 15 Aug 1925 by consolidation of the Gary Street Ry, Gary & Valparaiso, Gary & Connecting and Gary & Hobart Traction (Midland Utilities' 1924 stock purchase is not drawn as a split). By the late 1920s two-hourly through to Valparaiso (BUCK p.17). Abandoned at the close of business 22 Oct 1938 (BUCK p.19; Family Tree '10/23/38 - Discontinued Garyton-Valparaiso'; WP-AL).",
+      "sources": [
+       "Segment-level: BUCK p.17, p.19 and Family Tree; WP-AL.",
+       "https://archive.org/details/gary-railways-images",
+       "https://en.wikipedia.org/wiki/Chicago_%E2%80%93_New_York_Electric_Air_Line_Railroad",
+       "https://thetrolleydodger.com/2021/12/27/gary-railways-part-one/"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -87.041853,
+      41.562535
+     ],
+     [
+      -87.045727,
+      41.557014
+     ],
+     [
+      -87.0469,
+      41.554795
+     ],
+     [
+      -87.04704,
+      41.554327
+     ],
+     [
+      -87.047095,
+      41.542884
+     ],
+     [
+      -87.04694,
+      41.542487
+     ],
+     [
+      -87.046015,
+      41.541486
+     ],
+     [
+      -87.045549,
+      41.54117
+     ],
+     [
+      -87.045022,
+      41.53995
+     ],
+     [
+      -87.045098,
+      41.539687
+     ],
+     [
+      -87.045999,
+      41.538813
+     ],
+     [
+      -87.045934,
+      41.537722
+     ],
+     [
+      -87.04564,
+      41.535655
+     ],
+     [
+      -87.045616,
+      41.534917
+     ],
+     [
+      -87.04585,
+      41.534334
+     ],
+     [
+      -87.046157,
+      41.533945
+     ],
+     [
+      -87.048454,
+      41.531802
+     ],
+     [
+      -87.04888,
+      41.531171
+     ],
+     [
+      -87.051847,
+      41.525539
+     ],
+     [
+      -87.05312,
+      41.51995
+     ],
+     [
+      -87.053174,
+      41.51938
+     ],
+     [
+      -87.052969,
+      41.518893
+     ],
+     [
+      -87.052585,
+      41.518477
+     ],
+     [
+      -87.05202,
+      41.518188
+     ],
+     [
+      -87.050896,
+      41.517832
+     ],
+     [
+      -87.042721,
+      41.516931
+     ],
+     [
+      -87.040788,
+      41.516767
+     ],
+     [
+      -87.040171,
+      41.51665
+     ],
+     [
+      -87.039587,
+      41.51645
+     ],
+     [
+      -87.038513,
+      41.515872
+     ],
+     [
+      -87.037902,
+      41.515192
+     ],
+     [
+      -87.037498,
+      41.514196
+     ],
+     [
+      -87.037372,
+      41.513299
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Gary and Interurban Railroad",
+    "line": "Gary and Interurban: Gary – Garyton",
+    "id": "gary-and-interurban-gary-garyton",
+    "color": "#20A7D8",
+    "mode": "interurban",
+    "avg_speed_kmh": 30,
+    "speed_source": "Estimate: through cars Hammond - Gary - La Porte took 2 h 30 min for about 46 mi including a 15-minute layover at Gary (BUCK p.10; WP-AL), about 30 km/h. Not a published average.",
+    "geometry_source": "OSM 11th Avenue and Central Avenue (Gary, Lake Station), Fairview Street (Lake Station) centrelines, then untagged OSM railway=abandoned ways 1163786498-1163786504 and the abandoned crossover 1163972598 east of Fairview.",
+    "geometry_quality": "Traced 6.92 mi Gary (11th Ave & Broadway) - Garyton against 7.4 mi documented (BUCK Family Tree). ROAD PROXY on 11th Ave, Central Ave and Fairview St, drawn along the street the track occupied, per Buckley's trackage map 1 (BUCK pp.32-33) and WP-AL's street list, on today's OSM street centreline (WP-AL: 'south-east along Central Avenue through Kimmel and Pine Street to East Gary, which it entered on Fairview Avenue'); real abandoned grade from Lake Station to Garyton where OSM maps it, with short off-road hops (54 m, 280 m) between mapped pieces. Garyton is placed at the Michigan Central crossing (OSM neighbourhood node 'Garyton', ~0.2 mi away), not at Willowcreek Rd as the research report guessed. The 1938 Garyton loop is not drawn.",
+    "segments": [
+     {
+      "start": 1912,
+      "end": 1917,
+      "headway_min": 60,
+      "note": "Gary (11th & Broadway) - East Gary opened 6 Jan 1912 ('operation was begun by the Gary and Interurban Ry. on January 6, 1912', BUCK; WP-AL); East Gary - Garyton with the line to Woodville, formal opening 14 Aug 1912 (both pieces start in 1912). Owned by the Gary Connecting Railways (a GSB&C subsidiary) and leased to the GSB&C, but 'operation was begun by the Gary and Interurban Ry.' (BUCK) for locals while Air Line cars ran through; drawn in the Gary and Interurban colour from 1912, as the research report recommends, so there is no one-year Air Line sliver. G&I Railroad from 28 Jan 1913 to the 18 Sep 1917 sale. Headway 60 is an estimate.",
+      "sources": [
+       "Segment-level: BUCK p.7 ('operation was begun by the Gary and Interurban Ry. on January 6, 1912'; 14 Aug 1912 opening) and Family Tree; WP-AL.",
+       "https://archive.org/details/gary-railways-images",
+       "https://en.wikipedia.org/wiki/Chicago_%E2%80%93_New_York_Electric_Air_Line_Railroad"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -87.33702,
+      41.591811
+     ],
+     [
+      -87.333292,
+      41.591776
+     ],
+     [
+      -87.3322,
+      41.591707
+     ],
+     [
+      -87.330401,
+      41.591225
+     ],
+     [
+      -87.326633,
+      41.589979
+     ],
+     [
+      -87.320392,
+      41.587415
+     ],
+     [
+      -87.319134,
+      41.586653
+     ],
+     [
+      -87.287793,
+      41.573701
+     ],
+     [
+      -87.281134,
+      41.571154
+     ],
+     [
+      -87.279905,
+      41.570743
+     ],
+     [
+      -87.276909,
+      41.570123
+     ],
+     [
+      -87.275044,
+      41.569864
+     ],
+     [
+      -87.272508,
+      41.56968
+     ],
+     [
+      -87.271307,
+      41.569662
+     ],
+     [
+      -87.269492,
+      41.56975
+     ],
+     [
+      -87.267654,
+      41.569948
+     ],
+     [
+      -87.265277,
+      41.570392
+     ],
+     [
+      -87.262851,
+      41.570948
+     ],
+     [
+      -87.260513,
+      41.571337
+     ],
+     [
+      -87.257124,
+      41.571353
+     ],
+     [
+      -87.256652,
+      41.571337
+     ],
+     [
+      -87.25661,
+      41.571408
+     ],
+     [
+      -87.241517,
+      41.574658
+     ],
+     [
+      -87.231904,
+      41.574658
+     ],
+     [
+      -87.23173,
+      41.574613
+     ],
+     [
+      -87.231404,
+      41.574397
+     ],
+     [
+      -87.231042,
+      41.57434
+     ],
+     [
+      -87.221978,
+      41.574373
+     ],
+     [
+      -87.221967,
+      41.573885
+     ],
+     [
+      -87.214638,
+      41.573634
+     ],
+     [
+      -87.213386,
+      41.573491
+     ],
+     [
+      -87.212198,
+      41.573169
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Gary and Valparaiso Railway",
+    "line": "Gary and Valparaiso: Gary – Garyton",
+    "id": "gary-and-valparaiso-gary-garyton",
+    "color": "#D8418F",
+    "mode": "interurban",
+    "avg_speed_kmh": 30,
+    "speed_source": "Estimate: through cars Hammond - Gary - La Porte took 2 h 30 min for about 46 mi including a 15-minute layover at Gary (BUCK p.10; WP-AL), about 30 km/h. Not a published average.",
+    "geometry_source": "OSM 11th Avenue and Central Avenue (Gary, Lake Station), Fairview Street (Lake Station) centrelines, then untagged OSM railway=abandoned ways 1163786498-1163786504 and the abandoned crossover 1163972598 east of Fairview.",
+    "geometry_quality": "Traced 6.92 mi Gary (11th Ave & Broadway) - Garyton against 7.4 mi documented (BUCK Family Tree). ROAD PROXY on 11th Ave, Central Ave and Fairview St, drawn along the street the track occupied, per Buckley's trackage map 1 (BUCK pp.32-33) and WP-AL's street list, on today's OSM street centreline (WP-AL: 'south-east along Central Avenue through Kimmel and Pine Street to East Gary, which it entered on Fairview Avenue'); real abandoned grade from Lake Station to Garyton where OSM maps it, with short off-road hops (54 m, 280 m) between mapped pieces. Garyton is placed at the Michigan Central crossing (OSM neighbourhood node 'Garyton', ~0.2 mi away), not at Willowcreek Rd as the research report guessed. The 1938 Garyton loop is not drawn.",
+    "segments": [
+     {
+      "start": 1917,
+      "end": 1925,
+      "headway_min": 60,
+      "note": "Gary and Valparaiso Ry, lessee from 19 Nov 1917 (line resold to the Gary & Connecting RR 20 Jul 1920, still leased to the G&V). Hourly (BUCK p.17); the hourly figure is BUCK's for the 1920s and is applied to the span as an estimate.",
+      "sources": [
+       "Segment-level: BUCK p.8, p.17.",
+       "https://archive.org/details/gary-railways-images"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -87.33702,
+      41.591811
+     ],
+     [
+      -87.333292,
+      41.591776
+     ],
+     [
+      -87.3322,
+      41.591707
+     ],
+     [
+      -87.330401,
+      41.591225
+     ],
+     [
+      -87.326633,
+      41.589979
+     ],
+     [
+      -87.320392,
+      41.587415
+     ],
+     [
+      -87.319134,
+      41.586653
+     ],
+     [
+      -87.287793,
+      41.573701
+     ],
+     [
+      -87.281134,
+      41.571154
+     ],
+     [
+      -87.279905,
+      41.570743
+     ],
+     [
+      -87.276909,
+      41.570123
+     ],
+     [
+      -87.275044,
+      41.569864
+     ],
+     [
+      -87.272508,
+      41.56968
+     ],
+     [
+      -87.271307,
+      41.569662
+     ],
+     [
+      -87.269492,
+      41.56975
+     ],
+     [
+      -87.267654,
+      41.569948
+     ],
+     [
+      -87.265277,
+      41.570392
+     ],
+     [
+      -87.262851,
+      41.570948
+     ],
+     [
+      -87.260513,
+      41.571337
+     ],
+     [
+      -87.257124,
+      41.571353
+     ],
+     [
+      -87.256652,
+      41.571337
+     ],
+     [
+      -87.25661,
+      41.571408
+     ],
+     [
+      -87.241517,
+      41.574658
+     ],
+     [
+      -87.231904,
+      41.574658
+     ],
+     [
+      -87.23173,
+      41.574613
+     ],
+     [
+      -87.231404,
+      41.574397
+     ],
+     [
+      -87.231042,
+      41.57434
+     ],
+     [
+      -87.221978,
+      41.574373
+     ],
+     [
+      -87.221967,
+      41.573885
+     ],
+     [
+      -87.214638,
+      41.573634
+     ],
+     [
+      -87.213386,
+      41.573491
+     ],
+     [
+      -87.212198,
+      41.573169
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Gary Railways",
+    "line": "Gary Railways: Gary – Garyton",
+    "id": "gary-railways-gary-garyton",
+    "color": "#9561D8",
+    "mode": "interurban",
+    "avg_speed_kmh": 30,
+    "speed_source": "Estimate: through cars Hammond - Gary - La Porte took 2 h 30 min for about 46 mi including a 15-minute layover at Gary (BUCK p.10; WP-AL), about 30 km/h. Not a published average.",
+    "geometry_source": "OSM 11th Avenue and Central Avenue (Gary, Lake Station), Fairview Street (Lake Station) centrelines, then untagged OSM railway=abandoned ways 1163786498-1163786504 and the abandoned crossover 1163972598 east of Fairview.",
+    "geometry_quality": "Traced 6.92 mi Gary (11th Ave & Broadway) - Garyton against 7.4 mi documented (BUCK Family Tree). ROAD PROXY on 11th Ave, Central Ave and Fairview St, drawn along the street the track occupied, per Buckley's trackage map 1 (BUCK pp.32-33) and WP-AL's street list, on today's OSM street centreline (WP-AL: 'south-east along Central Avenue through Kimmel and Pine Street to East Gary, which it entered on Fairview Avenue'); real abandoned grade from Lake Station to Garyton where OSM maps it, with short off-road hops (54 m, 280 m) between mapped pieces. Garyton is placed at the Michigan Central crossing (OSM neighbourhood node 'Garyton', ~0.2 mi away), not at Willowcreek Rd as the research report guessed. The 1938 Garyton loop is not drawn.",
+    "segments": [
+     {
+      "start": 1925,
+      "end": 1942,
+      "headway_min": 60,
+      "note": "Gary Railways from the 15 Aug 1925 consolidation. After the Valparaiso line closed (Oct 1938) a Gary - Garyton service to a new loop, using ex-Crown Point cars 50/51 (BUCK p.17). Last trolleys 25 Jan 1942 (BUCK p.19; Family Tree '1/25/42 - Discontinued Gary-Garyton (7.4 miles)'; HICKS) - CONFLICT: WP-AL says 22 Oct 1942; same year, so the drawn span is unaffected. Headway 60 is an estimate (hourly to Garyton in the late 1920s, BUCK p.17).",
+      "sources": [
+       "Segment-level: BUCK p.17, p.19 and Family Tree; HICKS; WP-AL (conflict noted).",
+       "https://archive.org/details/gary-railways-images",
+       "https://hickscarworks.blogspot.com/2023/09/h19.html",
+       "https://en.wikipedia.org/wiki/Chicago_%E2%80%93_New_York_Electric_Air_Line_Railroad"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -87.33702,
+      41.591811
+     ],
+     [
+      -87.333292,
+      41.591776
+     ],
+     [
+      -87.3322,
+      41.591707
+     ],
+     [
+      -87.330401,
+      41.591225
+     ],
+     [
+      -87.326633,
+      41.589979
+     ],
+     [
+      -87.320392,
+      41.587415
+     ],
+     [
+      -87.319134,
+      41.586653
+     ],
+     [
+      -87.287793,
+      41.573701
+     ],
+     [
+      -87.281134,
+      41.571154
+     ],
+     [
+      -87.279905,
+      41.570743
+     ],
+     [
+      -87.276909,
+      41.570123
+     ],
+     [
+      -87.275044,
+      41.569864
+     ],
+     [
+      -87.272508,
+      41.56968
+     ],
+     [
+      -87.271307,
+      41.569662
+     ],
+     [
+      -87.269492,
+      41.56975
+     ],
+     [
+      -87.267654,
+      41.569948
+     ],
+     [
+      -87.265277,
+      41.570392
+     ],
+     [
+      -87.262851,
+      41.570948
+     ],
+     [
+      -87.260513,
+      41.571337
+     ],
+     [
+      -87.257124,
+      41.571353
+     ],
+     [
+      -87.256652,
+      41.571337
+     ],
+     [
+      -87.25661,
+      41.571408
+     ],
+     [
+      -87.241517,
+      41.574658
+     ],
+     [
+      -87.231904,
+      41.574658
+     ],
+     [
+      -87.23173,
+      41.574613
+     ],
+     [
+      -87.231404,
+      41.574397
+     ],
+     [
+      -87.231042,
+      41.57434
+     ],
+     [
+      -87.221978,
+      41.574373
+     ],
+     [
+      -87.221967,
+      41.573885
+     ],
+     [
+      -87.214638,
+      41.573634
+     ],
+     [
+      -87.213386,
+      41.573491
+     ],
+     [
+      -87.212198,
+      41.573169
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Gary and Interurban Railroad",
+    "line": "Gary and Interurban: Garyton – Woodville Junction",
+    "id": "gary-and-interurban-garyton-woodville-junction",
+    "color": "#20A7D8",
+    "mode": "interurban",
+    "avg_speed_kmh": 30,
+    "speed_source": "Estimate: through cars Hammond - Gary - La Porte took 2 h 30 min for about 46 mi including a 15-minute layover at Gary (BUCK p.10; WP-AL), about 30 km/h. Not a published average.",
+    "geometry_source": "Untagged OSM railway=abandoned ways 1163786493/1163786494/1163786505 (the Gary Connecting grade at ~41.572 N east of Garyton, then hugging the B&O to Woodville Junction), plus OSM Mulberry Avenue / Central Avenue (Portage) where the grade is now a street.",
+    "geometry_quality": "Traced 8.93 mi Garyton - Woodville Junction against ~8.3-8.6 mi implied by BUCK (Gary - Woodville 16 mi, of which Gary - Garyton 7.4). APPROXIMATED, straight line: 0.75 mi across the Indiana Toll Road / I-94 interchange area between the two mapped grade pieces west of Babcock. The untagged OSM ways are not named for the railroad; they are identified by their course (WP-AL: 'the authorised route of the Air Line ... through Garyton, Crisman, McCool and Babcock before following the B&O through Eastman to Woodville Junction'; BUCK map 2).",
+    "segments": [
+     {
+      "start": 1912,
+      "end": 1917,
+      "headway_min": 60,
+      "note": "Track complete 5 Aug, formal opening 14 Aug 1912 (BUCK; WP-AL); regular Hammond - La Porte service from 5 Sep 1912. Crisman, McCool, Babcock, then beside the B&O through Esserman to Woodville Jct. Calvary Cemetery funeral car from 1915. Owned by the Gary Connecting Railways (a GSB&C subsidiary) and leased to the GSB&C, but 'operation was begun by the Gary and Interurban Ry.' (BUCK) for locals while Air Line cars ran through; drawn in the Gary and Interurban colour from 1912, as the research report recommends, so there is no one-year Air Line sliver. G&I Railroad from 28 Jan 1913 to the 18 Sep 1917 sale. Headway 60 is an estimate.",
+      "sources": [
+       "Segment-level: BUCK p.7 ('operation was begun by the Gary and Interurban Ry. on January 6, 1912'; 14 Aug 1912 opening) and Family Tree; WP-AL.",
+       "https://archive.org/details/gary-railways-images",
+       "https://en.wikipedia.org/wiki/Chicago_%E2%80%93_New_York_Electric_Air_Line_Railroad"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -87.212198,
+      41.573169
+     ],
+     [
+      -87.209388,
+      41.572357
+     ],
+     [
+      -87.208261,
+      41.572136
+     ],
+     [
+      -87.205696,
+      41.57191
+     ],
+     [
+      -87.202475,
+      41.571879
+     ],
+     [
+      -87.202177,
+      41.571793
+     ],
+     [
+      -87.192702,
+      41.57174
+     ],
+     [
+      -87.176272,
+      41.571785
+     ],
+     [
+      -87.11957,
+      41.571754
+     ],
+     [
+      -87.1196,
+      41.5718
+     ],
+     [
+      -87.104408,
+      41.571684
+     ],
+     [
+      -87.103024,
+      41.571511
+     ],
+     [
+      -87.076416,
+      41.56625
+     ],
+     [
+      -87.07573,
+      41.566
+     ],
+     [
+      -87.074303,
+      41.565014
+     ],
+     [
+      -87.072779,
+      41.564343
+     ],
+     [
+      -87.072468,
+      41.56427
+     ],
+     [
+      -87.067844,
+      41.564202
+     ],
+     [
+      -87.066567,
+      41.564343
+     ],
+     [
+      -87.052395,
+      41.564375
+     ],
+     [
+      -87.042421,
+      41.562728
+     ],
+     [
+      -87.042198,
+      41.562615
+     ],
+     [
+      -87.042058,
+      41.56239
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Gary and Valparaiso Railway",
+    "line": "Gary and Valparaiso: Garyton – Woodville Junction",
+    "id": "gary-and-valparaiso-garyton-woodville-junction",
+    "color": "#D8418F",
+    "mode": "interurban",
+    "avg_speed_kmh": 30,
+    "speed_source": "Estimate: through cars Hammond - Gary - La Porte took 2 h 30 min for about 46 mi including a 15-minute layover at Gary (BUCK p.10; WP-AL), about 30 km/h. Not a published average.",
+    "geometry_source": "Untagged OSM railway=abandoned ways 1163786493/1163786494/1163786505 (the Gary Connecting grade at ~41.572 N east of Garyton, then hugging the B&O to Woodville Junction), plus OSM Mulberry Avenue / Central Avenue (Portage) where the grade is now a street.",
+    "geometry_quality": "Traced 8.93 mi Garyton - Woodville Junction against ~8.3-8.6 mi implied by BUCK (Gary - Woodville 16 mi, of which Gary - Garyton 7.4). APPROXIMATED, straight line: 0.75 mi across the Indiana Toll Road / I-94 interchange area between the two mapped grade pieces west of Babcock. The untagged OSM ways are not named for the railroad; they are identified by their course (WP-AL: 'the authorised route of the Air Line ... through Garyton, Crisman, McCool and Babcock before following the B&O through Eastman to Woodville Junction'; BUCK map 2).",
+    "segments": [
+     {
+      "start": 1917,
+      "end": 1925,
+      "headway_min": 60,
+      "note": "Gary and Valparaiso Ry, lessee from 19 Nov 1917 (line resold to the Gary & Connecting RR 20 Jul 1920, still leased to the G&V). Hourly (BUCK p.17); the hourly figure is BUCK's for the 1920s and is applied to the span as an estimate.",
+      "sources": [
+       "Segment-level: BUCK p.8, p.17.",
+       "https://archive.org/details/gary-railways-images"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -87.212198,
+      41.573169
+     ],
+     [
+      -87.209388,
+      41.572357
+     ],
+     [
+      -87.208261,
+      41.572136
+     ],
+     [
+      -87.205696,
+      41.57191
+     ],
+     [
+      -87.202475,
+      41.571879
+     ],
+     [
+      -87.202177,
+      41.571793
+     ],
+     [
+      -87.192702,
+      41.57174
+     ],
+     [
+      -87.176272,
+      41.571785
+     ],
+     [
+      -87.11957,
+      41.571754
+     ],
+     [
+      -87.1196,
+      41.5718
+     ],
+     [
+      -87.104408,
+      41.571684
+     ],
+     [
+      -87.103024,
+      41.571511
+     ],
+     [
+      -87.076416,
+      41.56625
+     ],
+     [
+      -87.07573,
+      41.566
+     ],
+     [
+      -87.074303,
+      41.565014
+     ],
+     [
+      -87.072779,
+      41.564343
+     ],
+     [
+      -87.072468,
+      41.56427
+     ],
+     [
+      -87.067844,
+      41.564202
+     ],
+     [
+      -87.066567,
+      41.564343
+     ],
+     [
+      -87.052395,
+      41.564375
+     ],
+     [
+      -87.042421,
+      41.562728
+     ],
+     [
+      -87.042198,
+      41.562615
+     ],
+     [
+      -87.042058,
+      41.56239
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Gary Railways",
+    "line": "Gary Railways: Garyton – Woodville Junction",
+    "id": "gary-railways-garyton-woodville-junction",
+    "color": "#9561D8",
+    "mode": "interurban",
+    "avg_speed_kmh": 30,
+    "speed_source": "Estimate: through cars Hammond - Gary - La Porte took 2 h 30 min for about 46 mi including a 15-minute layover at Gary (BUCK p.10; WP-AL), about 30 km/h. Not a published average.",
+    "geometry_source": "Untagged OSM railway=abandoned ways 1163786493/1163786494/1163786505 (the Gary Connecting grade at ~41.572 N east of Garyton, then hugging the B&O to Woodville Junction), plus OSM Mulberry Avenue / Central Avenue (Portage) where the grade is now a street.",
+    "geometry_quality": "Traced 8.93 mi Garyton - Woodville Junction against ~8.3-8.6 mi implied by BUCK (Gary - Woodville 16 mi, of which Gary - Garyton 7.4). APPROXIMATED, straight line: 0.75 mi across the Indiana Toll Road / I-94 interchange area between the two mapped grade pieces west of Babcock. The untagged OSM ways are not named for the railroad; they are identified by their course (WP-AL: 'the authorised route of the Air Line ... through Garyton, Crisman, McCool and Babcock before following the B&O through Eastman to Woodville Junction'; BUCK map 2).",
+    "segments": [
+     {
+      "start": 1925,
+      "end": 1938,
+      "headway_min": 60,
+      "note": "Gary Railways from the 15 Aug 1925 consolidation. Valparaiso service cut back to Garyton at the close of business 22 Oct 1938 (BUCK p.19; WP-AL). Headway 60 is an estimate.",
+      "sources": [
+       "Segment-level: BUCK p.17, p.19 and Family Tree; HICKS; WP-AL (conflict noted).",
+       "https://archive.org/details/gary-railways-images",
+       "https://hickscarworks.blogspot.com/2023/09/h19.html",
+       "https://en.wikipedia.org/wiki/Chicago_%E2%80%93_New_York_Electric_Air_Line_Railroad"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -87.212198,
+      41.573169
+     ],
+     [
+      -87.209388,
+      41.572357
+     ],
+     [
+      -87.208261,
+      41.572136
+     ],
+     [
+      -87.205696,
+      41.57191
+     ],
+     [
+      -87.202475,
+      41.571879
+     ],
+     [
+      -87.202177,
+      41.571793
+     ],
+     [
+      -87.192702,
+      41.57174
+     ],
+     [
+      -87.176272,
+      41.571785
+     ],
+     [
+      -87.11957,
+      41.571754
+     ],
+     [
+      -87.1196,
+      41.5718
+     ],
+     [
+      -87.104408,
+      41.571684
+     ],
+     [
+      -87.103024,
+      41.571511
+     ],
+     [
+      -87.076416,
+      41.56625
+     ],
+     [
+      -87.07573,
+      41.566
+     ],
+     [
+      -87.074303,
+      41.565014
+     ],
+     [
+      -87.072779,
+      41.564343
+     ],
+     [
+      -87.072468,
+      41.56427
+     ],
+     [
+      -87.067844,
+      41.564202
+     ],
+     [
+      -87.066567,
+      41.564343
+     ],
+     [
+      -87.052395,
+      41.564375
+     ],
+     [
+      -87.042421,
+      41.562728
+     ],
+     [
+      -87.042198,
+      41.562615
+     ],
+     [
+      -87.042058,
+      41.56239
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Gary, Hobart and Eastern Traction Company",
+    "line": "Gary, Hobart and Eastern: Gary – Hobart",
+    "id": "gary-hobart-eastern-gary-hobart",
+    "color": "#D841C4",
+    "mode": "interurban",
+    "avg_speed_kmh": 25,
+    "speed_source": "Estimate only: no run time found; a typical suburban interurban figure.",
+    "geometry_source": "OSM East 37th Avenue centreline, then the Pennsylvania Railroad (CF&E Fort Wayne Subdivision, OSM way 17415630) as a proxy for the line beside it, then Washington St / 3rd St / Main St, Hobart.",
+    "geometry_quality": "Traced 5.14 mi Gary (Broadway & 37th Ave) - Hobart (3rd & Main) against 5 mi documented (BUCK Family Tree, 'five-mile right-of-way'). Course from BUCK map 1: 37th Ave east through Froebel and New Chicago to the PRR, south-east beside the PRR (Pennsylvania St) to Washington St, south on Washington St, then 3rd St across the Lake George causeway to Main St. ROAD PROXY on 37th Ave (2.75 mi; a 0.7 mi stretch near I-65 where 37th Ave is broken is routed over adjacent streets) and in Hobart; RAIL PROXY 1.2 mi on the PRR centreline, which the interurban ran beside (a few tens of metres off). No straight-line leg.",
+    "segments": [
+     {
+      "start": 1912,
+      "end": 1912,
+      "headway_min": null,
+      "note": "Opened 21 Sep 1912 with a General Electric gas-electric car (mechanical, so a genuine passenger year under Rule 5); 'considerable trouble with the car, and after a month it went back to GE' - service suspended Nov 1912 (BUCK Family Tree '9/21/12' and '11/1912'; text p.9; LCT 13 Dec 1912 p.7: the motor car was used 'a few weeks in p[assenger service]'). [ANCHOR] one proven year only: service certainly ran wider than this, but no other year is confirmed. Do not widen it to look plausible and do not delete it to tidy the map. The line was then DEAD for all of 1913 and early 1914, which is why this is a separate segment. Headway not known.",
+      "sources": [
+       "Segment-level: BUCK Family Tree and p.9; LCT 1912-12-13 p.7.",
+       "https://archive.org/details/gary-railways-images",
+       "https://www.loc.gov/resource/sn86058242/1912-12-13/ed-1/?sp=7"
+      ]
+     },
+     {
+      "start": 1914,
+      "end": 1917,
+      "headway_min": 90,
+      "note": "Reopened electric 3 May 1914 (BUCK Family Tree and text; WP-AL '1914'). Cars ran through over G&I track to the steel-mill gates at the north end of Broadway. 90-minute headway until 1925 with mill-shift trippers (BUCK p.13). Receivership after a year; sold 26 Mar 1917 to the new Gary and Hobart Traction Co.",
+      "sources": [
+       "Segment-level: BUCK Family Tree, p.9, p.13.",
+       "https://archive.org/details/gary-railways-images",
+       "https://en.wikipedia.org/wiki/Chicago_%E2%80%93_New_York_Electric_Air_Line_Railroad"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -87.336473,
+      41.551282
+     ],
+     [
+      -87.317134,
+      41.551093
+     ],
+     [
+      -87.314041,
+      41.551129
+     ],
+     [
+      -87.313899,
+      41.551073
+     ],
+     [
+      -87.305108,
+      41.551097
+     ],
+     [
+      -87.305008,
+      41.551169
+     ],
+     [
+      -87.289718,
+      41.551058
+     ],
+     [
+      -87.288052,
+      41.551126
+     ],
+     [
+      -87.287807,
+      41.551191
+     ],
+     [
+      -87.286849,
+      41.551243
+     ],
+     [
+      -87.283344,
+      41.551255
+     ],
+     [
+      -87.283276,
+      41.551361
+     ],
+     [
+      -87.269504,
+      41.54369
+     ],
+     [
+      -87.268285,
+      41.542756
+     ],
+     [
+      -87.268068,
+      41.532623
+     ],
+     [
+      -87.263733,
+      41.532395
+     ],
+     [
+      -87.257726,
+      41.531155
+     ],
+     [
+      -87.257199,
+      41.53122
+     ],
+     [
+      -87.254874,
+      41.532026
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Gary and Hobart Traction Company",
+    "line": "Gary and Hobart Traction: Gary – Hobart",
+    "id": "gary-hobart-traction-gary-hobart",
+    "color": "#20D848",
+    "mode": "interurban",
+    "avg_speed_kmh": 25,
+    "speed_source": "Estimate only: no run time found; a typical suburban interurban figure.",
+    "geometry_source": "OSM East 37th Avenue centreline, then the Pennsylvania Railroad (CF&E Fort Wayne Subdivision, OSM way 17415630) as a proxy for the line beside it, then Washington St / 3rd St / Main St, Hobart.",
+    "geometry_quality": "Traced 5.14 mi Gary (Broadway & 37th Ave) - Hobart (3rd & Main) against 5 mi documented (BUCK Family Tree, 'five-mile right-of-way'). Course from BUCK map 1: 37th Ave east through Froebel and New Chicago to the PRR, south-east beside the PRR (Pennsylvania St) to Washington St, south on Washington St, then 3rd St across the Lake George causeway to Main St. ROAD PROXY on 37th Ave (2.75 mi; a 0.7 mi stretch near I-65 where 37th Ave is broken is routed over adjacent streets) and in Hobart; RAIL PROXY 1.2 mi on the PRR centreline, which the interurban ran beside (a few tens of metres off). No straight-line leg.",
+    "segments": [
+     {
+      "start": 1917,
+      "end": 1925,
+      "headway_min": 90,
+      "note": "Gary and Hobart Traction Co. (incorporated 26 Mar 1917, at the receivership sale of the GH&E); independent until 1924, merged into Gary Railways 15 Aug 1925. 90-minute base service (BUCK p.13); a Birney car in base service 1920-1923. Cut back from the PRR crossing to 3rd & Main 'prior to 1924'.",
+      "sources": [
+       "Segment-level: BUCK p.9, p.13.",
+       "https://archive.org/details/gary-railways-images"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -87.336473,
+      41.551282
+     ],
+     [
+      -87.317134,
+      41.551093
+     ],
+     [
+      -87.314041,
+      41.551129
+     ],
+     [
+      -87.313899,
+      41.551073
+     ],
+     [
+      -87.305108,
+      41.551097
+     ],
+     [
+      -87.305008,
+      41.551169
+     ],
+     [
+      -87.289718,
+      41.551058
+     ],
+     [
+      -87.288052,
+      41.551126
+     ],
+     [
+      -87.287807,
+      41.551191
+     ],
+     [
+      -87.286849,
+      41.551243
+     ],
+     [
+      -87.283344,
+      41.551255
+     ],
+     [
+      -87.283276,
+      41.551361
+     ],
+     [
+      -87.269504,
+      41.54369
+     ],
+     [
+      -87.268285,
+      41.542756
+     ],
+     [
+      -87.268068,
+      41.532623
+     ],
+     [
+      -87.263733,
+      41.532395
+     ],
+     [
+      -87.257726,
+      41.531155
+     ],
+     [
+      -87.257199,
+      41.53122
+     ],
+     [
+      -87.254874,
+      41.532026
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Gary Railways",
+    "line": "Gary Railways: Gary – Hobart",
+    "id": "gary-railways-gary-hobart",
+    "color": "#9561D8",
+    "mode": "interurban",
+    "avg_speed_kmh": 25,
+    "speed_source": "Estimate only: no run time found; a typical suburban interurban figure.",
+    "geometry_source": "OSM East 37th Avenue centreline, then the Pennsylvania Railroad (CF&E Fort Wayne Subdivision, OSM way 17415630) as a proxy for the line beside it, then Washington St / 3rd St / Main St, Hobart.",
+    "geometry_quality": "Traced 5.14 mi Gary (Broadway & 37th Ave) - Hobart (3rd & Main) against 5 mi documented (BUCK Family Tree, 'five-mile right-of-way'). Course from BUCK map 1: 37th Ave east through Froebel and New Chicago to the PRR, south-east beside the PRR (Pennsylvania St) to Washington St, south on Washington St, then 3rd St across the Lake George causeway to Main St. ROAD PROXY on 37th Ave (2.75 mi; a 0.7 mi stretch near I-65 where 37th Ave is broken is routed over adjacent streets) and in Hobart; RAIL PROXY 1.2 mi on the PRR centreline, which the interurban ran beside (a few tens of metres off). No straight-line leg.",
+    "segments": [
+     {
+      "start": 1925,
+      "end": 1939,
+      "headway_min": 90,
+      "note": "Gary Railways from 15 Aug 1925; lightweight cars 4 and 5 assigned. Last regular car 18 Mar 1939, bus from 19 Mar (BUCK p.19; Family Tree '3/19/39 - Discontinued Gary-Hobart'; TD caption at the Hobart barn; HICKS). Headway after 1925 not found; 90 carries the earlier figure forward as an estimate.",
+      "sources": [
+       "Segment-level: BUCK p.19 and Family Tree; TD; HICKS.",
+       "https://archive.org/details/gary-railways-images",
+       "https://thetrolleydodger.com/2021/12/27/gary-railways-part-one/",
+       "https://hickscarworks.blogspot.com/2023/09/h19.html"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -87.336473,
+      41.551282
+     ],
+     [
+      -87.317134,
+      41.551093
+     ],
+     [
+      -87.314041,
+      41.551129
+     ],
+     [
+      -87.313899,
+      41.551073
+     ],
+     [
+      -87.305108,
+      41.551097
+     ],
+     [
+      -87.305008,
+      41.551169
+     ],
+     [
+      -87.289718,
+      41.551058
+     ],
+     [
+      -87.288052,
+      41.551126
+     ],
+     [
+      -87.287807,
+      41.551191
+     ],
+     [
+      -87.286849,
+      41.551243
+     ],
+     [
+      -87.283344,
+      41.551255
+     ],
+     [
+      -87.283276,
+      41.551361
+     ],
+     [
+      -87.269504,
+      41.54369
+     ],
+     [
+      -87.268285,
+      41.542756
+     ],
+     [
+      -87.268068,
+      41.532623
+     ],
+     [
+      -87.263733,
+      41.532395
+     ],
+     [
+      -87.257726,
+      41.531155
+     ],
+     [
+      -87.257199,
+      41.53122
+     ],
+     [
+      -87.254874,
+      41.532026
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Gary, Hobart and Eastern Traction Company",
+    "line": "Gary, Hobart and Eastern: Hobart – Pennsylvania RR crossing",
+    "id": "gary-hobart-eastern-hobart-prr-stub",
+    "color": "#D841C4",
+    "mode": "interurban",
+    "avg_speed_kmh": 25,
+    "speed_source": "Estimate only: no run time found; a typical suburban interurban figure.",
+    "geometry_source": "Straight line from 3rd & Main, Hobart, to the Pennsylvania RR (OSM way 41840663/17415630) crossing.",
+    "geometry_quality": "APPROXIMATED, straight line for the whole 0.42 mi: BUCK says only that the line 'operated to [the PRR] for many years' and BUCK map 1 shows a short spur east of Main St; the street it used is not named and 3rd St does not continue east of Main in OSM. Length not documented.",
+    "segments": [
+     {
+      "start": 1914,
+      "end": 1914,
+      "headway_min": 90,
+      "note": "The Hobart line 'was unable to get its tracks across the Pennsylvania Railroad at Hobart, altho it operated to that point for many years. Prior to 1924 the line was cut back to 3rd & Main' (BUCK p.13). [ANCHOR] one proven year only: service certainly ran wider than this, but no other year is confirmed. Do not widen it to look plausible and do not delete it to tidy the map. [OPEN] The only confirmable year is the May 1914 electrification; This is the last CONFIRMED year, not a known end - no source dates when service actually stopped. Do not extend without evidence. Whether the 1912 gas car reached it is unknown. Headway as the main line (estimate).",
+      "sources": [
+       "Segment-level: BUCK p.13 and Family Tree. End NOT SOURCED beyond 'prior to 1924'.",
+       "https://archive.org/details/gary-railways-images"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -87.254874,
+      41.532026
+     ],
+     [
+      -87.247265,
+      41.534199
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Gary and Southern Traction Company",
+    "line": "Gary and Southern: Gary – Crown Point",
+    "id": "gary-and-southern-gary-crown-point",
+    "color": "#D1D841",
+    "mode": "interurban",
+    "avg_speed_kmh": 24,
+    "speed_source": "Estimate: hourly cars made the run in 55 minutes (BUCK p.13) over about 14 mi from North Broadway, about 24 km/h.",
+    "geometry_source": "OSM 45th Avenue centreline (Gary), then a NIPSCO transmission corridor (OSM power ways 1591874497, 1591942188, 1591943643) that runs south past Lottaville on the course BUCK map 1 gives the line, then OSM Main Street, Crown Point.",
+    "geometry_quality": "Traced 9.32 mi Gary (Broadway & 45th Ave) - Crown Point (Main & Joliet St) against ~8.9 mi implied by BUCK (14 mi from the mills = 8 Gary - Lottaville + 6 Lottaville - Crown Point, less ~5.1 mi mills - 45th Ave). NOT on Broadway / SR 53 as the research report assumed: BUCK map 1 draws the Gary & Southern leaving Broadway along 45th Ave and running south about a mile west of Broadway, through Lottaville (OSM neighbourhood node at Taft St & 65th Ave, 0.25 mi from the drawn line) into Crown Point's Main Street. APPROXIMATED: 0.79 mi straight line from 45th Ave & Fillmore St south-west to the corridor; the corridor itself is a PROXY - an electric utility line on the same course, not proven to occupy the old right-of-way. 45th Ave (0.63 mi) and Main St, Crown Point (0.92 mi) are road proxies; the terminal on the alley south of Joliet St is drawn at Main & Joliet.",
+    "segments": [
+     {
+      "start": 1912,
+      "end": 1928,
+      "headway_min": 60,
+      "note": "Gary - Lottaville opened Jan 1912, Lottaville - Crown Point 1 Jul 1912 (formal opening) (BUCK Family Tree and text; WP-AL '1912'). Cars ran through on G&I / Gary Street Ry track to the North Broadway loop but carried no local passengers north of 45th Ave (BUCK p.13) - drawn from 45th Ave south. Hourly, 55 minutes, until WWI, then half-hourly for the rest of the line's life (BUCK p.13); 60 is the opening figure. Car barn and substation at Lottaville; crossed the Erie near Crown Point.",
+      "sources": [
+       "Segment-level: BUCK Family Tree, p.9, p.13; WP-AL.",
+       "https://archive.org/details/gary-railways-images",
+       "https://en.wikipedia.org/wiki/Chicago_%E2%80%93_New_York_Electric_Air_Line_Railroad"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -87.336224,
+      41.536755
+     ],
+     [
+      -87.348403,
+      41.536834
+     ],
+     [
+      -87.3487,
+      41.5369
+     ],
+     [
+      -87.360632,
+      41.529755
+     ],
+     [
+      -87.360503,
+      41.522334
+     ],
+     [
+      -87.360544,
+      41.510593
+     ],
+     [
+      -87.360753,
+      41.510024
+     ],
+     [
+      -87.36135,
+      41.509158
+     ],
+     [
+      -87.361907,
+      41.508654
+     ],
+     [
+      -87.363488,
+      41.50747
+     ],
+     [
+      -87.363964,
+      41.506909
+     ],
+     [
+      -87.364322,
+      41.506289
+     ],
+     [
+      -87.365118,
+      41.503383
+     ],
+     [
+      -87.365237,
+      41.502138
+     ],
+     [
+      -87.365173,
+      41.497518
+     ],
+     [
+      -87.365179,
+      41.496956
+     ],
+     [
+      -87.365301,
+      41.496413
+     ],
+     [
+      -87.365263,
+      41.476622
+     ],
+     [
+      -87.365031,
+      41.448306
+     ],
+     [
+      -87.365026,
+      41.438907
+     ],
+     [
+      -87.364992,
+      41.436577
+     ],
+     [
+      -87.36476,
+      41.434826
+     ],
+     [
+      -87.364655,
+      41.428176
+     ],
+     [
+      -87.364434,
+      41.428177
+     ],
+     [
+      -87.364421,
+      41.423758
+     ],
+     [
+      -87.364294,
+      41.42241
+     ],
+     [
+      -87.364379,
+      41.416833
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Gary Railways",
+    "line": "Gary Railways: Gary – Crown Point",
+    "id": "gary-railways-gary-crown-point",
+    "color": "#9561D8",
+    "mode": "interurban",
+    "avg_speed_kmh": 24,
+    "speed_source": "Estimate: hourly cars made the run in 55 minutes (BUCK p.13) over about 14 mi from North Broadway, about 24 km/h.",
+    "geometry_source": "OSM 45th Avenue centreline (Gary), then a NIPSCO transmission corridor (OSM power ways 1591874497, 1591942188, 1591943643) that runs south past Lottaville on the course BUCK map 1 gives the line, then OSM Main Street, Crown Point.",
+    "geometry_quality": "Traced 9.32 mi Gary (Broadway & 45th Ave) - Crown Point (Main & Joliet St) against ~8.9 mi implied by BUCK (14 mi from the mills = 8 Gary - Lottaville + 6 Lottaville - Crown Point, less ~5.1 mi mills - 45th Ave). NOT on Broadway / SR 53 as the research report assumed: BUCK map 1 draws the Gary & Southern leaving Broadway along 45th Ave and running south about a mile west of Broadway, through Lottaville (OSM neighbourhood node at Taft St & 65th Ave, 0.25 mi from the drawn line) into Crown Point's Main Street. APPROXIMATED: 0.79 mi straight line from 45th Ave & Fillmore St south-west to the corridor; the corridor itself is a PROXY - an electric utility line on the same course, not proven to occupy the old right-of-way. 45th Ave (0.63 mi) and Main St, Crown Point (0.92 mi) are road proxies; the terminal on the alley south of Joliet St is drawn at Main & Joliet.",
+    "segments": [
+     {
+      "start": 1928,
+      "end": 1933,
+      "headway_min": 30,
+      "note": "Midland bought the Gary & Southern in Oct 1928 and leased it to Gary Railways from 1 Oct 1928 (BUCK p.9 'Leased 10/1/28'); Gary Railways rebuilt it and bought cars 50-51 (1929); traffic doubled. Last regular car 17 Jun 1933 (BUCK p.19; Family Tree '6/17/33'; HICKS; WP-AL) - the first interurban converted to bus. A single trial car on 5 Mar 1934 was a track demonstration, not passenger service, and is not drawn. Half-hourly (BUCK p.13).",
+      "sources": [
+       "Segment-level: BUCK p.9, p.13, p.19 and Family Tree; HICKS; WP-AL.",
+       "https://archive.org/details/gary-railways-images",
+       "https://hickscarworks.blogspot.com/2023/09/h19.html",
+       "https://en.wikipedia.org/wiki/Chicago_%E2%80%93_New_York_Electric_Air_Line_Railroad"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -87.336224,
+      41.536755
+     ],
+     [
+      -87.348403,
+      41.536834
+     ],
+     [
+      -87.3487,
+      41.5369
+     ],
+     [
+      -87.360632,
+      41.529755
+     ],
+     [
+      -87.360503,
+      41.522334
+     ],
+     [
+      -87.360544,
+      41.510593
+     ],
+     [
+      -87.360753,
+      41.510024
+     ],
+     [
+      -87.36135,
+      41.509158
+     ],
+     [
+      -87.361907,
+      41.508654
+     ],
+     [
+      -87.363488,
+      41.50747
+     ],
+     [
+      -87.363964,
+      41.506909
+     ],
+     [
+      -87.364322,
+      41.506289
+     ],
+     [
+      -87.365118,
+      41.503383
+     ],
+     [
+      -87.365237,
+      41.502138
+     ],
+     [
+      -87.365173,
+      41.497518
+     ],
+     [
+      -87.365179,
+      41.496956
+     ],
+     [
+      -87.365301,
+      41.496413
+     ],
+     [
+      -87.365263,
+      41.476622
+     ],
+     [
+      -87.365031,
+      41.448306
+     ],
+     [
+      -87.365026,
+      41.438907
+     ],
+     [
+      -87.364992,
+      41.436577
+     ],
+     [
+      -87.36476,
+      41.434826
+     ],
+     [
+      -87.364655,
+      41.428176
+     ],
+     [
+      -87.364434,
+      41.428177
+     ],
+     [
+      -87.364421,
+      41.423758
+     ],
+     [
+      -87.364294,
+      41.42241
+     ],
+     [
+      -87.364379,
+      41.416833
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Gary and Interurban Railroad",
+    "line": "Gary and Interurban: 11th Avenue (Broadway – Tolleston)",
+    "id": "gary-and-interurban-gary-tolleston",
+    "color": "#20A7D8",
+    "mode": "streetcar",
+    "avg_speed_kmh": 15,
+    "speed_source": "Estimate only: a typical city streetcar speed; no published figure for Gary.",
+    "geometry_source": "OSM 10th Avenue and 11th Avenue centrelines.",
+    "geometry_quality": "Traced 1.73 mi Broadway - Tolleston (11th Ave & Rutledge St) against no documented figure. ROAD PROXY, drawn along the street the track occupied, per Buckley's trackage map 1 (BUCK pp.32-33) and WP-AL's street list, on today's OSM street centreline: 10th Ave west from Broadway to the Pennsylvania RR bridge, then 11th Ave. The 1908 Tolleston terminal ('to Tolleston limits') is placed at Rutledge St, which BUCK map 1 names in Tolleston; a 230 m off-street hop near Broadway.",
+    "segments": [
+     {
+      "start": 1908,
+      "end": 1909,
+      "headway_min": 15,
+      "note": "11th Avenue car line, Broadway to Tolleston, opened late 1908 (BUCK Family Tree '1908 - Opened 11th Av. car line (Broadway to Tolleston)'; text 'Late in 1908 ... to Tolleston limits'). Drawn only for 1908-1909: from Feb 1910 the same street track is part of the Gary - Hammond interurban feature, so no year is drawn twice. Gary and Interurban Railway (the 1907 company; same display company as the 1913 Railroad). Headway 15 is an estimate.",
+      "sources": [
+       "Segment-level: BUCK Family Tree and p.4.",
+       "https://archive.org/details/gary-railways-images"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -87.337055,
+      41.593878
+     ],
+     [
+      -87.33702,
+      41.591811
+     ],
+     [
+      -87.355772,
+      41.592056
+     ],
+     [
+      -87.356403,
+      41.591491
+     ],
+     [
+      -87.367352,
+      41.591509
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Gary and Interurban Railroad",
+    "line": "Gary and Interurban: Hammond Line (Gary – Hammond)",
+    "id": "gary-and-interurban-gary-hammond",
+    "color": "#20A7D8",
+    "mode": "interurban",
+    "avg_speed_kmh": 23,
+    "speed_source": "Estimate: the 1935 Hammond Division timetable (BUCK p.34) runs 11th Ave to Hammond in about 42 minutes for roughly 10 mi, about 23 km/h. One year's timetable applied to the whole span.",
+    "geometry_source": "OSM street centrelines: 10th Ave and 11th Ave (Gary), Clark Road, 9th Ave, 165th St, Summer St, Sibley St, Hohman Ave (Hammond).",
+    "geometry_quality": "Traced 10.41 mi Gary (Broadway & 10th Ave) - Hammond (Sibley St & Hohman Ave) against no documented figure (the research report's 9-10 mi is its own estimate). ROAD PROXY throughout, drawn along the street the track occupied, per Buckley's trackage map 1 (BUCK pp.32-33) and WP-AL's street list, on today's OSM street centreline (WP-AL: '11th Avenue line ... extended via Clark Road, 9th Avenue, Summer (now 165th) Street and Sibley Street'). Off-street hops: 230 m at 10th/11th Ave near Broadway, APPROXIMATED 0.05 mi straight line across the Cline Ave interchange between 9th Ave and 165th St, 103 m at Summer St / Sibley St. The Calumet/State/Hohman/Sibley terminal loop is not drawn. The 9th Ave stretch was side-of-road private way, so the real track lay beside, not on, the drawn centreline.",
+    "segments": [
+     {
+      "start": 1910,
+      "end": 1917,
+      "headway_min": 30,
+      "note": "Through service Gary - Hammond via 11th Ave, Clark Rd, 9th Ave, Summer St and Sibley St opened 8 Feb 1910 (BUCK Family Tree '2/8/10'; WP-AL). An ex-Denver car had shuttled inside Hammond before that ('1909 - Opened service within Hammond'), not drawn - whether it ran in calendar 1909 is unsettled. 1912-1917 Air Line cars ran Hammond - Gary as limiteds over G&I locals every 30 min (BUCK p.10). Gary and Interurban Railway (1907) and, from 28 Jan 1913, the Gary and Interurban Railroad - the same display company, not split.",
+      "sources": [
+       "Segment-level: BUCK Family Tree, p.4, p.10; WP-AL.",
+       "https://archive.org/details/gary-railways-images",
+       "https://en.wikipedia.org/wiki/Chicago_%E2%80%93_New_York_Electric_Air_Line_Railroad"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -87.337055,
+      41.593878
+     ],
+     [
+      -87.33702,
+      41.591811
+     ],
+     [
+      -87.355772,
+      41.592056
+     ],
+     [
+      -87.356403,
+      41.591491
+     ],
+     [
+      -87.375645,
+      41.591557
+     ],
+     [
+      -87.393849,
+      41.591547
+     ],
+     [
+      -87.39386,
+      41.594656
+     ],
+     [
+      -87.400382,
+      41.595189
+     ],
+     [
+      -87.432004,
+      41.595339
+     ],
+     [
+      -87.432185,
+      41.595284
+     ],
+     [
+      -87.4331,
+      41.5954
+     ],
+     [
+      -87.433079,
+      41.595351
+     ],
+     [
+      -87.451922,
+      41.595574
+     ],
+     [
+      -87.461613,
+      41.595628
+     ],
+     [
+      -87.462198,
+      41.59559
+     ],
+     [
+      -87.462428,
+      41.595631
+     ],
+     [
+      -87.471146,
+      41.595673
+     ],
+     [
+      -87.472204,
+      41.596134
+     ],
+     [
+      -87.500152,
+      41.610324
+     ],
+     [
+      -87.508906,
+      41.61367
+     ],
+     [
+      -87.508903,
+      41.614597
+     ],
+     [
+      -87.521229,
+      41.61931
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Gary Street Railway",
+    "line": "Gary Street Railway: Hammond Line (Gary – Hammond)",
+    "id": "gary-street-railway-gary-hammond",
+    "color": "#41D885",
+    "mode": "interurban",
+    "avg_speed_kmh": 23,
+    "speed_source": "Estimate: the 1935 Hammond Division timetable (BUCK p.34) runs 11th Ave to Hammond in about 42 minutes for roughly 10 mi, about 23 km/h. One year's timetable applied to the whole span.",
+    "geometry_source": "OSM street centrelines: 10th Ave and 11th Ave (Gary), Clark Road, 9th Ave, 165th St, Summer St, Sibley St, Hohman Ave (Hammond).",
+    "geometry_quality": "Traced 10.41 mi Gary (Broadway & 10th Ave) - Hammond (Sibley St & Hohman Ave) against no documented figure (the research report's 9-10 mi is its own estimate). ROAD PROXY throughout, drawn along the street the track occupied, per Buckley's trackage map 1 (BUCK pp.32-33) and WP-AL's street list, on today's OSM street centreline (WP-AL: '11th Avenue line ... extended via Clark Road, 9th Avenue, Summer (now 165th) Street and Sibley Street'). Off-street hops: 230 m at 10th/11th Ave near Broadway, APPROXIMATED 0.05 mi straight line across the Cline Ave interchange between 9th Ave and 165th St, 103 m at Summer St / Sibley St. The Calumet/State/Hohman/Sibley terminal loop is not drawn. The 9th Ave stretch was side-of-road private way, so the real track lay beside, not on, the drawn centreline.",
+    "segments": [
+     {
+      "start": 1917,
+      "end": 1925,
+      "headway_min": 30,
+      "note": "Gary Street Railway from the 18 Sep 1917 receiver's sale. 30 min through, 15 to Tolleston (BUCK p.11 - company-sourced); applied to the span as an estimate.",
+      "sources": [
+       "Segment-level: BUCK p.8, p.11.",
+       "https://archive.org/details/gary-railways-images"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -87.337055,
+      41.593878
+     ],
+     [
+      -87.33702,
+      41.591811
+     ],
+     [
+      -87.355772,
+      41.592056
+     ],
+     [
+      -87.356403,
+      41.591491
+     ],
+     [
+      -87.375645,
+      41.591557
+     ],
+     [
+      -87.393849,
+      41.591547
+     ],
+     [
+      -87.39386,
+      41.594656
+     ],
+     [
+      -87.400382,
+      41.595189
+     ],
+     [
+      -87.432004,
+      41.595339
+     ],
+     [
+      -87.432185,
+      41.595284
+     ],
+     [
+      -87.4331,
+      41.5954
+     ],
+     [
+      -87.433079,
+      41.595351
+     ],
+     [
+      -87.451922,
+      41.595574
+     ],
+     [
+      -87.461613,
+      41.595628
+     ],
+     [
+      -87.462198,
+      41.59559
+     ],
+     [
+      -87.462428,
+      41.595631
+     ],
+     [
+      -87.471146,
+      41.595673
+     ],
+     [
+      -87.472204,
+      41.596134
+     ],
+     [
+      -87.500152,
+      41.610324
+     ],
+     [
+      -87.508906,
+      41.61367
+     ],
+     [
+      -87.508903,
+      41.614597
+     ],
+     [
+      -87.521229,
+      41.61931
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Gary Railways",
+    "line": "Gary Railways: Hammond Line (Gary – Hammond)",
+    "id": "gary-railways-gary-hammond",
+    "color": "#9561D8",
+    "mode": "interurban",
+    "avg_speed_kmh": 23,
+    "speed_source": "Estimate: the 1935 Hammond Division timetable (BUCK p.34) runs 11th Ave to Hammond in about 42 minutes for roughly 10 mi, about 23 km/h. One year's timetable applied to the whole span.",
+    "geometry_source": "OSM street centrelines: 10th Ave and 11th Ave (Gary), Clark Road, 9th Ave, 165th St, Summer St, Sibley St, Hohman Ave (Hammond).",
+    "geometry_quality": "Traced 10.41 mi Gary (Broadway & 10th Ave) - Hammond (Sibley St & Hohman Ave) against no documented figure (the research report's 9-10 mi is its own estimate). ROAD PROXY throughout, drawn along the street the track occupied, per Buckley's trackage map 1 (BUCK pp.32-33) and WP-AL's street list, on today's OSM street centreline (WP-AL: '11th Avenue line ... extended via Clark Road, 9th Avenue, Summer (now 165th) Street and Sibley Street'). Off-street hops: 230 m at 10th/11th Ave near Broadway, APPROXIMATED 0.05 mi straight line across the Cline Ave interchange between 9th Ave and 165th St, 103 m at Summer St / Sibley St. The Calumet/State/Hohman/Sibley terminal loop is not drawn. The 9th Ave stretch was side-of-road private way, so the real track lay beside, not on, the drawn centreline.",
+    "segments": [
+     {
+      "start": 1925,
+      "end": 1946,
+      "headway_min": 20,
+      "note": "Gary Railways from 15 Aug 1925. 1927: 20 min through and 10 min to Rutledge St, Tolleston, in rush hours (BUCK p.11). Hammond terminal cut to a stub at Sibley & Hohman in the 1920s. Converted to bus 21 Aug 1946 (BUCK p.19; Family Tree '8/21/46'; HICKS).",
+      "sources": [
+       "Segment-level: BUCK p.11, p.19 and Family Tree; HICKS.",
+       "https://archive.org/details/gary-railways-images",
+       "https://hickscarworks.blogspot.com/2023/09/h19.html"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -87.337055,
+      41.593878
+     ],
+     [
+      -87.33702,
+      41.591811
+     ],
+     [
+      -87.355772,
+      41.592056
+     ],
+     [
+      -87.356403,
+      41.591491
+     ],
+     [
+      -87.375645,
+      41.591557
+     ],
+     [
+      -87.393849,
+      41.591547
+     ],
+     [
+      -87.39386,
+      41.594656
+     ],
+     [
+      -87.400382,
+      41.595189
+     ],
+     [
+      -87.432004,
+      41.595339
+     ],
+     [
+      -87.432185,
+      41.595284
+     ],
+     [
+      -87.4331,
+      41.5954
+     ],
+     [
+      -87.433079,
+      41.595351
+     ],
+     [
+      -87.451922,
+      41.595574
+     ],
+     [
+      -87.461613,
+      41.595628
+     ],
+     [
+      -87.462198,
+      41.59559
+     ],
+     [
+      -87.462428,
+      41.595631
+     ],
+     [
+      -87.471146,
+      41.595673
+     ],
+     [
+      -87.472204,
+      41.596134
+     ],
+     [
+      -87.500152,
+      41.610324
+     ],
+     [
+      -87.508906,
+      41.61367
+     ],
+     [
+      -87.508903,
+      41.614597
+     ],
+     [
+      -87.521229,
+      41.61931
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Gary and Interurban Railroad",
+    "line": "Gary and Interurban: Indiana Harbor Line",
+    "id": "gary-and-interurban-gary-indiana-harbor",
+    "color": "#20A7D8",
+    "mode": "interurban",
+    "avg_speed_kmh": 20,
+    "speed_source": "Estimate only: no run time found; street running most of the way, so a slow figure is assumed.",
+    "geometry_source": "OSM 5th Avenue, Cline Avenue, Columbus Drive (old 145th St), Main Street and Guthrie Street centrelines.",
+    "geometry_quality": "Traced 7.08 mi Pennsylvania RR station (5th Ave) - Indiana Harbor (Guthrie St at Watling St) against no documented figure (the report's 7-8 mi from Broadway is its own estimate; Broadway - Indiana Harbor traces 9.0). ROAD PROXY, drawn along the street the track occupied, per Buckley's trackage map 1 (BUCK pp.32-33) and WP-AL's street list, on today's OSM street centreline: 5th Ave west, Cline Ave north (the line ran alongside it, BUCK map 1), 145th St (OSM: East Columbus Drive), Main St (BUCK map 4: 'Main (now Cedar) St.'; OSM calls it Main Street again), Guthrie St. APPROXIMATED, straight line: 0.51 mi along the line of 5th Ave from where today's West 5th Ave turns away to Cline Ave. Cline Ave is now partly an elevated expressway; the drawn line follows its centreline. A 140 m off-road hop near 141st St. Separate track from the CLS&SB Indiana Harbor branch (clssb-indiana-harbor-branch).",
+    "segments": [
+     {
+      "start": 1913,
+      "end": 1917,
+      "headway_min": 60,
+      "note": "Built by the East Chicago Street Railway (an Air Line company) and leased to the G&I Railroad from 28 Feb 1913, so the G&I ran it from opening on 15 Feb 1913 (BUCK 'When completed on February 15, 1913'; WP-AL). 5th Ave west to the city limit, Cline Ave, 145th St, Main (later Cedar) St, Guthrie St to Watling St. Hourly to WWI (BUCK p.15).",
+      "sources": [
+       "Segment-level: BUCK p.7, p.15; WP-AL.",
+       "https://archive.org/details/gary-railways-images",
+       "https://en.wikipedia.org/wiki/Chicago_%E2%80%93_New_York_Electric_Air_Line_Railroad"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -87.374092,
+      41.601934
+     ],
+     [
+      -87.379305,
+      41.601873
+     ],
+     [
+      -87.422654,
+      41.601764
+     ],
+     [
+      -87.4325,
+      41.602
+     ],
+     [
+      -87.432639,
+      41.611669
+     ],
+     [
+      -87.432146,
+      41.614109
+     ],
+     [
+      -87.432108,
+      41.614709
+     ],
+     [
+      -87.432659,
+      41.622671
+     ],
+     [
+      -87.432899,
+      41.636173
+     ],
+     [
+      -87.433277,
+      41.636618
+     ],
+     [
+      -87.433968,
+      41.636751
+     ],
+     [
+      -87.435403,
+      41.636846
+     ],
+     [
+      -87.438606,
+      41.636895
+     ],
+     [
+      -87.439608,
+      41.637021
+     ],
+     [
+      -87.440776,
+      41.637426
+     ],
+     [
+      -87.442497,
+      41.638523
+     ],
+     [
+      -87.442842,
+      41.638659
+     ],
+     [
+      -87.443721,
+      41.638879
+     ],
+     [
+      -87.444911,
+      41.638955
+     ],
+     [
+      -87.445058,
+      41.648996
+     ],
+     [
+      -87.444986,
+      41.649167
+     ],
+     [
+      -87.449425,
+      41.652284
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Gary Street Railway",
+    "line": "Gary Street Railway: Indiana Harbor Line",
+    "id": "gary-street-railway-gary-indiana-harbor",
+    "color": "#41D885",
+    "mode": "interurban",
+    "avg_speed_kmh": 20,
+    "speed_source": "Estimate only: no run time found; street running most of the way, so a slow figure is assumed.",
+    "geometry_source": "OSM 5th Avenue, Cline Avenue, Columbus Drive (old 145th St), Main Street and Guthrie Street centrelines.",
+    "geometry_quality": "Traced 7.08 mi Pennsylvania RR station (5th Ave) - Indiana Harbor (Guthrie St at Watling St) against no documented figure (the report's 7-8 mi from Broadway is its own estimate; Broadway - Indiana Harbor traces 9.0). ROAD PROXY, drawn along the street the track occupied, per Buckley's trackage map 1 (BUCK pp.32-33) and WP-AL's street list, on today's OSM street centreline: 5th Ave west, Cline Ave north (the line ran alongside it, BUCK map 1), 145th St (OSM: East Columbus Drive), Main St (BUCK map 4: 'Main (now Cedar) St.'; OSM calls it Main Street again), Guthrie St. APPROXIMATED, straight line: 0.51 mi along the line of 5th Ave from where today's West 5th Ave turns away to Cline Ave. Cline Ave is now partly an elevated expressway; the drawn line follows its centreline. A 140 m off-road hop near 141st St. Separate track from the CLS&SB Indiana Harbor branch (clssb-indiana-harbor-branch).",
+    "segments": [
+     {
+      "start": 1917,
+      "end": 1925,
+      "headway_min": 30,
+      "note": "Gary Street Railway bought the East Chicago Street Railway on 26 Sep 1917 (BUCK). Half-hourly after WWI (BUCK p.15).",
+      "sources": [
+       "Segment-level: BUCK p.8, p.15.",
+       "https://archive.org/details/gary-railways-images"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -87.374092,
+      41.601934
+     ],
+     [
+      -87.379305,
+      41.601873
+     ],
+     [
+      -87.422654,
+      41.601764
+     ],
+     [
+      -87.4325,
+      41.602
+     ],
+     [
+      -87.432639,
+      41.611669
+     ],
+     [
+      -87.432146,
+      41.614109
+     ],
+     [
+      -87.432108,
+      41.614709
+     ],
+     [
+      -87.432659,
+      41.622671
+     ],
+     [
+      -87.432899,
+      41.636173
+     ],
+     [
+      -87.433277,
+      41.636618
+     ],
+     [
+      -87.433968,
+      41.636751
+     ],
+     [
+      -87.435403,
+      41.636846
+     ],
+     [
+      -87.438606,
+      41.636895
+     ],
+     [
+      -87.439608,
+      41.637021
+     ],
+     [
+      -87.440776,
+      41.637426
+     ],
+     [
+      -87.442497,
+      41.638523
+     ],
+     [
+      -87.442842,
+      41.638659
+     ],
+     [
+      -87.443721,
+      41.638879
+     ],
+     [
+      -87.444911,
+      41.638955
+     ],
+     [
+      -87.445058,
+      41.648996
+     ],
+     [
+      -87.444986,
+      41.649167
+     ],
+     [
+      -87.449425,
+      41.652284
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Gary Railways",
+    "line": "Gary Railways: Indiana Harbor Line",
+    "id": "gary-railways-gary-indiana-harbor",
+    "color": "#9561D8",
+    "mode": "interurban",
+    "avg_speed_kmh": 20,
+    "speed_source": "Estimate only: no run time found; street running most of the way, so a slow figure is assumed.",
+    "geometry_source": "OSM 5th Avenue, Cline Avenue, Columbus Drive (old 145th St), Main Street and Guthrie Street centrelines.",
+    "geometry_quality": "Traced 7.08 mi Pennsylvania RR station (5th Ave) - Indiana Harbor (Guthrie St at Watling St) against no documented figure (the report's 7-8 mi from Broadway is its own estimate; Broadway - Indiana Harbor traces 9.0). ROAD PROXY, drawn along the street the track occupied, per Buckley's trackage map 1 (BUCK pp.32-33) and WP-AL's street list, on today's OSM street centreline: 5th Ave west, Cline Ave north (the line ran alongside it, BUCK map 1), 145th St (OSM: East Columbus Drive), Main St (BUCK map 4: 'Main (now Cedar) St.'; OSM calls it Main Street again), Guthrie St. APPROXIMATED, straight line: 0.51 mi along the line of 5th Ave from where today's West 5th Ave turns away to Cline Ave. Cline Ave is now partly an elevated expressway; the drawn line follows its centreline. A 140 m off-road hop near 141st St. Separate track from the CLS&SB Indiana Harbor branch (clssb-indiana-harbor-branch).",
+    "segments": [
+     {
+      "start": 1925,
+      "end": 1939,
+      "headway_min": 30,
+      "note": "Gary Railways from 15 Aug 1925. Last day 18 Mar 1939, bus from 19 Mar (BUCK p.19; Family Tree '3/19/39 - Discontinued Indiana Harbor-Gary west of PRR station on 5th Avenue'; TD; HICKS). Half-hourly (BUCK p.15).",
+      "sources": [
+       "Segment-level: BUCK p.15, p.19 and Family Tree; TD; HICKS.",
+       "https://archive.org/details/gary-railways-images",
+       "https://thetrolleydodger.com/2021/12/27/gary-railways-part-one/",
+       "https://hickscarworks.blogspot.com/2023/09/h19.html"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -87.374092,
+      41.601934
+     ],
+     [
+      -87.379305,
+      41.601873
+     ],
+     [
+      -87.422654,
+      41.601764
+     ],
+     [
+      -87.4325,
+      41.602
+     ],
+     [
+      -87.432639,
+      41.611669
+     ],
+     [
+      -87.432146,
+      41.614109
+     ],
+     [
+      -87.432108,
+      41.614709
+     ],
+     [
+      -87.432659,
+      41.622671
+     ],
+     [
+      -87.432899,
+      41.636173
+     ],
+     [
+      -87.433277,
+      41.636618
+     ],
+     [
+      -87.433968,
+      41.636751
+     ],
+     [
+      -87.435403,
+      41.636846
+     ],
+     [
+      -87.438606,
+      41.636895
+     ],
+     [
+      -87.439608,
+      41.637021
+     ],
+     [
+      -87.440776,
+      41.637426
+     ],
+     [
+      -87.442497,
+      41.638523
+     ],
+     [
+      -87.442842,
+      41.638659
+     ],
+     [
+      -87.443721,
+      41.638879
+     ],
+     [
+      -87.444911,
+      41.638955
+     ],
+     [
+      -87.445058,
+      41.648996
+     ],
+     [
+      -87.444986,
+      41.649167
+     ],
+     [
+      -87.449425,
+      41.652284
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Gary and Interurban Railroad",
+    "line": "Gary and Interurban: Kennedy Avenue Line (Indiana Harbor – Hammond)",
+    "id": "gary-and-interurban-kennedy-avenue",
+    "color": "#20A7D8",
+    "mode": "interurban",
+    "avg_speed_kmh": 20,
+    "speed_source": "Estimate only: no run time found; street running most of the way, so a slow figure is assumed.",
+    "geometry_source": "OSM Columbus Drive (old 145th St), Euclid/Parrish Ave, Chicago Avenue, Kennedy Avenue and 165th St centrelines.",
+    "geometry_quality": "Traced 4.13 mi Indiana Harbor (145th & Main) - Hammond line (Kennedy Ave & 165th St) against no documented figure (report estimate 3-4 mi, unsourced). ROAD PROXY, drawn along the street the track occupied, per Buckley's trackage map 1 (BUCK pp.32-33) and WP-AL's street list, on today's OSM street centreline (WP-AL: 'from 145th & Main, Parish Avenue, Chicago Avenue and Kennedy Avenue'); Parrish Ave does not run through between 144th St and Chicago Ave today, so ~0.4 mi is routed over Euclid Ave and adjacent streets.",
+    "segments": [
+     {
+      "start": 1914,
+      "end": 1917,
+      "headway_min": null,
+      "note": "Opened March 1914 after delays at 'numerous steam railroad crossings' (BUCK p.7-8; Family Tree '3/1914 - Opened Hammond-Indiana Harbor via Kennedy Avenue'); WP-AL dates it 1913, probably the start of construction. Passenger status INFERRED, not shown: no timetable or headway has been found. BUCK calls the 1924 closure a discontinuance of 'service ... as unprofitable' and its Family Tree covers 'railway operations'; WP-AL says the line 'became important for the freight service'. Drawn on the research report's medium-confidence reading; remove if a reviewer wants positive passenger evidence. Headway not known.",
+      "sources": [
+       "Segment-level: BUCK Family Tree, p.7-8; WP-AL. Passenger status NOT SOURCED directly.",
+       "https://archive.org/details/gary-railways-images",
+       "https://en.wikipedia.org/wiki/Chicago_%E2%80%93_New_York_Electric_Air_Line_Railroad"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -87.440996,
+      41.637539
+     ],
+     [
+      -87.442497,
+      41.638523
+     ],
+     [
+      -87.443143,
+      41.638757
+     ],
+     [
+      -87.443721,
+      41.638879
+     ],
+     [
+      -87.445459,
+      41.638962
+     ],
+     [
+      -87.445537,
+      41.639009
+     ],
+     [
+      -87.447934,
+      41.638988
+     ],
+     [
+      -87.44801,
+      41.638942
+     ],
+     [
+      -87.448495,
+      41.638999
+     ],
+     [
+      -87.450883,
+      41.639033
+     ],
+     [
+      -87.451002,
+      41.639082
+     ],
+     [
+      -87.452091,
+      41.639051
+     ],
+     [
+      -87.452065,
+      41.633591
+     ],
+     [
+      -87.454451,
+      41.63362
+     ],
+     [
+      -87.454446,
+      41.629143
+     ],
+     [
+      -87.461677,
+      41.629241
+     ],
+     [
+      -87.461642,
+      41.621048
+     ],
+     [
+      -87.461244,
+      41.620997
+     ],
+     [
+      -87.461489,
+      41.61953
+     ],
+     [
+      -87.461543,
+      41.618636
+     ],
+     [
+      -87.461444,
+      41.609712
+     ],
+     [
+      -87.461613,
+      41.595628
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Gary Street Railway",
+    "line": "Gary Street Railway: Kennedy Avenue Line (Indiana Harbor – Hammond)",
+    "id": "gary-street-railway-kennedy-avenue",
+    "color": "#41D885",
+    "mode": "interurban",
+    "avg_speed_kmh": 20,
+    "speed_source": "Estimate only: no run time found; street running most of the way, so a slow figure is assumed.",
+    "geometry_source": "OSM Columbus Drive (old 145th St), Euclid/Parrish Ave, Chicago Avenue, Kennedy Avenue and 165th St centrelines.",
+    "geometry_quality": "Traced 4.13 mi Indiana Harbor (145th & Main) - Hammond line (Kennedy Ave & 165th St) against no documented figure (report estimate 3-4 mi, unsourced). ROAD PROXY, drawn along the street the track occupied, per Buckley's trackage map 1 (BUCK pp.32-33) and WP-AL's street list, on today's OSM street centreline (WP-AL: 'from 145th & Main, Parish Avenue, Chicago Avenue and Kennedy Avenue'); Parrish Ave does not run through between 144th St and Chicago Ave today, so ~0.4 mi is routed over Euclid Ave and adjacent streets.",
+    "segments": [
+     {
+      "start": 1917,
+      "end": 1924,
+      "headway_min": null,
+      "note": "Gary Street Railway from Sep 1917. 'In the same year [1924] service was discontinued from East Chicago to Hammond via Kennedy Avenue, as unprofitable' (BUCK p.8; Family Tree '1924'; HICKS) - end known to the year only. Passenger status INFERRED, not shown: no timetable or headway has been found. BUCK calls the 1924 closure a discontinuance of 'service ... as unprofitable' and its Family Tree covers 'railway operations'; WP-AL says the line 'became important for the freight service'. Drawn on the research report's medium-confidence reading; remove if a reviewer wants positive passenger evidence. Headway not known.",
+      "sources": [
+       "Segment-level: BUCK p.8 and Family Tree; HICKS. Passenger status NOT SOURCED directly.",
+       "https://archive.org/details/gary-railways-images",
+       "https://hickscarworks.blogspot.com/2023/09/h19.html"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -87.440996,
+      41.637539
+     ],
+     [
+      -87.442497,
+      41.638523
+     ],
+     [
+      -87.443143,
+      41.638757
+     ],
+     [
+      -87.443721,
+      41.638879
+     ],
+     [
+      -87.445459,
+      41.638962
+     ],
+     [
+      -87.445537,
+      41.639009
+     ],
+     [
+      -87.447934,
+      41.638988
+     ],
+     [
+      -87.44801,
+      41.638942
+     ],
+     [
+      -87.448495,
+      41.638999
+     ],
+     [
+      -87.450883,
+      41.639033
+     ],
+     [
+      -87.451002,
+      41.639082
+     ],
+     [
+      -87.452091,
+      41.639051
+     ],
+     [
+      -87.452065,
+      41.633591
+     ],
+     [
+      -87.454451,
+      41.63362
+     ],
+     [
+      -87.454446,
+      41.629143
+     ],
+     [
+      -87.461677,
+      41.629241
+     ],
+     [
+      -87.461642,
+      41.621048
+     ],
+     [
+      -87.461244,
+      41.620997
+     ],
+     [
+      -87.461489,
+      41.61953
+     ],
+     [
+      -87.461543,
+      41.618636
+     ],
+     [
+      -87.461444,
+      41.609712
+     ],
+     [
+      -87.461613,
+      41.595628
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Gary and Interurban Railroad",
+    "line": "Gary and Interurban: Fifth Avenue (Broadway – Pennsylvania Station)",
+    "id": "gary-and-interurban-fifth-avenue",
+    "color": "#20A7D8",
+    "mode": "streetcar",
+    "avg_speed_kmh": 15,
+    "speed_source": "Estimate only: a typical city streetcar speed; no published figure for Gary.",
+    "geometry_source": "OSM 5th Avenue centreline.",
+    "geometry_quality": "Traced 1.92 mi 5th & Broadway - Pennsylvania RR station against no documented figure (report estimate 1-1.5 mi, unsourced). ROAD PROXY, drawn along the street the track occupied, per Buckley's trackage map 1 (BUCK pp.32-33) and WP-AL's street list, on today's OSM street centreline. The station is placed where the PRR (OSM 'CSX Fort Wayne Secondary', way 58408429) crosses 5th Ave; BUCK map 1 puts the station just west of Bridge St, consistent with this within ~0.3 mi.",
+    "segments": [
+     {
+      "start": 1913,
+      "end": 1917,
+      "headway_min": 15,
+      "note": "Opened 1913 as the in-city end of the Indiana Harbor line (BUCK; INDOT: 'Only a short spur was originally constructed along 5th Ave.'). WP-AL claims a 5th Ave crosstown route by the end of 1908, but BUCK's Family Tree lists no 1908 5th Ave line - not drawn before 1913. Headway 15 is an estimate. Gary and Interurban Railway (1907) and, from 28 Jan 1913, the Gary and Interurban Railroad - the same display company, not split.",
+      "sources": [
+       "Segment-level: BUCK p.7, p.15; INDOT; WP-AL (1908 claim not adopted).",
+       "https://archive.org/details/gary-railways-images",
+       "https://secure.in.gov/indot/engineering/files/Gary5thAveSignFinal.pdf",
+       "https://en.wikipedia.org/wiki/Chicago_%E2%80%93_New_York_Electric_Air_Line_Railroad"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -87.337005,
+      41.602059
+     ],
+     [
+      -87.353345,
+      41.601961
+     ],
+     [
+      -87.374092,
+      41.601934
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Gary Street Railway",
+    "line": "Gary Street Railway: Fifth Avenue (Broadway – Pennsylvania Station)",
+    "id": "gary-street-railway-fifth-avenue",
+    "color": "#41D885",
+    "mode": "streetcar",
+    "avg_speed_kmh": 15,
+    "speed_source": "Estimate only: a typical city streetcar speed; no published figure for Gary.",
+    "geometry_source": "OSM 5th Avenue centreline.",
+    "geometry_quality": "Traced 1.92 mi 5th & Broadway - Pennsylvania RR station against no documented figure (report estimate 1-1.5 mi, unsourced). ROAD PROXY, drawn along the street the track occupied, per Buckley's trackage map 1 (BUCK pp.32-33) and WP-AL's street list, on today's OSM street centreline. The station is placed where the PRR (OSM 'CSX Fort Wayne Secondary', way 58408429) crosses 5th Ave; BUCK map 1 puts the station just west of Bridge St, consistent with this within ~0.3 mi.",
+    "segments": [
+     {
+      "start": 1917,
+      "end": 1925,
+      "headway_min": 15,
+      "note": "Gary Street Railway from Sep 1917. Also carried Bridge St and Tin Mill (from 1918), later Tube Works and Miller cars. Headway 15 is an estimate.",
+      "sources": [
+       "Segment-level: BUCK p.8, p.15.",
+       "https://archive.org/details/gary-railways-images"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -87.337005,
+      41.602059
+     ],
+     [
+      -87.353345,
+      41.601961
+     ],
+     [
+      -87.374092,
+      41.601934
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Gary Railways",
+    "line": "Gary Railways: Fifth Avenue (Broadway – Pennsylvania Station)",
+    "id": "gary-railways-fifth-avenue",
+    "color": "#9561D8",
+    "mode": "streetcar",
+    "avg_speed_kmh": 15,
+    "speed_source": "Estimate only: a typical city streetcar speed; no published figure for Gary.",
+    "geometry_source": "OSM 5th Avenue centreline.",
+    "geometry_quality": "Traced 1.92 mi 5th & Broadway - Pennsylvania RR station against no documented figure (report estimate 1-1.5 mi, unsourced). ROAD PROXY, drawn along the street the track occupied, per Buckley's trackage map 1 (BUCK pp.32-33) and WP-AL's street list, on today's OSM street centreline. The station is placed where the PRR (OSM 'CSX Fort Wayne Secondary', way 58408429) crosses 5th Ave; BUCK map 1 puts the station just west of Bridge St, consistent with this within ~0.3 mi.",
+    "segments": [
+     {
+      "start": 1925,
+      "end": 1941,
+      "headway_min": 8,
+      "note": "Gary Railways from 15 Aug 1925. 7.5-minute combined service on 5th Ave in the 1930s from the Bridge St and Tin Mill lines (BUCK p.15), rounded to 8. Cut back to the PRR station in 1939 when the Indiana Harbor line went; car service on 5th ended January 1941 (BUCK Family Tree '1/1941 - Discontinued 5th Avenue car line (Broadway to PRR station)'; text; HICKS).",
+      "sources": [
+       "Segment-level: BUCK p.15, p.19 and Family Tree; HICKS.",
+       "https://archive.org/details/gary-railways-images",
+       "https://hickscarworks.blogspot.com/2023/09/h19.html"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -87.337005,
+      41.602059
+     ],
+     [
+      -87.353345,
+      41.601961
+     ],
+     [
+      -87.374092,
+      41.601934
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Gary and Interurban Railroad",
+    "line": "Gary and Interurban: Broadway (4th Ave – Little Calumet River)",
+    "id": "gary-and-interurban-broadway-4th-little-calumet",
+    "color": "#20A7D8",
+    "mode": "streetcar",
+    "avg_speed_kmh": 15,
+    "speed_source": "Estimate only: a typical city streetcar speed; no published figure for Gary.",
+    "geometry_source": "OSM Broadway centreline.",
+    "geometry_quality": "Traced 2.96 mi 4th Ave - Little Calumet River bridge. ROAD PROXY: the track ran in Broadway's centre reservation (WP-AL; INDOT). The river crossing is taken from the OSM 'Little Calumet River' waterway.",
+    "segments": [
+     {
+      "start": 1908,
+      "end": 1917,
+      "headway_min": 8,
+      "note": "Gary and Interurban Railway / Railroad (same display company). The first line: opened 20 May 1908, 4th Ave - 22nd Ave (BUCK Family Tree; WP-AL; HICKS), extended to the Little Calumet River bridge later in 1908 (Family Tree '1908'; WP-AL 'by year's end'). Track in Broadway's centre reservation. Headway 8 is BUCK's pre-1919 7.5-minute figure, rounded.",
+      "sources": [
+       "Segment-level: BUCK Family Tree, p.4, p.15, p.19; WP-AL; HICKS; INDOT.",
+       "https://archive.org/details/gary-railways-images",
+       "https://en.wikipedia.org/wiki/Chicago_%E2%80%93_New_York_Electric_Air_Line_Railroad",
+       "https://hickscarworks.blogspot.com/2023/09/h19.html",
+       "https://secure.in.gov/indot/engineering/files/Gary5thAveSignFinal.pdf"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -87.337176,
+      41.603895
+     ],
+     [
+      -87.336733,
+      41.571037
+     ],
+     [
+      -87.336665,
+      41.57096
+     ],
+     [
+      -87.336609,
+      41.56799
+     ],
+     [
+      -87.336606,
+      41.561035
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Gary Street Railway",
+    "line": "Gary Street Railway: Broadway (4th Ave – Little Calumet River)",
+    "id": "gary-street-railway-broadway-4th-little-calumet",
+    "color": "#41D885",
+    "mode": "streetcar",
+    "avg_speed_kmh": 15,
+    "speed_source": "Estimate only: a typical city streetcar speed; no published figure for Gary.",
+    "geometry_source": "OSM Broadway centreline.",
+    "geometry_quality": "Traced 2.96 mi 4th Ave - Little Calumet River bridge. ROAD PROXY: the track ran in Broadway's centre reservation (WP-AL; INDOT). The river crossing is taken from the OSM 'Little Calumet River' waterway.",
+    "segments": [
+     {
+      "start": 1917,
+      "end": 1925,
+      "headway_min": 5,
+      "note": "Gary Street Railway from the 18 Sep 1917 sale. Birney cars from 2 Feb 1919 between the mills and 26th Ave, headways cut from 7.5 to 5 min (BUCK p.15).",
+      "sources": [
+       "Segment-level: BUCK p.15.",
+       "https://archive.org/details/gary-railways-images"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -87.337176,
+      41.603895
+     ],
+     [
+      -87.336733,
+      41.571037
+     ],
+     [
+      -87.336665,
+      41.57096
+     ],
+     [
+      -87.336609,
+      41.56799
+     ],
+     [
+      -87.336606,
+      41.561035
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Gary Railways",
+    "line": "Gary Railways: Broadway (4th Ave – Little Calumet River)",
+    "id": "gary-railways-broadway-4th-little-calumet",
+    "color": "#9561D8",
+    "mode": "streetcar",
+    "avg_speed_kmh": 15,
+    "speed_source": "Estimate only: a typical city streetcar speed; no published figure for Gary.",
+    "geometry_source": "OSM Broadway centreline.",
+    "geometry_quality": "Traced 2.96 mi 4th Ave - Little Calumet River bridge. ROAD PROXY: the track ran in Broadway's centre reservation (WP-AL; INDOT). The river crossing is taken from the OSM 'Little Calumet River' waterway.",
+    "segments": [
+     {
+      "start": 1925,
+      "end": 1946,
+      "headway_min": 5,
+      "note": "Gary Railways from 15 Aug 1925. Broadway went to bus 31 Aug 1946, ten days after Hammond (BUCK p.19; Family Tree '8/31/46 - Discontinued Broadway car line (North Broadway to 45th & Grant)'; HICKS). Headway 5 carries BUCK's 1919 figure forward as an estimate.",
+      "sources": [
+       "Segment-level: BUCK p.19 and Family Tree; HICKS.",
+       "https://archive.org/details/gary-railways-images",
+       "https://hickscarworks.blogspot.com/2023/09/h19.html"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -87.337176,
+      41.603895
+     ],
+     [
+      -87.336733,
+      41.571037
+     ],
+     [
+      -87.336665,
+      41.57096
+     ],
+     [
+      -87.336609,
+      41.56799
+     ],
+     [
+      -87.336606,
+      41.561035
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Gary and Interurban Railroad",
+    "line": "Gary and Interurban: Broadway (Little Calumet River – 45th Ave)",
+    "id": "gary-and-interurban-broadway-little-calumet-45th",
+    "color": "#20A7D8",
+    "mode": "streetcar",
+    "avg_speed_kmh": 15,
+    "speed_source": "Estimate only: a typical city streetcar speed; no published figure for Gary.",
+    "geometry_source": "OSM Broadway centreline.",
+    "geometry_quality": "Traced 1.68 mi Little Calumet River - 45th Ave against 'about two miles' (BUCK). ROAD PROXY on Broadway (Gary & Southern track, used by Gary city cars under trackage rights).",
+    "segments": [
+     {
+      "start": 1913,
+      "end": 1917,
+      "headway_min": 8,
+      "note": "Gary and Interurban Railway / Railroad (same display company). Extended 1913 over Gary & Southern track under trackage rights, 'about two miles' (BUCK p.7; Family Tree '1913'). Gary & Southern through cars used this track from 1912 but carried no local passengers north of 45th Ave (BUCK p.13), so 1912 is not drawn. Headway 8 is an estimate from BUCK's Broadway figures.",
+      "sources": [
+       "Segment-level: BUCK Family Tree, p.4, p.15, p.19; WP-AL; HICKS; INDOT.",
+       "https://archive.org/details/gary-railways-images",
+       "https://en.wikipedia.org/wiki/Chicago_%E2%80%93_New_York_Electric_Air_Line_Railroad",
+       "https://hickscarworks.blogspot.com/2023/09/h19.html",
+       "https://secure.in.gov/indot/engineering/files/Gary5thAveSignFinal.pdf"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -87.336606,
+      41.561035
+     ],
+     [
+      -87.336224,
+      41.536755
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Gary Street Railway",
+    "line": "Gary Street Railway: Broadway (Little Calumet River – 45th Ave)",
+    "id": "gary-street-railway-broadway-little-calumet-45th",
+    "color": "#41D885",
+    "mode": "streetcar",
+    "avg_speed_kmh": 15,
+    "speed_source": "Estimate only: a typical city streetcar speed; no published figure for Gary.",
+    "geometry_source": "OSM Broadway centreline.",
+    "geometry_quality": "Traced 1.68 mi Little Calumet River - 45th Ave against 'about two miles' (BUCK). ROAD PROXY on Broadway (Gary & Southern track, used by Gary city cars under trackage rights).",
+    "segments": [
+     {
+      "start": 1917,
+      "end": 1925,
+      "headway_min": 5,
+      "note": "Gary Street Railway from the 18 Sep 1917 sale. Birney cars from 2 Feb 1919 between the mills and 26th Ave, headways cut from 7.5 to 5 min (BUCK p.15).",
+      "sources": [
+       "Segment-level: BUCK p.15.",
+       "https://archive.org/details/gary-railways-images"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -87.336606,
+      41.561035
+     ],
+     [
+      -87.336224,
+      41.536755
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Gary Railways",
+    "line": "Gary Railways: Broadway (Little Calumet River – 45th Ave)",
+    "id": "gary-railways-broadway-little-calumet-45th",
+    "color": "#9561D8",
+    "mode": "streetcar",
+    "avg_speed_kmh": 15,
+    "speed_source": "Estimate only: a typical city streetcar speed; no published figure for Gary.",
+    "geometry_source": "OSM Broadway centreline.",
+    "geometry_quality": "Traced 1.68 mi Little Calumet River - 45th Ave against 'about two miles' (BUCK). ROAD PROXY on Broadway (Gary & Southern track, used by Gary city cars under trackage rights).",
+    "segments": [
+     {
+      "start": 1925,
+      "end": 1946,
+      "headway_min": 5,
+      "note": "Gary Railways from 15 Aug 1925. Broadway went to bus 31 Aug 1946, ten days after Hammond (BUCK p.19; Family Tree '8/31/46 - Discontinued Broadway car line (North Broadway to 45th & Grant)'; HICKS). Headway 5 carries BUCK's 1919 figure forward as an estimate.",
+      "sources": [
+       "Segment-level: BUCK p.19 and Family Tree; HICKS.",
+       "https://archive.org/details/gary-railways-images",
+       "https://hickscarworks.blogspot.com/2023/09/h19.html"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -87.336606,
+      41.561035
+     ],
+     [
+      -87.336224,
+      41.536755
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Gary and Interurban Railroad",
+    "line": "Gary and Interurban: Broadway (North Broadway Loop – 4th Ave)",
+    "id": "gary-and-interurban-broadway-north-loop-4th",
+    "color": "#20A7D8",
+    "mode": "streetcar",
+    "avg_speed_kmh": 15,
+    "speed_source": "Estimate only: a typical city streetcar speed; no published figure for Gary.",
+    "geometry_source": "OSM Broadway centreline.",
+    "geometry_quality": "Traced 0.32 mi from the north end of today's Broadway to 4th Ave. ROAD PROXY in Broadway's centre reservation. The North Broadway loop at the U.S. Steel main gate (BUCK map 3) lay a little further north, inside today's plant, and is not drawn.",
+    "segments": [
+     {
+      "start": 1914,
+      "end": 1917,
+      "headway_min": 8,
+      "note": "Gary and Interurban Railway / Railroad (same display company). North of 4th Ave to the North Broadway loop at the U.S. Steel main gate. The year cars first ran north of 4th Ave (over the B&O viaduct) is not stated; Hobart cars ran 'directly to the main gates ... at the north end of Broadway' from May 1914 (BUCK p.13), so 1914 is the first confirmed year - [OPEN START]: service may have begun earlier, no source says when. Headway 8 is an estimate.",
+      "sources": [
+       "Segment-level: BUCK Family Tree, p.4, p.15, p.19; WP-AL; HICKS; INDOT.",
+       "https://archive.org/details/gary-railways-images",
+       "https://en.wikipedia.org/wiki/Chicago_%E2%80%93_New_York_Electric_Air_Line_Railroad",
+       "https://hickscarworks.blogspot.com/2023/09/h19.html",
+       "https://secure.in.gov/indot/engineering/files/Gary5thAveSignFinal.pdf"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -87.337227,
+      41.60855
+     ],
+     [
+      -87.337102,
+      41.603991
+     ],
+     [
+      -87.337176,
+      41.603895
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Gary Street Railway",
+    "line": "Gary Street Railway: Broadway (North Broadway Loop – 4th Ave)",
+    "id": "gary-street-railway-broadway-north-loop-4th",
+    "color": "#41D885",
+    "mode": "streetcar",
+    "avg_speed_kmh": 15,
+    "speed_source": "Estimate only: a typical city streetcar speed; no published figure for Gary.",
+    "geometry_source": "OSM Broadway centreline.",
+    "geometry_quality": "Traced 0.32 mi from the north end of today's Broadway to 4th Ave. ROAD PROXY in Broadway's centre reservation. The North Broadway loop at the U.S. Steel main gate (BUCK map 3) lay a little further north, inside today's plant, and is not drawn.",
+    "segments": [
+     {
+      "start": 1917,
+      "end": 1925,
+      "headway_min": 5,
+      "note": "Gary Street Railway from the 18 Sep 1917 sale. Birney cars from 2 Feb 1919 between the mills and 26th Ave, headways cut from 7.5 to 5 min (BUCK p.15).",
+      "sources": [
+       "Segment-level: BUCK p.15.",
+       "https://archive.org/details/gary-railways-images"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -87.337227,
+      41.60855
+     ],
+     [
+      -87.337102,
+      41.603991
+     ],
+     [
+      -87.337176,
+      41.603895
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Gary Railways",
+    "line": "Gary Railways: Broadway (North Broadway Loop – 4th Ave)",
+    "id": "gary-railways-broadway-north-loop-4th",
+    "color": "#9561D8",
+    "mode": "streetcar",
+    "avg_speed_kmh": 15,
+    "speed_source": "Estimate only: a typical city streetcar speed; no published figure for Gary.",
+    "geometry_source": "OSM Broadway centreline.",
+    "geometry_quality": "Traced 0.32 mi from the north end of today's Broadway to 4th Ave. ROAD PROXY in Broadway's centre reservation. The North Broadway loop at the U.S. Steel main gate (BUCK map 3) lay a little further north, inside today's plant, and is not drawn.",
+    "segments": [
+     {
+      "start": 1925,
+      "end": 1946,
+      "headway_min": 5,
+      "note": "Gary Railways from 15 Aug 1925. Broadway went to bus 31 Aug 1946, ten days after Hammond (BUCK p.19; Family Tree '8/31/46 - Discontinued Broadway car line (North Broadway to 45th & Grant)'; HICKS). Headway 5 carries BUCK's 1919 figure forward as an estimate.",
+      "sources": [
+       "Segment-level: BUCK p.19 and Family Tree; HICKS.",
+       "https://archive.org/details/gary-railways-images",
+       "https://hickscarworks.blogspot.com/2023/09/h19.html"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -87.337227,
+      41.60855
+     ],
+     [
+      -87.337102,
+      41.603991
+     ],
+     [
+      -87.337176,
+      41.603895
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Gary Railways",
+    "line": "Gary Railways: Broadway (45th Ave – Grant St)",
+    "id": "gary-railways-broadway-45th-grant",
+    "color": "#9561D8",
+    "mode": "streetcar",
+    "avg_speed_kmh": 15,
+    "speed_source": "Estimate only: a typical city streetcar speed; no published figure for Gary.",
+    "geometry_source": "OSM 45th Avenue centreline.",
+    "geometry_quality": "Traced 1.01 mi Broadway - Grant St along 45th Ave. ROAD PROXY; the street is named by BUCK's caption '45 Grant' and the Family Tree ('North Broadway to 45th & Grant'). No documented length.",
+    "segments": [
+     {
+      "start": 1946,
+      "end": 1946,
+      "headway_min": 5,
+      "note": "The 45th Ave - Grant St leg: 'Only \"45 Grant\" cars served this section' (undated BUCK photo caption); the Family Tree names '45th & Grant' as the terminus of the Broadway line discontinued 31 Aug 1946. [ANCHOR] one proven year only: service certainly ran wider than this, but no other year is confirmed. Do not widen it to look plausible and do not delete it to tidy the map. [OPEN START]: the opening date was not found. Headway is an estimate.",
+      "sources": [
+       "Segment-level: BUCK Family Tree '8/31/46' and photo caption; opening NOT SOURCED.",
+       "https://archive.org/details/gary-railways-images"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -87.336224,
+      41.536755
+     ],
+     [
+      -87.355667,
+      41.536884
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Gary and Interurban Railroad",
+    "line": "Gary and Interurban: Bridge Street (Ambridge)",
+    "id": "gary-and-interurban-bridge-street",
+    "color": "#20A7D8",
+    "mode": "streetcar",
+    "avg_speed_kmh": 15,
+    "speed_source": "Estimate only: a typical city streetcar speed; no published figure for Gary.",
+    "geometry_source": "OSM Bridge Street centreline.",
+    "geometry_quality": "Traced 0.54 mi 5th Ave - American Bridge Co. gate. ROAD PROXY, drawn along the street the track occupied, per Buckley's trackage map 1 (BUCK pp.32-33) and WP-AL's street list, on today's OSM street centreline; the gate is placed at ~41.610 N, where BUCK map 1 ends the line north of the Grand Calumet River. No documented length.",
+    "segments": [
+     {
+      "start": 1913,
+      "end": 1917,
+      "headway_min": 15,
+      "note": "Opened 1913 from 5th Ave to the American Bridge Co. ('Ambridge') plant gate (BUCK Family Tree '1913 - Opened Bridge Street car line'; text p.7). Headway 15 is BUCK's 1930s figure used as an estimate.",
+      "sources": [
+       "Segment-level: BUCK Family Tree, p.7.",
+       "https://archive.org/details/gary-railways-images"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -87.371925,
+      41.601941
+     ],
+     [
+      -87.371999,
+      41.609765
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Gary Street Railway",
+    "line": "Gary Street Railway: Bridge Street (Ambridge)",
+    "id": "gary-street-railway-bridge-street",
+    "color": "#41D885",
+    "mode": "streetcar",
+    "avg_speed_kmh": 15,
+    "speed_source": "Estimate only: a typical city streetcar speed; no published figure for Gary.",
+    "geometry_source": "OSM Bridge Street centreline.",
+    "geometry_quality": "Traced 0.54 mi 5th Ave - American Bridge Co. gate. ROAD PROXY, drawn along the street the track occupied, per Buckley's trackage map 1 (BUCK pp.32-33) and WP-AL's street list, on today's OSM street centreline; the gate is placed at ~41.610 N, where BUCK map 1 ends the line north of the Grand Calumet River. No documented length.",
+    "segments": [
+     {
+      "start": 1917,
+      "end": 1925,
+      "headway_min": 15,
+      "note": "Gary Street Railway from Sep 1917; through-routed with Tube Works cars from 1924 (BUCK). Headway 15 is an estimate.",
+      "sources": [
+       "Segment-level: BUCK p.8, p.13.",
+       "https://archive.org/details/gary-railways-images"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -87.371925,
+      41.601941
+     ],
+     [
+      -87.371999,
+      41.609765
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Gary Railways",
+    "line": "Gary Railways: Bridge Street (Ambridge)",
+    "id": "gary-railways-bridge-street",
+    "color": "#9561D8",
+    "mode": "streetcar",
+    "avg_speed_kmh": 15,
+    "speed_source": "Estimate only: a typical city streetcar speed; no published figure for Gary.",
+    "geometry_source": "OSM Bridge Street centreline.",
+    "geometry_quality": "Traced 0.54 mi 5th Ave - American Bridge Co. gate. ROAD PROXY, drawn along the street the track occupied, per Buckley's trackage map 1 (BUCK pp.32-33) and WP-AL's street list, on today's OSM street centreline; the gate is placed at ~41.610 N, where BUCK map 1 ends the line north of the Grand Calumet River. No documented length.",
+    "segments": [
+     {
+      "start": 1925,
+      "end": 1940,
+      "headway_min": 15,
+      "note": "Gary Railways from 15 Aug 1925; 15-minute service in the 1930s, some runs cut back at Bridge St (BUCK p.15). Converted to bus late in 1940 (BUCK Family Tree '1940'; text; HICKS).",
+      "sources": [
+       "Segment-level: BUCK p.15, p.19 and Family Tree; HICKS.",
+       "https://archive.org/details/gary-railways-images",
+       "https://hickscarworks.blogspot.com/2023/09/h19.html"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -87.371925,
+      41.601941
+     ],
+     [
+      -87.371999,
+      41.609765
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Gary Street Railway",
+    "line": "Gary Street Railway: Buchanan Street (5th Ave – Sheet Mill)",
+    "id": "gary-street-railway-buchanan-sheet-mill",
+    "color": "#41D885",
+    "mode": "streetcar",
+    "avg_speed_kmh": 15,
+    "speed_source": "Estimate only: a typical city streetcar speed; no published figure for Gary.",
+    "geometry_source": "OSM Buchanan Street centreline, then a short straight line.",
+    "geometry_quality": "Traced 1.07 mi 5th Ave - Sheet Mill. ROAD PROXY on Buchanan St, drawn along the street the track occupied, per Buckley's trackage map 1 (BUCK pp.32-33) and WP-AL's street list, on today's OSM street centreline; APPROXIMATED, straight line 0.11 mi from the north end of today's Buchanan St to the Sheet Mill loop, which is placed by scaling BUCK map 1 (inside today's U.S. Steel Gary Works, position uncertain by a few hundred metres). No documented length.",
+    "segments": [
+     {
+      "start": 1918,
+      "end": 1925,
+      "headway_min": 15,
+      "note": "Opened 1918 on Buchanan St, connecting the American Sheet & Tin Plate Co. plant with 5th Ave (BUCK Family Tree '1918 - Opened Buchanan Street (Tin Mill)'; text; WP-AL; HICKS). Mill-worker service with trailers to 26th & Broadway at shift change. Headway 15 is BUCK's 1930s figure used as an estimate.",
+      "sources": [
+       "Segment-level: BUCK Family Tree, p.8, p.15.",
+       "https://archive.org/details/gary-railways-images",
+       "https://en.wikipedia.org/wiki/Chicago_%E2%80%93_New_York_Electric_Air_Line_Railroad",
+       "https://hickscarworks.blogspot.com/2023/09/h19.html"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -87.353345,
+      41.601961
+     ],
+     [
+      -87.353377,
+      41.606762
+     ],
+     [
+      -87.353325,
+      41.607871
+     ],
+     [
+      -87.35168,
+      41.610566
+     ],
+     [
+      -87.351643,
+      41.612616
+     ],
+     [
+      -87.351856,
+      41.614489
+     ],
+     [
+      -87.352251,
+      41.615312
+     ],
+     [
+      -87.352343,
+      41.615408
+     ],
+     [
+      -87.3545,
+      41.6157
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Gary Railways",
+    "line": "Gary Railways: Buchanan Street (5th Ave – Sheet Mill)",
+    "id": "gary-railways-buchanan-sheet-mill",
+    "color": "#9561D8",
+    "mode": "streetcar",
+    "avg_speed_kmh": 15,
+    "speed_source": "Estimate only: a typical city streetcar speed; no published figure for Gary.",
+    "geometry_source": "OSM Buchanan Street centreline, then a short straight line.",
+    "geometry_quality": "Traced 1.07 mi 5th Ave - Sheet Mill. ROAD PROXY on Buchanan St, drawn along the street the track occupied, per Buckley's trackage map 1 (BUCK pp.32-33) and WP-AL's street list, on today's OSM street centreline; APPROXIMATED, straight line 0.11 mi from the north end of today's Buchanan St to the Sheet Mill loop, which is placed by scaling BUCK map 1 (inside today's U.S. Steel Gary Works, position uncertain by a few hundred metres). No documented length.",
+    "segments": [
+     {
+      "start": 1925,
+      "end": 1940,
+      "headway_min": 15,
+      "note": "Gary Railways from 15 Aug 1925; 15-minute service in the 1930s (BUCK p.15). Cut back from the Tin Mill to the Sheet Mill loop in 1938 and 'taken off altogether ... in 1940' (BUCK p.15; Family Tree '1940 - Discontinued Buchanan St. car line'; HICKS).",
+      "sources": [
+       "Segment-level: BUCK p.15 and Family Tree; HICKS.",
+       "https://archive.org/details/gary-railways-images",
+       "https://hickscarworks.blogspot.com/2023/09/h19.html"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -87.353345,
+      41.601961
+     ],
+     [
+      -87.353377,
+      41.606762
+     ],
+     [
+      -87.353325,
+      41.607871
+     ],
+     [
+      -87.35168,
+      41.610566
+     ],
+     [
+      -87.351643,
+      41.612616
+     ],
+     [
+      -87.351856,
+      41.614489
+     ],
+     [
+      -87.352251,
+      41.615312
+     ],
+     [
+      -87.352343,
+      41.615408
+     ],
+     [
+      -87.3545,
+      41.6157
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Gary Street Railway",
+    "line": "Gary Street Railway: Buchanan Street (Sheet Mill – Tin Mill)",
+    "id": "gary-street-railway-sheet-mill-tin-mill",
+    "color": "#41D885",
+    "mode": "streetcar",
+    "avg_speed_kmh": 15,
+    "speed_source": "Estimate only: a typical city streetcar speed; no published figure for Gary.",
+    "geometry_source": "Straight line scaled from BUCK map 1.",
+    "geometry_quality": "APPROXIMATED, straight line for the whole 0.96 mi: Sheet Mill loop to the Tin Mill terminal, placed by scaling BUCK map 1, where the line runs north-west parallel to Kirk Yard and the EJ&E (OSM's abandoned Kirk Yard tracks, e.g. way 127975163, lie along the same diagonal). Inside the mill; not traceable. No documented length.",
+    "segments": [
+     {
+      "start": 1918,
+      "end": 1925,
+      "headway_min": 15,
+      "note": "Opened 1918 with the Buchanan St line, to the Tin Mill (BUCK Family Tree). Headway 15 is an estimate.",
+      "sources": [
+       "Segment-level: BUCK Family Tree, p.8.",
+       "https://archive.org/details/gary-railways-images"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -87.3545,
+      41.6157
+     ],
+     [
+      -87.372,
+      41.6205
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Gary Railways",
+    "line": "Gary Railways: Buchanan Street (Sheet Mill – Tin Mill)",
+    "id": "gary-railways-sheet-mill-tin-mill",
+    "color": "#9561D8",
+    "mode": "streetcar",
+    "avg_speed_kmh": 15,
+    "speed_source": "Estimate only: a typical city streetcar speed; no published figure for Gary.",
+    "geometry_source": "Straight line scaled from BUCK map 1.",
+    "geometry_quality": "APPROXIMATED, straight line for the whole 0.96 mi: Sheet Mill loop to the Tin Mill terminal, placed by scaling BUCK map 1, where the line runs north-west parallel to Kirk Yard and the EJ&E (OSM's abandoned Kirk Yard tracks, e.g. way 127975163, lie along the same diagonal). Inside the mill; not traceable. No documented length.",
+    "segments": [
+     {
+      "start": 1925,
+      "end": 1938,
+      "headway_min": 15,
+      "note": "Gary Railways from 15 Aug 1925. Sheet Mill - Tin Mill discontinued 29 Jan 1938 (BUCK Family Tree '1/29/38'; text p.15).",
+      "sources": [
+       "Segment-level: BUCK Family Tree, p.15.",
+       "https://archive.org/details/gary-railways-images"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -87.3545,
+      41.6157
+     ],
+     [
+      -87.372,
+      41.6205
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Gary Street Railway",
+    "line": "Gary Street Railway: Tube Works (5th & Broadway – Coke Plant)",
+    "id": "gary-street-railway-tube-works-coke-plant",
+    "color": "#41D885",
+    "mode": "streetcar",
+    "avg_speed_kmh": 15,
+    "speed_source": "Estimate only: a typical city streetcar speed; no published figure for Gary.",
+    "geometry_source": "OSM 5th Avenue and Mason Avenue (old 2nd Ave) centrelines, then straight lines scaled from BUCK map 1.",
+    "geometry_quality": "Traced 2.0 mi 5th & Broadway - Coke Plant station. ROAD PROXY on 5th Ave and Mason Ave ('2nd (now Mason) Avenue', BUCK map 1); APPROXIMATED, straight lines: 0.29 mi along Virginia St from 5th Ave to Mason Ave (Virginia St no longer runs through across the railroads - the line used underpasses, BUCK), and 0.83 mi from the east end of today's Mason Ave north into the plant and east to the Coke Plant station, placed by scaling BUCK map 1. No documented length.",
+    "segments": [
+     {
+      "start": 1924,
+      "end": 1925,
+      "headway_min": 30,
+      "note": "Opened April 1924 via 5th Ave, Virginia St and 2nd (now Mason) Ave to the Carnegie-Illinois Coke Plant and the new National Tube Co. plant (BUCK Family Tree '4/1924'; text 'In April, 1924'). 30-minute service at first, with through-routed Bridge Works cars (BUCK p.13).",
+      "sources": [
+       "Segment-level: BUCK Family Tree, p.8, p.13.",
+       "https://archive.org/details/gary-railways-images"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -87.337005,
+      41.602059
+     ],
+     [
+      -87.329434,
+      41.602105
+     ],
+     [
+      -87.329819,
+      41.60621
+     ],
+     [
+      -87.326683,
+      41.606481
+     ],
+     [
+      -87.320332,
+      41.606367
+     ],
+     [
+      -87.3209,
+      41.6132
+     ],
+     [
+      -87.3139,
+      41.6132
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Gary Railways",
+    "line": "Gary Railways: Tube Works (5th & Broadway – Coke Plant)",
+    "id": "gary-railways-tube-works-coke-plant",
+    "color": "#9561D8",
+    "mode": "streetcar",
+    "avg_speed_kmh": 15,
+    "speed_source": "Estimate only: a typical city streetcar speed; no published figure for Gary.",
+    "geometry_source": "OSM 5th Avenue and Mason Avenue (old 2nd Ave) centrelines, then straight lines scaled from BUCK map 1.",
+    "geometry_quality": "Traced 2.0 mi 5th & Broadway - Coke Plant station. ROAD PROXY on 5th Ave and Mason Ave ('2nd (now Mason) Avenue', BUCK map 1); APPROXIMATED, straight lines: 0.29 mi along Virginia St from 5th Ave to Mason Ave (Virginia St no longer runs through across the railroads - the line used underpasses, BUCK), and 0.83 mi from the east end of today's Mason Ave north into the plant and east to the Coke Plant station, placed by scaling BUCK map 1. No documented length.",
+    "segments": [
+     {
+      "start": 1925,
+      "end": 1947,
+      "headway_min": 30,
+      "note": "Gary Railways from 15 Aug 1925. Later only trippers with trailers ran, moving 2,500 people twice daily (BUCK p.13); the Coke Plant was the end of the line through the 1930s. Last rail operation of the whole system: 28 Feb 1947 (BUCK p.19 and Family Tree; INDOT 'the last street cars through Gary ran on February 28, 1947'; HICKS) - WP-AL's 28 Feb 1948 and TD's '1906 to 1948' are outvoted. Headway 30 is the 1924 figure, an estimate for the later years.",
+      "sources": [
+       "Segment-level: BUCK p.13, p.19 and Family Tree; INDOT; HICKS.",
+       "https://archive.org/details/gary-railways-images",
+       "https://secure.in.gov/indot/engineering/files/Gary5thAveSignFinal.pdf",
+       "https://hickscarworks.blogspot.com/2023/09/h19.html"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -87.337005,
+      41.602059
+     ],
+     [
+      -87.329434,
+      41.602105
+     ],
+     [
+      -87.329819,
+      41.60621
+     ],
+     [
+      -87.326683,
+      41.606481
+     ],
+     [
+      -87.320332,
+      41.606367
+     ],
+     [
+      -87.3209,
+      41.6132
+     ],
+     [
+      -87.3139,
+      41.6132
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Gary Street Railway",
+    "line": "Gary Street Railway: Tube Works (Coke Plant – National Tube)",
+    "id": "gary-street-railway-coke-plant-tube-works",
+    "color": "#41D885",
+    "mode": "streetcar",
+    "avg_speed_kmh": 15,
+    "speed_source": "Estimate only: a typical city streetcar speed; no published figure for Gary.",
+    "geometry_source": "Straight line scaled from BUCK map 1.",
+    "geometry_quality": "APPROXIMATED, straight line for the whole 0.5 mi, inside U.S. Steel's property: Coke Plant station to the National Tube works terminal, placed by scaling BUCK map 1. No documented length.",
+    "segments": [
+     {
+      "start": 1924,
+      "end": 1925,
+      "headway_min": 30,
+      "note": "Opened April 1924 into the National Tube Co. plant (BUCK). Headway 30 (BUCK p.13).",
+      "sources": [
+       "Segment-level: BUCK Family Tree, p.13.",
+       "https://archive.org/details/gary-railways-images"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -87.3139,
+      41.6132
+     ],
+     [
+      -87.3042,
+      41.6132
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Gary Railways",
+    "line": "Gary Railways: Tube Works (Coke Plant – National Tube)",
+    "id": "gary-railways-coke-plant-tube-works",
+    "color": "#9561D8",
+    "mode": "streetcar",
+    "avg_speed_kmh": 15,
+    "speed_source": "Estimate only: a typical city streetcar speed; no published figure for Gary.",
+    "geometry_source": "Straight line scaled from BUCK map 1.",
+    "geometry_quality": "APPROXIMATED, straight line for the whole 0.5 mi, inside U.S. Steel's property: Coke Plant station to the National Tube works terminal, placed by scaling BUCK map 1. No documented length.",
+    "segments": [
+     {
+      "start": 1925,
+      "end": 1932,
+      "headway_min": 30,
+      "note": "Gary Railways from 15 Aug 1925. 'The Tube Works shut down completely in the depression of 1932 and service was cut back to the Coke Plant' (BUCK p.13; Family Tree '1932 - Discontinued Coke Plant-Tube Works'). NOT drawn 1933-1941. Headway 30 is an estimate.",
+      "sources": [
+       "Segment-level: BUCK Family Tree, p.13.",
+       "https://archive.org/details/gary-railways-images"
+      ]
+     },
+     {
+      "start": 1942,
+      "end": 1947,
+      "headway_min": 30,
+      "note": "'During World War II service was extended back to the reopened Tube Works' (BUCK p.13; Family Tree '1942 - Reopened'), cars running only as far south as 5th & Broadway. Ended with the system's last streetcar, 28 Feb 1947 (BUCK; INDOT; HICKS). Headway 30 is an estimate (trippers).",
+      "sources": [
+       "Segment-level: BUCK Family Tree, p.13, p.19; INDOT; HICKS.",
+       "https://archive.org/details/gary-railways-images",
+       "https://secure.in.gov/indot/engineering/files/Gary5thAveSignFinal.pdf",
+       "https://hickscarworks.blogspot.com/2023/09/h19.html"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -87.3139,
+      41.6132
+     ],
+     [
+      -87.3042,
+      41.6132
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Gary Street Railway",
+    "line": "Gary Street Railway: Miller (5th & Broadway – Lake Street)",
+    "id": "gary-street-railway-miller",
+    "color": "#41D885",
+    "mode": "streetcar",
+    "avg_speed_kmh": 15,
+    "speed_source": "Estimate only: a typical city streetcar speed; no published figure for Gary.",
+    "geometry_source": "OSM 5th Avenue (incl. the East 5th Ave / US 12-20 diagonal past Aetna) and East 7th Avenue centrelines.",
+    "geometry_quality": "Traced 3.81 mi 5th & Broadway - Lake Street, Miller, against no documented figure (report estimate ~5 mi, unsourced). ROAD PROXY, drawn along the street the track occupied, per Buckley's trackage map 1 (BUCK pp.32-33) and WP-AL's street list, on today's OSM street centreline: BUCK map 1 shows the line on 5th Ave east past Vermont St, diagonally through Aetna, then on 7th Ave to Lake St; the terminal is drawn at 7th Ave & Lake St, not at the beach. Shares 5th Ave from Broadway with the Tube Works line.",
+    "segments": [
+     {
+      "start": 1924,
+      "end": 1925,
+      "headway_min": null,
+      "note": "In November 1924 'the 5th Avenue line was extended eastward to Miller to serve the new municipal beach' (BUCK p.8; Family Tree). Miller was annexed to Gary (1918, general knowledge, not checked), so an in-city line. Headway not found.",
+      "sources": [
+       "Segment-level: BUCK p.8 and Family Tree.",
+       "https://archive.org/details/gary-railways-images",
+       "https://en.wikipedia.org/wiki/Chicago_%E2%80%93_New_York_Electric_Air_Line_Railroad"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -87.337005,
+      41.602059
+     ],
+     [
+      -87.326421,
+      41.602126
+     ],
+     [
+      -87.325158,
+      41.602101
+     ],
+     [
+      -87.32461,
+      41.602017
+     ],
+     [
+      -87.307072,
+      41.598111
+     ],
+     [
+      -87.30586,
+      41.597719
+     ],
+     [
+      -87.305096,
+      41.597338
+     ],
+     [
+      -87.303334,
+      41.596095
+     ],
+     [
+      -87.30233,
+      41.595562
+     ],
+     [
+      -87.301286,
+      41.595235
+     ],
+     [
+      -87.299982,
+      41.595075
+     ],
+     [
+      -87.295579,
+      41.595045
+     ],
+     [
+      -87.292098,
+      41.594896
+     ],
+     [
+      -87.29153,
+      41.595427
+     ],
+     [
+      -87.291244,
+      41.595552
+     ],
+     [
+      -87.290965,
+      41.595597
+     ],
+     [
+      -87.29051,
+      41.595532
+     ],
+     [
+      -87.289593,
+      41.595169
+     ],
+     [
+      -87.287872,
+      41.595151
+     ],
+     [
+      -87.285887,
+      41.595256
+     ],
+     [
+      -87.284386,
+      41.595438
+     ],
+     [
+      -87.282495,
+      41.595774
+     ],
+     [
+      -87.273413,
+      41.597962
+     ],
+     [
+      -87.272167,
+      41.598202
+     ],
+     [
+      -87.270927,
+      41.598244
+     ],
+     [
+      -87.266425,
+      41.598002
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Gary Railways",
+    "line": "Gary Railways: Miller (5th & Broadway – Lake Street)",
+    "id": "gary-railways-miller",
+    "color": "#9561D8",
+    "mode": "streetcar",
+    "avg_speed_kmh": 15,
+    "speed_source": "Estimate only: a typical city streetcar speed; no published figure for Gary.",
+    "geometry_source": "OSM 5th Avenue (incl. the East 5th Ave / US 12-20 diagonal past Aetna) and East 7th Avenue centrelines.",
+    "geometry_quality": "Traced 3.81 mi 5th & Broadway - Lake Street, Miller, against no documented figure (report estimate ~5 mi, unsourced). ROAD PROXY, drawn along the street the track occupied, per Buckley's trackage map 1 (BUCK pp.32-33) and WP-AL's street list, on today's OSM street centreline: BUCK map 1 shows the line on 5th Ave east past Vermont St, diagonally through Aetna, then on 7th Ave to Lake St; the terminal is drawn at 7th Ave & Lake St, not at the beach. Shares 5th Ave from Broadway with the Tube Works line.",
+    "segments": [
+     {
+      "start": 1925,
+      "end": 1935,
+      "headway_min": null,
+      "note": "Gary Railways from 15 Aug 1925; Aetna substation on the route. 'Early in 1935 the Miller line was replaced by buses' (BUCK p.19; Family Tree '1935'; WP-AL; HICKS). Headway not found.",
+      "sources": [
+       "Segment-level: BUCK p.19 and Family Tree; WP-AL; HICKS.",
+       "https://archive.org/details/gary-railways-images",
+       "https://en.wikipedia.org/wiki/Chicago_%E2%80%93_New_York_Electric_Air_Line_Railroad",
+       "https://hickscarworks.blogspot.com/2023/09/h19.html"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -87.337005,
+      41.602059
+     ],
+     [
+      -87.326421,
+      41.602126
+     ],
+     [
+      -87.325158,
+      41.602101
+     ],
+     [
+      -87.32461,
+      41.602017
+     ],
+     [
+      -87.307072,
+      41.598111
+     ],
+     [
+      -87.30586,
+      41.597719
+     ],
+     [
+      -87.305096,
+      41.597338
+     ],
+     [
+      -87.303334,
+      41.596095
+     ],
+     [
+      -87.30233,
+      41.595562
+     ],
+     [
+      -87.301286,
+      41.595235
+     ],
+     [
+      -87.299982,
+      41.595075
+     ],
+     [
+      -87.295579,
+      41.595045
+     ],
+     [
+      -87.292098,
+      41.594896
+     ],
+     [
+      -87.29153,
+      41.595427
+     ],
+     [
+      -87.291244,
+      41.595552
+     ],
+     [
+      -87.290965,
+      41.595597
+     ],
+     [
+      -87.29051,
+      41.595532
+     ],
+     [
+      -87.289593,
+      41.595169
+     ],
+     [
+      -87.287872,
+      41.595151
+     ],
+     [
+      -87.285887,
+      41.595256
+     ],
+     [
+      -87.284386,
+      41.595438
+     ],
+     [
+      -87.282495,
+      41.595774
+     ],
+     [
+      -87.273413,
+      41.597962
+     ],
+     [
+      -87.272167,
+      41.598202
+     ],
+     [
+      -87.270927,
+      41.598244
+     ],
+     [
+      -87.266425,
+      41.598002
+     ]
+    ]
+   }
+  }
+ ]
+}
