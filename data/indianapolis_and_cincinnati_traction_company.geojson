@@ -1,0 +1,1441 @@
+{
+ "type": "FeatureCollection",
+ "metadata": {
+  "railroad": "Indianapolis and Cincinnati Traction Company (1903/04-1929), with its predecessor on the Shelbyville line, the Indianapolis, Shelbyville and Southeastern Traction Company (1902-1903), and its successor, the Indianapolis and Southeastern Railroad (1929-1932).",
+  "research_report": "research/branches/indianapolis_and_cincinnati_traction_company.txt (2026-12-31)",
+  "traced": "2026-12-31",
+  "note": "Indiana electric interurban radiating ESE/SE from the Indianapolis Traction Terminal: the Greensburg line (Indianapolis - Shelbyville - Greensburg, 49.2 mi by Fowler) and the Connersville line (Indianapolis - Rushville - Connersville, 58.2 mi), sharing a 4.3 mi entrance over Indianapolis Street Railway track to \"Junction\". All features are mode interurban (Rule 7). The city entrance is folded into each line's geometry, not drawn as its own feature (the I&C did not own it). Features are cut by section and by operator era so every drawn year is exact: ISSE Indianapolis - Shelbyville 1902-1903; I&C Indianapolis - Shelbyville 1904-1929, Shelbyville - Greensburg 1907-1929, Indianapolis - Rushville 1905-1929, Rushville - Connersville 1906-1929; I&SE Indianapolis - Greensburg and Indianapolis - Connersville 1929-1932.",
+  "colour_note": "None of the three companies had a colour in data/ (checked programmatically across data/*.geojson and data/*/*.geojson for 'Cincinnati Traction', 'Southeastern', 'Shelbyville'). Three new colours chosen by script, each used by no company: ISSE #4E0000, I&C #EB6EEF, I&SE #6FB6F0. No Indiana Railroad colour anywhere - the IR never operated this property.",
+  "ownership_note": "Rule 4 splits applied: (a) Indianapolis - Shelbyville ISSE -> I&C at 1904, the first contemporaneous I&C attribution (Muncie Morning Star 26 Dec 1904). (c) I&C -> Indianapolis & Southeastern Railroad at 1929, split because the company string and label change. NOT splits: the 1906-1910 receivership and the 10 Nov 1910 sale to a bondholders' company of the same name and management.",
+  "not_yet_sourced": [
+   "ISSE -> I&C operator change on the Shelbyville line: drawn at 1904 (Blackburn's sequence + Dec 1904 press usage); Don's Depot says the I&C bought the Shelbyville company in 1906. Whether Henry's 1903/04 control was a stock purchase leaving the ISSE as nominal operator until a 1906 merger is not established - if so the ISSE feature should run 1902-1905 and the I&C Shelbyville feature start 1906.",
+   "1929 reorganisation read as a Rule 4 split (new company string). ALTERNATIVE reading recorded: it may have been a rename with no change in who ran the trains (same management, Henry); a maintainer preferring that reading would keep one I&C feature per section running to 1932 and note the name. Month and exact legal form (Railroad vs Railway) of the 1929 reorganisation not seen in a primary source.",
+   "Regular (as opposed to ceremonial) start on the Shelbyville line: only the 15 Sep 1902 officials' run is dated.",
+   "Connersville extension: 28 Oct 1906 is a completion date; the first revenue car is not dated (1907 possible).",
+   "End: January 1932 (14 or 15 Jan) vs 'spring of 1932' (one unread secondary web source); year agreed. Indianapolis Times 1929-1932 on Chronicling America not read (loc.gov errors).",
+   "Indianapolis entrance (4.3 mi to 'Junction'), the pre-1904 ISSE downtown terminus, and the street routes in Shelbyville, Rushville, Greensburg and Connersville are not established; drawn as labelled street proxies / ended at the parallel grade.",
+   "Headways: only hourly Greensburg cars from 1907 and an undated 14 round trips a day Indianapolis - Connersville are sourced; every other headway_min, and avg_speed_kmh, is an estimate.",
+   "Geometry attribution: the untagged railway=abandoned ways used beside the Big Four and the B&O (and the Glenwood - Connersville grade) are assigned to the interurban by position only; a USDA soil map (research/notes/usda-soil-maps-indiana-interurbans.md) or USGS sheet for Hancock, Rush, Shelby, Decatur and Fayette counties would confirm them and could replace the steam-track stand-ins - not attempted in this pass."
+  ],
+  "branches_deliberately_omitted": [
+   "City entrance Traction Terminal - Junction (report block [6]): not a separate feature, folded into each line's geometry as the report directs.",
+   "Indiana & Southeastern Traction (1905), Greensburg, Shelbyville & Batesville Traction (1910), Madison, Greensburg & Indianapolis (1903), the Rushville - Hamilton / Cincinnati extension (1923 plan) and the 1901 Hamilton-promoted paper 'Indianapolis & Cincinnati Traction company ($10,000)': never built.",
+   "Indianapolis, Morristown & Rushville Traction (1900): a rival promotion with no evidence it built or ran anything."
+  ],
+  "freight_only_audit": "Nothing to exclude: the I&C carried express/LCL freight on its passenger lines, but no freight-only branch or post-1932 rail freight is recorded. Every drawn year is a passenger year.",
+  "horsecar_audit": "Nothing to trim: the ISSE was electric from its Sep 1902 opening and the I&C lines opened electric 1905-1907; no animal or steam passenger operation found.",
+  "line_label_audit": "Labels follow Rule 6: company display name, then the two terminals (none of the lines had an advertised name beyond 'Shelbyville branch' / 'Rushville and Connersville Division').",
+  "interurban_audit": "All seven features are mode interurban: an electric railway linking Indianapolis with separate county-seat towns."
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Indianapolis, Shelbyville and Southeastern Traction Company",
+    "line": "Indianapolis, Shelbyville and Southeastern: Indianapolis – Shelbyville",
+    "id": "isse-indianapolis-shelbyville",
+    "color": "#4E0000",
+    "mode": "interurban",
+    "avg_speed_kmh": 35,
+    "speed_source": "ESTIMATE, NOT SOURCED: 35 km/h is a typical figure for an Indiana single-track interurban with street running in Indianapolis and the county seats; no I&C running time was read (research report UNRESOLVED 7 covers headways only).",
+    "geometry_source": "opstrace.py over OpenStreetMap (rail tiles + untagged railway=abandoned ways, steam roads weighted 12x so the router prefers the parallel abandoned grade where one is mapped), town waypoints from OSM place nodes (Nominatim refused requests this session), Indianapolis streets routed over OSM highways by street name; OpenHistoricalMap fetched and checked - nothing for this company. Traced 2026-12-31.",
+    "geometry_quality": "Traced 27.5 mi Indianapolis Traction Terminal - Shelbyville against 28.2 mi documented (Fowler line 163; Don's Depot \"28-mile\"). STREET PROXY, Indianapolis, 7.1 mi: Traction Terminal (Illinois & Market Sts) - Illinois St - Washington St - Southeastern Ave to Five Points, routed over today's OSM streets (traced Five Points at 7.1 mi against Fowler's 7.8). The documented entrance was 4.3 mi over Indianapolis Street Railway track to a point called \"Junction\" shared with the Connersville line; neither the streets nor the Junction are established (report UNRESOLVED 6), so the drawn shared stretch is only the first 1.2 mi (Illinois & Washington), and Southeastern Ave is chosen only because Five Points and Wanamaker lie on it. Today's street grid, not a 1902-1932 alignment. STRAIGHT-LINE LEG, approximated: Five Points - New Bethel, 2.7 mi; no grade, trail or OSM/OHM way found, and Southeastern Ave runs 1.6 km away from the New Bethel place node, which Fowler's mileposts (Five Points 7.8, New Bethel 10.4, Acton 13.8) fit. New Bethel - Acton - London - Fairland - Shelbyville: 13.5 mi drawn ON THE BIG FOUR's own track (OSM old_railway_operator=NYC, CSX Shelbyville Secondary) as a stand-in, because the report says the interurban ran beside it and no interurban grade is mapped for most of the way; 3.8 mi rides untagged railway=abandoned ways lying ~20-30 m beside the Big Four (e.g. OSM way 818229691, Fairland - Shelbyville), which are probably the interurban's own grade (20 m is a separate roadbed, not a second main track) but carry no operator tag - the attribution is inference from position. ~0.3 mi is simplification drift and router connectors. Mileposts traced vs Fowler: Acton 13.6/13.8, London 16.8/17.9, Fairland 20.9/22.0, Shelbyville 27.5/28.2. Ends at the Big Four in Shelbyville, 0.5 km from the town centre; the Shelbyville street route is not established. ALIGNMENT ERA: the steam-road stand-in is the Big Four's alignment, not the interurban's; the dashed interurban draws on top of it. No OSM way is tagged for any of the three companies (probed old_railway_operator for I&C / I&SE / ISSE / Traction / Interurban spellings: none); OpenHistoricalMap has nothing for the interurban (its \"Indianapolis and Cincinnati Railroad\" ways are the 1850s steam road, deliberately not used).",
+    "segments": [
+     {
+      "start": 1902,
+      "end": 1903,
+      "headway_min": 120,
+      "note": "Indianapolis, Shelbyville & Southeastern Traction Co. (inc. 25 Sep 1901), built by Townsend, Reed & Co., 600 V DC from the start - no animal or steam operation on record. Official opening run 15 Sep 1902, a car of Indianapolis, Marion and Shelby county officials from the state capitol to Shelbyville (Blackburn 1924); the date regular service began was not found, so 1902 rests on that run (report UNRESOLVED 2). Service was \"very unreliable during the first two or three years\" (Blackburn). Dr. Robert C. Light and Fletcher Hines took control May 1903 and let the Greensburg extension contract Aug 1903; Light then sold control to C. L. Henry of the I&C. Ends 1903 because the ISSE is confirmed as operator only for 1902-1903: the I&C name is first seen on the line in the press on 26 Dec 1904 (Muncie Morning Star), and Don's Depot instead dates the I&C purchase to 1906 - the label's end year is the open question, not the passenger service, which continued under the I&C. 1904 itself is drawn under the I&C. The pre-1904 downtown terminus is not established (the Traction Terminal opened Sep 1904); drawn to Illinois & Market as for the later years. headway_min 120 is an ESTIMATE, not sourced.",
+      "sources": [
+       "Segment-level: dates and operator from the research report research/branches/indianapolis_and_cincinnati_traction_company.txt, which read Blackburn, \"Interurban Railroads of Indiana\", Indiana Magazine of History 20:4 (Dec 1924), Indianapolis-Greensburg section (citing the Indianapolis Sentinel 8 May 1903 and 16 Dec 1904), Don's Depot dr1542 and the Muncie Morning Star 26 Dec 1904 transcription. Headway not sourced.",
+       "https://scholarworks.iu.edu/journals/index.php/imh/article/view/6339",
+       "https://donsdepot.irm.org/dr1542.htm",
+       "https://www.shelbycountyindiana.org/historical_articles/history_railroads.htm"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -86.160751,
+      39.768583
+     ],
+     [
+      -86.159849,
+      39.768567
+     ],
+     [
+      -86.159907,
+      39.767096
+     ],
+     [
+      -86.147336,
+      39.766846
+     ],
+     [
+      -86.14079,
+      39.766926
+     ],
+     [
+      -86.140502,
+      39.766524
+     ],
+     [
+      -86.139858,
+      39.766254
+     ],
+     [
+      -86.117357,
+      39.760261
+     ],
+     [
+      -86.116276,
+      39.760117
+     ],
+     [
+      -86.114345,
+      39.759562
+     ],
+     [
+      -86.110399,
+      39.758686
+     ],
+     [
+      -86.101978,
+      39.754714
+     ],
+     [
+      -86.075529,
+      39.740914
+     ],
+     [
+      -86.069912,
+      39.738139
+     ],
+     [
+      -86.061688,
+      39.733646
+     ],
+     [
+      -86.06017,
+      39.732984
+     ],
+     [
+      -86.058296,
+      39.73239
+     ],
+     [
+      -86.058234,
+      39.731927
+     ],
+     [
+      -86.058065,
+      39.731754
+     ],
+     [
+      -86.045025,
+      39.724747
+     ],
+     [
+      -86.021235,
+      39.689689
+     ],
+     [
+      -85.853127,
+      39.580254
+     ],
+     [
+      -85.854063,
+      39.579704
+     ],
+     [
+      -85.851329,
+      39.578593
+     ],
+     [
+      -85.849233,
+      39.577466
+     ],
+     [
+      -85.799794,
+      39.545062
+     ],
+     [
+      -85.798119,
+      39.544354
+     ],
+     [
+      -85.793054,
+      39.541107
+     ],
+     [
+      -85.79079,
+      39.539462
+     ],
+     [
+      -85.790564,
+      39.538803
+     ],
+     [
+      -85.790547,
+      39.538054
+     ],
+     [
+      -85.790031,
+      39.537883
+     ],
+     [
+      -85.788624,
+      39.537875
+     ],
+     [
+      -85.787996,
+      39.537694
+     ],
+     [
+      -85.779773,
+      39.532347
+     ],
+     [
+      -85.777395,
+      39.530245
+     ],
+     [
+      -85.771852,
+      39.5242
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Indianapolis and Cincinnati Traction Company",
+    "line": "Indianapolis and Cincinnati Traction: Indianapolis – Shelbyville",
+    "id": "ic-indianapolis-shelbyville",
+    "color": "#EB6EEF",
+    "mode": "interurban",
+    "avg_speed_kmh": 35,
+    "speed_source": "ESTIMATE, NOT SOURCED: 35 km/h is a typical figure for an Indiana single-track interurban with street running in Indianapolis and the county seats; no I&C running time was read (research report UNRESOLVED 7 covers headways only).",
+    "geometry_source": "opstrace.py over OpenStreetMap (rail tiles + untagged railway=abandoned ways, steam roads weighted 12x so the router prefers the parallel abandoned grade where one is mapped), town waypoints from OSM place nodes (Nominatim refused requests this session), Indianapolis streets routed over OSM highways by street name; OpenHistoricalMap fetched and checked - nothing for this company. Traced 2026-12-31.",
+    "geometry_quality": "Traced 27.5 mi Indianapolis Traction Terminal - Shelbyville against 28.2 mi documented (Fowler line 163; Don's Depot \"28-mile\"). STREET PROXY, Indianapolis, 7.1 mi: Traction Terminal (Illinois & Market Sts) - Illinois St - Washington St - Southeastern Ave to Five Points, routed over today's OSM streets (traced Five Points at 7.1 mi against Fowler's 7.8). The documented entrance was 4.3 mi over Indianapolis Street Railway track to a point called \"Junction\" shared with the Connersville line; neither the streets nor the Junction are established (report UNRESOLVED 6), so the drawn shared stretch is only the first 1.2 mi (Illinois & Washington), and Southeastern Ave is chosen only because Five Points and Wanamaker lie on it. Today's street grid, not a 1902-1932 alignment. STRAIGHT-LINE LEG, approximated: Five Points - New Bethel, 2.7 mi; no grade, trail or OSM/OHM way found, and Southeastern Ave runs 1.6 km away from the New Bethel place node, which Fowler's mileposts (Five Points 7.8, New Bethel 10.4, Acton 13.8) fit. New Bethel - Acton - London - Fairland - Shelbyville: 13.5 mi drawn ON THE BIG FOUR's own track (OSM old_railway_operator=NYC, CSX Shelbyville Secondary) as a stand-in, because the report says the interurban ran beside it and no interurban grade is mapped for most of the way; 3.8 mi rides untagged railway=abandoned ways lying ~20-30 m beside the Big Four (e.g. OSM way 818229691, Fairland - Shelbyville), which are probably the interurban's own grade (20 m is a separate roadbed, not a second main track) but carry no operator tag - the attribution is inference from position. ~0.3 mi is simplification drift and router connectors. Mileposts traced vs Fowler: Acton 13.6/13.8, London 16.8/17.9, Fairland 20.9/22.0, Shelbyville 27.5/28.2. Ends at the Big Four in Shelbyville, 0.5 km from the town centre; the Shelbyville street route is not established. ALIGNMENT ERA: the steam-road stand-in is the Big Four's alignment, not the interurban's; the dashed interurban draws on top of it. No OSM way is tagged for any of the three companies (probed old_railway_operator for I&C / I&SE / ISSE / Traction / Interurban spellings: none); OpenHistoricalMap has nothing for the interurban (its \"Indianapolis and Cincinnati Railroad\" ways are the 1850s steam road, deliberately not used).",
+    "segments": [
+     {
+      "start": 1904,
+      "end": 1906,
+      "headway_min": 120,
+      "note": "Shelbyville line under the Indianapolis & Cincinnati Traction Co. (inc. 4 Feb 1903, C. L. Henry). Start 1904: the first contemporaneous I&C attribution, \"the Shelbyville branch of the Indianapolis & Cincinnati traction company\" (Muncie Morning Star 26 Dec 1904); Henry bought control between Aug 1903 and Dec 1904 (Blackburn citing the Indianapolis Sentinel 16 Dec 1904). CONFLICT recorded, not resolved: Don's Depot says the I&C bought the Shelbyville company in 1906, and whether the ISSE stayed the nominal operator 1904-1906 is unknown (report UNRESOLVED 1). The I&C went into receivership 3 Jul 1906 (Henry receiver); its petition already calls this its \"Shelbyville division\". Cars ran into the Indianapolis Traction Terminal (opened Sep 1904) over Indianapolis Street Railway track. headway_min 120 is an ESTIMATE, not sourced.",
+      "sources": [
+       "Segment-level: dates and operator from the research report research/branches/indianapolis_and_cincinnati_traction_company.txt (Blackburn 1924; Muncie Morning Star 26 Dec 1904 via shelbycountyindiana.org; Don's Depot dr1542 for the conflicting 1906). Headway not sourced.",
+       "https://scholarworks.iu.edu/journals/index.php/imh/article/view/6339",
+       "https://www.shelbycountyindiana.org/historical_articles/history_railroads.htm",
+       "https://donsdepot.irm.org/dr1542.htm"
+      ]
+     },
+     {
+      "start": 1907,
+      "end": 1929,
+      "headway_min": 60,
+      "note": "From 30 Jan 1907 through cars ran hourly Indianapolis - Greensburg over this section (Blackburn, citing the Indianapolis News 15 Jan 1907); the I&C re-electrified the line at 3,300 V 25 Hz single-phase AC with the extension (Don's Depot) and converted it to 600 V DC in 1923-24 with 12 new Cincinnati Car steel cars (Electric Railway Journal 2 Jun 1923). Receivership ended with the 10 Nov 1910 sale to the bondholders' new company of the SAME name and management (Henry still president in 1923) - not an ownership split. Ends 1929 with the reorganisation as the Indianapolis & Southeastern Railroad (Hilton & Due via Wikipedia, Don's Depot, Fowler; month not found), drawn as a separate feature. headway_min 60 is the 1907 hourly figure applied to the whole span - an ESTIMATE after 1907.",
+      "sources": [
+       "Segment-level: 1907 start and hourly service from Blackburn 1924 (Indianapolis News 15 Jan 1907) as read by the research report research/branches/indianapolis_and_cincinnati_traction_company.txt; 1929 end from Wikipedia (Hilton & Due 1960 p.285, not itself read), Don's Depot and Fowler; DC conversion from ERJ 2 Jun 1923. Headway after 1907 not sourced.",
+       "https://scholarworks.iu.edu/journals/index.php/imh/article/view/6339",
+       "https://donsdepot.irm.org/dr1542.htm",
+       "https://en.wikipedia.org/wiki/Indianapolis_and_Cincinnati_Traction_Company",
+       "https://libraryarchives.metro.net/DPGTL/ERJ/erj-electric-railway-journal/1923-erj-volume-61-no-22-june-02.pdf",
+       "https://www.branchline.uk/jfpdf/indianainterurbanrlys.pdf"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -86.160751,
+      39.768583
+     ],
+     [
+      -86.159849,
+      39.768567
+     ],
+     [
+      -86.159907,
+      39.767096
+     ],
+     [
+      -86.147336,
+      39.766846
+     ],
+     [
+      -86.14079,
+      39.766926
+     ],
+     [
+      -86.140502,
+      39.766524
+     ],
+     [
+      -86.139858,
+      39.766254
+     ],
+     [
+      -86.117357,
+      39.760261
+     ],
+     [
+      -86.116276,
+      39.760117
+     ],
+     [
+      -86.114345,
+      39.759562
+     ],
+     [
+      -86.110399,
+      39.758686
+     ],
+     [
+      -86.101978,
+      39.754714
+     ],
+     [
+      -86.075529,
+      39.740914
+     ],
+     [
+      -86.069912,
+      39.738139
+     ],
+     [
+      -86.061688,
+      39.733646
+     ],
+     [
+      -86.06017,
+      39.732984
+     ],
+     [
+      -86.058296,
+      39.73239
+     ],
+     [
+      -86.058234,
+      39.731927
+     ],
+     [
+      -86.058065,
+      39.731754
+     ],
+     [
+      -86.045025,
+      39.724747
+     ],
+     [
+      -86.021235,
+      39.689689
+     ],
+     [
+      -85.853127,
+      39.580254
+     ],
+     [
+      -85.854063,
+      39.579704
+     ],
+     [
+      -85.851329,
+      39.578593
+     ],
+     [
+      -85.849233,
+      39.577466
+     ],
+     [
+      -85.799794,
+      39.545062
+     ],
+     [
+      -85.798119,
+      39.544354
+     ],
+     [
+      -85.793054,
+      39.541107
+     ],
+     [
+      -85.79079,
+      39.539462
+     ],
+     [
+      -85.790564,
+      39.538803
+     ],
+     [
+      -85.790547,
+      39.538054
+     ],
+     [
+      -85.790031,
+      39.537883
+     ],
+     [
+      -85.788624,
+      39.537875
+     ],
+     [
+      -85.787996,
+      39.537694
+     ],
+     [
+      -85.779773,
+      39.532347
+     ],
+     [
+      -85.777395,
+      39.530245
+     ],
+     [
+      -85.771852,
+      39.5242
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Indianapolis and Cincinnati Traction Company",
+    "line": "Indianapolis and Cincinnati Traction: Shelbyville – Greensburg",
+    "id": "ic-shelbyville-greensburg",
+    "color": "#EB6EEF",
+    "mode": "interurban",
+    "avg_speed_kmh": 35,
+    "speed_source": "ESTIMATE, NOT SOURCED: 35 km/h is a typical figure for an Indiana single-track interurban with street running in Indianapolis and the county seats; no I&C running time was read (research report UNRESOLVED 7 covers headways only).",
+    "geometry_source": "opstrace.py over OpenStreetMap (rail tiles + untagged railway=abandoned ways, steam roads weighted 12x so the router prefers the parallel abandoned grade where one is mapped), town waypoints from OSM place nodes (Nominatim refused requests this session), Indianapolis streets routed over OSM highways by street name; OpenHistoricalMap fetched and checked - nothing for this company. Traced 2026-12-31.",
+    "geometry_quality": "Traced 20.0 mi Shelbyville - Greensburg against 21.0 mi documented (Fowler 49.2 - 28.2; Don's Depot \"21-mile\"). 17.9 mi drawn ON THE BIG FOUR's own track (OSM old_railway_operator=NYC, now Central Railroad of Indiana, partly disused) as a stand-in - the report says the extension ran beside the Big Four Shelbyville - St. Paul - Adams - Greensburg; 1.1 mi rides untagged railway=abandoned ways ~0-40 m beside it (e.g. OSM way 593350992 west of Greensburg; attribution inferred from position only); ~1.0 mi simplification drift. No straight-line legs. Mileposts traced vs Fowler (from Indianapolis): Prescott 32.1/33.4, Waldron 34.9/36.6, St. Paul 37.7/38.3, Adams 42.5/43.4, Greensburg 47.5/49.2. Ends on the Big Four 0.9 km from the Greensburg town centre; the Seitz Building terminal's street is not established. ALIGNMENT ERA: the steam-road stand-in is the Big Four's alignment, not the interurban's.",
+    "segments": [
+     {
+      "start": 1907,
+      "end": 1929,
+      "headway_min": 60,
+      "note": "Greensburg extension: contract let Aug 1903 by the ISSE, work suspended, resumed Aug 1905, financed with the receiver's certificates; \"the 30th of January, 1907, cars began running hourly to Greensburg\" (Blackburn, citing the Indianapolis News 15 Jan 1907). Single-phase AC from opening, 600 V DC from 1923-24. Stops Prescott, Waldron, St. Paul, Adams (Fowler line 163). Greensburg terminal in the Seitz Building (hmdb marker, not read). Ends 1929 at the Indianapolis & Southeastern reorganisation, drawn as a separate feature. headway_min 60 is the 1907 figure applied to the whole span - an ESTIMATE after 1907. Never animal or steam powered. Batesville / Madison / Versailles extensions were incorporated but never built - not drawn.",
+      "sources": [
+       "Segment-level: opening date and hourly service from Blackburn 1924 (Indianapolis News 15 Jan 1907) as read by the research report research/branches/indianapolis_and_cincinnati_traction_company.txt; 1929 end from Wikipedia, Don's Depot and Fowler. Headway after 1907 not sourced.",
+       "https://scholarworks.iu.edu/journals/index.php/imh/article/view/6339",
+       "https://donsdepot.irm.org/dr1542.htm",
+       "https://www.branchline.uk/jfpdf/indianainterurbanrlys.pdf"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -85.771852,
+      39.5242
+     ],
+     [
+      -85.766329,
+      39.518176
+     ],
+     [
+      -85.76336,
+      39.515441
+     ],
+     [
+      -85.759605,
+      39.51255
+     ],
+     [
+      -85.690083,
+      39.467627
+     ],
+     [
+      -85.682119,
+      39.462352
+     ],
+     [
+      -85.67366,
+      39.457012
+     ],
+     [
+      -85.635377,
+      39.432255
+     ],
+     [
+      -85.567469,
+      39.384715
+     ],
+     [
+      -85.559831,
+      39.3794
+     ],
+     [
+      -85.555526,
+      39.376656
+     ],
+     [
+      -85.554745,
+      39.375907
+     ],
+     [
+      -85.554289,
+      39.375187
+     ],
+     [
+      -85.553673,
+      39.372965
+     ],
+     [
+      -85.553682,
+      39.36841
+     ],
+     [
+      -85.55357,
+      39.367817
+     ],
+     [
+      -85.553141,
+      39.36689
+     ],
+     [
+      -85.55207,
+      39.365773
+     ],
+     [
+      -85.550887,
+      39.36514
+     ],
+     [
+      -85.519195,
+      39.351779
+     ],
+     [
+      -85.519216,
+      39.350937
+     ],
+     [
+      -85.500537,
+      39.337998
+     ],
+     [
+      -85.497853,
+      39.336601
+     ],
+     [
+      -85.494535,
+      39.335597
+     ],
+     [
+      -85.49359,
+      39.335571
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Indianapolis and Cincinnati Traction Company",
+    "line": "Indianapolis and Cincinnati Traction: Indianapolis – Rushville",
+    "id": "ic-indianapolis-rushville",
+    "color": "#EB6EEF",
+    "mode": "interurban",
+    "avg_speed_kmh": 35,
+    "speed_source": "ESTIMATE, NOT SOURCED: 35 km/h is a typical figure for an Indiana single-track interurban with street running in Indianapolis and the county seats; no I&C running time was read (research report UNRESOLVED 7 covers headways only).",
+    "geometry_source": "opstrace.py over OpenStreetMap (rail tiles + untagged railway=abandoned ways, steam roads weighted 12x so the router prefers the parallel abandoned grade where one is mapped), town waypoints from OSM place nodes (Nominatim refused requests this session), Indianapolis streets routed over OSM highways by street name; OpenHistoricalMap fetched and checked - nothing for this company. Traced 2026-12-31.",
+    "geometry_quality": "Traced 40.6 mi Indianapolis Traction Terminal - Rushville against 40.9 mi documented (Fowler line 162; Don's Depot \"41 miles\"). STREET PROXY, Indianapolis, 11.7 mi: Traction Terminal (Illinois & Market Sts) - Illinois St - Washington St - Emerson Ave - Brookville Rd to Julietta, routed over today's OSM streets (traced Julietta at 11.9 mi against Fowler's 12.1). The documented entrance was 4.3 mi over Indianapolis Street Railway track to \"Junction\", then the I&C's own line; the streets are NOT established (report UNRESOLVED 6), the Emerson Ave jog exists only because Brookville Rd's west end is now cut off, and only the first 1.2 mi is drawn shared with the Greensburg line. Today's street grid, not a 1905-1932 alignment. Straight-line approximated link Brookville Rd - Julietta (B&O), 0.15 mi. Julietta - Rushville: 22.2 mi drawn ON THE B&O's own track (OSM old_railway_operator=B&O, today's CSX Indianapolis Subdivision, the ex-CH&D/CI&W) as a stand-in, because the report says the interurban paralleled it; 5.4 mi rides untagged railway=abandoned ways lying ~15-60 m beside the B&O (OSM ways 1421434956-1421434966, 1421366296-1421366304, 316377339, 316377342, 316528325, 603760573 and others between Julietta and Arlington) - a separate roadbed beside an active single-track steam road, very probably the interurban's own grade, but untagged, so the attribution is inference from position; ~1.2 mi simplification drift and router connectors. Mileposts traced vs Fowler: New Palestine 15.7/15.8, Fountaintown 21.6/22.0, Morristown 26.4/26.5, Gwynneville 29.1/29.5, Arlington 33.3/33.4, Rushville 40.6/40.9. The Rushville street route (\"East End\" stop) is not established. ALIGNMENT ERA: the B&O stand-in is the steam road's alignment, not the interurban's; the dashed interurban draws on top of it. No OSM way is tagged for the company; OHM has nothing for it.",
+    "segments": [
+     {
+      "start": 1905,
+      "end": 1906,
+      "headway_min": 120,
+      "note": "The I&C's own original line, the pioneer Westinghouse 3,300 V single-phase AC installation powered from one plant at Rushville. \"On February 20, 1905, the track was opened for an irregular schedule\" (Blackburn, citing the Indianapolis Sentinel); by early 1905 \"cars ran through Rushville every two hours\" (Centennial History of Rush County) - headway_min 120 is that early-1905 statement. Stops Julietta, New Palestine, Reedville, Fountaintown, Morristown, Gwynneville, Arlington (Fowler line 162). Receivership from 3 Jul 1906 (not a split).",
+      "sources": [
+       "Segment-level: opening from Blackburn 1924 \"Indianapolis-Connersville\" section, two-hourly service from the Centennial History of Rush County, both as read by the research report research/branches/indianapolis_and_cincinnati_traction_company.txt.",
+       "https://scholarworks.iu.edu/journals/index.php/imh/article/view/6339",
+       "https://genealogytrails.com/ind/rush/history5.html",
+       "https://en.wikipedia.org/wiki/Indianapolis_and_Cincinnati_Traction_Company"
+      ]
+     },
+     {
+      "start": 1907,
+      "end": 1929,
+      "headway_min": 70,
+      "note": "Rushville and Connersville Division (an I&C schedule under that name ran in Indianapolis papers in 1922 - Indiana Daily Times 22 Jun 1922 p.3, cross-checked by the CI&W researcher). Through cars to Connersville from late 1906. Converted to 600 V DC 1923-24 (ERJ 2 Jun 1923). Bondholders' sale 10 Nov 1910 to a new company of the same name and management - not a split. Ends 1929 at the Indianapolis & Southeastern reorganisation, drawn as a separate feature. headway_min 70 is an ESTIMATE: \"twenty-eight passenger cars daily, fourteen each way between Connersville and Indianapolis\" (Rush County history, UNDATED, c.1920s) spread over a ~16-hour day.",
+      "sources": [
+       "Segment-level: service from the Centennial History of Rush County (undated 14 round trips) and the 1922 division schedule, 1929 end from Wikipedia / Don's Depot / Fowler, all as read by the research report research/branches/indianapolis_and_cincinnati_traction_company.txt. Headway derived, not stated.",
+       "https://genealogytrails.com/ind/rush/history5.html",
+       "https://donsdepot.irm.org/dr1542.htm",
+       "https://en.wikipedia.org/wiki/Indianapolis_and_Cincinnati_Traction_Company",
+       "https://libraryarchives.metro.net/DPGTL/ERJ/erj-electric-railway-journal/1923-erj-volume-61-no-22-june-02.pdf",
+       "https://www.branchline.uk/jfpdf/indianainterurbanrlys.pdf"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -86.160751,
+      39.768583
+     ],
+     [
+      -86.159849,
+      39.768567
+     ],
+     [
+      -86.159907,
+      39.767096
+     ],
+     [
+      -86.147336,
+      39.766846
+     ],
+     [
+      -86.135358,
+      39.766994
+     ],
+     [
+      -86.111712,
+      39.768709
+     ],
+     [
+      -86.08307,
+      39.770166
+     ],
+     [
+      -86.08299,
+      39.762043
+     ],
+     [
+      -86.035427,
+      39.751788
+     ],
+     [
+      -85.999187,
+      39.744164
+     ],
+     [
+      -85.981912,
+      39.740086
+     ],
+     [
+      -85.971927,
+      39.738384
+     ],
+     [
+      -85.957915,
+      39.735386
+     ],
+     [
+      -85.95811,
+      39.737628
+     ],
+     [
+      -85.946319,
+      39.735043
+     ],
+     [
+      -85.945444,
+      39.735096
+     ],
+     [
+      -85.932954,
+      39.73237
+     ],
+     [
+      -85.932944,
+      39.732198
+     ],
+     [
+      -85.866829,
+      39.717858
+     ],
+     [
+      -85.769012,
+      39.693473
+     ],
+     [
+      -85.769001,
+      39.693692
+     ],
+     [
+      -85.768004,
+      39.693456
+     ],
+     [
+      -85.744842,
+      39.687593
+     ],
+     [
+      -85.744758,
+      39.687388
+     ],
+     [
+      -85.720695,
+      39.681821
+     ],
+     [
+      -85.700632,
+      39.676832
+     ],
+     [
+      -85.69615,
+      39.675829
+     ],
+     [
+      -85.695133,
+      39.675534
+     ],
+     [
+      -85.695359,
+      39.674986
+     ],
+     [
+      -85.684484,
+      39.67211
+     ],
+     [
+      -85.683542,
+      39.672002
+     ],
+     [
+      -85.682699,
+      39.672248
+     ],
+     [
+      -85.68192,
+      39.672299
+     ],
+     [
+      -85.681096,
+      39.671292
+     ],
+     [
+      -85.659437,
+      39.665602
+     ],
+     [
+      -85.659372,
+      39.665397
+     ],
+     [
+      -85.61278,
+      39.652977
+     ],
+     [
+      -85.612465,
+      39.653103
+     ],
+     [
+      -85.609443,
+      39.652271
+     ],
+     [
+      -85.609142,
+      39.652011
+     ],
+     [
+      -85.589543,
+      39.646806
+     ],
+     [
+      -85.469891,
+      39.615081
+     ],
+     [
+      -85.453426,
+      39.610761
+     ],
+     [
+      -85.451944,
+      39.610493
+     ],
+     [
+      -85.450444,
+      39.610403
+     ],
+     [
+      -85.445384,
+      39.610436
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Indianapolis and Cincinnati Traction Company",
+    "line": "Indianapolis and Cincinnati Traction: Rushville – Connersville",
+    "id": "ic-rushville-connersville",
+    "color": "#EB6EEF",
+    "mode": "interurban",
+    "avg_speed_kmh": 35,
+    "speed_source": "ESTIMATE, NOT SOURCED: 35 km/h is a typical figure for an Indiana single-track interurban with street running in Indianapolis and the county seats; no I&C running time was read (research report UNRESOLVED 7 covers headways only).",
+    "geometry_source": "opstrace.py over OpenStreetMap (rail tiles + untagged railway=abandoned ways, steam roads weighted 12x so the router prefers the parallel abandoned grade where one is mapped), town waypoints from OSM place nodes (Nominatim refused requests this session), Indianapolis streets routed over OSM highways by street name; OpenHistoricalMap fetched and checked - nothing for this company. Traced 2026-12-31.",
+    "geometry_quality": "Traced 16.2 mi Rushville - Connersville against 17.3 mi documented (Fowler 58.2 - 40.9; Don's Depot \"17 miles\"). 15.8 mi rides one chain of untagged railway=abandoned ways (OSM 315621734, 1418865121, 315621732; source tag \"Bing Maps, USGS Topographic Maps\") that runs ~20 m beside the B&O from the east side of Rushville past Mauzy to Glenwood and then takes its own course, up to 1.4 km north of the B&O, into the north-west side of Connersville - a separate line beside an active steam road, very probably the interurban's grade, but untagged, so the attribution is inference from position and from Fowler's mileposts (Mauzy 46.5/46.9, Glenwood 48.5/48.8). It was mapped coarsely (way 1418865121 is 7.4 km in three nodes), so curves are cut. Straight-line link, approximated: 126 m (0.08 mi) from the B&O to the grade's west end at Rushville; ~0.2 mi drift. Ends where the OSM grade ends, 0.95 km NW of the Connersville town centre; the Connersville terminal and street route are not established, which accounts for most of the 1.1 mi shortfall.",
+    "segments": [
+     {
+      "start": 1906,
+      "end": 1929,
+      "headway_min": 70,
+      "note": "Connersville extension via Mauzy and Glenwood, built in receivership: \"The Connersville extension was completed October 28, 1906\" (Blackburn, citing the Indianapolis News 15 Jan 1907). That is a COMPLETION date - the first revenue car is not separately dated; if it slipped past 31 Dec 1906 the start would be 1907, but no evidence says it did (report UNRESOLVED 3). headway_min 70 is an ESTIMATE from the undated (c.1920s) \"fourteen each way between Connersville and Indianapolis\" (Rush County history). The 1923 plan for a 73-mile Rushville - Cincinnati line and the Connersville - Hamilton extensions were never built. Ends 1929 at the Indianapolis & Southeastern reorganisation, drawn as a separate feature.",
+      "sources": [
+       "Segment-level: completion date from Blackburn 1924 (Indianapolis News 15 Jan 1907), service from the Centennial History of Rush County, end from Wikipedia / Don's Depot, all as read by the research report research/branches/indianapolis_and_cincinnati_traction_company.txt. Headway derived, not stated; first revenue car not dated.",
+       "https://scholarworks.iu.edu/journals/index.php/imh/article/view/6339",
+       "https://genealogytrails.com/ind/rush/history5.html",
+       "https://donsdepot.irm.org/dr1542.htm"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -85.445384,
+      39.610436
+     ],
+     [
+      -85.444824,
+      39.610439
+     ],
+     [
+      -85.44154,
+      39.610494
+     ],
+     [
+      -85.441512,
+      39.609354
+     ],
+     [
+      -85.43965,
+      39.60938
+     ],
+     [
+      -85.438263,
+      39.609553
+     ],
+     [
+      -85.433581,
+      39.610866
+     ],
+     [
+      -85.305749,
+      39.628465
+     ],
+     [
+      -85.299262,
+      39.628957
+     ],
+     [
+      -85.29589,
+      39.62993
+     ],
+     [
+      -85.23026,
+      39.642384
+     ],
+     [
+      -85.22421,
+      39.642765
+     ],
+     [
+      -85.200503,
+      39.643005
+     ],
+     [
+      -85.177743,
+      39.642955
+     ],
+     [
+      -85.174794,
+      39.643318
+     ],
+     [
+      -85.164284,
+      39.645461
+     ],
+     [
+      -85.162711,
+      39.645696
+     ],
+     [
+      -85.152514,
+      39.646671
+     ],
+     [
+      -85.148457,
+      39.647511
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Indianapolis and Southeastern Railroad",
+    "line": "Indianapolis and Southeastern: Indianapolis – Greensburg",
+    "id": "ise-indianapolis-greensburg",
+    "color": "#6FB6F0",
+    "mode": "interurban",
+    "avg_speed_kmh": 35,
+    "speed_source": "ESTIMATE, NOT SOURCED: 35 km/h is a typical figure for an Indiana single-track interurban with street running in Indianapolis and the county seats; no I&C running time was read (research report UNRESOLVED 7 covers headways only).",
+    "geometry_source": "opstrace.py over OpenStreetMap (rail tiles + untagged railway=abandoned ways, steam roads weighted 12x so the router prefers the parallel abandoned grade where one is mapped), town waypoints from OSM place nodes (Nominatim refused requests this session), Indianapolis streets routed over OSM highways by street name; OpenHistoricalMap fetched and checked - nothing for this company. Traced 2026-12-31.",
+    "geometry_quality": "Indianapolis - Greensburg, the Indianapolis & Southeastern era, drawn on the same geometry as the I&C's Indianapolis - Shelbyville and Shelbyville - Greensburg features joined. Traced 47.5 mi against 49.2 mi documented. Indianapolis - Shelbyville part: Traced 27.5 mi Indianapolis Traction Terminal - Shelbyville against 28.2 mi documented (Fowler line 163; Don's Depot \"28-mile\"). STREET PROXY, Indianapolis, 7.1 mi: Traction Terminal (Illinois & Market Sts) - Illinois St - Washington St - Southeastern Ave to Five Points, routed over today's OSM streets (traced Five Points at 7.1 mi against Fowler's 7.8). The documented entrance was 4.3 mi over Indianapolis Street Railway track to a point called \"Junction\" shared with the Connersville line; neither the streets nor the Junction are established (report UNRESOLVED 6), so the drawn shared stretch is only the first 1.2 mi (Illinois & Washington), and Southeastern Ave is chosen only because Five Points and Wanamaker lie on it. Today's street grid, not a 1902-1932 alignment. STRAIGHT-LINE LEG, approximated: Five Points - New Bethel, 2.7 mi; no grade, trail or OSM/OHM way found, and Southeastern Ave runs 1.6 km away from the New Bethel place node, which Fowler's mileposts (Five Points 7.8, New Bethel 10.4, Acton 13.8) fit. New Bethel - Acton - London - Fairland - Shelbyville: 13.5 mi drawn ON THE BIG FOUR's own track (OSM old_railway_operator=NYC, CSX Shelbyville Secondary) as a stand-in, because the report says the interurban ran beside it and no interurban grade is mapped for most of the way; 3.8 mi rides untagged railway=abandoned ways lying ~20-30 m beside the Big Four (e.g. OSM way 818229691, Fairland - Shelbyville), which are probably the interurban's own grade (20 m is a separate roadbed, not a second main track) but carry no operator tag - the attribution is inference from position. ~0.3 mi is simplification drift and router connectors. Mileposts traced vs Fowler: Acton 13.6/13.8, London 16.8/17.9, Fairland 20.9/22.0, Shelbyville 27.5/28.2. Ends at the Big Four in Shelbyville, 0.5 km from the town centre; the Shelbyville street route is not established. ALIGNMENT ERA: the steam-road stand-in is the Big Four's alignment, not the interurban's; the dashed interurban draws on top of it. No OSM way is tagged for any of the three companies (probed old_railway_operator for I&C / I&SE / ISSE / Traction / Interurban spellings: none); OpenHistoricalMap has nothing for the interurban (its \"Indianapolis and Cincinnati Railroad\" ways are the 1850s steam road, deliberately not used). || Shelbyville - Greensburg part: Traced 20.0 mi Shelbyville - Greensburg against 21.0 mi documented (Fowler 49.2 - 28.2; Don's Depot \"21-mile\"). 17.9 mi drawn ON THE BIG FOUR's own track (OSM old_railway_operator=NYC, now Central Railroad of Indiana, partly disused) as a stand-in - the report says the extension ran beside the Big Four Shelbyville - St. Paul - Adams - Greensburg; 1.1 mi rides untagged railway=abandoned ways ~0-40 m beside it (e.g. OSM way 593350992 west of Greensburg; attribution inferred from position only); ~1.0 mi simplification drift. No straight-line legs. Mileposts traced vs Fowler (from Indianapolis): Prescott 32.1/33.4, Waldron 34.9/36.6, St. Paul 37.7/38.3, Adams 42.5/43.4, Greensburg 47.5/49.2. Ends on the Big Four 0.9 km from the Greensburg town centre; the Seitz Building terminal's street is not established. ALIGNMENT ERA: the steam-road stand-in is the Big Four's alignment, not the interurban's.",
+    "segments": [
+     {
+      "start": 1929,
+      "end": 1932,
+      "headway_min": 60,
+      "note": "Indianapolis & Southeastern Railroad, the 1929 reorganisation of the I&C (Hilton & Due p.285 via Wikipedia; Don's Depot; Fowler - month and exact legal form not seen in a primary source), apparently under the same management. 13 Cincinnati curved-side lightweight cars bought 1928/29. Fowler's flag stops come from a 1931 working timetable, so the line ran under the I&SE in 1931. NOT absorbed by the Indiana Railroad (1930): the Encyclopedia of Indianapolis names the I&SE as one of two Indianapolis interurbans that \"continued to operate independently\". Ends 1932: last cars mid-January 1932 (Don's Depot 14 Jan; Lawrenceburg Press 7 Jan 1932 \"cars to run until January 15\" via Wikipedia), replaced by I&SE buses; one secondary web source says \"spring of 1932\" - same year either way. No rail freight is recorded after the passenger cars stopped. headway_min 60 carries the 1907 hourly figure forward - an ESTIMATE for 1929-1932.",
+      "sources": [
+       "Segment-level: dates and operator from Wikipedia (Hilton & Due 1960, Lawrenceburg Press 7 Jan 1932), Don's Depot dr1542, the Encyclopedia of Indianapolis and Fowler line 163, as read by the research report research/branches/indianapolis_and_cincinnati_traction_company.txt. Headway not sourced for this era.",
+       "https://en.wikipedia.org/wiki/Indianapolis_and_Cincinnati_Traction_Company",
+       "https://donsdepot.irm.org/dr1542.htm",
+       "https://indyencyclopedia.org/interurbans/",
+       "https://www.branchline.uk/jfpdf/indianainterurbanrlys.pdf"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -86.160751,
+      39.768583
+     ],
+     [
+      -86.159849,
+      39.768567
+     ],
+     [
+      -86.159907,
+      39.767096
+     ],
+     [
+      -86.147336,
+      39.766846
+     ],
+     [
+      -86.14079,
+      39.766926
+     ],
+     [
+      -86.140502,
+      39.766524
+     ],
+     [
+      -86.139858,
+      39.766254
+     ],
+     [
+      -86.117357,
+      39.760261
+     ],
+     [
+      -86.116276,
+      39.760117
+     ],
+     [
+      -86.114345,
+      39.759562
+     ],
+     [
+      -86.110399,
+      39.758686
+     ],
+     [
+      -86.101978,
+      39.754714
+     ],
+     [
+      -86.075529,
+      39.740914
+     ],
+     [
+      -86.069912,
+      39.738139
+     ],
+     [
+      -86.061688,
+      39.733646
+     ],
+     [
+      -86.06017,
+      39.732984
+     ],
+     [
+      -86.058296,
+      39.73239
+     ],
+     [
+      -86.058234,
+      39.731927
+     ],
+     [
+      -86.058065,
+      39.731754
+     ],
+     [
+      -86.045025,
+      39.724747
+     ],
+     [
+      -86.021235,
+      39.689689
+     ],
+     [
+      -85.853127,
+      39.580254
+     ],
+     [
+      -85.854063,
+      39.579704
+     ],
+     [
+      -85.851329,
+      39.578593
+     ],
+     [
+      -85.849233,
+      39.577466
+     ],
+     [
+      -85.799794,
+      39.545062
+     ],
+     [
+      -85.798119,
+      39.544354
+     ],
+     [
+      -85.793054,
+      39.541107
+     ],
+     [
+      -85.79079,
+      39.539462
+     ],
+     [
+      -85.790564,
+      39.538803
+     ],
+     [
+      -85.790547,
+      39.538054
+     ],
+     [
+      -85.790031,
+      39.537883
+     ],
+     [
+      -85.788624,
+      39.537875
+     ],
+     [
+      -85.787996,
+      39.537694
+     ],
+     [
+      -85.779773,
+      39.532347
+     ],
+     [
+      -85.777395,
+      39.530245
+     ],
+     [
+      -85.766329,
+      39.518176
+     ],
+     [
+      -85.76336,
+      39.515441
+     ],
+     [
+      -85.759605,
+      39.51255
+     ],
+     [
+      -85.690083,
+      39.467627
+     ],
+     [
+      -85.682119,
+      39.462352
+     ],
+     [
+      -85.67366,
+      39.457012
+     ],
+     [
+      -85.635377,
+      39.432255
+     ],
+     [
+      -85.567469,
+      39.384715
+     ],
+     [
+      -85.559831,
+      39.3794
+     ],
+     [
+      -85.555526,
+      39.376656
+     ],
+     [
+      -85.554745,
+      39.375907
+     ],
+     [
+      -85.554289,
+      39.375187
+     ],
+     [
+      -85.553673,
+      39.372965
+     ],
+     [
+      -85.553682,
+      39.36841
+     ],
+     [
+      -85.55357,
+      39.367817
+     ],
+     [
+      -85.553141,
+      39.36689
+     ],
+     [
+      -85.55207,
+      39.365773
+     ],
+     [
+      -85.550887,
+      39.36514
+     ],
+     [
+      -85.519195,
+      39.351779
+     ],
+     [
+      -85.519216,
+      39.350937
+     ],
+     [
+      -85.500537,
+      39.337998
+     ],
+     [
+      -85.497853,
+      39.336601
+     ],
+     [
+      -85.494535,
+      39.335597
+     ],
+     [
+      -85.49359,
+      39.335571
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "company": "Indianapolis and Southeastern Railroad",
+    "line": "Indianapolis and Southeastern: Indianapolis – Connersville",
+    "id": "ise-indianapolis-connersville",
+    "color": "#6FB6F0",
+    "mode": "interurban",
+    "avg_speed_kmh": 35,
+    "speed_source": "ESTIMATE, NOT SOURCED: 35 km/h is a typical figure for an Indiana single-track interurban with street running in Indianapolis and the county seats; no I&C running time was read (research report UNRESOLVED 7 covers headways only).",
+    "geometry_source": "opstrace.py over OpenStreetMap (rail tiles + untagged railway=abandoned ways, steam roads weighted 12x so the router prefers the parallel abandoned grade where one is mapped), town waypoints from OSM place nodes (Nominatim refused requests this session), Indianapolis streets routed over OSM highways by street name; OpenHistoricalMap fetched and checked - nothing for this company. Traced 2026-12-31.",
+    "geometry_quality": "Indianapolis - Connersville, the Indianapolis & Southeastern era, drawn on the same geometry as the I&C's Indianapolis - Rushville and Rushville - Connersville features joined. Traced 56.8 mi against 58.2 mi documented. Indianapolis - Rushville part: Traced 40.6 mi Indianapolis Traction Terminal - Rushville against 40.9 mi documented (Fowler line 162; Don's Depot \"41 miles\"). STREET PROXY, Indianapolis, 11.7 mi: Traction Terminal (Illinois & Market Sts) - Illinois St - Washington St - Emerson Ave - Brookville Rd to Julietta, routed over today's OSM streets (traced Julietta at 11.9 mi against Fowler's 12.1). The documented entrance was 4.3 mi over Indianapolis Street Railway track to \"Junction\", then the I&C's own line; the streets are NOT established (report UNRESOLVED 6), the Emerson Ave jog exists only because Brookville Rd's west end is now cut off, and only the first 1.2 mi is drawn shared with the Greensburg line. Today's street grid, not a 1905-1932 alignment. Straight-line approximated link Brookville Rd - Julietta (B&O), 0.15 mi. Julietta - Rushville: 22.2 mi drawn ON THE B&O's own track (OSM old_railway_operator=B&O, today's CSX Indianapolis Subdivision, the ex-CH&D/CI&W) as a stand-in, because the report says the interurban paralleled it; 5.4 mi rides untagged railway=abandoned ways lying ~15-60 m beside the B&O (OSM ways 1421434956-1421434966, 1421366296-1421366304, 316377339, 316377342, 316528325, 603760573 and others between Julietta and Arlington) - a separate roadbed beside an active single-track steam road, very probably the interurban's own grade, but untagged, so the attribution is inference from position; ~1.2 mi simplification drift and router connectors. Mileposts traced vs Fowler: New Palestine 15.7/15.8, Fountaintown 21.6/22.0, Morristown 26.4/26.5, Gwynneville 29.1/29.5, Arlington 33.3/33.4, Rushville 40.6/40.9. The Rushville street route (\"East End\" stop) is not established. ALIGNMENT ERA: the B&O stand-in is the steam road's alignment, not the interurban's; the dashed interurban draws on top of it. No OSM way is tagged for the company; OHM has nothing for it. || Rushville - Connersville part: Traced 16.2 mi Rushville - Connersville against 17.3 mi documented (Fowler 58.2 - 40.9; Don's Depot \"17 miles\"). 15.8 mi rides one chain of untagged railway=abandoned ways (OSM 315621734, 1418865121, 315621732; source tag \"Bing Maps, USGS Topographic Maps\") that runs ~20 m beside the B&O from the east side of Rushville past Mauzy to Glenwood and then takes its own course, up to 1.4 km north of the B&O, into the north-west side of Connersville - a separate line beside an active steam road, very probably the interurban's grade, but untagged, so the attribution is inference from position and from Fowler's mileposts (Mauzy 46.5/46.9, Glenwood 48.5/48.8). It was mapped coarsely (way 1418865121 is 7.4 km in three nodes), so curves are cut. Straight-line link, approximated: 126 m (0.08 mi) from the B&O to the grade's west end at Rushville; ~0.2 mi drift. Ends where the OSM grade ends, 0.95 km NW of the Connersville town centre; the Connersville terminal and street route are not established, which accounts for most of the 1.1 mi shortfall.",
+    "segments": [
+     {
+      "start": 1929,
+      "end": 1932,
+      "headway_min": 70,
+      "note": "Indianapolis & Southeastern Railroad, the 1929 reorganisation of the I&C (Hilton & Due p.285 via Wikipedia; Don's Depot; Fowler - month and exact legal form not seen in a primary source), apparently under the same management. 13 Cincinnati curved-side lightweight cars bought 1928/29. Fowler's flag stops come from a 1931 working timetable, so the line ran under the I&SE in 1931. NOT absorbed by the Indiana Railroad (1930): the Encyclopedia of Indianapolis names the I&SE as one of two Indianapolis interurbans that \"continued to operate independently\". Ends 1932: last cars mid-January 1932 (Don's Depot 14 Jan; Lawrenceburg Press 7 Jan 1932 \"cars to run until January 15\" via Wikipedia), replaced by I&SE buses; one secondary web source says \"spring of 1932\" - same year either way. No rail freight is recorded after the passenger cars stopped. The Encyclopedia of Indianapolis lists \"the Indianapolis and Southeastern lines from Indianapolis to Greensburg and Connersville\" together among the 1932 abandonments. headway_min 70 carries the undated c.1920s 14-round-trip figure forward - an ESTIMATE.",
+      "sources": [
+       "Segment-level: dates and operator from Wikipedia (Hilton & Due 1960, Lawrenceburg Press 7 Jan 1932), Don's Depot dr1542, the Encyclopedia of Indianapolis and Fowler line 162, as read by the research report research/branches/indianapolis_and_cincinnati_traction_company.txt. Headway not sourced for this era.",
+       "https://en.wikipedia.org/wiki/Indianapolis_and_Cincinnati_Traction_Company",
+       "https://donsdepot.irm.org/dr1542.htm",
+       "https://indyencyclopedia.org/interurbans/",
+       "https://www.branchline.uk/jfpdf/indianainterurbanrlys.pdf"
+      ]
+     }
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -86.160751,
+      39.768583
+     ],
+     [
+      -86.159849,
+      39.768567
+     ],
+     [
+      -86.159907,
+      39.767096
+     ],
+     [
+      -86.147336,
+      39.766846
+     ],
+     [
+      -86.135358,
+      39.766994
+     ],
+     [
+      -86.111712,
+      39.768709
+     ],
+     [
+      -86.08307,
+      39.770166
+     ],
+     [
+      -86.08299,
+      39.762043
+     ],
+     [
+      -86.035427,
+      39.751788
+     ],
+     [
+      -85.999187,
+      39.744164
+     ],
+     [
+      -85.981912,
+      39.740086
+     ],
+     [
+      -85.971927,
+      39.738384
+     ],
+     [
+      -85.957915,
+      39.735386
+     ],
+     [
+      -85.95811,
+      39.737628
+     ],
+     [
+      -85.946319,
+      39.735043
+     ],
+     [
+      -85.945444,
+      39.735096
+     ],
+     [
+      -85.932954,
+      39.73237
+     ],
+     [
+      -85.932944,
+      39.732198
+     ],
+     [
+      -85.866829,
+      39.717858
+     ],
+     [
+      -85.769012,
+      39.693473
+     ],
+     [
+      -85.769001,
+      39.693692
+     ],
+     [
+      -85.768004,
+      39.693456
+     ],
+     [
+      -85.744842,
+      39.687593
+     ],
+     [
+      -85.744758,
+      39.687388
+     ],
+     [
+      -85.720695,
+      39.681821
+     ],
+     [
+      -85.700632,
+      39.676832
+     ],
+     [
+      -85.69615,
+      39.675829
+     ],
+     [
+      -85.695133,
+      39.675534
+     ],
+     [
+      -85.695359,
+      39.674986
+     ],
+     [
+      -85.684484,
+      39.67211
+     ],
+     [
+      -85.683542,
+      39.672002
+     ],
+     [
+      -85.682699,
+      39.672248
+     ],
+     [
+      -85.68192,
+      39.672299
+     ],
+     [
+      -85.681096,
+      39.671292
+     ],
+     [
+      -85.659437,
+      39.665602
+     ],
+     [
+      -85.659372,
+      39.665397
+     ],
+     [
+      -85.61278,
+      39.652977
+     ],
+     [
+      -85.612465,
+      39.653103
+     ],
+     [
+      -85.609443,
+      39.652271
+     ],
+     [
+      -85.609142,
+      39.652011
+     ],
+     [
+      -85.589543,
+      39.646806
+     ],
+     [
+      -85.469891,
+      39.615081
+     ],
+     [
+      -85.453426,
+      39.610761
+     ],
+     [
+      -85.451944,
+      39.610493
+     ],
+     [
+      -85.450444,
+      39.610403
+     ],
+     [
+      -85.444824,
+      39.610439
+     ],
+     [
+      -85.44154,
+      39.610494
+     ],
+     [
+      -85.441512,
+      39.609354
+     ],
+     [
+      -85.43965,
+      39.60938
+     ],
+     [
+      -85.438263,
+      39.609553
+     ],
+     [
+      -85.433581,
+      39.610866
+     ],
+     [
+      -85.305749,
+      39.628465
+     ],
+     [
+      -85.299262,
+      39.628957
+     ],
+     [
+      -85.29589,
+      39.62993
+     ],
+     [
+      -85.23026,
+      39.642384
+     ],
+     [
+      -85.22421,
+      39.642765
+     ],
+     [
+      -85.200503,
+      39.643005
+     ],
+     [
+      -85.177743,
+      39.642955
+     ],
+     [
+      -85.174794,
+      39.643318
+     ],
+     [
+      -85.164284,
+      39.645461
+     ],
+     [
+      -85.162711,
+      39.645696
+     ],
+     [
+      -85.152514,
+      39.646671
+     ],
+     [
+      -85.148457,
+      39.647511
+     ]
+    ]
+   }
+  }
+ ]
+}
